@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "slug": "crispr-genome-editing-mechanisms-systems-editing-applications-and-ethics",
+    "title": "CRISPR Genome Editing: Mechanisms, Cas Systems, Base and Prime Editing, Applications, Off-Target Effects, and Ethics",
+    "discipline": "Biology",
+    "bncc": "",
+    "article_type": "review",
+    "author": "Paulo Sérgio de Andrade",
+    "orcid": "0009-0007-6299-2008",
+    "published_at": "2026-12-20T23:25:00Z",
+    "published_long": "20 December 2026, 23:25 UTC (GMT)",
+    "abstract": "The objective of this review is to explain how CRISPR genome editing works, how its major editor classes differ, and what evidence is needed to use them responsibly. Using an approach that integrates molecular mechanism, experimental design, clinical translation, and governance, the article examines natural CRISPR-Cas immunity, Cas9 and Cas12 nucleases, cytosine and adenine base editors, and prime editors. It also considers guide design, delivery, validation, off-target activity, on-target structural changes, and the distinction between somatic and germline intervention. The evidence shows that programmable RNA guidance has made precise genetic intervention widely accessible, while editor choice involves trade-offs among efficiency, specificity, delivery, and byproduct formation. Approved ex vivo therapies for hemoglobinopathies demonstrate clinical value, but they do not remove the need for allele-level measurement, long-term follow-up, equitable access, and context-specific safety assessment. The review concludes that CRISPR should be treated as a family of interventions rather than a single technique. Its future depends on matching mechanism to purpose, measuring intended and unintended outcomes with appropriate sensitivity, and keeping technical innovation aligned with ethical and regulatory responsibility.",
+    "keywords": [
+      "crispr-cas systems",
+      "genome editing",
+      "base editing",
+      "prime editing",
+      "off-target effects",
+      "bioethics"
+    ],
+    "urn": "urn:m10:article:bio000001"
+  }
+]
