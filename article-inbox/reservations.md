@@ -119,3 +119,8 @@ RESERVED | cloning-animals-nuclear-transfer-development-and-ethics | Biology | c
 RESERVED | embryo-development-gastrulation-organs-signals-and-form | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT201
 RESERVED | placenta-pregnancy-exchange-hormones-immunity-and-growth | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT201
 RESERVED | puberty-hormones-growth-brain-reproduction-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT201
+RESERVED | menstrual-cycle-ovulation-hormones-fertility-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
+RESERVED | sperm-production-testes-hormones-fertility-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
+RESERVED | contraception-methods-effectiveness-hormones-and-choice | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
+RESERVED | sexually-transmitted-infections-prevention-testing-treatment-and-stigma | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
+RESERVED | menopause-hormones-bones-heart-brain-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
