@@ -58,3 +58,8 @@ RESERVED | penguin-colonies-antarctic-food-webs-and-climate | Biology | ccbuirap
 RESERVED | wolf-packs-hunting-territory-and-ecosystem-effects | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
 RESERVED | jaguar-corridors-prey-rivers-and-forest-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
 RESERVED | sea-turtle-navigation-nesting-beaches-and-ocean-risks | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
+RESERVED | dolphin-communication-echolocation-groups-and-oceans | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
+RESERVED | butterfly-metamorphosis-migration-plants-and-climate | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
+RESERVED | tree-roots-water-nutrients-fungi-and-drought | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
+RESERVED | seed-dispersal-animals-fruit-forests-and-regeneration | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
+RESERVED | fire-ecology-savanna-plants-animals-and-regeneration | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
