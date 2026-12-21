@@ -32,3 +32,8 @@ RESERVED | digestion-enzymes-nutrients-and-gut-absorption | Biology | ccbuirapur
 RESERVED | savanna-cerrado-fire-grasses-and-biodiversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT203
 RESERVED | wetlands-flood-control-water-quality-and-wildlife | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT203
 RESERVED | coevolution-predators-prey-parasites-and-hosts | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT201
+RESERVED | kidney-filtration-nephrons-water-balance-and-blood-pressure | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
+RESERVED | muscle-contraction-actin-myosin-calcium-and-energy | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
+RESERVED | bone-remodeling-osteoblasts-osteoclasts-and-calcium | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
+RESERVED | skin-barrier-keratinocytes-microbes-and-wound-healing | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
+RESERVED | liver-metabolism-detoxification-glucose-and-lipids | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
