@@ -63,3 +63,8 @@ RESERVED | butterfly-metamorphosis-migration-plants-and-climate | Biology | ccbu
 RESERVED | tree-roots-water-nutrients-fungi-and-drought | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
 RESERVED | seed-dispersal-animals-fruit-forests-and-regeneration | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
 RESERVED | fire-ecology-savanna-plants-animals-and-regeneration | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:09 -03 | expires 11:09 | EM13CNT203
+RESERVED | ribosome-protein-synthesis-translation-and-cell-growth | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
+RESERVED | mitosis-cell-cycle-checkpoints-cancer-and-growth | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
+RESERVED | meiosis-genetic-variation-gametes-and-inheritance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
+RESERVED | mendel-inheritance-alleles-punnett-and-human-traits | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
+RESERVED | stem-cells-differentiation-regeneration-and-medicine | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
