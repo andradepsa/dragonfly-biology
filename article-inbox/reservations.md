@@ -79,3 +79,8 @@ RESERVED | mitochondria-inheritance-energy-aging-and-disease | Biology | ccbuira
 RESERVED | nucleus-chromatin-gene-regulation-and-cell-identity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT101
 RESERVED | endocrine-pancreas-insulin-glucagon-and-diabetes | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT202
 RESERVED | thyroid-hormones-metabolism-growth-and-energy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT202
+RESERVED | adrenal-glands-stress-cortisol-and-adrenaline | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
+RESERVED | pituitary-hypothalamus-growth-hormones-and-control | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
+RESERVED | heart-development-valves-conduction-and-circulation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
+RESERVED | eye-vision-retina-light-and-color-perception | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
+RESERVED | ear-hearing-balance-sound-and-brain | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
