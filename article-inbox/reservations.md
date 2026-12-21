@@ -156,3 +156,8 @@ RESERVED | roots-absorption-soil-water-minerals-anchorage-and-symbioses | Biolog
 RESERVED | leaves-stomata-gas-exchange-light-water-and-heat | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
 RESERVED | flowers-pollinators-color-scent-nectar-and-reproduction | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
 RESERVED | seeds-germination-dormancy-reserves-water-and-light | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
+RESERVED | xylem-phloem-transport-water-sugars-plants-and-pressure | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
+RESERVED | plant-hormones-auxin-gibberellin-growth-light-and-gravity | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
+RESERVED | fruits-ripening-ethylene-seeds-animals-and-dispersal | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
+RESERVED | plant-defenses-herbivores-toxins-thorns-signals-and-allies | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
+RESERVED | carnivorous-plants-traps-nutrients-soils-and-evolution | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
