@@ -99,3 +99,8 @@ RESERVED | blood-clotting-platelets-wounds-thrombosis-and-healing | Biology | cc
 RESERVED | anemia-iron-hemoglobin-oxygen-and-nutrition | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
 RESERVED | blood-pressure-arteries-kidneys-salt-and-heart | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
 RESERVED | cholesterol-lipoproteins-diet-arteries-and-risk | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
+RESERVED | diabetes-glucose-insulin-exercise-and-complications | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
+RESERVED | obesity-energy-appetite-metabolism-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
+RESERVED | nutrition-vitamins-minerals-deficiency-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
+RESERVED | exercise-muscle-heart-brain-and-longevity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
+RESERVED | aging-cells-telomeres-senescence-and-longevity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
