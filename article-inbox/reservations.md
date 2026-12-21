@@ -136,3 +136,8 @@ RESERVED | apoptosis-cell-death-development-cancer-and-immunity | Biology | ccbu
 RESERVED | autophagy-recycling-starvation-disease-and-aging | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
 RESERVED | protein-folding-chaperones-misfolding-disease-and-quality | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
 RESERVED | cytoskeleton-actin-microtubules-movement-shape-and-division | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
+RESERVED | lipids-membranes-energy-storage-signals-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
+RESERVED | carbohydrates-sugars-energy-fibers-glycogen-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
+RESERVED | proteins-amino-acids-structure-function-digestion-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
+RESERVED | vitamins-minerals-deficiency-excess-metabolism-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
+RESERVED | water-osmosis-cells-hydration-kidneys-and-life | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
