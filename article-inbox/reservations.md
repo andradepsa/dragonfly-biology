@@ -131,3 +131,8 @@ RESERVED | breastfeeding-milk-immunity-nutrition-bonding-and-health | Biology | 
 RESERVED | childhood-growth-brain-nutrition-play-and-development | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
 RESERVED | plant-reproduction-pollination-seeds-fruits-and-dispersal | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
 RESERVED | animal-reproduction-mating-parental-care-and-survival | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | cell-signaling-receptors-messengers-feedback-and-response | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
+RESERVED | apoptosis-cell-death-development-cancer-and-immunity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
+RESERVED | autophagy-recycling-starvation-disease-and-aging | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
+RESERVED | protein-folding-chaperones-misfolding-disease-and-quality | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
+RESERVED | cytoskeleton-actin-microtubules-movement-shape-and-division | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:58 -03 | expires 11:58 | EM13CNT101
