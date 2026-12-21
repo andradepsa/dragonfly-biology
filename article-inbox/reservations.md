@@ -17,3 +17,8 @@ RESERVED | human-microbiome-gut-bacteria-immunity-and-health | Biology | ccbuira
 RESERVED | ocean-acidification-carbon-dioxide-shells-and-reefs | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT105
 RESERVED | forest-restoration-native-trees-carbon-and-biodiversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT203
 RESERVED | groundwater-recharge-aquifers-drought-and-water-security | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT309
+RESERVED | cell-membrane-transport-osmosis-diffusion-and-channels | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT202
+RESERVED | hormones-endocrine-signaling-feedback-and-homeostasis | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT202
+RESERVED | phosphorus-cycle-eutrophication-lakes-and-wastewater | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT105
+RESERVED | coral-reefs-bleaching-symbiosis-and-marine-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT203
+RESERVED | speciation-isolation-divergence-and-new-species | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT201
