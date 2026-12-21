@@ -53,3 +53,8 @@ RESERVED | bat-echolocation-flight-insects-and-ecosystems | Biology | ccbuirapur
 RESERVED | ant-colonies-pheromones-cooperation-and-emergence | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
 RESERVED | octopus-intelligence-arms-camouflage-and-learning | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
 RESERVED | shark-senses-electroreception-movement-and-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
+RESERVED | elephant-memory-social-learning-and-savanna-ecology | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
+RESERVED | penguin-colonies-antarctic-food-webs-and-climate | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
+RESERVED | wolf-packs-hunting-territory-and-ecosystem-effects | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
+RESERVED | jaguar-corridors-prey-rivers-and-forest-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
+RESERVED | sea-turtle-navigation-nesting-beaches-and-ocean-risks | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:06 -03 | expires 11:06 | EM13CNT203
