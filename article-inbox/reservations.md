@@ -22,3 +22,8 @@ RESERVED | hormones-endocrine-signaling-feedback-and-homeostasis | Biology | ccb
 RESERVED | phosphorus-cycle-eutrophication-lakes-and-wastewater | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT105
 RESERVED | coral-reefs-bleaching-symbiosis-and-marine-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT203
 RESERVED | speciation-isolation-divergence-and-new-species | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:40 -03 | expires 09:40 | EM13CNT201
+RESERVED | plant-photosynthesis-stomata-water-use-and-drought | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT202
+RESERVED | neuron-signaling-synapses-action-potentials-and-memory | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT202
+RESERVED | amazon-rainforest-rivers-floodplains-and-species | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT203
+RESERVED | soil-formation-erosion-nutrients-and-food-production | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT309
+RESERVED | genetic-drift-founder-effect-bottlenecks-and-diversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT201
