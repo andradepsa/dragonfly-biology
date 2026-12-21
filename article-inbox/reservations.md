@@ -114,3 +114,8 @@ RESERVED | blood-types-abo-rh-transfusion-pregnancy-and-genetics | Biology | ccb
 RESERVED | chromosomes-karyotypes-syndromes-meiosis-and-inheritance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
 RESERVED | genetic-testing-screening-consent-privacy-and-families | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
 RESERVED | gene-therapy-vectors-trials-risks-and-access | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
+RESERVED | transgenic-crops-yield-pests-ecosystems-and-food | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT105
+RESERVED | cloning-animals-nuclear-transfer-development-and-ethics | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT105
+RESERVED | embryo-development-gastrulation-organs-signals-and-form | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT201
+RESERVED | placenta-pregnancy-exchange-hormones-immunity-and-growth | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT201
+RESERVED | puberty-hormones-growth-brain-reproduction-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:47 -03 | expires 11:47 | EM13CNT201
