@@ -74,3 +74,8 @@ RESERVED | fermentation-yeast-bread-ethanol-and-energy | Biology | ccbuirapuru@g
 RESERVED | apoptosis-cell-death-development-immunity-and-disease | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
 RESERVED | cytoskeleton-actin-microtubules-movement-and-shape | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
 RESERVED | golgi-vesicles-protein-trafficking-secretion-and-membranes | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
+RESERVED | lysosomes-autophagy-recycling-aging-and-disease | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT101
+RESERVED | mitochondria-inheritance-energy-aging-and-disease | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT101
+RESERVED | nucleus-chromatin-gene-regulation-and-cell-identity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT101
+RESERVED | endocrine-pancreas-insulin-glucagon-and-diabetes | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT202
+RESERVED | thyroid-hormones-metabolism-growth-and-energy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:20 -03 | expires 11:20 | EM13CNT202
