@@ -37,3 +37,8 @@ RESERVED | muscle-contraction-actin-myosin-calcium-and-energy | Biology | ccbuir
 RESERVED | bone-remodeling-osteoblasts-osteoclasts-and-calcium | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
 RESERVED | skin-barrier-keratinocytes-microbes-and-wound-healing | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
 RESERVED | liver-metabolism-detoxification-glucose-and-lipids | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:55 -03 | expires 10:55 | EM13CNT202
+RESERVED | lung-gas-exchange-alveoli-ventilation-and-oxygen | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT202
+RESERVED | brain-sleep-circadian-rhythms-memory-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT202
+RESERVED | virus-replication-host-cells-immunity-and-vaccines | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT202
+RESERVED | bacteria-growth-biofilms-quorum-sensing-and-infection | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT202
+RESERVED | fungi-decomposition-mycorrhizae-networks-and-forests | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT203
