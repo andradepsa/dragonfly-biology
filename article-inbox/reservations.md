@@ -89,3 +89,8 @@ RESERVED | touch-pain-temperature-proprioception-and-skin | Biology | ccbuirapur
 RESERVED | neuron-synapse-neurotransmitters-learning-and-memory | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
 RESERVED | spinal-cord-reflexes-movement-and-sensation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
 RESERVED | autonomic-nervous-system-sympathetic-parasympathetic-balance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
+RESERVED | immune-memory-vaccines-antibodies-and-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT202
+RESERVED | inflammation-fever-healing-immunity-and-chronic-disease | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT202
+RESERVED | gut-microbiome-digestion-immunity-brain-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT202
+RESERVED | antibiotic-resistance-bacteria-evolution-medicine-and-policy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT203
+RESERVED | epidemiology-outbreaks-transmission-vaccination-and-control | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT203
