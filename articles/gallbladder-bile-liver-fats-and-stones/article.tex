@@ -1,0 +1,310 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-5M8qtLDlReBF
+% Published: 21 December 2026, 13:40 UTC (GMT) (2026-12-21T13:40:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Gallbladder, bile and liver: fat digestion, recycling and gallstone formation},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={gallbladder, bile acids, enterohepatic circulation, fat digestion, gallstones}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Gallbladder, bile and liver: fat digestion, recycling and gallstone formation\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 13:40 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT101 · UNESCO ISCED 0511 Biology, UNESCO Fields of Science 2411 Human Physiology, OECD FORD 1.6 Biological Sciences\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain how the gallbladder, bile and liver cooperate in fat digestion and how gallstones form. The method is a structured synthesis of bile composition, hepatic secretion, gallbladder storage and contraction, enterohepatic recycling, microbiota interactions, stone formation and biliary disease. The result is a balance model in which bile salts, phospholipids and cholesterol must remain in soluble aggregates while bile is stored, concentrated and released after meals. Evidence shows that supersaturated cholesterol, pigment excess, gallbladder stasis, mucin, inflammation and altered recycling favour crystal nucleation and stone growth. Stones may remain silent, or they may cause biliary pain, cholecystitis, duct obstruction, jaundice and pancreatitis. The conclusion is that gallbladder health depends on solubility, flow, timing and recycling rather than on bile amount alone. Teaching bile as a recycled chemical system gives learners a clearer framework for lipid digestion, liver function, homeostasis, nutrition and disease. Quantitative anchors include daily bile production, gallbladder capacity, recycling efficiency, stone prevalence and cholecystitis burden. Those anchors connect molecular transport and micelle chemistry with symptoms, imaging, prevention and surgery. The framework also separates silent stones from symptomatic gallstone disease and storage from bile production.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} gallbladder, bile acids, enterohepatic circulation, fat digestion, gallstones}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-5M8qtLDlReBF} (\url{https://d-fly.pages.dev/r/Dragonfly-5M8qtLDlReBF})\\[3pt]
+\textbf{Published:} 21 December 2026, 13:40 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Gallbladder, bile and liver: fat digestion, recycling and gallstone formation. Dragonfly Journal of Biology. Published 21 December 2026, 13:40 UTC (GMT). \texttt{Dragonfly-5M8qtLDlReBF}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Fat does not mix readily with the watery contents of the intestine. Yet dietary triglycerides must be broken down and absorbed. Bile solves part of that physical problem. It is made by the liver, stored in the gallbladder and released into the duodenum. Its bile salts emulsify fat droplets and help form micelles. Gallstones show what happens when that chemical system fails \cite{ref1}.
+
+The gallbladder is often described as a simple storage bag. That description is incomplete. Its wall absorbs water and salts, concentrating bile between meals. Its smooth muscle contracts after fatty meals. Its epithelium secretes mucus and modifies bile composition. Storage therefore changes both volume and chemistry. A reservoir that concentrates its contents also creates a risk of precipitation.
+
+Bile contains bile salts, phospholipids, cholesterol, bilirubin, proteins, water and electrolytes. Bile salts and phospholipids keep cholesterol in mixed micelles and vesicles. If cholesterol exceeds solubilising capacity, bile becomes supersaturated. Crystals may then nucleate and grow. Pigment stones follow a different route involving bilirubin. Both routes depend on composition, time and local conditions.
+
+The liver produces roughly 500 to 1000 millilitres of bile each day. The gallbladder holds only about 30 to 50 millilitres. That contrast is possible because bile is concentrated and because much bile flows directly. It is also possible because bile salts are recycled. Most bile salts returning from the ileum are taken up by the liver. They are then secreted again in later bile.
+
+Meals coordinate release through hormones and nerves. Fatty acids and amino acids in the duodenum stimulate cholecystokinin. That hormone contracts the gallbladder and relaxes the sphincter of Oddi. Bile then meets pancreatic lipase and food in the small intestine. Timing matters because bile salts work at fat-water interfaces. Release during fasting would waste much of their digestive value.
+
+Many learners memorise that bile emulsifies fats. Fewer can explain why bile is recycled. Fewer still can explain why cholesterol, a normal bile component, forms stones. The problem addressed here is that fragmented account. The question is how liver secretion, gallbladder storage, intestinal recycling and stone formation form one system. The gap links chemistry with clinical disease.
+
+The contribution of this review is a balance-and-flow framework. It treats bile as a recycled solution whose components must stay soluble. It treats the gallbladder as a concentrating, contracting and sensing organ. It uses one table to compare normal bile, cholesterol stones and pigment stones. It uses one equation for bile salt pool balance. Quantitative anchors include daily bile volume, gallbladder capacity and recycling efficiency.
+
+Three guiding questions organise the article. First, how does the liver make and secrete bile? Second, how does the gallbladder store, concentrate and release it? Third, when do crystals become stones and symptoms? Answering those questions requires lipid chemistry, transport biology and medicine. It also requires caution. Finding a stone on imaging does not prove that the stone caused a symptom.
+
+The central claim is that solubility and flow protect the biliary system. Bile salts and phospholipids keep cholesterol dispersed. Regular gallbladder emptying limits stasis and crystal growth. Ileal reabsorption conserves the bile salt pool. Hepatic feedback adjusts new bile acid synthesis. Disease emerges when supersaturation, stasis, pigment load or inflammation disturb that balance.
+
+Everyday examples can illustrate the model. Pain after a fatty meal may reflect gallbladder contraction against a stone. Yellow skin may reflect bile duct obstruction and bilirubin accumulation. Pale stools may occur when bile pigments cannot reach the intestine. Dark urine may occur when conjugated bilirubin is excreted by kidneys. Each sign has other causes. The model guides interpretation but does not replace testing.
+
+Gallstones are common, yet many remain asymptomatic. That fact is scientifically important. A stone is a physical object, but disease depends on location and movement. A silent stone in the gallbladder may cause no problem for years. A small stone entering the cystic duct can cause severe pain. A stone blocking the common bile duct can cause jaundice and infection. Size alone does not predict consequence.
+
+The gallbladder also illustrates organ removal and adaptation. After cholecystectomy, the liver still makes bile. Bile then drips more continuously into the intestine. Most people digest ordinary meals without major difficulty. Some develop diarrhoea or altered bile acid handling. The organ is useful but not indispensable. That distinction helps students separate storage and timing from production.
+
+For school biology, the topic joins membranes, solubility and feedback. Amphipathic bile salts have water-loving and fat-loving regions. Micelles carry lipids through an aqueous environment. Transporters recycle bile salts across ileal and liver cells. Nuclear receptors sense bile acids and adjust synthesis. Disease examples show precipitation, obstruction and inflammation. Few topics connect physical chemistry with whole-body regulation so clearly.
+
+The new framework proposed here can be remembered as make, store, release, emulsify and recycle. Hepatocytes make bile. The gallbladder stores and concentrates it. Cholecystokinin triggers release after meals. Bile salts emulsify fat and build micelles. The ileum and liver recycle most bile salts. Each verb marks a checkpoint. Each checkpoint can fail in a recognisable way.
+
+Consider a fatty meal as a test of the pathway. Fat enters the duodenum and stimulates cholecystokinin. The gallbladder contracts within minutes. Bile salts coat small fat droplets and increase surface area. Pancreatic lipase then hydrolyses triglycerides efficiently. Fatty acids and monoglycerides enter mixed micelles. Enterocytes absorb those products and rebuild triglycerides. Bile salts continue to the ileum for recovery.
+
+Consider instead a long fast followed by rapid weight loss. Gallbladder emptying becomes less frequent. Cholesterol mobilisation and bile composition may change. Supersaturated bile remains in contact with mucin longer. Crystals have more time to nucleate and aggregate. That sequence helps explain gallstone risk during rapid weight reduction. It also shows why flow and time belong in the model.
+
+These examples expose weak explanations. Bile is not an enzyme, although it enables lipase action. The gallbladder does not make bile, although it modifies stored bile. Cholesterol in bile is not simply dietary cholesterol passing through. Stones are not formed by one meal. Each correction matters because treatment and prevention depend on mechanism. Precision prevents both fear and false reassurance.
+
+A contrasting case is bile duct obstruction after a stone migrates. Bile cannot reach the intestine in normal amounts. Fat digestion becomes less efficient, but jaundice often dominates the picture. Conjugated bilirubin accumulates in blood and urine. Stools lose pigment and may become pale. Infection can develop in stagnant ducts. The same stone therefore causes different problems in different locations. Anatomy determines which checkpoint fails first.
+
+\section{Theoretical Background}
+Hepatocytes are the main source of bile components. They synthesise primary bile acids from cholesterol. Cholic acid and chenodeoxycholic acid are the principal human primary bile acids. They are conjugated with glycine or taurine before secretion. Conjugation increases water solubility and reduces passive absorption. Transporters then move bile salts into tiny canaliculi between hepatocytes \cite{ref2}.
+
+Bile formation is an osmotic process driven by solute transport. Bile salts exported into canaliculi draw water and electrolytes. Phospholipids are flipped into the canalicular lumen by specific transporters. Cholesterol is also exported into bile. Duct cells later add bicarbonate-rich fluid, especially under secretin stimulation. Hepatic bile is therefore modified as it travels through ducts.
+
+Bile salts are amphipathic molecules. One face interacts with water and another with lipids. Above a critical concentration they form micelles. Phospholipids expand those structures into mixed micelles. Cholesterol, fatty acids and fat-soluble vitamins can be carried inside. This physical chemistry explains how hydrophobic molecules move through intestinal fluid. It also explains why bile composition must remain balanced.
+
+The enterohepatic circulation conserves bile salts. About 95 percent of bile acids are reabsorbed during each intestinal pass. The terminal ileum uses an apical sodium-dependent bile acid transporter. Basolateral transporters move bile acids out of enterocytes. Portal blood carries them back to the liver. Hepatocytes take them up and secrete them again \cite{ref3}.
+
+Four transport steps dominate that recycling loop. Ileal uptake, enterocyte export, hepatic uptake and canalicular export must all work. Genetic defects or drugs affecting one step can disturb the whole pool. The bile salt pool is only a few grams in adults. Yet it may cycle several times each day, especially after meals. Recycling allows a small pool to support repeated fat digestion \cite{ref3}.
+
+Feedback regulation prevents uncontrolled bile acid synthesis. Bile acids activate the farnesoid X receptor in ileum and liver. Ileal signalling releases fibroblast growth factor 19 into portal blood. That hormone suppresses hepatic bile acid synthesis. Hepatic receptor activation also adjusts transporters and metabolic genes. Bile acids are therefore digestive detergents and signalling molecules. Their concentration carries information about feeding and intestinal return.
+
+Gut microbiota chemically modify bile acids. Bacterial enzymes deconjugate bile salts and remove hydroxyl groups. Those reactions produce secondary bile acids such as deoxycholic and lithocholic acids. Some are reabsorbed and join the circulating pool. Others are excreted in faeces. Microbiota thus influence bile composition, signalling and cholesterol balance \cite{ref4}. The liver-gut axis is bidirectional, not a one-way drain.
+
+The gallbladder wall has mucosa, muscle and outer connective tissue. Its epithelium absorbs sodium, chloride, bicarbonate and water. Absorption concentrates bile salts, phospholipids, cholesterol and bilirubin. Mucin secretion lubricates and protects the surface. Excess mucin, however, can trap crystals and promote sludge. The same secretion can therefore protect or contribute to stone formation.
+
+Gallbladder contraction is controlled mainly by cholecystokinin. Vagal pathways and other peptides modify motility. Between meals, the sphincter of Oddi helps divert hepatic bile into the gallbladder. After meals, gallbladder pressure rises and the sphincter relaxes. Bile flows through the cystic duct into the common bile duct. Coordinated pressure changes matter as much as hormone concentration.
+
+Cholesterol gallstone formation requires several conditions. Bile must become supersaturated with cholesterol. Crystals must nucleate, often with help from mucin and proteins. The gallbladder must retain crystals long enough for growth. Inflammation and altered motility can accelerate the process. Supersaturation alone is not sufficient. Many people have lithogenic bile without forming persistent stones.
+
+Pigment stones have a different chemistry. Black pigment stones contain calcium bilirubinate polymers. They are associated with excess bilirubin production or altered bile composition. Haemolysis and some liver diseases increase risk. Brown pigment stones form mainly in bile ducts. They are linked to infection, stasis and bacterial enzymes. Colour therefore hints at mechanism, although mixed stones are common.
+
+Bilirubin handling connects bile with red blood cell turnover. Haem from old erythrocytes is converted to unconjugated bilirubin. The liver conjugates it, making it water soluble. Conjugated bilirubin is secreted into bile and reaches the intestine. Bacteria convert it to pigments that colour stool. Obstruction prevents that journey and raises blood bilirubin. Jaundice is thus a visible sign of interrupted flow.
+
+Inflammation changes biliary function. An obstructed gallbladder becomes distended and its wall swells. Blood flow may fall, increasing injury. Bacteria can multiply in stagnant bile. Acute cholecystitis is therefore more than simple blockage. It combines pressure, ischaemia, chemical irritation and infection. Chronic inflammation can scar the wall and reduce motility.
+
+Genetics and metabolism influence stone risk. Variants affecting cholesterol transport into bile can increase supersaturation. Obesity, insulin resistance and dyslipidaemia alter hepatic cholesterol handling. Female sex hormones and pregnancy can change bile composition and motility. Age increases cumulative exposure to lithogenic conditions. Risk is therefore multifactorial. No single food or gene explains most gallstone disease.
+
+The theoretical model used here has five checkpoints. Hepatocytes synthesise and export bile components. Ducts add fluid and carry bile. The gallbladder stores, concentrates and releases bile. Intestinal bile salts emulsify fat and form micelles. Ileal and hepatic transporters recycle the pool. Failure at any checkpoint changes solubility, flow or signalling. That interdependence is the key theoretical point.
+
+Transport proteins deserve emphasis because they create direction. Canalicular export moves bile salts against steep concentration gradients. Ileal uptake recovers them from a dilute intestinal stream. Hepatic uptake clears portal blood efficiently. Each step uses membrane proteins and energy-linked gradients. A defect can cause cholestasis, diarrhoea or altered cholesterol metabolism. Molecular transport therefore explains organ-level symptoms.
+
+Bile acid signalling extends beyond digestion. Receptors in intestine, liver, adipose tissue and immune cells respond to bile acids. Those signals affect glucose, lipid and energy metabolism. They also influence intestinal barrier and microbial growth. Changing the bile acid pool can therefore have systemic effects. This wider role cautions against treating bile as waste fluid. It is a regulated metabolic signal as well as a detergent \cite{ref2}.
+
+Bile duct cells also protect the biliary tree. Their bicarbonate-rich secretion creates an alkaline layer at the epithelial surface. That layer reduces injury from bile acids and other solutes. Secretin increases ductal fluid secretion after meals. Flow washes small crystals and bacteria toward the duodenum. When flow slows, sludge and infection become more likely. Ductal secretion is therefore part of defence, not merely dilution of hepatic bile.
+
+Gallbladder emptying is incomplete during an ordinary meal. Residual bile mixes with newly arriving hepatic bile. That mixing can dilute supersaturated bile or retain crystals, depending on conditions. Repeated incomplete emptying increases contact time with mucin. Pregnancy, fasting, illness and some drugs can worsen stasis. Motility is thus a chemical variable because it controls residence time. Time allows nucleation, aggregation and growth to proceed.
+
+\section{Approach}
+This article is a structured narrative review for biology education. It is not a clinical guideline and does not diagnose individual patients. The method combined hepatobiliary physiology, lipid chemistry and disease literature. Sources were selected for relevance to bile, gallbladder function, recycling and stones. Priority was given to peer-reviewed reviews, guidelines and large studies.
+
+The search step used concept groups rather than one phrase. Terms included bile acids, gallbladder motility, enterohepatic circulation and micelles. Other terms included cholesterol supersaturation, pigment stones, cholecystitis and choledocholithiasis. Further terms included microbiota, farnesoid X receptor and cholecystectomy. Combining terms reduced the chance of studying stones without bile chemistry.
+
+Selection criteria were defined before synthesis. A source had to explain a mechanism, quantify a process or test a clinical consequence. Reviews were favoured for established physiology. Guidelines were favoured for diagnosis and treatment. Cohort and genetic studies were used for risk factors. Classic mechanisms were retained when later evidence still supported them.
+
+Inclusion required a clear link to the five checkpoints. Eligible topics were hepatic synthesis, ductal flow and gallbladder storage. Eligible topics also included intestinal emulsification and ileal recycling. Disease topics included gallstones, cholecystitis, duct obstruction and bile acid diarrhoea. Liver cancer was included only when chronic biliary inflammation was relevant. That boundary kept the review focused.
+
+Exclusion criteria were equally explicit. Isolated case reports were excluded unless they revealed a mechanism. Commercial gallbladder cleanse claims were excluded. Studies of cholesterol metabolism without biliary outcomes were excluded. Papers without identifiable authors, journal or digital object identifier were excluded. Animal findings were not treated as direct human proof. They were used for mechanisms that human studies cannot easily test.
+
+The analysis step compared claims across levels of organisation. Molecular claims were checked against bile composition. Composition claims were checked against gallbladder motility and flow. Flow claims were checked against symptoms and imaging outcomes. For example, supersaturation should precede cholesterol crystals. Stasis should increase crystal retention. Duct obstruction should raise conjugated bilirubin. Agreement across levels strengthened confidence.
+
+Quantitative anchors were recorded with context. Daily hepatic bile production is often estimated at 500 to 1000 millilitres. Gallbladder capacity is about 30 to 50 millilitres. Bile acid reabsorption is about 95 percent per intestinal pass. Gallstone prevalence can approach 20 percent in some adult populations. Each number depends on age, sex, ancestry and method. Numbers were used for scale, not as universal values.
+
+Microbiota evidence was judged cautiously. Bile acids shape microbial growth, and microbes modify bile acids. That two-way relationship makes causation difficult. Diet, antibiotics, disease and surgery can change both sides. A review of bile acids and microbiota therefore supports interaction, not simple blame \cite{ref5}. The synthesis states association where intervention evidence is limited.
+
+The synthesis used one table and one equation. The table compares normal bile, cholesterol stones and pigment stones. The equation represents bile salt pool balance as synthesis plus recycling minus faecal loss. It is a teaching model, not a patient simulator. Real regulation includes receptor feedback, meal timing, transporters and microbiota. The equation shows why efficient recycling conserves a small pool.
+
+Evidence quality was judged by design and convergence. Randomised trials were valued for prevention and treatment effects. Guidelines were valued for agreed practice. Genetic studies were valued for causal clues about modifiable risks. Imaging studies were valued for detection, not symptom causation. When sources disagreed, uncertainty was stated. That approach avoids false precision about individual risk.
+
+Several limitations remain. This review did not perform a meta-analysis. It did not search every database or language. It simplifies bile acid species into primary and secondary groups. It gives less attention to rare inherited cholestasis disorders. Those limits suit an educational synthesis. They would not suit a treatment guideline.
+
+Terminology was standardised before writing. Cholelithiasis means stones in the gallbladder. Choledocholithiasis means stones in the common bile duct. Cholecystitis means gallbladder inflammation. Cholangitis means bile duct infection and inflammation. Biliary pain means episodic pain attributed to gallbladder or duct obstruction. Keeping terms separate improves causal reasoning. Location often determines urgency and treatment.
+
+A final check concerned symptom attribution. Gallstones are common, and abdominal pain is also common. Both can occur without one causing the other. Imaging can find silent stones during investigation of unrelated pain. Removing the gallbladder may not relieve non-biliary symptoms. Each claim was therefore checked for alternative explanations. That caution protects patients and improves scientific reasoning.
+
+The approach also compared normal and failed states. Normal bile keeps cholesterol in mixed micelles. Lithogenic bile allows crystals to nucleate. Normal gallbladder emptying clears sludge. Poor emptying retains crystals and mucin. Normal recycling conserves bile salts. Ileal disease increases faecal loss and may alter the pool. This compare step turned disease into a test of physiology.
+
+Reproducibility was supported by explicit criteria. Another reviewer could repeat the search terms and selection rules. They might choose different papers, but they should reach similar checkpoints. The table and equation make assumptions visible. References allow readers to inspect primary claims. Transparency matters because biliary physiology joins chemistry, microbiology and surgery. No single specialty owns the whole pathway.
+
+A sensitivity check was applied to numerical claims. Prevalence varies strongly by population and imaging method. Bile volume varies with feeding, hormones and liver function. Recycling efficiency varies with ileal health and transit time. Stone composition varies by region and disease background. If a number came from one setting, the text says so. That habit prevents a local estimate becoming a false universal law.
+
+The review also recorded whether claims concerned composition, flow or symptoms. Supersaturation is a composition claim. Gallbladder ejection fraction is a flow claim. Biliary pain is a symptom claim with several possible causes. Ultrasound detection is an imaging claim, not proof of causation. Separating those categories prevented misleading comparisons. It also clarified why a stone can be present without disease.
+
+A comparison was made between cholesterol and pigment pathways. Cholesterol stones were linked to supersaturation, nucleation and retention. Black pigment stones were linked to bilirubin load and calcium salts. Brown pigment stones were linked to duct infection and stasis. Mixed composition was acknowledged rather than forced into one category. That compare step prevented a single mechanism from explaining every stone.
+
+Treatment evidence was judged by outcome and urgency. Elective cholecystectomy was assessed for recurrent biliary pain. Emergency treatment was assessed for cholecystitis and cholangitis. Dissolution therapy was assessed only for selected cholesterol stones. Prevention during rapid weight loss was assessed separately. Mixing those settings would exaggerate or hide benefits. Context therefore remained attached to each recommendation.
+
+\section{Development and Discussion}
+Normal fat digestion shows why bile timing matters. Cholecystokinin contracts the gallbladder after meals. Bile salts reach the duodenum with pancreatic lipase. Emulsification increases the surface area of fat droplets. Micelles carry fatty acids and monoglycerides to enterocytes. Evidence from physiology shows that bile is a physical facilitator, not a digestive enzyme \cite{ref2}. That distinction is central to correct explanation.
+
+Recycling efficiency explains the small bile salt pool. If about 95 percent returns during each pass, faecal loss remains modest. Hepatic synthesis replaces that loss and maintains pool size. The pool can cycle multiple times daily after meals. A finding from transporter research is that four membrane steps dominate recycling \cite{ref3}. Failure at one step can therefore disturb digestion and signalling together.
+
+Cholesterol stones reflect failed solubility plus retention. Supersaturated bile contains more cholesterol than micelles can hold. Mucin and proteins help crystals nucleate. Gallbladder hypomotility keeps crystals in place. Crystals aggregate into sludge and then stones. A Lancet review linked cholesterol gallstone disease to metabolic and genetic susceptibility \cite{ref6}. The evidence supports a multi-hit model rather than a single cause.
+
+Prevalence data show why silent stones matter. Gallstones affect up to about 20 percent of adults in some populations. Most remain asymptomatic for long periods. Guidelines therefore do not recommend surgery for every silent stone. The European guideline separates prevention, diagnosis and treatment decisions \cite{ref7}. That result is important for learners. Presence of a stone is not identical to gallstone disease.
+
+Risk factor evidence has become more causal. A Mendelian randomisation study examined modifiable risks for cholelithiasis. It supported roles for body mass, lipids and metabolic traits. Genetic instruments reduce some confounding found in ordinary observation. The finding strengthens prevention messages about metabolic health \cite{ref8}. It does not prove that one diet change will dissolve existing stones.
+
+Acute cholecystitis shows the danger of persistent obstruction. A stone blocks the cystic duct in about 90 to 95 percent of cases. Gallbladder pressure rises and the wall becomes inflamed. Secondary bacterial infection may follow. A JAMA review estimated about 200000 diagnoses each year in the United States \cite{ref9}. The evidence links a small duct blockage to a common surgical emergency.
+
+Duct stones create a different pattern. A stone in the common bile duct can block bile flow from the liver. Conjugated bilirubin rises and jaundice appears. Pale stools and dark urine may follow. Bacteria can ascend into obstructed ducts and cause cholangitis. Fever, pain and jaundice together suggest urgent infection. Location therefore changes both symptoms and risk.
+
+Pancreatitis can also result from gallstone migration. The bile duct and pancreatic duct often share an opening. A passing stone may obstruct pancreatic outflow or trigger inflammation. That mechanism connects gallbladder disease with pancreatic injury. It also explains why gallbladder removal may prevent recurrence after gallstone pancreatitis. One small stone can disturb two organ systems.
+
+Epidemiology shows strong population differences. Gallstone prevalence varies by ancestry, sex, age and metabolic risk. Some Indigenous American populations have especially high prevalence. Women have higher risk during reproductive years. Risk rises with age in many cohorts. A review of gallbladder disease epidemiology emphasises those patterns \cite{ref10}. The finding warns against treating one prevalence estimate as universal.
+
+Pregnancy illustrates hormonal and motility effects. Oestrogen can increase biliary cholesterol secretion. Progesterone can reduce gallbladder emptying. Sludge and stones become more likely during pregnancy. Many sludge deposits resolve after delivery. Persistent symptoms still need assessment. The example shows that temporary physiology can create reversible lithogenic conditions.
+
+Rapid weight loss is another instructive case. Very low calorie diets and bariatric surgery increase gallstone formation. Cholesterol mobilisation, reduced gallbladder emptying and altered bile composition contribute. Ursodeoxycholic acid can reduce risk in selected high-risk settings. Guidelines discuss temporary prevention during rapid weight reduction \cite{ref7}. Evidence therefore links energy balance with bile solubility and flow.
+
+Ileal disease disrupts recycling. Crohn disease or ileal resection reduces bile acid reabsorption. More bile acids reach the colon and can cause diarrhoea. Faecal loss increases hepatic synthesis, but pool composition may change. Cholesterol gallstone risk can rise in some patients. The result connects intestinal transport with liver and gallbladder disease. A checkpoint far from the gallbladder still matters.
+
+Microbiota interactions add another layer. Bacterial deconjugation changes bile acid solubility and signalling. Secondary bile acids influence receptors and microbial growth. Dysbiosis is associated with gallstones in several studies. Causation remains difficult because diet and disease affect both microbiota and bile. Evidence supports a liver-gut axis, but not simplistic probiotic claims \cite{ref5}. Careful language is essential here.
+
+Diagnosis must match the clinical question. Ultrasound is the usual first test for gallbladder stones. It detects stones and wall thickening without radiation. Magnetic resonance cholangiopancreatography can map duct stones non-invasively. Blood tests assess bilirubin, liver enzymes and inflammation. No test alone proves that pain is biliary. History and examination remain part of the evidence.
+
+Treatment follows location and complications. Laparoscopic cholecystectomy is definitive for symptomatic gallbladder stones. Duct stones may need endoscopic removal before or after surgery. Antibiotics and drainage may be needed for severe infection. Ursodeoxycholic acid can dissolve selected small cholesterol stones slowly. It is not suitable for most pigment stones or urgent obstruction. Mechanism therefore guides therapy.
+
+After cholecystectomy, bile flow becomes more continuous. Most people adapt well, especially with ordinary meals. Some develop bile acid diarrhoea because more bile acids reach the colon. Fat digestion usually remains adequate because the liver still secretes bile. The finding separates production from storage. Removing the reservoir changes timing more than total bile production.
+
+The educational implication is to teach balance, flow and recycling together. Students can predict effects of ileal resection or duct obstruction. They can compare cholesterol and pigment stone mechanisms. They can explain why silent stones may not need surgery. They can calculate how recycling conserves a small pool. Such reasoning uses evidence and numbers. It moves beyond saying that bile emulsifies fat.
+
+Those failure modes summarise the clinical evidence reviewed here \cite{ref6} \cite{ref9}. They also show why composition, flow, location and infection must be assessed together. A silent gallbladder stone, an obstructing duct stone and an inflamed gallbladder are not the same problem. Treatment that fits one state may be unnecessary or insufficient for another. Precision about state is therefore part of good care.
+
+Public claims about gallbladder cleanses fail the same test. Passing green pellets after oil and juice does not prove stone removal. Those pellets can form from ingested oil and digestive fluids. Real duct obstruction can become dangerous if care is delayed. Evidence-based explanation should state that risk plainly. It should also avoid mocking patients who fear surgery. Clear mechanism supports safer decisions.
+
+\section{Conclusion}
+The gallbladder, bile and liver form one integrated digestive system. Hepatocytes synthesise bile acids and export bile components. The gallbladder stores, concentrates and releases bile after meals. Bile salts emulsify fat and build micelles in the intestine. Ileal transporters recycle most bile salts to the liver. Fat digestion depends on that order.
+
+The objective of separating production, storage, release and recycling is now clear. The liver makes bile, but the gallbladder controls timing. Bile salts provide solubility, but phospholipids help carry cholesterol. Flow prevents crystals from remaining in mucin. Feedback adjusts synthesis to intestinal return. Each checkpoint protects the next one.
+
+Disease can be read through the same framework. Supersaturated cholesterol favours crystal nucleation. Gallbladder stasis allows crystals to grow into stones. Pigment excess favours calcium bilirubinate stones. Duct obstruction causes jaundice, pale stools and infection risk. Persistent cystic duct blockage causes cholecystitis. Migrating stones can trigger pancreatitis.
+
+The method of comparing normal and failed checkpoints is useful for learners. It explains why bile is not an enzyme. It explains why cholesterol can be normal yet lithogenic. It explains why silent stones differ from gallstone disease. It also explains why ileal disease affects the gallbladder. Mechanism gives meaning to clinical numbers.
+
+The result is a clearer model of biliary health. Health requires balanced bile composition and open ducts. It requires regular gallbladder emptying and effective recycling. It requires feedback between intestine, microbiota and liver. It also requires bilirubin excretion to keep pace with red cell turnover. Failure in one part can strain every other part.
+
+The conclusion for teaching is direct. Do not present bile as a yellow fluid that breaks fat. Present it as a recycled chemical system with solubility limits. Ask where bile acids are made. Ask how cholesterol stays dispersed. Ask when the gallbladder contracts. Ask where bile salts are recovered. Those questions reveal the system.
+
+Future research should improve prediction of symptomatic stones. Better markers would identify which silent stones will cause complications. Prevention studies should target metabolic risk and rapid weight loss. Microbiota research needs interventions that test causation. Bile acid signalling may yield treatments for metabolic and liver disease. Earlier and more precise action could reduce emergency surgery.
+
+Uncertainty remains about individual risk. People differ in genetics, hormones, diet, motility and microbiota. Ultrasound finds stones, but it cannot prove pain causation. Blood tests show obstruction patterns, not stone composition. Prevalence estimates vary across populations. Careful interpretation remains essential in clinic and classroom.
+
+For the BNCC classroom, this topic joins chemistry, cells and health. Learners can model micelles with amphipathic molecules. They can trace bile salts from liver to ileum and back. They can compare cholesterol and pigment stones. They can critique gallbladder cleanse claims using evidence. The biliary system becomes a case study in balance.
+
+The integrated framework also supports prevention without exaggeration. Maintaining metabolic health may reduce cholesterol stone risk. Avoiding very rapid weight loss can protect gallbladder flow. Treating ileal disease helps preserve recycling. Seeking care for jaundice or fever with pain is important. These actions protect checkpoints, but they do not guarantee health. Genetic and anatomical risks still matter.
+
+A final classroom exercise can make the model concrete. Students draw liver, gallbladder, bile duct, duodenum and ileum. They label bile salts, cholesterol, phospholipids and bilirubin. They then disturb one checkpoint at a time. Each disturbance requires a predicted effect on solubility, flow and symptoms. Predictions must cite evidence or numbers. That exercise turns memorisation into physiological reasoning.
+
+The biliary system therefore teaches a general biological principle. Useful chemistry depends on concentration, place, timing and recycling. Bile salts provide detergent power. Phospholipids provide solubilising structure. The gallbladder provides storage and timed release. The ileum provides recovery. Feedback provides restraint. When those elements cooperate, fat digestion is efficient. When they separate, stones reveal how integrated the system always was.
+
+The abstract model can be restated in one causal chain. Hepatic secretion supplies bile acids, phospholipids, cholesterol and bilirubin. Gallbladder storage concentrates bile and controls release timing. Enterohepatic recycling conserves the bile salt pool. Micelle chemistry keeps hydrophobic molecules dispersed. Stone formation follows when solubility, flow or pigment balance fails. Symptoms depend on stone location, obstruction and inflammation.
+
+That chain explains why imaging needs interpretation. Ultrasound can show a stone without proving pain causation. Blood tests can show obstruction without identifying stone composition. Fever with jaundice suggests infected obstructed ducts. Pain after meals may be biliary, gastric, pancreatic or functional. History, examination, imaging and laboratory evidence must be combined. Good teaching should model that diagnostic humility.
+
+The framework has value beyond one organ. Many systems recycle valuable molecules to reduce synthesis cost. Iron is recovered from old red blood cells. Urea and water are handled by kidney transport. Bile salts show the same economy in digestion. Recycling also creates vulnerability when transport fails. Ileal disease can disturb a pool made in the liver. Interdependence is the lesson.
+
+Students can test the model with numerical reasoning. They can compare daily bile production with gallbladder capacity. They can estimate faecal loss from 95 percent recycling. They can interpret prevalence near 20 percent in some populations. They can ask why most stones remain silent. Numbers then become evidence, not decoration. They also reveal variation by age, sex and ancestry.
+
+Teachers can use the model to assess explanations. A strong answer names the site of bile production. It explains micelles and cholesterol supersaturation. It states when cholecystokinin acts. It distinguishes gallbladder stones from duct stones. It cites evidence and acknowledges uncertainty. A weak answer merely says bile breaks down fat. The difference is visible and teachable.
+
+Clinicians and learners share the same need for causal clarity. Silent stones usually need explanation, not automatic surgery. Recurrent biliary pain may justify cholecystectomy. Jaundice with fever needs urgent assessment for cholangitis. Rapid weight loss may need gallstone prevention. Bile acid diarrhoea may follow ileal disease or cholecystectomy. These practical points follow from integrated physiology.
+
+The final message is therefore both simple and demanding. Bile salts provide detergent power for fat digestion. Phospholipids help keep cholesterol soluble. The gallbladder provides storage, concentration and timed release. The ileum provides efficient recycling. Feedback provides restraint on new synthesis. Disease begins when solubility, flow, timing or recycling fails. Understanding that system gives learners a durable framework for lipid digestion, liver function, homeostasis, nutrition and disease.
+
+\begin{table}[htbp]\centering\caption{Bile balance and stone mechanisms: normal solubility compared with cholesterol and pigment pathways. Source: Synthesis of references [1], [2], [6] and [7]; patterns are typical, not diagnostic rules.}\begin{tabular}{llll}\toprule Feature & Normal bile & Cholesterol stones & Pigment stones \\ Main components & Bile salts, phospholipids, cholesterol, bilirubin & Cholesterol crystals in mucin matrix & Calcium bilirubinate polymers \\ Key disturbance & Balanced micelles and regular emptying & Supersaturation plus stasis & Bilirubin excess, infection or stasis \\ Typical site & Gallbladder and bile ducts & Mainly gallbladder & Gallbladder or bile ducts \\ Flow effect & Release after meals, recycling in ileum & Crystals retained and grow & Sludge retained, ducts may obstruct \\ Clinical clue & Fat digestion without pain & Biliary pain, cholecystitis & Jaundice or duct infection risk \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}\frac{dP}{dt}=S_{liver}+R_{ileum}-L_{faecal}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this review.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Lammert, F. et al. (2016). Gallstones. \textit{Nature Reviews Disease Primers}. \href{https://doi.org/10.1038/nrdp.2016.24}{https://doi.org/10.1038/nrdp.2016.24}
+\bibitem{ref2} Chiang, J. Y. L. (2013). Bile acid metabolism and signaling. \textit{Comprehensive Physiology}. \href{https://doi.org/10.1002/cphy.c120023}{https://doi.org/10.1002/cphy.c120023}
+\bibitem{ref3} Kunst, R. F. et al. (2021). Targeting the four pillars of enterohepatic bile salt cycling: lessons from genetics and pharmacology. \textit{Hepatology}. \href{https://doi.org/10.1002/hep.31651}{https://doi.org/10.1002/hep.31651}
+\bibitem{ref4} Wahlström, A. et al. (2016). Intestinal crosstalk between bile acids and microbiota and its impact on host metabolism. \textit{Cell Metabolism}. \href{https://doi.org/10.1016/j.cmet.2016.05.005}{https://doi.org/10.1016/j.cmet.2016.05.005}
+\bibitem{ref5} Grüner, N.; Mattner, J. (2021). Bile acids and microbiota: multifaceted and versatile regulators of the liver-gut axis. \textit{International Journal of Molecular Sciences}. \href{https://doi.org/10.3390/ijms22031397}{https://doi.org/10.3390/ijms22031397}
+\bibitem{ref6} Portincasa, P.; Moschetta, A.; Palasciano, G. (2006). Cholesterol gallstone disease. \textit{The Lancet}. \href{https://doi.org/10.1016/S0140-6736(06)69044-2}{https://doi.org/10.1016/S0140-6736(06)69044-2}
+\bibitem{ref7} European Association for the Study of the Liver (2016). EASL Clinical Practice Guidelines on the prevention, diagnosis and treatment of gallstones. \textit{Journal of Hepatology}. \href{https://doi.org/10.1016/j.jhep.2016.03.005}{https://doi.org/10.1016/j.jhep.2016.03.005}
+\bibitem{ref8} Chen, L. et al. (2022). Insights into modifiable risk factors of cholelithiasis: a Mendelian randomization study. \textit{Hepatology}. \href{https://doi.org/10.1002/hep.32183}{https://doi.org/10.1002/hep.32183}
+\bibitem{ref9} Gallaher, J. R.; Charles, A. (2022). Acute cholecystitis: a review. \textit{JAMA}. \href{https://doi.org/10.1001/jama.2022.2350}{https://doi.org/10.1001/jama.2022.2350}
+\bibitem{ref10} Stinton, L. M.; Shaffer, E. A. (2012). Epidemiology of gallbladder disease: cholelithiasis and cancer. \textit{Gut and Liver}. \href{https://doi.org/10.5009/gnl.2012.6.2.172}{https://doi.org/10.5009/gnl.2012.6.2.172}
+\end{thebibliography}
+\end{document}
