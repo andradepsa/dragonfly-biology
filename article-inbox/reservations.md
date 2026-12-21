@@ -161,3 +161,8 @@ RESERVED | plant-hormones-auxin-gibberellin-growth-light-and-gravity | Biology |
 RESERVED | fruits-ripening-ethylene-seeds-animals-and-dispersal | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
 RESERVED | plant-defenses-herbivores-toxins-thorns-signals-and-allies | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
 RESERVED | carnivorous-plants-traps-nutrients-soils-and-evolution | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:18 -03 | expires 12:18 | EM13CNT202
+RESERVED | mosses-ferns-spores-water-land-plants-and-evolution | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CNT202
+RESERVED | gymnosperms-pines-cones-pollen-seeds-and-forests | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CNT202
+RESERVED | angiosperms-flowers-fruits-diversity-ecosystems-and-food | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CNT202
+RESERVED | algae-ocean-oxygen-carbon-food-webs-and-climate | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CNT202
+RESERVED | fungi-mycelium-decomposition-symbiosis-food-and-medicine | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:22 -03 | expires 12:22 | EM13CNT202
