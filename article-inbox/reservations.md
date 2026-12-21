@@ -104,3 +104,8 @@ RESERVED | obesity-energy-appetite-metabolism-and-health | Biology | ccbuirapuru
 RESERVED | nutrition-vitamins-minerals-deficiency-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
 RESERVED | exercise-muscle-heart-brain-and-longevity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
 RESERVED | aging-cells-telomeres-senescence-and-longevity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:36 -03 | expires 11:36 | EM13CNT202
+RESERVED | cancer-mutations-growth-metastasis-immunity-and-therapy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
+RESERVED | stem-cells-regeneration-embryos-adults-and-medicine | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
+RESERVED | dna-repair-damage-mutation-cancer-and-aging | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
+RESERVED | gene-expression-transcription-translation-regulation-and-cells | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
+RESERVED | epigenetics-methylation-chromatin-environment-and-inheritance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
