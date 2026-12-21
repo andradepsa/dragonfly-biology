@@ -141,3 +141,8 @@ RESERVED | carbohydrates-sugars-energy-fibers-glycogen-and-health | Biology | cc
 RESERVED | proteins-amino-acids-structure-function-digestion-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
 RESERVED | vitamins-minerals-deficiency-excess-metabolism-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
 RESERVED | water-osmosis-cells-hydration-kidneys-and-life | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:02 -03 | expires 12:02 | EM13CNT101
+RESERVED | atp-energy-currency-cells-metabolism-work-and-life | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
+RESERVED | fermentation-yeast-bacteria-food-energy-and-industry | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
+RESERVED | nucleic-acids-dna-rna-information-stability-and-change | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
+RESERVED | enzymes-catalysis-temperature-ph-substrates-and-industry | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
+RESERVED | membrane-transport-channels-pumps-gradients-and-signals | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
