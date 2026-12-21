@@ -1,0 +1,370 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-Low2mTMYID31
+% Published: 21 December 2026, 12:00 UTC (GMT) (2026-12-21T12:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Wall in the River: How a New Dam Stops Fish Swimming Upstream to Spawn},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={dam, fish migration, spawning, river connectivity, fish passage, reservoir barrier}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Wall in the River: How a New Dam Stops Fish Swimming Upstream to Spawn\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 12:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT203 · BNCC EM13CNT203, TIMSS Biology ecosystems; OECD PISA science; UNESCO SDG 14 and 15; ISCED 3, river fragmentation, fish migration and spawning\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain how a new dam stops fish from swimming upstream to spawn. The dam is treated as a life-cycle interruption, not only a wall in a river. The method synthesises global connectivity mapping, meta-analyses of fish passage, and Neotropical evidence on reservoirs. Evidence shows that only 37 percent of long rivers remain free-flowing over their full length \cite{ref1}. Fragmentation harms diadromous fishes across richness, abundance, and genetic measures \cite{ref2}. Fish passes help some species yet often fail to restore populations \cite{ref3}\cite{ref4}. The findings separate four barriers that act together. The wall blocks upstream adults seeking spawning grounds. The reservoir confuses downstream movement of eggs, larvae, and juveniles. Altered flow removes seasonal cues that trigger migration. Cumulative dams multiply small passage losses into exclusion. The conclusion is that protecting free-flowing tributaries and removing obsolete barriers outperform ladder-only mitigation. This contribution offers students and planners a framework for judging dams by completed life cycles. A river is connected only when fish can go, return, and reproduce.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} dam, fish migration, spawning, river connectivity, fish passage, reservoir barrier}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-Low2mTMYID31} (\url{https://d-fly.pages.dev/r/Dragonfly-Low2mTMYID31})\\[3pt]
+\textbf{Published:} 21 December 2026, 12:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Wall in the River: How a New Dam Stops Fish Swimming Upstream to Spawn. Dragonfly Journal of Biology. Published 21 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-Low2mTMYID31}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A fish swimming upstream is following a life-cycle instruction. Adults move toward spawning grounds where eggs can develop. Larvae and juveniles later drift or swim downstream. Feeding, refuge, and reproduction occupy different river reaches. A new dam cuts that itinerary at one concrete point. The problem is therefore larger than a blocked swimmer. It is a broken sequence of habitats.
+
+The objective of this review is to explain that breakage. It asks why fish ladders so often disappoint. It asks why reservoirs matter beyond the dam wall. It also asks how several dams change the arithmetic of survival. These questions matter wherever energy, irrigation, and fisheries compete.
+
+Global mapping shows how rare intact rivers have become \cite{ref1}. Only 37 percent of rivers longer than 1000 kilometres remain free-flowing. Only 23 percent flow uninterrupted to the ocean. Dams and reservoirs lead the loss of connectivity. A single new dam thus joins a planetary pattern. Local decisions accumulate into continental fragmentation.
+
+Diadromous fishes expose the pattern sharply \cite{ref2}. They migrate between coastal waters and rivers to breed. A barrier near the mouth can exclude them from whole basins. Potamodromous fishes migrate within fresh water instead. Their spawning migrations can be equally obligatory. In both cases, timing and destination are not optional.
+
+Fish passage structures promise a technical repair. Ladders, lifts, locks, and nature-like channels guide fish around barriers. Meta-analyses show wide variation in success \cite{ref3}\cite{ref4}. Salmonids often pass better than other groups. Attraction to the entrance can fail before climbing begins. A structure that passes some adults may not restore a population.
+
+Reservoirs add a second, diffuse barrier \cite{ref5}. Still water replaces current cues with weak gradients. Downstream migrants lose orientation and drift routes. Eggs and larvae may settle where they cannot survive. The dam blocks upstream movement abruptly. The reservoir filters downstream movement gradually.
+
+This review makes an original contribution by separating four barriers. Wall, reservoir, flow alteration, and cumulative multiplication act together. Each barrier needs different evidence and different mitigation. Judging only ladder counts hides the other three. The framework therefore tests completed life cycles.
+
+The stakes include food, culture, and evolution. Migratory fish support fisheries far from spawning sites. Their bodies move nutrients between reaches and ecosystems. Isolation also changes gene flow and local adaptation. A dam decision is thus a biological decision for generations. Concrete lasts decades, and so do its ecological debts.
+
+Imagine the first migration season after closure. Rain raises the river and adults begin moving. They follow current seams along banks and deep channels. At the dam, the route ends in turbulence and concrete. Fish mill below the turbines for days. Some fall back downstream exhausted. Others are caught where they concentrate. Spawning grounds above remain empty that year. The loss is visible before any population model runs.
+
+Different species read the river differently. Strong swimmers may leap small obstacles. Bottom dwellers need continuous substrate and shelter. Small fish need low-velocity margins. Night migrants need darkness and safe passage. A single ladder geometry cannot suit all bodies. Community-level assessment must list the whole migratory fauna. Protecting one charismatic species can abandon the rest.
+
+Spawning habitat has precise physical requirements. Gravel size, oxygen flow, and depth affect egg survival. Floodplain lakes warm and feed larvae. Tributary mouths offer refuge from main-channel predators. A dam can inundate or disconnect each feature. Counting river kilometres preserved is insufficient. Habitat quality at the right season decides recruitment.
+
+Migration also moves nutrients. Adult bodies carry marine or floodplain production upstream. Eggs, carcasses, and waste feed invertebrates and predators. Juveniles carry production downstream. Blocking migration starves food webs in both directions. Ecosystem effects exceed the target fish population.
+
+A spawning run is also a public spectacle. Communities gather to watch fish arrive. Festivals, markets, and stories follow the season. Blocking migration erases cultural calendars. Ecological loss becomes social memory loss. Restoration can revive both fish and festival.
+
+Recreational fishing depends on migratory abundance. Anglers travel to rivers with returning fish. Local businesses gain from healthy runs. Dam tailraces can concentrate fish artificially. Catch there may hide basin-wide decline. Tourism should reward completed life cycles.
+
+Spawning migrations synchronise predators and scavengers. Birds and mammals time breeding to fish arrivals. Insects and microbes process eggs and carcasses. Blocking runs starves linked species. Food-web effects ripple beyond the river.
+
+Floodplain fisheries depend on lateral migration. Fish move into inundated forests to feed and spawn. Dams and levees disconnect those habitats. Longitudinal passage alone cannot restore floodplain access. Connectivity must include sideways movement.
+
+Migration timing can shift with temperature cues. Warming may advance spawning runs. Dam operations fixed by calendar may miss fish. Adaptive releases should follow biological signals. Flexibility protects phenology.
+
+\section{Theoretical Background}
+River connectivity has several dimensions. Longitudinal connectivity links headwaters, floodplains, and sea. Lateral connectivity links channel and floodplain. Vertical connectivity links surface water and groundwater. Temporal connectivity preserves seasonal pulses and cues. A dam mainly breaks longitudinal movement. Its reservoir and releases also disturb the other dimensions.
+
+Grill and colleagues map free-flowing rivers globally \cite{ref1}. Their method combines river networks with infrastructure data. Connectivity status is assessed over entire river lengths. The result is not a simple count of dams. Position matters because one barrier can sever a long system. Tributaries can preserve refuges if they remain connected.
+
+Chan and colleagues synthesise fragmentation effects on diadromous migrants \cite{ref2}. Their systematic review screened 338 publications. Sixty-five studies met strict comparison criteria. Fragmentation produced net negative effects across key variables. Fish passes did not produce positive outcomes overall. Dam removal restored connectivity more effectively.
+
+That contrast needs careful reading. A fish pass can move individuals without rebuilding populations. Spawning habitat above the dam may be degraded. Downstream passage may remain lethal or confusing. Predators may gather where migrants concentrate. Population recovery requires every life stage to succeed. Counting fish in a ladder is only one metric.
+
+Noonan and colleagues quantify passage efficiency across studies \cite{ref3}. Efficiency varies by species group and fishway type. Non-salmonids generally fare worse than salmonids. Many designs were developed for strong temperate swimmers. Tropical migratory fishes may behave very differently. Transferring a ladder design across faunas is risky.
+
+Hershey updates the consensus with another meta-analysis \cite{ref4}. Sixty peer-reviewed articles supplied attraction and passage estimates. Fishway type did not significantly predict passage efficiency. Nature-like fishways had lower attraction efficiency. Experienced fish passed better than naive fish. Learning and local hydraulics complicate simple design rankings.
+
+Attraction and passage must be distinguished. Attraction means fish find and enter the facility. Passage means entrants exit upstream successfully. Overall efficiency multiplies both probabilities. A beautiful channel with a hidden entrance fails. Entrance flow must compete with turbine and spillway currents. Behaviour, not concrete alone, decides entry.
+
+Pelicice and colleagues theorise the reservoir barrier \cite{ref5}. Large impoundments create hydraulic and limnological gradients. Dams prevent upstream movement at a vertical obstruction. Reservoirs impede downstream movement across long still reaches. Fish passes may partly mitigate the wall. No technical solution fully solves the reservoir filter.
+
+Amazonian evidence shows the scale of risk \cite{ref6}. Hydropower expansion fragments habitats and alters flood pulses. Fish lose migration routes to spawning and feeding grounds. Sediment and nutrient flows are also interrupted. Ladders are impermeable to many large-river species. Basin planning must precede individual project approval.
+
+South American passage facilities show research gaps \cite{ref7}. Lira and colleagues found 80 studies of 25 facilities. Most were ladders in upper reaches of large rivers. Many facilities led to reaches blocked by other dams. Technical limitations and weak evaluation were common. A ladder between two barriers has limited conservation value.
+
+Fish passage science now demands interdisciplinary design \cite{ref8}. Biology, ecology, physiology, ecohydraulics, and engineering must meet. Species swimming ability and motivation vary by season. Flow, temperature, light, and noise shape decisions. Monitoring must include downstream routes and population outcomes. The field is moving from structures to systems.
+
+"Homing behaviour deepens the barrier problem. Many migrants return to natal or traditional spawning sites. They may reject substitute habitat below a dam. Chemical and flow cues guide precise arrival. Blocking access therefore wastes evolved navigation. Stocking fish above the dam does not restore behaviour. Learned routes and local adaptation develop over generations. Connectivity protects information stored in populations.
+
+Density dependence can mask early decline. Fewer spawners may produce more surviving young per adult. Catches may stay stable while range contracts. Managers can mistake compensation for safety. Eventually too few adults remain to seed habitat. Delayed collapse makes dam impacts easy to underestimate. Long monitoring must track distribution, not only abundance.
+
+Climate change interacts with fragmentation. Warming shifts migration timing and water temperature. Drought reduces flow through passage facilities. Floods damage entrances and alter channels. Fish need connected refuges to track suitable conditions. A dam fixed in concrete meets a moving climate. Connectivity becomes adaptation infrastructure for freshwater life \cite{ref1}\cite{ref2}.
+
+"Evolutionary rescue may fail under fragmentation. Small isolated populations lose genetic variation. Adaptation to warming or disease slows. Migrants once carried beneficial alleles between reaches. Dams convert connected metapopulations into fragments \cite{ref2}. Extinction risk rises before numbers collapse. Genetic monitoring should accompany demographic counts.
+
+Behavioural diversity is also at risk. Some individuals migrate early, others late. Some spawn in tributaries, others in main channels. That variation spreads risk across years. Barriers select for sedentary or early phenotypes. Population resilience narrows silently. Protecting movement protects options for the future.
+
+Hydrology links dams to wetlands. Flood pulses cue fish and inundate nurseries. Regulated releases may miss biological windows. Environmental flows can partly restore cues. Flow releases must match magnitude, timing, and duration. A token release is not a flood pulse.
+
+"Freshwater biodiversity declines faster than many terrestrial groups. Migratory fish are especially exposed to barriers \cite{ref1}\cite{ref2}. Their life cycles cross jurisdictions and habitats. Protection must follow movement across boundaries. A reserve around one reach cannot save migration. Corridors are conservation units in rivers.
+
+Ecosystem services depend on connectivity. Fisheries, nutrient transport, and food webs require movement. Hydropower benefits are immediate and monetised. Fishery losses are dispersed and delayed. Accounting must include both timescales. Discounting the future hides ecological debt.
+
+Scientific uncertainty should trigger precaution. Passage performance varies by species and year \cite{ref3}\cite{ref4}. Absence of local data is not evidence of safety. Pilot monitoring cannot replace baseline study. Irreversible barriers demand reversible decisions first. Avoidance preserves options under uncertainty.
+
+"Life-history diversity buffers environmental change. Early and late migrants face different conditions. Some years favour tributary spawners. Other years favour main-channel spawners. Barriers prune that portfolio of strategies.
+
+Source-sink dynamics can mislead managers. A dammed reach may hold many fish from elsewhere. Local reproduction may already have failed. Abundance without recruitment is borrowed time. Demography must separate presence from production.
+
+Restoration priorities should protect intact basins first. Prevention costs less than reconnection. Free-flowing tributaries are insurance for recovery \cite{ref1}. Once fragmented, options narrow for decades.
+
+Fishway entrances need hydraulic modelling. Velocity, turbulence, and attraction flow interact. Species behaviour must inform engineering. Models should be tested with live migrants.
+
+Downstream bypasses need safe landing pools. Turbulence and predators can kill juveniles. Exit location affects survival. Design continues beyond the structure.
+
+Monitoring should report sex and size of migrants. Passage may favour large males. Females carrying eggs face higher costs. Population recovery needs balanced passage.
+
+\section{Approach}
+The method is a structured synthesis organised by barrier type. Source selection required global, meta-analytic, or Neotropical evidence. Inclusion favoured peer-reviewed reviews and quantitative assessments. Exclusion removed single-site claims without wider context. Ten sources support the final framework \cite{ref1}\cite{ref2}\cite{ref3}\cite{ref4}\cite{ref5}.
+
+The first step mapped connectivity loss. Grill and colleagues supplied the global baseline \cite{ref1}. Long-river percentages set the scale of fragmentation. Dam position was treated as more important than dam count. Tributary refuges were noted as conservation assets. The step prevented purely local reasoning.
+
+The second step extracted population effects. Chan and colleagues compared fragmented and unfragmented systems \cite{ref2}. Richness, abundance, and genetic outcomes were separated. Fish pass and dam removal outcomes were contrasted. Effect direction mattered more than any single estimate. The step tested whether passage equals recovery.
+
+The third step decomposed passage efficiency. Noonan and Hershey supplied meta-analytic estimates \cite{ref3}\cite{ref4}. Attraction and passage were multiplied conceptually. Species group and fishway type were compared. Naive and experienced fish were distinguished. The step exposed where migrants are lost.
+
+The fourth step added reservoir and basin evidence. Pelicice supplied the downstream barrier theory \cite{ref5}. Lees supplied Amazonian hydropower context \cite{ref6}. Lira supplied South American facility patterns \cite{ref7}. Zhang supplied migration timing below a dam under construction \cite{ref9}. Together they linked mechanism, place, and operation.
+
+The fifth step used a natural-barrier comparison. Cutting and colleagues studied grayling passing beaver dams \cite{ref10}. Passage averaged 88 percent over unbreached dams. Some dams dropped below 50 percent passage. Temperature, breach status, and hydrologic linkage mattered. Natural barriers are porous and dynamic in ways concrete is not.
+
+Analysis followed a life-cycle protocol. Every claim was assigned to adult, egg, larva, juvenile, or population. Upstream and downstream directions were kept separate. A mitigation passed only if all stages could complete. This protocol avoided ladder-count triumphalism. It also revealed missing evidence for early life stages.
+
+Limits are explicit. This review does not model a named river or species. It does not estimate energy benefits or social costs. It does not claim every dam has identical effects. Height, position, operation, and fauna change outcomes. The contribution is a diagnostic framework for case studies.
+
+Ethical framing also matters. Fish are not only fishery units or engineering obstacles. Migratory behaviour is an evolved relation to place. Blocking it imposes selection for sedentary life histories. That selection can erase diversity before extinction is noticed. Conservation must protect movement itself.
+
+"Field evaluation should follow individual fish. Tagging reveals approach, entry, passage, and fallback. Receivers above and below dams measure delay. Genetic sampling tests whether migrants reproduce. Larval drift nets measure downstream output. Each method answers a different stage question. Combining them prevents single-metric deception. Studies should publish failures as clearly as successes \cite{ref8}.
+
+Reference rivers strengthen causal inference. Comparable undammed tributaries show natural migration timing. Before-after studies capture change at closure. Control-impact designs separate dam effects from drought. Without references, decline can be blamed on weather. Licensing should fund baseline study before construction. Absence of data must not count as absence of harm.
+
+"Cumulative impact assessment should model whole basins. Existing, under-construction, and planned dams interact. Tributary refuges and free-flowing reaches need mapping \cite{ref1}. Scenarios can compare dam placement alternatives. Strategic assessment precedes project licensing. Basin choices cannot be recovered project by project.
+
+Monitoring duration must match fish generations. One season of ladder counts proves little. Wet and dry years test passage differently. Recruitment may lag adult passage by years. Funding should cover at least several cohorts. Adaptive management needs triggers for changing operation.
+
+"Citizen science can widen monitoring. Fishers record catches, timing, and unusual species. Students count migrants at viewing points. Photographs verify presence above barriers. Data quality needs training and validation. Participation builds constituency for connectivity.
+
+Environmental DNA can detect species presence. Water samples reveal fish above and below dams. Detection does not prove successful spawning. Genetics can test parentage and gene flow. New tools complement tagging and counts. Multiple evidence lines strengthen decisions.
+
+"Decision frameworks can score barriers by impact. Height, position, species affected, and benefits matter. Removal candidates emerge from transparent criteria. Communities can debate trade-offs with shared data.
+
+Post-removal monitoring tests recovery claims. Fish passage, spawning, and recruitment need tracking. Sediment and temperature responses matter. Success should be published with failures. Adaptive restoration learns publicly.
+
+Baseline surveys should span wet and dry years. One season cannot represent migration. Interannual variation shapes design flows. Long baselines prevent false confidence.
+
+\section{Development and Discussion}
+The first finding concerns the wall. Adult fish gather below a new dam during migration season. Current and temperature tell them to continue upstream. Concrete offers no route to spawning gravel or floodplain. Delay consumes energy stored for reproduction. Crowding increases disease, predation, and illegal capture risk.
+
+Spawning below the dam may be a poor substitute. Gravel may be armoured by sediment starvation. Water levels may rise and fall with power demand. Eggs can be stranded or scoured by releases. Adults may spawn successfully yet lose every larva. Presence of eggs does not prove recruitment.
+
+Zhang and colleagues show migration timing below a dam \cite{ref9}. Upstream movement varied with discharge, temperature, and time of day. Night movement exceeded daytime movement severalfold. Passage facilities must operate when fish actually move. A ladder closed at night or during peak flow fails behaviourally. Operation schedules are biological decisions.
+
+The second finding concerns attraction. Fish must find a small entrance in a large tailrace. Turbine discharge creates competing currents. Spillway flow can mislead migrants toward dead ends. Entrance location must match swimming paths along banks or channel. Flow through the entrance must signal a route without exhausting entrants.
+
+Passage inside the structure is another filter. Pools, slots, and ramps impose velocity and turbulence. Weak swimmers and bottom-oriented species may refuse. Large fish may not fit turning basins. Injuries and fallback can erase apparent success. Meta-analyses show these filters vary widely \cite{ref3}\cite{ref4}.
+
+Experience complicates evaluation. Fish that have passed before perform better \cite{ref4}. First-time migrants are the true test of a new facility. Hatchery or tagged repeat fish can inflate estimates. Monitoring should report naive individuals separately. Population colonisation depends on newcomers, not only veterans.
+
+The third finding concerns the reservoir. Downstream migrants enter still, deep water. Current cues weaken and travel time lengthens. Larvae that should drift quickly may starve or settle. Juveniles face new predators in open water. Adults returning downstream may miss turbine or spillway routes.
+
+Pelicice and colleagues call this an environmental filter \cite{ref5}. It is diffuse rather than vertical. That diffuseness makes it easy to ignore in licensing. A ladder drawing shows a neat line around the wall. No drawing shows larvae lost across kilometres of reservoir. Impact assessment must map the whole impoundment.
+
+Reservoirs also change food webs. Riverine species adapted to current decline. Lake species and introduced predators increase. Migratory juveniles become prey in unfamiliar habitat. Spawning adults above the dam may produce young that never return. The population becomes a sink maintained by immigration.
+
+The fourth finding concerns flow alteration. Migration is cued by rising water, temperature, and season. Dams flatten floods and shift release timing. Fish may arrive too early, too late, or not at all. Floodplain spawning sites may never connect. Lees and colleagues stress flood-pulse disruption in Amazonia \cite{ref6}. Timing is habitat, not background weather.
+
+Sediment interruption compounds flow change. Reservoirs trap sand and gravel needed downstream. Clear water erodes banks and spawning beds. Upstream deltas bury habitats under deposited sediment. Nutrients stop moving with floodwater and fish bodies. The river becomes chemically and physically simpler.
+
+The fifth finding concerns cumulative multiplication. Suppose each dam passes 80 percent of migrants. Five dams pass about 33 percent upstream. Downstream survival multiplies again for juveniles. Small losses at each structure become exclusion. Lira and colleagues show facilities leading to other barriers \cite{ref7}. Basin arithmetic defeats project-by-project optimism.
+
+Genetic effects follow demographic isolation. Upstream fragments lose immigrants and diversity. Downstream populations lose spawning contributions from above. Local adaptation can become inbreeding in small fragments. Chan and colleagues find negative genetic outcomes \cite{ref2}. Reconnection after decades may not restore lost variation.
+
+Dam removal contrasts with ladder mitigation \cite{ref2}. Removal restores current, sediment, and bidirectional movement. Recolonisation can be rapid where source populations remain. Removal is not always socially or technically possible. Obsolete and low-benefit dams are priority candidates. Avoiding new barriers remains cheaper than repairing them.
+
+Free-flowing tributaries deserve equal priority. They provide spawning refuge when main stems are dammed. Protecting them preserves options for future restoration. Grill and colleagues identify remaining connected systems \cite{ref1}. Conservation should defend intact networks before they fragment. Prevention is the strongest fish passage technology.
+
+Where dams proceed, design must start with fauna. Target species, sizes, seasons, and swimming modes need study. Entrances must match migration paths and operating flows. Downstream routes need screens, bypasses, or safe spill. Monitoring must measure recruitment, not only ladder counts. Adaptive operation should change releases when fish move.
+
+Beaver dams offer a humbling comparison \cite{ref10}. Grayling passed most unbreached beaver dams. Passage depended on flow linkage and dam condition. Natural barriers leak, breach, and shift over time. Concrete barriers are taller, permanent, and operated for power. Calling both dams hides the decisive difference.
+
+For students, the framework turns a wall into a system. They can trace adults upstream and larvae downstream. They can multiply passage probabilities across dams. They can ask who eats, who waits, and who reproduces. Those questions reveal why one ladder rarely saves a migration. Biology is completed only when the cycle closes.
+
+Planners should apply the same test before approval. Which species must pass, in which direction, and when? What fraction completes every stage over several years? Which tributaries remain free if the project proceeds? What removal or avoidance alternative was compared? Answers belong in public licensing documents.
+
+The evidence does not make every dam indefensible. Energy and water needs are real human claims. It does make ladder-only reassurance indefensible. A new dam must be judged by life cycles interrupted. If fish cannot go, return, and reproduce, connectivity is lost. Naming that loss honestly is the first mitigation.
+
+"Turbines add mortality beyond blockage. Downstream fish may pass through blades and pressure changes. Screens can divert fish to bypasses if maintained. Spillway passage can injure through turbulence and gas supersaturation. Each route has species and size selectivity. Safe downstream passage needs the same design care as ladders. Adult upstream success means little if juveniles die returning.
+
+Predators learn to exploit passage bottlenecks. Birds, mammals, and large fish gather at entrances. Delayed migrants become easy prey. Artificial light can expose night migrants. Design should provide cover and multiple exit routes. Monitoring should count predation near facilities. A ladder can become a feeding station for predators.
+
+Fisheries below dams may enjoy brief bonanzas. Concentrated migrants are easy to catch. That harvest can remove the breeding stock. Regulations must protect aggregations during migration. Communities need alternative income during closures. Conservation that ignores livelihoods will fail socially. Co-management should share data and decisions with fishers.
+
+Invasive species complicate reconnection decisions. Barriers sometimes slow unwanted organisms. Removing a dam can open habitat to invaders. Selective passage may pass natives while excluding pests. Such selectivity is technically difficult. Decisions need species-by-species risk assessment. Connectivity is a goal, not an absolute without context.
+
+Small dams deserve attention beside large ones. Weirs and culverts fragment tributary spawning habitat. Their individual effects look minor. Together they can isolate whole headwater networks. Removal is often cheaper and less contentious. Inventories should map small barriers with large dams \cite{ref1}. Restoration can begin where benefit per cost is highest.
+
+"Trap-and-transport is sometimes proposed as mitigation. Fish are captured below dams and released above. Handling stress and disease transfer are risks. Downstream young still face the reservoir. Selection of captured individuals can bias breeding. Transport may help emergencies, not replace connectivity.
+
+Fish lifts suit some large species and high dams. Mechanical systems need power, maintenance, and sorting. Breakdown during peak migration can ruin a season. Lifts still require attraction and downstream routes. Technology choice follows species and site, not fashion.
+
+Nature-like bypass channels can serve multiple species. They mimic streams with varied depth and velocity. Land requirements can be large. Attraction flow must compete with the dam tailrace. Hershey found lower attraction for nature-like designs \cite{ref4}. Careful entrance placement remains decisive.
+
+Dam removal needs sediment planning. Stored sediment can smother downstream habitat if released suddenly. Staged drawdown reduces harm. Contaminated sediment requires special handling. Fish recolonisation can still be rapid \cite{ref2}. Removal is restoration engineering, not simple demolition.
+
+Indigenous and local knowledge can identify migration routes. Fishers know seasons, pools, and spawning sites. Such knowledge predates formal monitoring. Co-production improves science and legitimacy. Rights holders should share decisions, not only data. River governance is social as well as biological.
+
+"Hydropower operation can be redesigned for fish. Releases can mimic migration cues. Turbines can shut during peak downstream movement. Spill can provide safer passage windows. Revenue losses must be weighed openly. Flexible operation is mitigation with real cost.
+
+Irrigation dams create seasonal barriers. Diversions reduce flow during spawning periods. Screens prevent fish entering canals. Return flows may attract migrants to dead ends. Agricultural planning belongs in fish passage design. Water users share the river's calendar.
+
+Urban rivers face culverts, weirs, and channelisation. Migratory fish may return if barriers are eased. Daylighting streams restores habitat and public contact. City residents gain living rivers. Small urban removals can reconnect surprising distances.
+
+Hatcheries cannot substitute for migration. Stocked fish may lack local adaptation. Disease and genetic mixing create risks. Hatchery output can mask wild decline. Supplementation should support, not replace, connectivity. Wild life cycles remain the goal.
+
+International rivers need cooperative passage standards. Fish cross borders that dams do not. Upstream countries control flow and sediment. Downstream fisheries bear many costs. Treaties should include migration and monitoring. Connectivity is diplomacy in ecological form.
+
+"Drought intensifies barrier effects. Low flow reduces passage depth and attraction. Fish crowd in shrinking pools. Temperature stress rises below dams. Climate adaptation requires connected refuges.
+
+Floods can breach small barriers temporarily. Fish exploit brief connection windows. Concrete dams remove those opportunities. Natural variability once aided migration. Regulation smooths away helpful extremes.
+
+Water quality interacts with passage. Polluted tailraces repel migrants. Low oxygen in reservoirs kills larvae. Fishways cannot solve toxic conditions. Basin management must join quality and connectivity.
+
+Sand mining and channelisation add fragmentation. Deep pits trap migrants and alter flow. Banks lose spawning and refuge habitat. Cumulative pressures exceed dam effects alone. River restoration needs whole-catchment action.
+
+Protected areas should include migration corridors. Spawning, feeding, and refuge habitats need linkage. Seasonal closures can protect runs. Corridor protection follows fish, not only land boundaries.
+
+"Fish markets reveal migration failure socially. Seasonal species disappear from stalls. Prices rise and diets change. Cultural knowledge loses its object. Economic data can signal ecological loss.
+
+Hydropower carbon accounting should include fisheries. Lost protein and livelihoods are real costs. Reservoir emissions also matter. Climate benefits do not erase biodiversity harm.
+
+Restored rivers can reconnect within seasons. Fish explore reopened habitat quickly. Spawning may resume where sources remain. Removal success depends on surviving populations.
+
+Barrier inventories should be public. Citizens can see fragmentation across basins. Priorities for removal become debatable. Transparency improves river governance.
+
+Spawning gravel restoration can complement passage. Added gravel needs suitable flow to stay clean. Habitat work without connectivity is insufficient. Both route and destination matter.
+
+\section{Conclusion}
+This review explained how a new dam stops fish reaching spawning grounds. The objective was to move beyond the image of a single wall. The method joined global mapping, passage meta-analyses, and reservoir theory \cite{ref1}\cite{ref3}\cite{ref5}. Evidence showed fragmentation harming migratory fishes at population scale \cite{ref2}. Findings separated wall, reservoir, flow alteration, and cumulative multiplication.
+
+The wall blocks and delays upstream adults. The reservoir filters downstream eggs, larvae, and juveniles. Altered flow removes migration and spawning cues. Several dams multiply modest losses into exclusion. Fish passes help some individuals without guaranteeing recovery.
+
+The conclusion is that connectivity means completed life cycles. Fish must move upstream, spawn, and send young downstream. Protecting free-flowing rivers and tributaries comes first. Removing obsolete barriers restores more than ladders alone. New dams require basin-scale proof, not structural promises.
+
+This contribution offers a framework for students and planners. It tests mitigation by recruitment over years. Future work should monitor early life stages and naive migrants. Those data would expose losses hidden by ladder counts. A river remains alive when its fish can still make the journey.
+
+A river's fish carry its memory of connection. Migration routes encode seasons, habitats, and ancestry. Dams interrupt that memory in concrete and still water. Restoration asks whether memory can be relearned. Protecting intact routes is easier than rebuilding them.
+
+The measure of success is a returning generation. Adults pass, spawn, and young survive downstream. Their offspring repeat the journey without human carrying. Until that cycle closes, mitigation remains provisional.
+
+A dam is judged by what still moves. Water, sediment, nutrients, and fish must travel. When fish complete their journey, the river remains whole. That wholeness is the biological standard.
+
+Completed migration is the river's proof of health. Adults return, spawn, and young disperse. Protecting that cycle protects biodiversity itself.
+
+Protecting migration protects evolutionary possibility. Fish carry adaptations across connected habitats. Rivers remain alive when movement continues.
+
+Decision-making should therefore start before concrete is poured. Map migratory species, spawning sites, tributary refuges, and existing barriers. Model cumulative passage across the whole basin. Compare avoidance, alternative sites, and removal of obsolete dams. Require monitoring of naive migrants, downstream survival, and recruitment. Publish results whether they flatter the project or not. Those steps turn mitigation from promise into evidence. They also protect options that cannot be rebuilt once fragmentation is complete.
+
+A river's connectivity is measured in returning generations. Adults must pass, spawn, and send young downstream successfully. Anything less is partial mitigation, not restoration. Protecting free-flowing rivers remains the strongest conservation act.
+
+Planners, fishers, and students can apply the same four-barrier test to any proposed dam. Trace adults upstream, eggs and larvae downstream, seasonal cues, and cumulative losses across the basin. If any stage fails, name the failure honestly instead of hiding behind a ladder drawing. That honesty protects both rivers and public decisions.
+
+Free-flowing tributaries, obsolete-dam removal, and careful operation all serve the same end. Fish must complete their life cycle without human carrying. Until they do, connectivity remains a promise rather than a fact.
+
+Every licensing decision should therefore publish the four-barrier evidence in plain language. Citizens deserve to know which species pass, which young survive, and which tributaries remain free. Transparent accounting makes ecological loss visible before concrete makes it permanent for generations of fish and people.
+
+That standard should guide every new dam, fishway, and removal decision from now on. Connectivity is proven only by returning generations, not by concrete structures or hopeful counts in a single migration season.
+
+Protect the journey, and the river keeps its memory, its fisheries, and its future generations intact.
+
+That is the biological test every river decision must pass before approval, construction, or celebration begins anywhere.
+
+Rivers remember connection through the fish that still complete it.
+
+\begin{table}[htbp]\centering\caption{Four barriers created by a new dam, with affected life stage, evidence, and mitigation test. Source: Synthesis proposed in this review from the cited literature [1][2][5].}\begin{tabular}{llll}\toprule Barrier & Life stage affected & Evidence & Mitigation test \\ Wall & Upstream adults & Crowding and delayed spawning & Naive adults pass and spawn \\ Reservoir & Eggs, larvae, juveniles & Diffuse downstream filter & Young survive to downstream habitat \\ Flow alteration & Migrants and spawners & Lost seasonal cues and flood pulse & Migration timing matches natural cues \\ Cumulative dams & Whole population & Passage losses multiply & Recruitment persists across the basin \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}Connectivity = upstream passage x spawning success x downstream survival x recruitment\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved in this review article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly traceable through their DOIs or URLs.
+\paragraph{Author Contributions} The author conceived, wrote, and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Grill, G.; Lehner, B.; Thieme, M.; et al. (2019). Mapping the world's free-flowing rivers. \textit{Nature}. \href{https://doi.org/10.1038/s41586-019-1111-9}{https://doi.org/10.1038/s41586-019-1111-9}
+\bibitem{ref2} Chan, J. C. F.; Lam, B. Y. K.; Dudgeon, D.; Liew, J. H. (2025). Global consequences of dam-induced river fragmentation on diadromous migrants: a systematic review and meta-analysis. \textit{Biological Reviews}. \href{https://doi.org/10.1111/brv.70032}{https://doi.org/10.1111/brv.70032}
+\bibitem{ref3} Noonan, M. J.; Grant, J. W. A.; Jackson, C. D. (2012). A quantitative assessment of fish passage efficiency. \textit{Fish and Fisheries}. \href{https://doi.org/10.1111/j.1467-2979.2011.00445.x}{https://doi.org/10.1111/j.1467-2979.2011.00445.x}
+\bibitem{ref4} Hershey, H. (2021). Updating the consensus on fishway efficiency: a meta-analysis. \textit{Fish and Fisheries}. \href{https://doi.org/10.1111/faf.12547}{https://doi.org/10.1111/faf.12547}
+\bibitem{ref5} Pelicice, F. M.; Pompeu, P. S.; Agostinho, A. A. (2015). Large reservoirs as ecological barriers to downstream movements of Neotropical migratory fish. \textit{Fish and Fisheries}. \href{https://doi.org/10.1111/faf.12089}{https://doi.org/10.1111/faf.12089}
+\bibitem{ref6} Lees, A. C.; Peres, C. A.; Fearnside, P. M.; Schneider, M.; Zuanon, J. A. S. (2016). Hydropower and the future of Amazonian biodiversity. \textit{Biodiversity and Conservation}. \href{https://doi.org/10.1007/s10531-016-1072-3}{https://doi.org/10.1007/s10531-016-1072-3}
+\bibitem{ref7} Lira, N. A.; Pompeu, P. S.; Agostinho, C. S.; Agostinho, A. A.; Arcifa, M. S.; Pelicice, F. M. (2017). Fish passages in South America: an overview of studied facilities and research effort. \textit{Neotropical Ichthyology}. \href{https://doi.org/10.1590/1982-0224-20160139}{https://doi.org/10.1590/1982-0224-20160139}
+\bibitem{ref8} Silva, A. T.; Lucas, M. C.; Castro-Santos, T.; et al. (2018). The future of fish passage science, engineering, and practice. \textit{Fish and Fisheries}. \href{https://doi.org/10.1111/faf.12258}{https://doi.org/10.1111/faf.12258}
+\bibitem{ref9} Zhang, P.; Qiao, Y.; Jin, Y.; Lek, S.; Yan, T.; He, Z.; Cai, L.; Chang, J. (2020). Upstream migration of fishes downstream of an under-construction hydroelectric dam and implications for the operation of fish passage facilities. \textit{Global Ecology and Conservation}. \href{https://doi.org/10.1016/j.gecco.2020.e01143}{https://doi.org/10.1016/j.gecco.2020.e01143}
+\bibitem{ref10} Cutting, K. A.; Ferguson, J. M.; Anderson, M. L.; Cook, K.; Davis, S. C.; Levine, R. (2018). Linking beaver dam affected flow dynamics to upstream passage of Arctic grayling. \textit{Ecology and Evolution}. \href{https://doi.org/10.1002/ece3.4728}{https://doi.org/10.1002/ece3.4728}
+\end{thebibliography}
+\end{document}

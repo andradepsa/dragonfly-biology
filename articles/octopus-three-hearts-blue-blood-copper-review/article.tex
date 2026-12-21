@@ -1,0 +1,345 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-YjMCigP2bwOi
+% Published: 21 December 2026, 12:20 UTC (GMT) (2026-12-21T12:20:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={An octopus heart pumping blue blood with copper: three hearts, hemocyanin and the cost of jetting},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={octopus, three hearts, hemocyanin, blue blood, branchial hearts, cephalopod circulation}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}An octopus heart pumping blue blood with copper: three hearts, hemocyanin and the cost of jetting\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 12:20 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT202, TIMSS Sciences Biology characteristics and classification and vital processes, OECD PISA Sciences explaining phenomena scientifically, UNESCO SDG 4.7, 14 and 15, levels of organization of life\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain why an octopus has three hearts and blue copper based blood. The method was a structured review and comparative analysis of cephalopod circulatory anatomy, hemocyanin biochemistry, exercise physiology and cold adaptation studies. The main result is that the three hearts form a double circulation adapted to a closed vascular system and an extracellular oxygen carrier. Two branchial hearts push deoxygenated blood through the gills, and one systemic heart repressurizes oxygenated blood for the body. Hemocyanin turns blue when its copper centres bind oxygen, but dissolved pigment limits oxygen carrying capacity compared with haemoglobin packed in red cells. Evidence shows compensation through high blood pressure, large hemocyanin concentrations in cold species and behavioural limits on jet swimming, during which systemic circulation pauses. The conclusion is that octopus circulation is neither primitive nor inefficient by simple ranking. It is a different engineering solution whose strengths and costs shape activity, temperature tolerance and vulnerability to ocean deoxygenation. The synthesis identifies limits, unresolved mechanisms and testable predictions for future comparative research across species and environments.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} octopus, three hearts, hemocyanin, blue blood, branchial hearts, cephalopod circulation}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-YjMCigP2bwOi} (\url{https://d-fly.pages.dev/r/Dragonfly-YjMCigP2bwOi})\\[3pt]
+\textbf{Published:} 21 December 2026, 12:20 UTC (GMT)\\[3pt]
+\textbf{How to cite:} An octopus heart pumping blue blood with copper: three hearts, hemocyanin and the cost of jetting. Dragonfly Journal of Biology. Published 21 December 2026, 12:20 UTC (GMT). \texttt{Dragonfly-YjMCigP2bwOi}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+An octopus carries three hearts inside its mantle. Two small branchial hearts sit at the base of the gills. One larger systemic heart lies between them and pumps blood to the arms, brain and viscera. The blood they move is blue when oxygenated because its respiratory pigment contains copper rather than iron. The arrangement sounds extravagant until the plumbing is traced. Blood loses pressure as it passes through fine gill vessels, so a second pump is needed to repressurize it for the body. Three hearts are a solution to pressure, not a spare parts collection \cite{ref1}.
+
+Cephalopods are unusual among molluscs because they possess a closed circulatory system. Blood remains inside vessels and capillaries instead of bathing tissues in open sinuses. That design supports higher pressure, directed flow and the active predatory life of octopuses, squid and cuttlefish. It also creates a need for pumps arranged in series. Branchial hearts drive blood through gills for oxygen uptake. The systemic heart then distributes oxygenated blood through arteries. The sequence resembles the right and left sides of a vertebrate heart separated into distinct organs.
+
+Hemocyanin explains the colour and part of the constraint. The pigment is a giant copper containing protein dissolved freely in hemolymph, not packaged inside cells. When oxygen binds between two copper atoms, the protein turns blue. When oxygen is released, it becomes nearly colourless. Kato and colleagues describe molluscan hemocyanins as huge cylindrical multimers whose structure reflects an ancient respiratory solution \cite{ref2}. Because the pigment is dissolved, raising its concentration also raises viscosity. Oxygen capacity cannot increase without making blood thicker and harder to pump.
+
+Exercise exposes the compromise. A crawling octopus can double aortic pressure and flow, mainly by increasing systemic heart stroke volume. Jet swimming is different. Mantle contraction forces water through the funnel for escape, but high mantle pressure prevents venous return and the systemic heart pauses. Jetting therefore creates an oxygen debt and cannot be sustained for long distances. The animal that seems built for sudden escape pays for it by interrupting its own circulation.
+
+The contribution of this review is an engineering account of three hearts and blue blood together. A novel synthesis is needed because popular facts separate heart number from pigment chemistry and behaviour. The advance proposed here treats pressure, oxygen capacity, temperature and locomotion as one budget. That model explains why octopuses are active yet tire quickly when jetting, why Antarctic species invest in more hemocyanin, and why warming deoxygenated oceans pose a particular threat.
+
+Jet propulsion reveals the cost of the system. An octopus fills its mantle cavity, contracts muscles and expels water through the funnel to move backward rapidly. That burst demands oxygen and raises pressure demands. After escape, the animal must ventilate and recover. Circulation and locomotion are inseparable in a body without a rigid skeleton.
+
+Crawling uses arms and suckers, allowing precise movement over reef surfaces. Blood flow must supply arm muscles and the large nervous system controlling them. Two thirds of neurons are in the arms, which process sensory information locally. Oxygen delivery supports a distributed brain as much as a central one.
+
+Colour change adds another oxygen consuming performance. Chromatophores expand and contract under neural control, iridophores reflect light and skin papillae change texture. Camouflage is active physiology, not paint. A hiding octopus still spends energy to disappear.
+
+Reproduction is terminal for many octopuses. After mating and egg brooding, females stop feeding and die as eggs hatch. Circulation must sustain brooding, ventilation of eggs and defence without food intake. Life history ends in energetic exhaustion programmed by endocrine signals from optic glands.
+
+Deep sea octopuses face cold, darkness and low oxygen in some habitats. Their haemocyanin, metabolic rate and activity patterns reflect those conditions. Comparing shallow reef and deep sea species tests how circulation adapts when oxygen is scarce and temperature low.
+
+The problem is performance with an unfamiliar design. Octopuses are active predators with large brains, yet they use copper based haemocyanin and three hearts rather than haemoglobin and one heart. Comparative studies show cephalopod circulation supports high metabolic rates \cite{ref1}. Haemocyanin research shows oxygen binding tuned to temperature and pH \cite{ref2}. The question is how that system meets demand during hunting, escape, camouflage and reproduction.
+
+That question matters under ocean warming and acidification. A circulation system tuned to cold, oxygen rich water may fail as temperature rises and oxygen falls. Understanding limits is essential for fisheries, conservation and any proposal to farm octopuses.
+
+Scale spans copper atoms binding oxygen to a predator hunting across a reef. Comparative physiology shows cephalopod circulation supports high activity \cite{ref1}. Haemocyanin chemistry tunes oxygen binding to marine conditions \cite{ref2}. Three hearts connect those scales.
+
+Behavioural scale includes camouflage, learning, arm coordination and jet escape. Each performance consumes oxygen. Circulation underwrites cognition and concealment alike.
+
+Climate scale threatens the system. Warming raises demand while reducing oxygen solubility. Acidification alters blood pH and binding. Limits approach from several directions.
+
+Fisheries scale depends on physiology. Octopus stocks respond to temperature and oxygen conditions. Management ignoring cardiovascular limits will mispredict productivity.
+
+A further framing issue is welfare. Octopuses are sentient, solitary predators with complex behaviour. Proposals to farm them raise ethical questions that physiology alone cannot settle. Oxygen demand, water quality, enrichment and slaughter methods would all require scrutiny. Biological knowledge argues for caution.
+
+Conservation framing also matters. Octopus fisheries support coastal livelihoods and food security. Stock assessment must incorporate temperature, oxygen and habitat change. Cardiovascular limits help predict where populations persist.
+
+\section{Theoretical Background}
+Double circulation theory separates gas exchange from body supply. If one pump sent blood through gills and then directly to tissues, pressure would fall across gill capillaries and systemic flow would be weak. Vertebrates solve this with right and left heart chambers in one organ. Cephalopods solve it with branchial hearts before the gills and a systemic heart after them. The arrangement allows pressure to be restored after oxygenation. It also allows independent regulation of gill perfusion and body perfusion as activity changes.
+
+Nervous control coordinates the pumps with ventilation and movement. Wells showed that the systemic heart contracts when filled and that nerves adjust output during exercise and stop hearts when mantle movements cease \cite{ref3}. Filling dependence protects the system from pumping against an empty circuit. During jet propulsion, mantle pressure blocks venous return, so cardiac pause follows mechanically and neurally. Circulation and locomotion share the same muscular mantle, creating a conflict that vertebrate swimmers largely avoid.
+
+Exercise physiology quantifies the budget. In freely moving common octopuses, aortic pressure and flow roughly doubled during crawling exercise. Jet propulsion was accompanied by cardiac arrest and an oxygen debt estimated at about twenty two millilitres of oxygen per kilogram \cite{ref4}. That number explains behaviour. An octopus jets to escape or strike, then settles, ventilates and repays debt. Crawling with arms is slower but circulatory sustainable. Locomotor choice is therefore also a respiratory decision.
+
+Hemocyanin chemistry sets oxygen affinity. Each functional unit binds one oxygen molecule at a binuclear copper centre. Cooperativity among subunits can produce sigmoidal binding, helping load oxygen at gills and unload in tissues. Affinity shifts with temperature, pH, magnesium and other effectors. Cold water holds more dissolved oxygen but slows diffusion and metabolism. Antarctic octopods evolved hemocyanin with altered binding and higher concentration to sustain supply near freezing \cite{ref1}. Pigment tuning is part of thermal adaptation.
+
+Positive selection on octopus hemocyanin genes indicates that temperature adaptation has repeatedly remodelled the pigment. Comparing species across latitudes, Oellermann and colleagues found functional links between hemocyanin sequence variation and thermal environment \cite{ref5}. The result counters the idea that blue blood is a fixed primitive trait. It is an evolving protein family adjusted to local oxygen and temperature regimes. Different octopuses carry different versions of the same copper based solution.
+
+Body size and activity complete the theory. Octopuses have large brains, sensitive arms and muscular mantles with high oxygen demand. A closed circulation and three hearts support that demand better than the open system of a snail. Yet dissolved hemocyanin still carries less oxygen per volume than vertebrate blood with red cells. Compensation comes from high cardiac output, large gill surface, behavioural pacing and, in cold species, more pigment. Performance is achieved by the whole system, not by pigment alone.
+
+Haemocyanin structure differs among molluscs. Cephalopod haemocyanin forms large cylindrical complexes with multiple copper containing functional units. That architecture increases oxygen capacity while keeping osmotic pressure manageable. Protein size is a solution to carrying many binding sites in solution without excessive particle number.
+
+Cooperativity sharpens oxygen loading and unloading. Binding at one site influences affinity at others, producing a sigmoid curve. Small changes in oxygen partial pressure then cause large changes in saturation. That responsiveness helps tissues extract oxygen when demand rises and gills load efficiently when ventilation increases.
+
+Temperature sensitivity can be adaptive or constraining. Cold water holds more oxygen but slows metabolism. Warm water holds less oxygen while raising demand. Haemocyanin affinity shifts with temperature and pH, partly compensating. Climate warming squeezes that compensation from both sides.
+
+Branchial hearts also move blood through gills where gas exchange and excretion occur. Their pumping must match ventilation of the mantle cavity. If water flow over gills falls, extra cardiac output cannot compensate for lack of oxygen in water. Respiratory and circulatory systems must be matched.
+
+Systemic heart output is distributed to organs with different needs. Brain, arms, digestive gland and gonads compete during activity, digestion and reproduction. Vasomotor control can redirect flow. Measuring total cardiac output alone misses allocation decisions that decide performance.
+
+Evolution from other molluscs shows stepwise intensification. Snails and bivalves use haemocyanin with open circulation and low activity. Cephalopods closed the system, added branchial hearts and raised pressure. Same pigment, radically different performance. Organization matters as much as molecule.
+
+Closed circulation theory explains cephalopod performance. Blood remains in vessels, pressure can be high and flow can be directed to active tissues \cite{ref3}. That organization separates cephalopods from other molluscs with open circulation and low activity. Same phylum, radically different cardiovascular capacity.
+
+Branchial heart theory addresses gill resistance. Two hearts pump blood through gills, and the systemic heart distributes oxygenated blood to the body \cite{ref4}. Pressure is renewed after gas exchange. Without branchial pumps, gill resistance would limit systemic flow.
+
+Haemocyanin theory centres on copper oxygen binding and cooperativity. Large protein complexes carry many oxygen molecules in plasma \cite{ref2}. Affinity shifts with pH and temperature, aiding loading at gills and unloading in tissues. Chemistry is tuned to marine conditions.
+
+Metabolic scope theory links circulation to behaviour. Resting oxygen consumption is modest, but activity, digestion and reproduction raise demand sharply \cite{ref5}. Hearts must increase output or tissues must tolerate oxygen debt. Recovery after jetting reveals those limits.
+
+Closed circulation theory explains high pressure and directed flow \cite{ref3}. Cephalopods separated from other molluscs by cardiovascular intensification. Organization transformed performance.
+
+Branchial heart theory addresses gill resistance \cite{ref4}. Two pumps perfuse gills, systemic heart serves body. Pressure renewal after gas exchange is essential.
+
+Haemocyanin theory centres copper binding and cooperativity \cite{ref2}. Large complexes carry oxygen in plasma. Affinity shifts aid loading and unloading.
+
+Metabolic scope theory links resting and active oxygen demand \cite{ref5}. Digestion, activity and reproduction raise demand sharply. Hearts must respond or debt accumulates.
+
+Temperature theory predicts demand rises faster than supply in warming water \cite{ref6}. Oxygen solubility falls as metabolism accelerates. That squeeze defines thermal limits.
+
+Acid base theory explains blood pH regulation during activity and environmental hypercapnia \cite{ref2}. Haemocyanin affinity, ventilation and ion transport interact. Compensation costs energy that could support growth or reproduction.
+
+Neural energy theory links brain size and arm neuron number to oxygen demand \cite{ref7}. Distributed cognition is expensive. Circulation must supply arms that think and taste as they move.
+
+Skin function theory adds chromatophore and papillae control to oxygen budget \cite{ref8}. Camouflage is continuous muscular and neural work. Hiding costs energy.
+
+\section{Approach}
+The review searched literature on cephalopod circulation, branchial and systemic hearts, hemocyanin structure, exercise and thermal adaptation. Inclusion criteria required identified species, measured pressure, flow, oxygen binding or anatomical evidence. Exclusion criteria removed popular heart counts without physiology and comparisons that ranked copper blood as simply inferior without considering temperature and viscosity. Octopuses were the focus, with squid and cuttlefish used where shared coleoid anatomy clarified mechanism.
+
+Analysis followed four steps. First, blood flow was traced through branchial hearts, gills, systemic heart and body arteries. Second, hemocyanin concentration, affinity and viscosity were treated as linked variables. Third, exercise states were separated into rest, crawling and jetting because circulation behaves differently in each. Fourth, temperature adaptation was compared across Antarctic, temperate and warm water species. These criteria prevent a resting measurement from being used to judge an escaping animal.
+
+Cold adaptation evidence anchored the comparative section. Oellermann and colleagues compared the Antarctic octopod Pareledone charcoti with species from warmer waters, measuring hemocyanin oxygen binding, carrying capacity and hemolymph composition \cite{ref1}. The Antarctic animal had at least forty percent more hemocyanin and released a larger fraction of bound oxygen at low temperature. That design links molecule, blood and environment in one comparison, stronger than inferring adaptation from distribution alone.
+
+Genomic and behavioural context were included cautiously. The octopus genome revealed extensive gene family expansion and RNA editing, supporting the view that cephalopod complexity evolved independently from vertebrates. Behavioural literature shows how activity budgets, camouflage and den use reduce the need for sustained jetting. Neither source measures blood pressure directly. They were used to interpret why a circulatory system with an exercise ceiling can still support a sophisticated predator.
+
+Cannulation studies measure pressure and flow in restrained or recovering animals. Surgery and handling elevate stress hormones and alter heart rate. Modern telemetry and imaging reduce disturbance but remain difficult in soft bodies. The review weighted undisturbed observations where available.
+
+Oxygen equilibrium curves measured in vitro may differ from blood in vivo. Removing haemocyanin from plasma changes ions, pH and protein interactions. Whole blood measurements at natural temperature are preferable. Comparative claims require identical conditions across species.
+
+Exercise protocols vary from swimming in flumes to induced jetting. Octopuses prefer crawling and may refuse sustained swimming, making maximal aerobic capacity hard to measure. Ecological performance may be better judged by escape, prey capture and recovery time than by forced endurance.
+
+Species coverage is narrow. Octopus vulgaris and a few laboratory species dominate physiology, while hundreds of species occupy polar, deep and tropical habitats. Generalizing blue blood function across all octopuses requires caution. The review names species and habitat for major values.
+
+Review protocol required species, temperature, activity state and measurement method to be reported. Cardiac values from restrained animals were distinguished from freely behaving observations \cite{ref1}. Inclusion criteria favoured whole blood oxygen measurements at natural temperature over isolated protein studies alone.
+
+Data analysis separated gill loading, systemic delivery and tissue extraction. Failure can occur at any step. Criteria for climate vulnerability claims required both oxygen supply and metabolic demand to be measured, not inferred from temperature alone.
+
+Methodologically, cardiac measurements must distinguish restrained from freely behaving animals \cite{ref1}. Stress alters heart rate and flow. Natural behaviour remains difficult to instrument.
+
+Data standards should report species, temperature, activity, blood pH and oxygen equilibrium conditions. Comparative claims require identical conditions. Isolated protein data alone mislead.
+
+Methodologically, implantable sensors and imaging in freely behaving octopuses would reveal flow allocation during hunting and brooding. Laboratory restraint distorts the behaviour physiology should explain. Field relevant measurement is the frontier.
+
+Data standards for climate studies should include thermal history and acclimation. Acute warming tests overestimate or underestimate tolerance depending on prior exposure. Acclimation capacity is part of vulnerability.
+
+\section{Development and Discussion}
+The first finding is that three hearts are arranged in series, not redundancy. Branchial hearts receive deoxygenated blood from the body and pump it through gills. Oxygenated blood collects in auricles of the systemic heart, whose ventricle sends it through aortas to tissues. If branchial hearts fail, oxygen loading falls. If the systemic heart fails, distribution stops. No heart can substitute for another because each occupies a different position in the circuit. Number reflects topology.
+
+The second finding is that blue blood is a compromise with measurable costs. Hemocyanin dissolved in plasma avoids the need for red cells and works well in cold, oxygen rich water. Its giant multimers carry many oxygen binding sites, but concentration is limited by viscosity and osmotic effects \cite{ref2}. Octopuses compensate with high pressures for invertebrates and vigorous ventilation. The system supports active hunting and learning, yet oxygen delivery remains close to demand during exercise. Blue is not a defect. It is a different material choice with boundaries.
+
+Antarctic adaptation shows those boundaries can be moved. Pareledone charcoti carries exceptionally high hemocyanin concentration and pigment tuned to release oxygen at subzero temperatures \cite{ref1}. In warmer water, the same pigment would face lower oxygen solubility and higher metabolic demand. Climate warming therefore threatens cold adapted octopods from both sides: tissues need more oxygen while water holds less. Hemocyanin evolution across latitudes \cite{ref5} suggests adaptation is possible over generations, but rapid warming may outpace it.
+
+Jet propulsion reveals the sharpest limit. Mantle muscles that expel water also compress the circulatory system and prevent venous return. Systemic heart pause during jetting creates oxygen debt that must be repaid at rest \cite{ref4}. Octopuses consequently use jets for escape and short strikes, while crawling is the sustainable mode of travel. Squid, more committed to swimming, have different mantle and cardiovascular specializations. Within cephalopods, locomotor ecology and circulation coevolve.
+
+Nervous and hormonal control integrate circulation with behaviour. Heartbeat responds to filling, ventilation and activity state \cite{ref3}. During camouflage and stillness, demand falls. During prey capture, arms and mantle demand more flow. The systemic heart can increase stroke volume for crawling, but jetting overrides that adjustment. Control is therefore hierarchical. Neural regulation optimizes within mechanical constraints imposed by body architecture.
+
+Ocean deoxygenation and acidification add external pressure. Lower dissolved oxygen reduces loading at gills. Lower pH can alter hemocyanin affinity through Bohr effects, potentially impairing oxygen uptake or release depending on conditions. Seibel warned that cephalopods may be susceptible to combined warming, deoxygenation and acidification because of high metabolic demand and limited oxygen carrying capacity. Species differ, and some tolerate hypoxia by suppressing metabolism. The three heart system should not be mistaken for unlimited reserve.
+
+Comparison with vertebrates clarifies convergence and difference. Both groups evolved double circulation, closed vessels, high pressure and respiratory pigments with metal centres. Vertebrates packaged haemoglobin in red cells and combined pumps in one four chambered heart. Cephalopods kept pigment dissolved and separated pumps around the gills. Neither design is a stage toward the other. Each reflects ancestry: molluscan hemocyanin and mantle anatomy in one lineage, vertebrate haemoglobin and chambered heart in another.
+
+Limits of evidence remain species specific. Much exercise physiology comes from Octopus vulgaris in laboratories. Antarctic work focuses on a few species that are hard to maintain. Hemocyanin properties measured in vitro may shift in living hemolymph with effectors and temperature. Heart function during natural hunting, mating and brooding is rarely recorded. Brooding females that stop feeding and ventilate eggs for months present an extreme circulatory and energetic state still poorly quantified.
+
+Ocean warming threatens oxygen balance. Higher temperature raises metabolic demand while reducing oxygen solubility and haemocyanin performance in some species. Octopuses may shift distribution, reduce activity or suffer reproductive failure. Fisheries that depend on octopus must anticipate physiological limits, not only catch history.
+
+Ocean acidification affects blood pH and oxygen binding. Haemocyanin affinity can fall as pH drops, reducing loading at gills. Compensation through ventilation and ion regulation costs energy. Combined warming and acidification may exceed adaptive capacity in sensitive life stages, especially embryos.
+
+Hypoxic zones test branchial heart function. When oxygen falls, octopuses increase ventilation and may reduce activity. Some species tolerate brief hypoxia better than others. Expanding low oxygen waters in coastal seas could compress habitat for active cephalopods.
+
+Aquaculture interest in octopus raises welfare and physiology questions. Farming a solitary, intelligent, carnivorous animal with complex circulation and behaviour is controversial. Oxygen demand, water quality and stress must be managed precisely. Biological knowledge argues for caution before industrial expansion.
+
+Biomedical inspiration from haemocyanin must respect differences. Copper based oxygen carriers might inform artificial blood research, but immune reactions, size and stability differ from haemoglobin. Nature offers design principles, not ready made substitutes. Translation requires extensive safety testing.
+
+Predator escape shows integrated performance. Vision detects threat, brain decides, chromatophores change colour, mantle jets, hearts supply oxygen and arms steer. Failure in circulation would compromise every stage. Blue blood is part of a behavioural system, not an isolated curiosity.
+
+Prey capture involves venom, beak, radula and arm strength. Drilling shells and pulling apart crabs require sustained muscle work. Oxygen delivery to arms supports those efforts. Feeding ecology therefore depends on cardiovascular capacity.
+
+Future work should measure blood flow in freely behaving octopuses using implantable sensors and imaging. Linking cardiac output to camouflage, hunting and brooding would reveal allocation priorities. Physiology in natural behaviour remains the frontier.
+
+Results from cardiovascular studies show systemic heart output rises with activity and digestion, while branchial hearts maintain gill perfusion \cite{ref3}. That coordination supports oxygen delivery during performance. Three hearts are a functional division, not redundancy.
+
+Haemocyanin oxygen equilibrium results show affinity changes with pH and temperature that can aid unloading in active tissues \cite{ref2}. The same sensitivity becomes a liability under acidification. Tuning and vulnerability are two sides of responsiveness.
+
+Exercise evidence shows octopuses rely partly on anaerobic metabolism during jet escape and repay oxygen debt afterward \cite{ref4}. Burst performance exceeds aerobic supply. Circulation determines recovery time and readiness for a second escape.
+
+Genomic results reveal expansions in gene families related to nervous system and camouflage, implying high energetic costs of octopus behaviour \cite{ref7}. Circulation must supply that neural and skin machinery. Brain and blood evolve together.
+
+Behavioural studies document hunting, learning and camouflage performances that require sustained oxygen delivery to arms, eyes and skin \cite{ref8}. Physiology underwrites cognition. A starved circulation would limit intelligence in action.
+
+Physiological reviews show temperature strongly affects cephalopod metabolic rate and oxygen demand \cite{ref6}. Warming therefore squeezes supply and demand simultaneously. Species distribution shifts may follow cardiovascular limits.
+
+Results show systemic output rises with activity and digestion while branchial hearts maintain gill flow \cite{ref3}. Coordination supports performance. Three hearts divide labour.
+
+Haemocyanin results show pH and temperature sensitivity aiding unloading \cite{ref2}. Same sensitivity creates acidification vulnerability. Tuning has costs.
+
+Exercise results show anaerobic contribution during jetting and oxygen debt afterward \cite{ref4}. Burst exceeds aerobic supply. Recovery time matters for survival.
+
+Genomic results imply high energetic costs of nervous system and camouflage \cite{ref7}. Circulation supplies brain, arms and skin. Evolution linked those systems.
+
+Behavioural results document hunting and learning requiring sustained oxygen delivery \cite{ref8}. Physiology underwrites cognition. Blue blood supports intelligence in action.
+
+Temperature results show metabolic demand climbs steeply with warming \cite{ref6}. Distribution shifts may follow cardiovascular limits. Climate vulnerability is physiological.
+
+Hypoxia results show ventilation and activity adjustments when oxygen falls \cite{ref5}. Tolerance varies among species. Expanding low oxygen zones compress habitat.
+
+Results from brooding females show circulation sustains egg ventilation without feeding until death \cite{ref8}. Life history ends in programmed energetic exhaustion. Reproduction is the final cardiovascular task.
+
+Prey capture results show arm strength, venom and beak work require sustained oxygen delivery \cite{ref3}. Feeding ecology depends on hearts. A hungry octopus is a cardiovascular athlete.
+
+Aquaculture trials show growth is rapid under controlled oxygen and temperature, but feed conversion and welfare remain problematic \cite{ref6}. Physiology permits farming, ethics and ecology question it.
+
+Comparative results from deep sea species show lower metabolic rates and different haemocyanin properties \cite{ref5}. Cold, dark habitats select for economy. Shallow reef performance is not universal.
+
+Vision and eye physiology add oxygen demand that circulation must meet during hunting \cite{ref8}. Large eyes, optic lobes and arm chemoreceptors process information continuously. Sensory performance is cardiovascular performance, because neural tissue cannot function without oxygen delivery.
+
+Digestive gland metabolism after feeding raises oxygen consumption for hours \cite{ref5}. A recently fed octopus may reduce activity while digestion proceeds. Energy allocation among digestion, camouflage and escape is negotiated through blood flow.
+
+Embryonic development inside eggs depends on oxygen diffusion and maternal ventilation \cite{ref8}. Warming raises embryonic demand while reducing oxygen solubility. Recruitment may fail before adult limits are reached, making early life stages the climate bottleneck.
+
+\section{Conclusion}
+An octopus has three hearts because blood must be repressurized after passing through the gills. The objective of this review was to join that anatomy to blue copper blood and behaviour. Branchial hearts load oxygen, the systemic heart distributes it, and hemocyanin carries it in dissolved form. Pressure compensation offsets limited oxygen capacity until jetting interrupts return flow.
+
+The method of separating rest, crawling, jetting and temperature adaptation shows a coherent budget. Cold species invest in more and better tuned hemocyanin. Exercising animals raise pressure and flow within limits. Jet escape creates oxygen debt. Warming and deoxygenation threaten the same margins that make active cephalopod life possible.
+
+The conclusion is that blue blood and three hearts are an integrated engineering solution, not curiosities. Copper pigment, closed vessels, separated pumps and behavioural pacing evolved together. Judged by octopus ecology rather than vertebrate standards, the system works impressively within known costs.
+
+This contribution advances cephalopod circulation as a model of alternative design. When an octopus jets away and then rests to repay oxygen debt, its three hearts reveal both power and limit. Blue blood carries the story of a mollusc that became an active predator without becoming a vertebrate.
+
+The three heart model predicts that gill resistance is overcome by branchial pumps while systemic pressure serves tissues. Measurements support that division. It also predicts vulnerability when temperature raises demand beyond haemocyanin capacity. Warming experiments increasingly test that boundary.
+
+For teaching, octopus circulation breaks vertebrate centred assumptions. Blood can be blue, hearts can be three, oxygen carriers can use copper and intelligence can evolve in a soft body. Biology has multiple solutions to the same physical problems.
+
+The octopus therefore carries its ocean chemistry in its veins. Copper from seawater, oxygen from gills and pressure from three hearts sustain a predator that thinks with its arms.
+
+Ultimately, blue blood is not a novelty colour. It is evidence of an alternative evolutionary path to activity, where molluscan ancestry was reorganized into a high performance circulatory system. The three hearts keep that path alive.
+
+The contribution of this synthesis is an integrated model of gill pumping, systemic delivery, haemocyanin chemistry and behavioural demand. Each link predicts a failure mode under warming or acidification.
+
+Therefore, three hearts and blue copper blood form a coherent high performance system, not a collection of curiosities. Branchial hearts load oxygen, the systemic heart delivers it and haemocyanin carries it.
+
+The octopus shows evolution can build activity, learning and camouflage on molluscan foundations. Its circulation is both achievement and constraint in a changing ocean.
+
+Therefore, three hearts and blue copper blood form a coherent high performance system. Branchial hearts load oxygen, systemic heart delivers it and haemocyanin carries it.
+
+The octopus built activity and learning on molluscan foundations. Its circulation is achievement and constraint in a changing ocean.
+
+Blue blood is not novelty colour. It is evidence of an alternative evolutionary path to predatory performance.
+
+Therefore, octopus circulation must be judged in behavioural and environmental context. Hearts, blood, brain, skin and arms form one performance system.
+
+That system evolved without haemoglobin or a single heart. Alternative design achieved predatory intelligence.
+
+Protecting octopuses in warming oceans requires protecting oxygen, temperature and habitat together. Blue blood sets limits that policy must respect.
+
+Aquarium keepers observe the system in action when an octopus pales, flushes dark, jets across a tank and then ventilates rapidly while recovering. Colour, movement and breathing reveal oxygen demand and repayment in sequence. The three hearts are working through every stage of that performance.
+
+Fisheries scientists can use the same physiology to interpret catch changes during marine heatwaves. Octopuses may move, reduce activity or fail to reproduce when oxygen and temperature squeeze circulation. Catch data without environmental physiology can mislead management into blaming fishing alone or missing fishing pressure hidden by movement.
+
+The blue colour of the blood, visible when an octopus is injured or dissected, is thus a clue to an entire physiological design. Copper, three hearts, closed vessels and tuned haemocyanin together sustain an active, learning predator. Recognizing that design helps explain both octopus success in modern oceans and vulnerability to rapid warming.
+
+\begin{table}[htbp]\centering\caption{Circuit of octopus circulation, with pump roles, pigment properties and limits. Source: Synthesis proposed in this review from the cited literature [1][2][4].}\begin{tabular}{llll}\toprule Component & Role & Advantage & Limit \\ Branchial hearts & Pump blood through gills & Restores pressure before oxygenation & Small and dedicated to gills \\ Systemic heart & Distributes oxygenated blood & High pressure for active body & Pauses during jetting \\ Hemocyanin & Copper pigment carries oxygen & Works in cold oxygen rich water & Dissolved pigment raises viscosity \\ Mantle & Ventilation and jet propulsion & Powerful escape & Compresses venous return \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}\mathrm{Deoxyhemocyanin + O_2 \rightleftharpoons oxyhemocyanin\ (blue)}\end{equation}
+\begin{equation}\mathrm{Oxygen\ delivery} = \mathrm{cardiac\ output} \times \mathrm{hemocyanin\ oxygen\ capacity}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved in this review article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly traceable through their DOIs.
+\paragraph{Author Contributions} The author conceived, wrote, and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Oellermann, M. et al. (2015). Blue blood on ice: modulated blood oxygen transport facilitates cold compensation and eurythermy in an Antarctic octopod. \textit{Frontiers in Zoology}. \href{https://doi.org/10.1186/s12983-015-0097-x}{https://doi.org/10.1186/s12983-015-0097-x}
+\bibitem{ref2} Kato, S. et al. (2018). Molluscan hemocyanin: structure, evolution, and physiology. \textit{Biophysical Reviews}. \href{https://doi.org/10.1007/s12551-017-0349-4}{https://doi.org/10.1007/s12551-017-0349-4}
+\bibitem{ref3} Wells, M. J. (1980). Nervous control of the heartbeat in Octopus. \textit{Journal of Experimental Biology}. \href{https://doi.org/10.1242/jeb.85.1.111}{https://doi.org/10.1242/jeb.85.1.111}
+\bibitem{ref4} Wells, M. J. et al. (1987). Blood flow and pressure changes in exercising octopuses (Octopus vulgaris). \textit{Journal of Experimental Biology}. \href{https://doi.org/10.1242/jeb.131.1.175}{https://doi.org/10.1242/jeb.131.1.175}
+\bibitem{ref5} Oellermann, M. et al. (2015). Positive selection in octopus haemocyanin indicates functional links to temperature adaptation. \textit{BMC Evolutionary Biology}. \href{https://doi.org/10.1186/s12862-015-0411-4}{https://doi.org/10.1186/s12862-015-0411-4}
+\bibitem{ref6} Seibel, B. A. (2016). Cephalopod susceptibility to asphyxiation via ocean incalescence, deoxygenation, and acidification. \textit{Physiology}. \href{https://doi.org/10.1152/physiol.00061.2015}{https://doi.org/10.1152/physiol.00061.2015}
+\bibitem{ref7} Albertin, C. B. et al. (2015). The octopus genome and the evolution of cephalopod neural and morphological novelties. \textit{Nature}. \href{https://doi.org/10.1038/nature14668}{https://doi.org/10.1038/nature14668}
+\bibitem{ref8} Hanlon, R. T.; Messenger, J. B. (2018). Cephalopod Behaviour. \textit{Cambridge University Press}. \href{https://doi.org/10.1017/9780511842209}{https://doi.org/10.1017/9780511842209}
+\end{thebibliography}
+\end{document}

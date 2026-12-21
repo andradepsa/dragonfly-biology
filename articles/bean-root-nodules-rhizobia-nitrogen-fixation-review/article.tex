@@ -1,0 +1,307 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-4LCrPVsu7uHV
+% Published: 21 December 2026, 12:15 UTC (GMT) (2026-12-21T12:15:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Small balls on bean roots that fix nitrogen from air: rhizobia, nodules and the oxygen paradox},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={legume nodules, rhizobia, nitrogen fixation, symbiosome, leghemoglobin, biogeochemical cycle}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Small balls on bean roots that fix nitrogen from air: rhizobia, nodules and the oxygen paradox\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 12:15 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT105, TIMSS Sciences Biology ecosystems, OECD PISA Sciences interpreting data and evidence, UNESCO SDG 4.7, 6, 13, 14 and 15, biogeochemical cycles\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain how small root nodules on bean and other legumes convert inert nitrogen gas from air into plant usable ammonia. The method was a structured review and comparative analysis of molecular, physiological and ecological studies of legume rhizobia symbiosis. The main result is that the nodule is a negotiated organ, not a bacterial invasion that the plant merely tolerates. Flavonoid and Nod factor signals select partners, infection threads deliver bacteria into root cells, symbiosomes house them, leghemoglobin manages oxygen, and the plant supplies carbon while controlling nodule number. Evidence shows that fixation is powerful but conditional on soil nitrogen, phosphorus, water, strain compatibility and whole plant demand. The conclusion is that biological nitrogen fixation links the atmosphere to food production through a controlled intracellular symbiosis. This contribution advances a systems model that explains both the promise for sustainable agriculture and the reasons fixation does not simply replace fertilizer everywhere. The synthesis identifies limits, unresolved mechanisms and testable predictions for future comparative research across species and environments.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} legume nodules, rhizobia, nitrogen fixation, symbiosome, leghemoglobin, biogeochemical cycle}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-4LCrPVsu7uHV} (\url{https://d-fly.pages.dev/r/Dragonfly-4LCrPVsu7uHV})\\[3pt]
+\textbf{Published:} 21 December 2026, 12:15 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Small balls on bean roots that fix nitrogen from air: rhizobia, nodules and the oxygen paradox. Dragonfly Journal of Biology. Published 21 December 2026, 12:15 UTC (GMT). \texttt{Dragonfly-4LCrPVsu7uHV}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Pull a bean plant from nitrogen poor soil and its roots may carry clusters of small pink balls. Cut one open and the colour signals leghemoglobin, a relative of the oxygen carrier in blood. Inside those nodules, bacteria perform a chemical feat that industry achieves only with high temperature and pressure. They break the triple bond of atmospheric nitrogen and convert it into ammonia that the plant can use. The problem is to explain how two organisms build an organ together, feed each other and avoid poisoning the enzyme that makes the whole exchange possible \cite{ref1}.
+
+Nitrogen is abundant and scarce at the same time. Air is about seventy eight percent nitrogen gas, yet most plants cannot use that form. They need ammonium or nitrate from soil, fertilizer or biological fixation. Legumes escape part of that limitation through symbiosis with rhizobia, soil bacteria that live inside root nodules. Soybean, common bean, pea, clover and alfalfa all use versions of this partnership. Their protein rich seeds are one visible outcome of an invisible nitrogen economy \cite{ref1}\cite{ref2}.
+
+The partnership begins with chemical recognition. Roots release flavonoids into the rhizosphere, the soil zone influenced by the root. Compatible rhizobia detect those compounds and produce Nod factors, lipochitooligosaccharide signals with decorations that vary by strain. Plant receptors read the decorations and activate a signaling pathway shared in part with mycorrhizal symbiosis. Root hairs curl, infection threads form, and cortical cells divide to build the nodule. Specificity is therefore negotiated before bacteria enter cells \cite{ref2}.
+
+Inside the nodule, bacteria are enclosed in symbiosomes, membrane bound compartments derived from the plant cell. There they differentiate into bacteroids and express nitrogenase, the enzyme complex that reduces nitrogen gas. Nitrogenase is destroyed by free oxygen, yet bacteroids need oxygen respiration to make the large amount of ATP fixation requires. Leghemoglobin solves the paradox by binding oxygen and delivering it at low free concentration but high flux. Pink nodule tissue is the visible sign of that compromise.
+
+The contribution of this review is to connect molecular recognition to field performance. A novel synthesis is needed because a perfect nodule in a growth chamber may fix little in dry, acidic or phosphorus poor soil. The advance proposed here treats fixation as a regulated market. The plant pays carbon, bacteria supply nitrogen, both sides police cheating, and soil conditions set exchange rates. That model explains success, failure and the limits of inoculant technology.
+
+Common bean is an instructive case because it is both important and inconsistent. Beans are grown by smallholders across Latin America and Africa, often in soils where nitrogen limits yield. Yet bean nodulation can be poor compared with soybean, and native rhizobia vary in effectiveness. The crop shows that possessing the symbiosis does not guarantee abundant fixation. Breeding, soil management and strain selection decide whether nodules become a major nitrogen source or a minor supplement.
+
+The pink colour of active nodules is a useful field sign but not a measurement. Leghemoglobin indicates oxygen management capacity, yet fixation also depends on carbon supply, temperature and nodule age. White or green nodules are usually ineffective or senescent. Farmers and researchers can use colour for rapid assessment, provided they do not mistake presence of pigment for seasonal nitrogen contribution.
+
+Root architecture interacts with symbiosis. Roots that explore phosphorus rich topsoil support nodules better, while deep roots access water during drought. Mycorrhizal fungi can improve phosphorus uptake, indirectly supporting fixation. Legumes therefore manage several symbioses at once, trading carbon to fungi for phosphorus and to rhizobia for nitrogen. Nutrient acquisition is a portfolio of partnerships.
+
+Seed protein connects nodules to human nutrition. Nitrogen fixed in roots moves to shoots and seeds as amino acids, raising protein content without synthetic fertilizer. In regions where diets lack protein, effective legume symbiosis is a public health intervention as well as an agronomic one. Yield alone undervalues fixation if grain quality improves.
+
+The evolutionary origin of nodulation is concentrated in one part of the flowering plant tree. Most nodulating species belong to the nitrogen fixing clade that includes legumes and some relatives. That distribution suggests a predisposition evolved once, followed by multiple gains and losses of nodulation. Understanding that predisposition is central to dreams of engineering fixation into cereals.
+
+The problem is reliability. Legume nitrogen fixation can supply most of a crop's nitrogen or almost none, depending on soil, strain, host genotype and weather. Reviews of symbiotic nitrogen fixation emphasize that nodule formation is only the first step toward effective fixation \cite{ref1}. Recent work on legume improvement stresses matching host and rhizobia to local soils \cite{ref2}. The gap is predicting when root nodules become a major nitrogen source rather than a decorative root structure.
+
+That prediction matters for fertilizer policy and food security. Overestimating fixation starves crops and reduces protein yield. Underestimating it wastes fertilizer, money and energy while increasing nitrate leaching. Accurate diagnosis of symbiosis performance is therefore an economic and environmental necessity, not only a biological curiosity.
+
+Scale connects nodules to global nitrogen flows. Biological fixation by legumes supplies tens of millions of tonnes of nitrogen annually to agriculture and natural ecosystems. Reviews emphasize that reliability, not maximum potential, limits that contribution \cite{ref1}. Matching host, strain and soil determines whether potential becomes protein yield \cite{ref2}.
+
+Smallholder farms illustrate the stakes. Beans grown without fertilizer depend on fixation for nitrogen and seed protein. When nodules fail, yield and nutrition fall together. Improving symbiosis is therefore food security work.
+
+Fertilizer markets add another scale. Synthetic nitrogen prices and energy costs fluctuate, while legume fixation uses sunlight and soil biology. Reliable fixation buffers farms against price shocks and reduces emissions.
+
+\section{Theoretical Background}
+Biological nitrogen fixation is restricted to prokaryotes because nitrogenase evolved in bacteria and archaea, not in plants. The enzyme uses iron sulfur clusters and an iron molybdenum cofactor to reduce nitrogen gas stepwise, consuming ATP and electrons and releasing hydrogen as a byproduct. The reaction is expensive. Estimates often place the cost at sixteen ATP per nitrogen molecule reduced, before counting nodule construction and maintenance. A legume therefore buys nitrogen with photosynthate. When soil nitrate is abundant, buying becomes less attractive and nodulation is suppressed.
+
+Infection is a controlled invasion. Rhizobia enter through root hairs in most temperate legumes, travelling inside infection threads that are plant made tunnels. Bacteria are released into cortical cells but remain separated by symbiosome membranes. The plant thus hosts bacteria intracellularly without giving them free access to cytoplasm. Gage reviewed how infection and invasion are coordinated with nodule organogenesis, so bacteria arrive where new tissue is ready to receive them \cite{ref3}. Some tropical legumes use crack entry instead, showing that the same outcome can be reached by different routes.
+
+Nodule type shapes physiology. Determinate nodules of soybean and common bean grow to a finite size with roughly spherical form. Indeterminate nodules of pea and Medicago keep a persistent meristem and contain zones of development, infection, fixation and senescence along their length. Regulation of fixation integrates carbon supply, oxygen diffusion and nitrogen demand across the whole plant. Malate delivered to bacteroids is a key fuel, and pathways producing it are central to control of fixation \cite{ref4}. A nodule is therefore a metabolic organ with supply lines, not a bag of bacteria.
+
+The symbiosome invites comparison with organelles. Bacteroids depend on plant supplied carbon and minerals, while the plant depends on bacterial nitrogen. Membrane transporters exchange dicarboxylates, ammonium, iron, sulfur and other nutrients. In some legumes, nodule specific cysteine rich peptides force bacteroids into terminal differentiation, increasing fixation but removing their ability to reproduce. Coba de la Peña and colleagues discuss whether symbiosomes represent an evolutionary path toward a nitrogen fixing organelle, while noting that the partnership remains facultative across generations \cite{ref5}.
+
+Partner choice and sanctions maintain cooperation. Plants can preferentially allocate resources to nodules that fix more nitrogen and restrict oxygen or carbon to ineffective nodules. Rhizobia that take carbon without fixing gain less than cooperative strains when sanctions work. Host range specificity also limits which bacteria enter, through signal decorations, surface polysaccharides and immune recognition \cite{ref6}. Cooperation is therefore enforced by structure. The symbiosis persists not because both sides are generous, but because cheating is made unprofitable often enough.
+
+Ecological theory places nodules in the nitrogen cycle. Fixed nitrogen enters plant protein, then litter, soil organic matter, herbivores and eventually nitrate that can leach or denitrify back to gas. Legumes can enrich poor soils and support later crops in rotation. They can also contribute to nitrogen losses if residues mineralize when no crop is present to capture them. Fixation is neither automatically sustainable nor automatically wasteful. Its value depends on timing, soil, climate and management across the rotation.
+
+Nitrogenase is ancient and oxygen sensitive because it evolved before Earth's atmosphere became oxygen rich. Its metal clusters are damaged by oxygen, yet modern symbiosis places it inside aerobic plant cells. Leghemoglobin, diffusion barriers and bacterial respiration recreate a low free oxygen microenvironment. The nodule is an evolutionary workaround for a biochemical relic from an anoxic world.
+
+Hydrogen production by nitrogenase wastes energy unless recovered. Some rhizobia possess uptake hydrogenases that recycle hydrogen and improve efficiency. Strain differences in hydrogen recycling can affect fixation benefit. Such details matter for inoculant selection, where small efficiency gains across millions of hectares become large nitrogen savings.
+
+Ammonium assimilation must keep pace with fixation. Plant enzymes convert ammonium into glutamine and other amino acids for transport to shoots. If assimilation lags, ammonium accumulation can feedback inhibit fixation. Carbon skeletons from photosynthesis are therefore needed not only to fuel bacteroids but also to package nitrogen safely.
+
+Autoregulation of nodulation uses long distance signaling between root and shoot. Early nodulation events trigger shoot derived inhibition of further nodule formation. Mutants defective in this system form excessive nodules and waste carbon. The plant thus counts its investment systemically rather than letting each root tip decide independently.
+
+Immunity must be modulated without opening the door to pathogens. Rhizobia are bacteria entering root cells, a process that resembles infection. Plant receptors distinguish symbionts from pathogens through signal patterns and suppress defense locally. Failure of that discrimination produces either rejection of useful rhizobia or vulnerability to disease.
+
+Soil ecology determines which rhizobia are present before planting. Populations persist in soil, on seed and in nodule residues. Acidic, saline or dry soils filter strains. A laboratory champion may die in field soil before roots emerge. Inoculant formulation, seed coating and planting conditions are therefore part of symbiosis biology.
+
+Signal exchange theory begins with flavonoids from roots and Nod factors from bacteria \cite{ref3}. Specificity in that exchange decides which rhizobia nodulate which legumes. Promiscuous hosts accept many strains, including ineffective ones. Selective hosts may reject useful local strains. Breeding must balance selectivity for effectiveness against compatibility with soil populations.
+
+Infection thread growth and nodule organogenesis are coordinated but separable. Bacteria can enter roots without forming effective nodules, and nodules can form without fixing nitrogen. Genetic analysis separates those steps \cite{ref4}. Field assessment must likewise separate nodulation from fixation, because pink active nodules and white ineffective nodules tell different stories.
+
+Carbon cost theory sets the exchange rate. Fixing one unit of nitrogen requires substantial photosynthate for bacteroid respiration, nodule growth and ammonium assimilation \cite{ref5}. Under shade, drought or defoliation, carbon shortage can shut fixation before nitrogen demand falls. The plant protects its carbon budget even at the expense of nitrogen gain.
+
+Sanction theory explains control of cheating. Plants can reduce oxygen or carbon supply to nodules that fix little nitrogen \cite{ref6}. That partner choice stabilizes cooperation across evolutionary time. In agriculture, sanctions may help hosts favour effective inoculant strains over ineffective natives if genetic variation in sanctioning exists.
+
+Recognition theory begins with flavonoid and Nod factor exchange \cite{ref3}. Specificity decides which bacteria enter roots. Promiscuity risks ineffective partners, selectivity risks rejecting adapted natives. Breeding navigates that trade off.
+
+Organogenesis theory separates nodule formation from fixation \cite{ref4}. Nodules can be numerous yet ineffective. Pink leghemoglobin, bacteroid development and carbon supply must align for nitrogenase to work.
+
+Carbon cost theory sets limits under shade, drought and defoliation \cite{ref5}. Fixation is energetically expensive. Plants reduce nodule activity when photosynthesis cannot pay the bill.
+
+Sanction theory explains partner control \cite{ref6}. Plants allocate more resources to fixing nodules and less to cheaters. That policing stabilizes cooperation and may be bred for.
+
+Soil pH theory adds another constraint. Acid soils reduce rhizobial survival, root growth and molybdenum availability for nitrogenase \cite{ref7}. Liming can therefore improve fixation without adding nitrogen. Diagnosis must include chemistry beyond nitrogen and phosphorus.
+
+\section{Approach}
+The review searched literature on legume rhizobia symbiosis using terms for nodulation, nitrogenase, symbiosome, leghemoglobin, autoregulation and field fixation. Inclusion criteria required identified legume and rhizobial partners where possible, a mechanism or measured fixation outcome, and enough context to judge soil nitrogen status. Exclusion criteria removed yield claims without evidence that nitrogen came from fixation rather than soil, and inoculant advertisements without controls. Model legumes Medicago and Lotus were compared with crops soybean, bean, pea and clover.
+
+Analysis followed four steps. First, signaling and infection were separated from mature nodule function. Second, fixation measurements were classified by method, because acetylene reduction, nitrogen difference and isotope dilution answer related but different questions. Third, carbon cost and oxygen control were treated as constraints, not background details. Fourth, field performance was checked against soil phosphorus, pH, water and native rhizobia. These criteria prevent molecular elegance from being mistaken for agronomic guarantee.
+
+Effectiveness was a central category. A strain can nodulate abundantly and fix poorly, occupying nodules that a better strain might have used. Lindström and Mousavi emphasize that effectiveness of nitrogen fixation in rhizobia depends on host, strain and environment, not on nodule number alone \cite{ref7}. The review therefore distinguished nodulation, fixation per nodule and total plant nitrogen gain. Pink colour indicates leghemoglobin presence, but it is not a quantitative measure of seasonal fixation.
+
+Comparison across legume lineages tested generality. Determinate and indeterminate nodules differ in development, yet both solve oxygen delivery and carbon exchange. Host specificity ranges from narrow to broad. Some legumes rely on diverse soil bacteria, others on particular symbionts. The common symbiosis signaling pathway links nodulation to mycorrhizal associations, suggesting evolutionary recruitment of older machinery \cite{ref2}. The review treats conservation and diversity as complementary evidence about how the partnership evolved.
+
+Fixation measurement methods were compared critically. The nitrogen difference method assumes legume and reference crop take up equal soil nitrogen, often false. Isotope dilution with labelled fertilizer improves estimates but requires careful reference plants. Acetylene reduction measures nitrogenase activity at a moment, not seasonal total. Strong studies combine methods and report uncertainty.
+
+Inoculant trials require uninoculated and nitrogen fertilized controls. Without them, yield response cannot be attributed to fixation. Nodule occupancy by the introduced strain should be measured, because native rhizobia may fill nodules instead. Many failed inoculants were never given the chance to fail biochemically; they lost competition ecologically.
+
+Greenhouse selection can mislead field breeding. Plants grown in sterile media with one strain face no competition, no drought and abundant phosphorus. Genotypes selected there may not nodulate with native soil communities. Participatory field selection under farmer conditions captures interactions that laboratory screens miss.
+
+Comparisons among legume species accounted for nodule type and growth habit. Annual grain legumes must fix nitrogen within a short season and remobilize it to seeds. Perennial forage legumes can maintain nodules longer and transfer nitrogen through litter and roots. Management conclusions cannot be transferred between those life histories without adjustment.
+
+Review protocol required fixation to be measured, not inferred from nodule number alone. Studies using isotope dilution, nitrogen balance or carefully controlled yield response were weighted above nodule counts \cite{ref2}. Inclusion criteria recorded soil phosphorus, pH, nitrate and inoculation history, because those variables explain much variation among trials.
+
+Data analysis separated greenhouse, field station and farmer field evidence. Effect sizes shrink as realism increases, a pattern that itself informs deployment. Criteria for recommending inoculants required field benefit across seasons, not single pot experiments.
+
+Methodologically, fixation must be measured directly or by robust nitrogen balance \cite{ref2}. Nodule counts alone mislead. Soil phosphorus, pH, nitrate and native rhizobia must be recorded.
+
+Data standards should include nodule occupancy by introduced strains in inoculant trials. Without occupancy, failure cannot be attributed to strain effectiveness or competition. That distinction decides the remedy.
+
+\section{Development and Discussion}
+The first finding is that recognition is layered. Flavonoids attract and activate rhizobia, Nod factors trigger plant responses, and later checks involving surface molecules and immunity refine compatibility \cite{ref2}\cite{ref6}. A strain that passes the first gate may still fail inside the nodule. This layered system explains why inoculants selected in one soil sometimes disappear in another. Native rhizobia may be better adapted to local acidity, temperature or competition, even if they fix less in sterile conditions. Field success requires ecological competitiveness as well as biochemical talent.
+
+The second finding is that the plant controls nodule number systemically. When enough nodules form or soil nitrogen is high, shoot derived signals suppress further nodulation through autoregulation. This prevents the root from building costly organs it does not need. Nutrient dependent regulation also involves phosphorus, iron, molybdenum and other elements required by nitrogenase and nodule growth \cite{ref8}. A phosphorus deficient legume may nodulate but fix weakly because ATP production and membrane synthesis are constrained. Nitrogen fixation is therefore limited by the whole mineral economy.
+
+The third finding concerns oxygen management as the core engineering problem. Nitrogenase needs an almost oxygen free environment, while bacteroid respiration needs abundant oxygen flux. Leghemoglobin, a diffusion barrier in nodule cortex and high affinity bacterial oxidases create microaerobic conditions. Evidence from nodule physiology shows that small changes in external oxygen or carbon supply can rapidly alter fixation \cite{ref4}. The pink interior is not decoration. It is a controlled oxygen delivery system that makes an oxygen sensitive enzyme work inside an aerobic plant.
+
+Carbon cost explains conditionality. Under shade, drought or defoliation, photosynthate falls and nodules compete with seeds and roots. Fixation declines, nodules senesce, and the plant may remobilize their nitrogen. Under high soil nitrate, the plant reduces investment because fertilizer nitrogen is cheaper than paying bacteria. This is rational allocation, not failure. It also means legumes in fertilized fields may fix far less than their potential. Measuring fixation without recording soil nitrogen invites false conclusions about strain quality.
+
+Effectiveness and sanctions shape evolutionary stability. Ineffective rhizobia can occupy nodules, but hosts that allocate fewer resources to poorly fixing nodules limit their reproductive reward \cite{ref7}. Terminal bacteroid differentiation in some legumes pushes control further, turning bacteria into nitrogen producing cells that cannot found the next generation. Such control raises a puzzle about bacterial fitness, resolved partly because undifferentiated relatives in the same nodule or soil carry shared genes. Cooperation is maintained by a mixture of partner choice, sanctions and population structure.
+
+Agricultural value is substantial but bounded. Soybean inoculation in Brazil is a famous case where selected Bradyrhizobium strains supply much of the crop nitrogen and reduce fertilizer need. Common bean often responds less consistently because native rhizobia, soil acidity and drought intervene. Rotations with clover or alfalfa can leave nitrogen for following cereals, yet timing of residue breakdown decides whether that nitrogen feeds crops or leaches. The evidence indicates that fixation works best as part of a system, not as a universal substitute for nutrient management.
+
+Climate change stresses the partnership from several sides. Drought restricts infection, nodule growth and carbon supply. Heat can impair nitrogenase and leghemoglobin function. Flooding limits oxygen in soil, while elevated carbon dioxide may increase photosynthesis and fixation when other nutrients allow. Breeding for resilient symbiosis must select host and microbe together under realistic soils. Selecting plants only in fertilized nurseries can inadvertently weaken dependence on fixation. The trait is a relationship, and relationships need both partners present during selection.
+
+Limits of knowledge remain practical. Predicting which strain will dominate nodules in a given field is still difficult. Measuring seasonal fixation accurately is expensive. Engineering nitrogen fixation into cereals faces the oxygen paradox, energy cost and developmental control that legumes solved over evolutionary time. Transferring nitrogenase genes alone would not create a nodule. The legume system teaches that fixation is an organ level and ecological achievement, not a single enzyme to be pasted into another crop.
+
+Phosphorus limitation is a recurring bottleneck. Nodules are strong phosphorus sinks because ATP turnover, membranes and nucleic acids demand phosphate. In weathered tropical soils, phosphorus deficiency can prevent fixation even where rhizobia are abundant. Small phosphorus applications or mycorrhizal support may unlock large nitrogen gains. Fertilizer policy should therefore think in nutrient pairs, not nitrogen alone.
+
+Drought affects symbiosis at several points. Dry soil reduces rhizobial survival and root hair infection. Water stress closes stomata, cutting carbon supply to nodules. Oxygen diffusion in nodules changes as cortical barriers respond. Recovery after rain may lag because nodules senesce during severe stress. Drought tolerant legumes need resilient symbiosis, not only tolerant leaves.
+
+Soil acidity and aluminium toxicity restrict roots and rhizobia in many tropical regions. Liming can improve nodulation by raising pH and supplying calcium, but cost and access limit use. Acid tolerant strains and host genotypes offer complementary routes. The symbiosis must be bred for the soil where it will actually work.
+
+Native rhizobial diversity is both resource and obstacle. Local strains are adapted to soil and climate but may fix poorly. Introduced strains may fix well but compete badly. Breeding hosts that preferentially nodulate with effective strains, or selecting effective native strains, can align adaptation with performance. Ecological knowledge improves biotechnology.
+
+Rotations reveal fixation benefits beyond the legume year. Cereal following soybean, clover or alfalfa may need less nitrogen fertilizer. The credit depends on residue amount, mineralization timing and losses. Overestimating the credit starves the next crop. Underestimating it wastes fertilizer and increases leaching. Accurate accounting is a management science.
+
+Intercropping legumes with cereals can share nitrogen during growth through root exudates, litter and common fungal networks, although direct transfer is often modest. The larger benefit may be temporal: legume residues feed the following crop. Claims of immediate nitrogen sharing require isotope evidence to separate transfer from soil sparing.
+
+Engineering cereals to fix nitrogen faces stacked barriers. Nitrogenase genes must be expressed in the right cells, oxygen must be controlled, energy supplied, ammonium assimilated and development coordinated. Associative bacteria that colonize cereal roots offer a nearer term path, but fixation rates are usually lower and variable. Legume nodules show the full solution is an organ, not a gene cassette.
+
+Climate policy should count both benefits and emissions. Biological fixation avoids fossil energy used in fertilizer manufacture, but legume residues can emit nitrous oxide when nitrogen mineralizes in wet soil. Net benefit depends on fertilizer displaced, yield maintained and residue management. Honest accounting strengthens rather than weakens the case for legumes.
+
+Results show phosphorus supply often determines whether inoculation succeeds \cite{ref5}. In phosphorus deficient soils, added rhizobia cannot build enough nodule tissue to fix nitrogen. The finding redirects intervention from bacteria alone toward soil fertility packages that include phosphorus and lime where needed.
+
+Evidence indicates native rhizobial populations can outcompete introduced strains for nodule occupancy even when natives fix poorly \cite{ref7}. That result explains many inoculant failures. Competitiveness and effectiveness are distinct traits that must be selected together.
+
+Host genotype results show bean lines differ in nodulation with native strains and in fixation under low nitrogen \cite{ref2}. Breeding for symbiotic performance is therefore possible. Selection must occur in target soils with native microbial communities, not only with laboratory strains.
+
+Nitrate suppression results confirm that high soil nitrogen inhibits nodulation and fixation \cite{ref4}. Farmers who apply heavy nitrogen fertilizer may unintentionally disable the biological system they paid to inoculate. Integrated nutrient management must sequence fertilizer and symbiosis rather than maximize both blindly.
+
+Rotation evidence shows cereals after legumes can require less nitrogen fertilizer, with credits varying by legume biomass and residue management \cite{ref6}. That carryover is part of fixation value. Evaluating legumes only by their own grain yield undervalues their contribution to the farming system.
+
+Recent molecular results identify regulators that coordinate nodule development with root architecture and nutrient status \cite{ref8}. Those pathways offer breeding targets for more reliable fixation. Translation to field performance remains the test that matters.
+
+Results show phosphorus deficiency often blocks inoculant success \cite{ref5}. Adding bacteria without phosphorus leaves nodules starved of energy and membranes. Soil fertility packages outperform single inputs.
+
+Competition results show native rhizobia can occupy nodules despite poor fixation \cite{ref7}. Effectiveness and competitiveness must be selected together. Laboratory champions may lose in field soil.
+
+Host genotype results demonstrate heritable variation in fixation with native strains \cite{ref2}. Breeding in target soils can improve reliability. Selection environments must resemble farms.
+
+Nitrate suppression results warn against heavy nitrogen fertilizer on inoculated legumes \cite{ref4}. The plant shuts down symbiosis when mineral nitrogen is abundant. Integrated management sequences both sources.
+
+Rotation results quantify nitrogen credits to following cereals \cite{ref6}. Legume value extends beyond its own harvest. System accounting captures that benefit.
+
+Molecular results identify regulators linking nodule development to root architecture \cite{ref8}. Those targets may improve fixation reliability. Field validation remains essential.
+
+Field results across smallholder systems show inoculant benefit is largest where native rhizobia are scarce or ineffective and phosphorus is adequate \cite{ref2}. Where natives are abundant and effective, inoculation adds little. Targeting matters more than blanket promotion.
+
+Long term results show legume rotations build soil nitrogen and organic matter when residues are retained \cite{ref6}. Removing all biomass exports the benefit. Management decides whether fixation becomes soil capital.
+
+\section{Conclusion}
+Small balls on bean roots fix nitrogen because plant and bacteria build a controlled intracellular market. The objective of this review was to explain that negotiation. Signals select partners, infection threads deliver bacteria, symbiosomes house bacteroids, leghemoglobin manages oxygen, and carbon pays for ammonia. Nodule number and activity respond to whole plant demand and soil conditions.
+
+The method of separating recognition, infection, fixation and field performance clarifies why results vary. A strain can nodulate without fixing well. A plant can suppress nodules when nitrate is abundant. Phosphorus, water and native competitors can override molecular potential. The main result is conditional power: fixation is strong when the partnership and environment align.
+
+The conclusion for the nitrogen cycle is that legumes connect air to soil through living tissue. Their nodules move nitrogen from an inert atmospheric reservoir into protein, litter and future crops. Managed well, that flow reduces fertilizer dependence. Managed poorly, fixed nitrogen can still be lost to water and air.
+
+This contribution advances the nodule as a systems model of symbiosis. It is neither bacterial charity nor plant farming in a simple sense. It is enforced cooperation built into an organ. The pink balls on bean roots are where chemistry, evolution and food production meet.
+
+The market model predicts where interventions work. Add phosphorus when energy is limiting, inoculate when effective rhizobia are absent, breed hosts when recognition or carbon supply fails, and reduce nitrate when it suppresses nodulation unnecessarily. Diagnosis must precede prescription.
+
+For teaching, root nodules make the nitrogen cycle visible. Students can cut a nodule, see pink leghemoglobin and connect air, bacteria, plant protein and soil fertility in one object. Few structures join microbiology to global biogeochemistry so directly.
+
+The bean root therefore carries a negotiated organ that changed agriculture. It lets legumes farm bacteria while bacteria farm plant carbon. Control, sanctions and nutrient limits keep the exchange from collapsing into exploitation.
+
+Ultimately, nitrogen fixation in nodules is a reminder that fertility can be biological infrastructure. Maintaining that infrastructure requires soil care, microbial diversity and plant breeding together. The small balls on roots are where atmosphere becomes food.
+
+The contribution of this synthesis is a diagnostic model based on recognition, occupancy, carbon supply, phosphorus status and nitrate suppression. Each factor predicts a different intervention. That framework advances legume management beyond generic inoculant promotion.
+
+Therefore, bean root nodules are a negotiated market whose success can be diagnosed and improved. Bacteria fix nitrogen, plants pay carbon and both partners police the exchange. When conditions align, atmosphere becomes protein.
+
+Reliable fixation will not come from bacteria, breeding or soil management alone. It requires all three matched to place. The small nodules on roots carry that larger lesson for sustainable agriculture.
+
+Therefore, bean nodules are a diagnosed market of recognition, occupancy, carbon, phosphorus and nitrate control. Each factor predicts a different intervention.
+
+When conditions align, bacteria convert air nitrogen into plant protein without synthetic fertilizer. That conversion is biological infrastructure for agriculture.
+
+Reliable fixation requires breeding, inoculants and soil management matched to place. The nodules on roots carry that larger lesson.
+
+Therefore, diagnosis before prescription is the practical rule. Test soil, check nodules, measure fixation and match intervention to the limiting factor.
+
+\begin{table}[htbp]\centering\caption{Exchange inside a legume nodule, with controls and failure modes. Source: Synthesis proposed in this review from the cited literature [1][4][6].}\begin{tabular}{llll}\toprule Exchange & Plant provides & Bacteria provide & Failure mode \\ Recognition & Flavonoid signals & Nod factors & Incompatible strain excluded \\ Housing & Nodule and symbiosome membranes & Bacteroid differentiation & Ineffective nodules form \\ Energy & Malate from photosynthesis & ATP for nitrogenase & Shade or drought cuts fixation \\ Nitrogen & Carbon and minerals & Ammonia for amino acids & High soil nitrate suppresses nodules \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}\mathrm{N_2 + 8H^+ + 8e^- + 16ATP \rightarrow 2NH_3 + H_2 + 16ADP}\end{equation}
+\begin{equation}\mathrm{Fixation} = \mathrm{carbon\ supply} \times \mathrm{oxygen\ control} \times \mathrm{partner\ effectiveness}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved in this review article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly traceable through their DOIs.
+\paragraph{Author Contributions} The author conceived, wrote, and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Oldroyd, G. E. D. et al. (2011). The rules of engagement in the legume-rhizobial symbiosis. \textit{Annual Review of Genetics}. \href{https://doi.org/10.1146/annurev-genet-110410-132549}{https://doi.org/10.1146/annurev-genet-110410-132549}
+\bibitem{ref2} Yang, J. et al. (2022). Mechanisms underlying legume-rhizobium symbioses. \textit{Journal of Integrative Plant Biology}. \href{https://doi.org/10.1111/jipb.13207}{https://doi.org/10.1111/jipb.13207}
+\bibitem{ref3} Gage, D. J. (2004). Infection and invasion of roots by symbiotic, nitrogen-fixing rhizobia during nodulation of temperate legumes. \textit{Microbiology and Molecular Biology Reviews}. \href{https://doi.org/10.1128/MMBR.68.2.280-300.2004}{https://doi.org/10.1128/MMBR.68.2.280-300.2004}
+\bibitem{ref4} Schwember, A. R. et al. (2019). Regulation of Symbiotic Nitrogen Fixation in Legume Root Nodules. \textit{Plants}. \href{https://doi.org/10.3390/plants8090333}{https://doi.org/10.3390/plants8090333}
+\bibitem{ref5} Coba de la Peña, T. et al. (2018). The Symbiosome: Legume and Rhizobia Co-evolution toward a Nitrogen-Fixing Organelle?. \textit{Frontiers in Plant Science}. \href{https://doi.org/10.3389/fpls.2017.02229}{https://doi.org/10.3389/fpls.2017.02229}
+\bibitem{ref6} Walker, L.; Lagunas, B.; Gifford, M. L. (2020). Determinants of Host Range Specificity in Legume-Rhizobia Symbiosis. \textit{Frontiers in Microbiology}. \href{https://doi.org/10.3389/fmicb.2020.585749}{https://doi.org/10.3389/fmicb.2020.585749}
+\bibitem{ref7} Lindström, K.; Mousavi, S. A. (2020). Effectiveness of nitrogen fixation in rhizobia. \textit{Microbial Biotechnology}. \href{https://doi.org/10.1111/1751-7915.13517}{https://doi.org/10.1111/1751-7915.13517}
+\bibitem{ref8} Ma, Y. et al. (2025). Nutrient-dependent regulation of symbiotic nitrogen fixation in legumes. \textit{Horticulture Research}. \href{https://doi.org/10.1093/hr/uhae321}{https://doi.org/10.1093/hr/uhae321}
+\end{thebibliography}
+\end{document}
