@@ -146,3 +146,8 @@ RESERVED | fermentation-yeast-bacteria-food-energy-and-industry | Biology | ccbu
 RESERVED | nucleic-acids-dna-rna-information-stability-and-change | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
 RESERVED | enzymes-catalysis-temperature-ph-substrates-and-industry | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
 RESERVED | membrane-transport-channels-pumps-gradients-and-signals | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:06 -03 | expires 12:06 | EM13CNT101
+RESERVED | golgi-vesicles-secretion-trafficking-cells-and-tissues | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
+RESERVED | lysosomes-digestion-recycling-storage-disease-and-defense | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
+RESERVED | nucleus-chromatin-gene-expression-cells-and-identity | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
+RESERVED | vacuoles-plants-storage-turgor-defense-and-growth | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
+RESERVED | extracellular-matrix-collagen-tissues-mechanics-and-repair | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
