@@ -94,3 +94,8 @@ RESERVED | inflammation-fever-healing-immunity-and-chronic-disease | Biology | c
 RESERVED | gut-microbiome-digestion-immunity-brain-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT202
 RESERVED | antibiotic-resistance-bacteria-evolution-medicine-and-policy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT203
 RESERVED | epidemiology-outbreaks-transmission-vaccination-and-control | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:30 -03 | expires 11:30 | EM13CNT203
+RESERVED | allergy-asthma-histamine-airways-and-immune-response | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
+RESERVED | blood-clotting-platelets-wounds-thrombosis-and-healing | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
+RESERVED | anemia-iron-hemoglobin-oxygen-and-nutrition | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
+RESERVED | blood-pressure-arteries-kidneys-salt-and-heart | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
+RESERVED | cholesterol-lipoproteins-diet-arteries-and-risk | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:33 -03 | expires 11:33 | EM13CNT202
