@@ -48,3 +48,8 @@ RESERVED | coral-reefs-symbiosis-bleaching-and-restoration | Biology | ccbuirapu
 RESERVED | amazon-forest-rainfall-carbon-storage-and-biodiversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
 RESERVED | soil-microbiome-nutrients-plants-and-climate | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
 RESERVED | frog-amphibian-decline-disease-habitat-and-conservation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
+RESERVED | whale-migration-ocean-sound-feeding-and-conservation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
+RESERVED | bat-echolocation-flight-insects-and-ecosystems | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
+RESERVED | ant-colonies-pheromones-cooperation-and-emergence | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
+RESERVED | octopus-intelligence-arms-camouflage-and-learning | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
+RESERVED | shark-senses-electroreception-movement-and-protection | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:03 -03 | expires 11:03 | EM13CNT203
