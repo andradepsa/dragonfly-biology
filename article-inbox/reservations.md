@@ -42,3 +42,9 @@ RESERVED | brain-sleep-circadian-rhythms-memory-and-health | Biology | ccbuirapu
 RESERVED | virus-replication-host-cells-immunity-and-vaccines | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT202
 RESERVED | bacteria-growth-biofilms-quorum-sensing-and-infection | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT202
 RESERVED | fungi-decomposition-mycorrhizae-networks-and-forests | Biology | ccbuirapuru@gmail.com | 2026-12-21 08:56 -03 | expires 10:56 | EM13CNT203
+RESERVED | algae-phytoplankton-ocean-carbon-and-food-webs | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
+RESERVED | bee-pollination-plant-reproduction-and-food-security | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
+RESERVED | coral-reefs-symbiosis-bleaching-and-restoration | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
+RESERVED | amazon-forest-rainfall-carbon-storage-and-biodiversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
+RESERVED | soil-microbiome-nutrients-plants-and-climate | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
+RESERVED | frog-amphibian-decline-disease-habitat-and-conservation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:00 -03 | expires 11:00 | EM13CNT203
