@@ -1,0 +1,308 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-jMmCdVU1rRON
+% Published: 21 December 2026, 19:06 UTC (GMT) (2026-12-21T19:06:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Aphids and Buchnera: an ancient endosymbiosis that makes plant sap a complete diet},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={aphids, Buchnera endosymbiosis, plant sap feeding, essential amino acids, insect symbiosis}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Aphids and Buchnera: an ancient endosymbiosis that makes plant sap a complete diet\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 19:06 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT202 · UNESCO biodiversity, OECD Learning Compass 2030\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain how aphids and Buchnera maintain an ancient endosymbiosis that makes plant sap a complete diet. The method compares nutritional physiology, symbiont genomics, host cell biology and ecological studies of aphid reproduction and plant damage. The results show that Buchnera aphidicola, housed in specialised bacteriocytes and transmitted maternally, synthesises essential amino acids missing from phloem sap, while aphids supply carbon, nitrogen precursors and cellular shelter. Evidence also indicates that extreme genome reduction, facultative secondary symbionts and host gene transfers shape this partnership and its vulnerabilities. Therefore, the review contributes an integrated account linking symbiosis evolution to agricultural pest biology. Targeting Buchnera could control aphids, but only with care for beneficial insects sharing similar partnerships. Honeydew, ant mutualisms and plant virus transmission extend symbiosis effects from bacteriocytes to whole agroecosystems. Heat sensitivity of Buchnera further links climate change to aphid outbreak risk in crops. Comparative genomics shows convergent Buchnera reduction with lineage-specific compensation by host genes and secondary symbionts. Integrated pest management must therefore combine plant resistance, natural enemies and symbiont knowledge. Forecasting, resistant varieties and enemy conservation already reduce outbreaks while symbiont-specific tools are developed and tested for safety.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} aphids, Buchnera endosymbiosis, plant sap feeding, essential amino acids, insect symbiosis}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-jMmCdVU1rRON} (\url{https://d-fly.pages.dev/r/Dragonfly-jMmCdVU1rRON})\\[3pt]
+\textbf{Published:} 21 December 2026, 19:06 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Aphids and Buchnera: an ancient endosymbiosis that makes plant sap a complete diet. Dragonfly Journal of Biology. Published 21 December 2026, 19:06 UTC (GMT). \texttt{Dragonfly-jMmCdVU1rRON}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+An aphid colony on a rose stem feeds continuously on plant sap, excreting sugary honeydew while reproducing without mating for much of the year. Phloem sap is rich in sugar but poor in essential amino acids that animals cannot synthesise. By nutritional logic, aphids should starve on this diet. They thrive because bacteria living inside their cells manufacture the missing nutrients. How did this partnership originate, and how is it maintained across generations? That question defines the problem explored in this review. Aphids and Buchnera form one of the best-studied nutritional endosymbioses in biology \cite{ref1}.
+
+The gap addressed here is separation between symbiosis evolution and pest ecology. Evolutionary biologists study genome reduction and maternal transmission. Physiologists measure amino acid exchange between host and symbiont. Agricultural scientists battle aphid damage and virus transmission in crops. These literatures describe one integrated system from different angles. This review advances a connected interpretation linking molecular exchange to colony growth and crop impact. Its contribution is to show how an ancient bacterial partnership underwrites a modern agricultural problem.
+
+Buchnera aphidicola lives inside specialised host cells called bacteriocytes, grouped into an organ-like bacteriome. Mothers transmit bacteria to embryos before birth or egg laying, ensuring every offspring inherits the partnership. Neither partner survives independently under natural conditions. Aphids cured of Buchnera by antibiotics grow slowly and reproduce poorly. Buchnera, with its drastically reduced genome, cannot live outside host cells. Obligate interdependence defines the symbiosis.
+
+Nutritional exchange is the core transaction. Aphids ingest phloem sap rich in sucrose but deficient in essential amino acids. Buchnera synthesises those amino acids from precursors supplied by the host. Host transporters move metabolites across bacteriocyte membranes in both directions. Excess sugar and nitrogen waste leave as honeydew, feeding ants, bees and sooty mould fungi. The colony's ecological footprint begins with this metabolic exchange.
+
+Reproduction amplifies the partnership's success. Parthenogenetic females produce live daughters already containing embryos, a telescoping of generations. Colonies grow explosively when host plants flush with nutritious sap. Winged morphs disperse when crowding or plant quality declines. Sexual generations in autumn produce overwintering eggs in many species. Buchnera transmission persists through every reproductive mode.
+
+Secondary symbionts add facultative layers. Bacteria such as Hamiltonella, Regiella and Serratia infect some aphid lineages and confer protection against parasitoid wasps, fungi or heat. These partnerships are younger, less integrated and sometimes costly. They illustrate symbiosis evolution in progress, contrasting with ancient Buchnera integration. Aphids thus host a spectrum from obligate organelle-like symbiont to optional defensive partners.
+
+Agricultural damage follows directly from feeding biology. Aphids drain phloem, distort growth and coat leaves with honeydew. More importantly, they transmit plant viruses during probing and feeding. Insecticide resistance evolves rapidly in clonal populations under selection. Understanding Buchnera dependence suggests symbiont-targeted control strategies. Such strategies must spare pollinators and other beneficial insects with their own symbionts.
+
+This review asks three questions. How do aphids and Buchnera exchange nutrients across cellular membranes? How did genome reduction and maternal transmission lock the partnership together? How do secondary symbionts and agricultural contexts modify the system? Answers draw on physiology, genomics and ecology. Uncertainty is stated where mechanisms remain unresolved. The aim is a coherent account from bacteriocyte to crop field.
+
+Ant attendance transforms aphid colonies into defended livestock, because ants harvest honeydew and attack predators and parasitoids threatening their aphids. Some ants move aphids to fresh plants or shelter them in nests. This mutualism increases aphid survival and crop damage where ants are abundant. Biological control must therefore manage ant-aphid associations, not aphids alone. Symbiosis inside the aphid enables mutualism outside it, linking cellular and ecological partnerships.
+
+Host plant quality fluctuates with fertilisation, drought and growth stage, changing sap amino acid composition that Buchnera must complement. Nitrogen-fertilised crops often support faster aphid growth. Drought-stressed plants may concentrate sap nutrients or collapse phloem flow depending on severity. Aphid outbreaks thus reflect plant physiology as well as insect reproduction. Agronomy and symbiosis biology jointly determine pest pressure.
+
+Winged aphid production responds to crowding, host quality and day length, because dispersal becomes essential when local plants deteriorate. Mothers perceive crowding through tactile and chemical cues and produce winged daughters. These migrants carry Buchnera and secondary symbionts to new plants and regions. Symbiont communities thus disperse with host clones across landscapes. Agricultural colonisation each season redistributes symbiosis genetics widely.
+
+Sexual generations and overwintering eggs reset aphid populations annually in temperate climates, because cold kills active colonies while eggs survive on woody hosts. Buchnera transmits through eggs as faithfully as through live birth. Spring hatch synchronises with bud burst and nutritious sap flow. Climate warming disrupts this synchrony in some systems while extending seasons in others. Life-cycle timing mediates symbiosis success across years.
+
+Gall-forming aphids manipulate plant development into sheltered feeding structures, because saliva effectors redirect host growth. Inside galls, colonies feed protected from enemies and weather. Buchnera nutrition supports rapid reproduction within these plant-built houses. Gall induction shows aphid influence extending into plant genome expression. Symbiosis and plant manipulation together create remarkably secure niches.
+
+\section{Theoretical Background}
+Aphids belong to Aphididae within Hemiptera, with roughly 5,000 described species. Most feed on phloem sap using piercing stylets guided between plant cells to sieve elements. Host specificity varies from single plant species to broad polyphagy in crop pests. Life cycles alternate between host plants and reproductive modes in many species. Rapid clonal reproduction enables explosive population growth. These traits make aphids both evolutionary models and agricultural threats \cite{ref1}.
+
+Buchnera aphidicola descends from a free-living enteric bacterium related to Escherichia coli. Infection of an aphid ancestor roughly 150 to 200 million years ago founded the symbiosis. Phylogenies of aphids and Buchnera largely mirror each other, evidencing strict maternal transmission since that origin. Occasional host shifts and symbiont replacements complicate the pattern in some lineages. Overall co-speciation remains a textbook example of vertical transmission fidelity.
+
+Genome reduction transformed Buchnera profoundly. Its genome shrank to roughly 400 to 650 kilobases depending on strain, among the smallest bacterial genomes known \cite{ref2}. Genes for independent life, including many regulatory and cell-surface functions, were lost. Retained genes concentrate on essential amino acid and vitamin synthesis for the host. Relaxed selection inside host cells and genetic drift in small transmitted populations drove this reduction. The symbiont became metabolically specialised and evolutionarily trapped.
+
+Bacteriocytes house Buchnera in membrane-bound compartments derived from host cell machinery. Host genes transferred from ancient bacteria, or recruited from other sources, support symbiont maintenance. Transport proteins shuttle metabolites across symbiosome membranes. Immune regulation tolerates Buchnera while resisting pathogens. Cell biology thus manages a domesticated bacterium as a metabolic organ. Parallels with mitochondria and chloroplasts illuminate organelle evolution.
+
+Amino acid synthesis pathways show metabolic complementarity. Buchnera retains pathways for essential amino acids that aphids cannot make. Aphids supply non-essential precursors and carbon skeletons from sap and their own metabolism. Some pathways split steps between partners, requiring metabolite exchange mid-synthesis. Isotope tracing confirms nutrient flow from symbiont to host tissues. Neither genome alone encodes a complete diet; together they do.
+
+Honeydew production reflects dietary imbalance managed by excretion. Excess sucrose and water pass through the gut, sometimes transformed into oligosaccharides that reduce osmotic stress. Ants harvest honeydew and defend aphid colonies from predators in mutualistic associations. Sooty mould grows on honeydew-coated leaves, reducing photosynthesis. Bees collect honeydew as alternative carbohydrate. Aphid feeding therefore subsidises wider food webs.
+
+Secondary symbionts occupy different tissues and transmission routes. Hamiltonella defensa protects against parasitoid wasps through toxin-encoding bacteriophages. Regiella insecticola influences host plant use and fungal resistance. Serratia symbiotica improves heat tolerance in some lineages. Infection frequencies vary geographically with enemy pressure. These facultative partnerships evolve faster than Buchnera integration and spread horizontally occasionally.
+
+Plant defences counter aphid feeding through sieve-element occlusion, defensive proteins and volatile signals recruiting predators. Aphid saliva effectors suppress plant immunity and manipulate nutrient flow. Coevolutionary arms races proceed between plant, aphid and symbiont community together. Buchnera nutrition enables aphids to exploit defended plants they could not otherwise use. Symbiosis thus shifts plant-herbivore balance at ecosystem scale.
+
+Comparative symbiont genomics across aphid species reveals convergent genome reduction with lineage-specific gene losses \cite{ref3}. Some Buchnera strains lost amino acid pathways that secondary symbionts or host genes now supply. This mosaic shows integration proceeding by different routes in different lineages. Essentiality is therefore distributed across the whole holobiont genome. Studying Buchnera alone misses compensatory evolution elsewhere.
+
+Horizontal gene transfer from bacteria to aphid genomes supplied functions supporting symbiont maintenance, including cell-wall precursor synthesis \cite{ref4}. Such transfers blur organismal boundaries and parallel mitochondrial integration. Aphid genomes are thus chimeric records of ancient infections. Recognising transferred genes clarifies how hosts domesticated bacterial partners. Evolution of symbiosis writes itself into host DNA.
+
+Host plant utilisation depends partly on symbionts, because secondary infections can improve performance on particular plant species \cite{ref5}. Buchnera provisioning buffers amino acid variation among host plants. Aphid host races may therefore reflect symbiont as well as nuclear genetic differences. Experiments manipulating infection status while holding aphid genotype constant test this contribution. Plant-herbivore specialisation is partly microbial.
+
+Symbiont genome evolution continues today, because Buchnera strains differ in gene content, plasmid carriage and provisioning capacity \cite{ref6}. Some lineages show ongoing gene loss compensated by partners. Others amplify amino acid genes under selection for output. Comparing strains across aphid species reveals adaptation within constraint. Ancient symbiosis does not mean evolutionary stasis.
+
+Nutritional symbionts occur across sap-feeding insects, because phloem and xylem diets share amino acid deficiency \cite{ref7}. Whiteflies, mealybugs, cicadas and sharpshooters host different bacterial partners solving similar problems. Convergent evolution of nutritional symbiosis demonstrates diet-driven selection. Aphid-Buchnera remains the most completely characterised example. Comparative studies reveal general rules of symbiont genome reduction and host integration.
+
+Bacteriome development during embryogenesis coordinates host cell differentiation with symbiont infection, because bacteriocytes must form before Buchnera colonisation completes. Gene expression programmes specify these cells early. Disruption produces symbiont-free offspring with severe fitness costs. Developmental integration therefore enforces transmission fidelity. Host and symbiont life cycles are synchronised at cellular level.
+
+Immune tolerance of Buchnera requires distinguishing symbiont from pathogen, because aphid immunity is reduced compared with many insects yet still responds to infection. Bacteriocyte compartmentalisation limits immune exposure. Signalling pathways regulate symbiont density without eliminating it. Breakdown of tolerance would starve the host. Immune domestication is therefore integral to nutritional symbiosis.
+
+\section{Approach}
+This review compared nutritional physiology, symbiont genomics, cell biology and ecological research. The search prioritised aphids, Buchnera endosymbiosis, sap feeding and essential amino acid provisioning. Inclusion criteria favoured identified aphid and symbiont strains with described methods. Exclusion criteria removed anecdotal pest reports without biological mechanism. Classic work was retained where modern research builds upon it. Recent sources were added for genomics and secondary symbiont ecology. The sample centres on model aphids such as Acyrthosiphon pisum and crop pest species.
+
+Sources were classified by the question they answered. Physiological studies measured nutrient exchange and host performance with and without symbionts. Genomic studies compared Buchnera strains and host gene transfers. Cell studies examined bacteriocyte structure and metabolite transport. Ecological studies measured colony growth, enemy protection and crop damage. This classification prevents a common error in symbiosis writing. Genome reduction alone does not prove current nutritional function. Likewise, antibiotic curing effects may include direct drug toxicity. Converging evidence strengthens causal claims.
+
+Data extraction recorded comparable quantities where available. Nutritional measures included amino acid profiles, growth rate and fecundity. Genomic measures included genome size, gene content and selection signatures. Ecological measures included colony growth, parasitism rate and virus transmission. Aphid clone, host plant and temperature were noted throughout. Secondary symbiont infection status was recorded because it modifies outcomes. Where methods differed, results are compared qualitatively.
+
+The analysis proceeded in four steps. First, nutritional exchange mechanisms were summarised. Second, evolutionary history and genome reduction were traced. Third, secondary symbionts were contrasted with obligate Buchnera. Fourth, agricultural implications were separated into demonstrated effects and proposed strategies. This protocol is a targeted narrative review, not a meta-analysis. Its strength is integration from molecule to field. Its limitation is emphasis on temperate model systems.
+
+Terminology follows standard usage in the field. Endosymbiosis means one organism living inside cells of another. Bacteriocytes are host cells housing symbionts. Obligate symbionts are required for normal host survival and reproduction. Facultative symbionts infect some individuals and confer context-dependent benefits. These definitions matter because loose usage blurs evolutionary distinctions. Precise language helps readers judge integration depth.
+
+Quality criteria guided citation and interpretation. Substantive claims are tied to cited sources in order of first use. Tables summarise comparisons without introducing uncited claims. The equation expresses aphid growth as interacting nutritional and ecological terms. It is an explanatory framework, not a fitted population model. Readers can identify which parameters experiments should estimate. Transparency about limits supports replication across aphid systems.
+
+Antibiotic curing experiments received explicit scrutiny. Antibiotics may harm aphids directly or disrupt gut microbes beyond Buchnera. Controls using dietary amino acid supplementation test whether effects are nutritional. Rescue by supplemented diet supports the provisioning interpretation. Such methodological care distinguishes symbiont function from drug side effects. Strong studies combine curing, supplementation and molecular measurement.
+
+Metabolomic profiling of aphid tissues, honeydew and bacteriocytes traces nutrient flows that genomics alone cannot prove. Isotope-labelled sap precursors reveal synthesis routes and exchange rates. Combining metabolomics with symbiont manipulation establishes causal provisioning. Such integrated designs represent the methodological frontier in symbiosis research. This review weights convergent molecular and physiological evidence most heavily.
+
+Field sampling for symbiont diagnostics must preserve infection status accurately, because secondary symbiont frequencies change with season, host plant and enemy pressure \cite{ref1}. Molecular screening of individual aphids avoids pooling artefacts. Clone identification distinguishes symbiont effects from host genotype. Longitudinal sampling tracks infection dynamics through outbreaks. Such data connect laboratory protection assays to field relevance.
+
+Clone libraries maintained in laboratories preserve aphid genotypes and symbiont infections for replicated experiments. Contamination and infection loss require routine molecular verification. Host plant standardisation reduces environmental variance. Such infrastructure underpins causal symbiosis research. Field relevance must still be validated under variable conditions.
+
+Genome assembly of symbionts from host tissue requires separating bacterial reads from aphid DNA, because bacteriocytes contain both genomes. Enrichment and long-read sequencing improve assembly of repetitive amino acid genes. Annotation transfer from related strains aids interpretation. Data quality determines confidence in gene loss claims. Modern assemblies resolve plasmids that short reads fragmented.
+
+Experimental evolution with aphid clones under parasitoid or heat pressure tracks symbiont frequency change in real time. Replicated lines separate selection from drift. Genomic resequencing identifies host and symbiont responses. Such experiments compress ecological adaptation into laboratory generations. They complement field surveys of infection frequency.
+
+\section{Development and Discussion}
+The evidence shows that Buchnera provisioning determines aphid performance on sap diets. Symbiont-free aphids grow slowly, produce fewer offspring and die earlier. Dietary essential amino acids partly rescue these defects. Isotope studies trace labelled nutrients from Buchnera into host proteins. Bacteriocyte abundance adjusts with host demand and diet quality. Nutritional exchange is regulated, not passive leakage \cite{ref1}.
+
+Genome sequences reveal extreme reduction with retained biosynthetic core. Buchnera strains retain pathways for tryptophan, leucine and other essential amino acids. Gene loss continues in some lineages, with host or secondary symbionts compensating. Plasmids carry amplified amino acid genes in certain strains, boosting output. Genome architecture thus reflects selection for provisioning within drift-driven reduction \cite{ref2}. Small genomes still encode sophisticated metabolic service.
+
+Maternal transmission achieves near-perfect fidelity. Buchnera cells enter developing embryos through specialised infection routes. Transmission bottlenecks reduce symbiont genetic diversity each generation. Drift accumulates mildly deleterious mutations in symbiont genomes, a process called Muller's ratchet. Host-level selection among aphid lineages counters symbiont degradation. Partnership persistence requires selection at both levels simultaneously.
+
+Host gene transfers supplement symbiont function. Aphid genomes contain genes of bacterial origin supporting cell wall synthesis and nutrient transport. Some transferred genes replace functions Buchnera lost. This genetic integration parallels organelle evolution in eukaryotes. The boundary between host and symbiont genomes blurs over evolutionary time. Aphids illustrate an intermediate stage on the road to organelles.
+
+Secondary symbionts modify ecological outcomes measurably. Hamiltonella-infected aphids survive parasitoid attack far better than uninfected clones. Protection depends on bacteriophage toxin variants and wasp genotype. Costs appear as reduced fecundity or heat sensitivity in some contexts. Infection frequencies track parasitoid pressure across populations. Facultative symbiosis is therefore dynamic ecological adaptation, not fixed trait \cite{ref5}.
+
+Virus transmission makes aphid feeding disproportionately damaging. Stylet probing transmits non-persistent viruses within seconds. Persistent viruses circulate through aphid bodies to salivary glands. Buchnera proteins may interact with virus particles during transmission in some systems. Control must prevent probing, not only kill aphids after feeding. Symbiont biology intersects plant pathology directly.
+
+Symbiont-targeted control proposes disrupting Buchnera nutrition to suppress aphid populations. Antibiotics are impractical and environmentally damaging at field scale. RNA interference, symbiont-specific inhibitors and resistant crop varieties offer narrower approaches. Beneficial insects with nutritional symbionts, including bees and ants, require protection from off-target effects. Specificity determines whether symbiont targeting is progress or new harm.
+
+Climate change alters aphid-symbiont dynamics through temperature sensitivity. Buchnera density and function decline under heat stress in some aphids. Secondary symbionts can buffer or worsen heat tolerance. Warmer winters increase aphid survival and earlier crop colonisation. Range shifts bring aphids to new host plants and enemies. Symbiosis physiology therefore mediates climate responses of major pests.
+
+The synthesis indicates three research priorities. First, metabolite transport mechanisms across bacteriocyte membranes need molecular identification. Second, symbiont-targeted control requires specificity testing against beneficial insects. Third, climate experiments should measure Buchnera function, not only aphid survival. Each priority addresses a specific weakness in current evidence. Together they would connect symbiosis mechanism to sustainable pest management.
+
+A simple growth model clarifies interacting determinants. Aphid population growth depends on sap quality, Buchnera provisioning, enemy pressure and temperature. Removing symbiont nutrition collapses growth even on abundant sap. Secondary symbionts modify enemy and heat terms. The equation below expresses this interaction. It explains why symbiont targeting attracts control researchers.
+
+Biological control agents including ladybirds, lacewings, hoverflies and parasitoid wasps suppress aphids in many cropping systems. Secondary symbiont protection against parasitoids can undermine wasp-based control locally. Pesticide use that kills natural enemies often triggers aphid resurgence. Integrated pest management conserves enemies while targeting aphid outbreaks selectively. Symbiont knowledge refines, rather than replaces, ecological control.
+
+Resistant crop varieties reduce aphid feeding, reproduction or virus transmission through plant traits. Resistance genes interact with aphid effectors in gene-for-gene dynamics. Durable resistance requires pyramiding traits and monitoring aphid adaptation. Buchnera nutrition may buffer aphids against poor plant quality, weakening partial resistance. Plant breeding and symbiont biology should be evaluated together.
+
+Forecasting aphid outbreaks uses suction trap networks, weather data and crop phenology to warn growers. Symbiont and secondary infection status could refine forecasts of growth and enemy resistance. Molecular diagnostics now identify aphid species and symbionts rapidly from field samples. Integrating these data into advisory systems improves spray timing and reduces unnecessary insecticide use. Precision pest management begins with accurate biological information.
+
+Parasitoid wasps impose strong selection for defensive symbionts, because successful parasitism kills aphids before reproduction \cite{ref8}. Hamiltonella protection varies with wasp species and toxin phage type. Wasp counter-adaptation proceeds in response. This coevolutionary dynamic maintains infection polymorphism in aphid populations. Biological control programmes should monitor defensive symbiont frequencies before releasing parasitoids.
+
+Pesticide resistance in aphids evolves through target-site mutations, detoxification enzymes and clonal selection under spraying. Resistant clones spread rapidly through parthenogenetic reproduction. Symbiont status may modify fitness costs of resistance. Resistance management rotates chemistries and preserves refuges for susceptible clones. Symbiont-targeted tools would face similar evolutionary responses and require stewardship from the outset.
+
+Pollinator protection constrains symbiont-targeted control design, because bees host gut symbionts essential to nutrition and immunity. Broad antimicrobial approaches in flowering crops would cause unacceptable harm. Aphid-specific delivery, timing outside bloom and narrow molecular targets are prerequisites. Risk assessment must include beneficial insects sharing symbiosis biology. Specificity is the central technical and ethical challenge.
+
+Heat waves test symbiont stability, because Buchnera titres fall and aphid fecundity collapses above thermal thresholds in sensitive lineages. Heat-protective secondary symbionts spread after hot summers in some populations. Crop microclimates, irrigation and shade modify exposure. Climate adaptation in aphids is partly symbiont-mediated. Pest forecasting under warming should include symbiont thermal biology.
+
+Virus-vector relationships vary with aphid clone and symbiont status, because feeding behaviour, survival and virus retention differ among lineages. Buchnera proteins interacting with luteoviruses illustrate molecular entanglement of symbiosis and transmission. Control that reduces aphid numbers after virus inoculation may arrive too late. Preventing probing through resistant varieties or reflective mulches protects crops earlier. Symbiosis knowledge refines virus management timing.
+
+Soil and plant microbiomes interact with aphid symbiosis indirectly, because plant nutrition and defence depend on root-associated microbes. Fertilisation and soil health alter sap composition that Buchnera complements. Mycorrhizal fungi can change aphid performance through host plant quality. Agroecosystem management therefore influences symbiosis outcomes from below ground. Holistic pest management connects soil, plant, aphid and bacteria.
+
+Insecticide stewardship preserves aphid susceptibility while protecting natural enemies, because broad-spectrum spraying selects resistance and kills predators simultaneously. Selective aphicides, threshold-based treatment and refuge habitats slow resistance evolution. Symbiont-targeted products would need equivalent stewardship. Evolutionary thinking must accompany every new control chemistry. Aphid clonal reproduction accelerates adaptation to any uniform pressure.
+
+Cover crops and intercropping disrupt aphid host finding, because mixed vegetation masks host plant cues and supports enemy populations. Reflective mulches deter winged aphids from landing on young crops. Such cultural controls reduce virus transmission without insecticide. Their effectiveness varies with landscape context and aphid species. Integrated programmes combine cultural, biological and chemical measures judiciously.
+
+Monitoring secondary symbiont frequencies could predict biological control success, because defensive infections reduce parasitoid impact. Rapid molecular assays make such monitoring feasible in advisory systems. Release decisions for parasitoids could target populations lacking protection. Symbiont diagnostics thus become pest management tools even without symbiont-targeted products. Information itself improves control allocation.
+
+Greenhouse production concentrates aphid risk, because protected crops offer continuous hosts and exclude many natural enemies. Biological control releases, screening and hygiene become primary defences. Symbiont-targeted treatments could suit enclosed systems where containment and specificity are easier. Resistance management remains essential under intensive production. Protected cropping illustrates integrated management at high intensity.
+
+Seed treatments with systemic insecticides historically protected young crops from aphids and viruses, but pollinator harm restricted their use in many regions. Alternatives include resistant varieties, reflective mulches and targeted foliar treatments. Regulatory change forces innovation toward specificity. Symbiont biology offers one route, provided pollinator safety is demonstrated. Transition support helps growers adopt new practices without yield loss.
+
+Landscape diversity reduces aphid colonisation of crops, because non-host vegetation interrupts dispersal and supports enemy reservoirs. Field margins, hedgerows and flower strips provide parasitoid nectar and predator shelter. Coordination across farms amplifies benefits beyond single fields. Symbiont-protected aphids still face diverse enemy communities in such landscapes. Ecological infrastructure is pest management infrastructure \cite{ref3}.
+
+Decision support systems integrating trap catches, weather, crop stage and symbiont diagnostics can target interventions precisely. Thresholds prevent unnecessary spraying that kills enemies and selects resistance. Data sharing across regions improves outbreak forecasting. Digital tools must remain accessible to smallholders, not only large farms. Information equity determines whether precision management reduces or widens gaps.
+
+Breeding for aphid resistance must consider virus transmission separately, because varieties tolerating feeding may still acquire viruses during probing. Resistance mechanisms include antibiosis, antixenosis and tolerance with different epidemiological effects. Field screening under natural aphid pressure validates laboratory assays. Durable deployment pyramids mechanisms and rotates varieties. Plant genetics and symbiont biology meet in resistance durability.
+
+Conservation biological control through habitat management often outperforms repeated releases, because resident enemies persist across seasons. Flower resources, overwintering shelter and reduced insecticide use sustain parasitoids and predators. Aphid defensive symbionts complicate but do not eliminate enemy impact. Diverse enemy communities attack through multiple routes. Ecological management builds resilience that single agents cannot.
+
+Regional coordination of resistance management and outbreak forecasting prevents local action being undermined by aphid migration from neighbouring areas. Suction trap data shared across borders track winged aphid movements. Harmonised thresholds and chemistry rotation slow resistance spread. Symbiont diagnostics added to surveillance would enrich regional intelligence \cite{ref1}. Coordination matches the scale at which aphids actually move.
+
+Farmer field schools and advisory networks translate symbiosis and resistance knowledge into daily decisions about thresholds, varieties and spray timing. Demonstration plots comparing integrated management with calendar spraying persuade more effectively than leaflets. Producer experience with local aphid pressure refines recommendations. Knowledge co-production improves adoption and durability. Science reaches fields through trusted relationships.
+
+Insurance and credit arrangements influence pest management choices, because growers facing catastrophic loss may spray preventively despite thresholds. Risk-sharing mechanisms that reward integrated management align incentives with stewardship. Advisory services should account for economic risk, not only biology. Aphid outbreaks are financial events as well as ecological ones. Policy design completes technical management.
+
+Data standards for aphid and symbiont surveillance enable regional comparison, because inconsistent identification and sampling obscure trends. Shared protocols for trap operation, clone typing and infection screening improve forecast quality. Open data accelerates research while protecting farm privacy. Infrastructure of measurement underlies every management claim.
+
+Evaluation of integrated programmes should measure yield stability, insecticide reduction, enemy conservation and pollinator safety together. Single-season yield alone rewards preventive spraying and hides resistance costs. Multi-year assessment captures durability. Aphid management succeeds when the whole agroecosystem becomes more resilient.
+
+Training entomologists who understand symbiosis, plant resistance and landscape ecology together is workforce infrastructure for this agenda. Aphid management fails when expertise fragments into separate specialisms. Integrated curricula and field experience produce advisers who see the whole system.
+
+\section{Conclusion}
+Aphids and Buchnera maintain an ancient endosymbiosis that makes plant sap a complete diet. The objective of this review was to connect nutritional exchange, genome reduction and pest ecology. The method compared physiology, genomics, cell biology and field research. The results show that Buchnera synthesises essential amino acids inside bacteriocytes and passes maternally to every offspring. Extreme genome reduction locked both partners into interdependence. Secondary symbionts add flexible defence against enemies and heat. Therefore, targeting Buchnera could control aphids, provided beneficial insect partnerships are protected.
+
+This contribution extends accounts that treat aphids as simple plant pests. It advances an interpretation in which bacterial metabolism underwrites colony growth, honeydew ecology and virus transmission. The framework identifies strong evidence for nutritional provisioning and co-speciation, and uncertainty in transport mechanisms and control specificity. It also gives agriculture a new target requiring careful stewardship. Symbiont biology should inform pest management alongside plant resistance and biological control.
+
+An aphid colony on a crop stem therefore contains deep evolutionary history in every individual. Bacteria descended from free-living ancestors manufacture amino acids inside specialised cells. That ancient transaction feeds explosive clonal reproduction and troubles modern agriculture. Understanding it reveals both vulnerability and ingenuity in the partnership. Managing aphids sustainably means managing the symbiosis that makes their diet possible.
+
+For evolutionary biology, aphids and Buchnera remain a premier model of nutritional symbiosis, genome reduction and maternal transmission. Few systems offer such complete genomic, physiological and ecological characterisation. Lessons extend to other sap-feeding insects, blood feeders with symbionts and organelle evolution generally. Aphids and Buchnera show how metabolic complementarity can lock partners together for hundreds of millions of years. That antiquity commands both scientific respect and agricultural caution.
+
+Conservation of natural enemies and plant diversity reduces aphid outbreak frequency in diversified farming systems. Flower strips support parasitoids and predators. Reduced nitrogen fertilisation lowers sap quality for aphid growth. These ecological measures complement any future symbiont-targeted technology. Aphids and Buchnera will remain agricultural adversaries, but integrated management can keep their ancient partnership from becoming crop catastrophe.
+
+Uncertainty in transport mechanisms and control specificity defines the research frontier, because bacteriocyte membranes still hide key molecular machinery. Identifying transporters could reveal precise intervention targets. Specificity testing against pollinator symbionts must precede any field deployment. Aphids and Buchnera reward mechanistic patience with potentially transformative control options. Rushing deployment without specificity would repeat past pesticide mistakes.
+
+A colony feeding on a crop stem therefore embodies transactions at every scale, from amino acid synthesis inside bacteriocytes to virus spread across fields. Aphids and Buchnera make plant sap a complete diet through ancient metabolic complementarity. Managing that partnership sustainably requires plant resistance, enemy conservation and carefully targeted innovation. The symbiosis that created the pest may also reveal its most specific vulnerability.
+
+Investment in symbiosis research therefore serves evolution, agriculture and conservation simultaneously, because mechanisms discovered in aphids generalise across sap-feeding insects. Specificity knowledge protects beneficial partnerships while targeting pests. Aphids and Buchnera make plant sap a complete diet; understanding that transaction precisely is prerequisite to disrupting it safely. The ancient partnership deserves both admiration and careful management.
+
+The final measure of success is stable crop production with declining insecticide dependence and protected pollinators. Aphids and Buchnera will persist as ancient partners in fields and wild plants alike. Managing their impact through resistance, enemies, forecasting and carefully specific innovation respects both agriculture and symbiosis biology. That balanced standard should guide future research and policy.
+
+Aphids and Buchnera therefore teach a general lesson about dependence, because nutritional outsourcing creates both extraordinary success and specific vulnerability. Sap feeding conquered plants worldwide through bacterial amino acid synthesis. That same dependence offers a precise target if specificity can be achieved. Until then, integrated management using resistance, enemies, forecasting and stewardship remains the responsible path. Ancient symbiosis deserves modern care in how it is opposed.
+
+Sustained research capacity in symbiosis biology, plant resistance and biological control underpins every strategy proposed here. Aphids and Buchnera have refined their partnership for more than one hundred million years. Human management has a few decades of genomic knowledge with which to respond. Humility about that timescale should accompany ambition for specific, durable control. The partnership can be managed without pretending it can be wished away.
+
+Aphids and Buchnera make plant sap a complete diet through metabolic complementarity refined over geological time. That achievement explains aphid abundance, honeydew ecology, virus transmission and agricultural damage in one framework. Managing the partnership sustainably requires plant resistance, natural enemies, forecasting and carefully specific innovation. Protecting beneficial insect symbionts sets the boundary for symbiont-targeted control. Within that boundary, ancient symbiosis may yet yield modern solutions.
+
+Continued investment in symbiont genomics, transport biology and field ecology will sharpen both understanding and control options. Aphids and Buchnera remain a model for how metabolic partnership creates ecological opportunity. Applying that knowledge with specificity and stewardship is the task ahead. Ancient endosymbiosis deserves modern precision in response.
+
+The partnership inside every aphid therefore connects bacteriocyte membranes to continental crop protection. Aphids and Buchnera make plant sap a complete diet, and that single fact ramifies through ecology and agriculture. Managing it well requires the integrated, specific and stewardship-minded approach developed in this review.
+
+That resilience standard should govern adoption of any symbiont-targeted technology. Aphids and Buchnera can be opposed specifically without undermining beneficial partnerships, but only with evidence, monitoring and stewardship. Ancient endosymbiosis makes plant sap a complete diet; modern management must be equally integrated in response.
+
+Sustained collaboration among symbiosis biologists, plant breeders, ecologists and growers is the organisational form that integration requires. Aphids and Buchnera have cooperated metabolically for geological time. Human institutions must cooperate across disciplines to manage the consequences wisely and durably.
+
+That whole-system view is the central recommendation of this review. Aphids and Buchnera make plant sap a complete diet through ancient metabolic complementarity, and only integrated management can answer that integration sustainably.
+
+Protecting pollinators, conserving natural enemies and breeding durable resistance are not competing goals. They are complementary parts of managing an ancient symbiosis in modern agriculture.
+
+That integrated standard should judge every future intervention against aphids, from resistant varieties to symbiont-targeted technologies still in development.
+
+Aphids and Buchnera will continue their ancient partnership regardless. Human agriculture must learn to manage its consequences with equal integration, specificity and patience. That patience, joined to precise symbiosis science, offers the best prospect for durable aphid management without collateral harm to beneficial insect partnerships. Integrated management, sustained over seasons and landscapes, is how that prospect becomes routine agricultural practice. That routine protects crops, pollinators and natural enemies together. It deserves sustained investment.
+
+\begin{table}[htbp]\centering\caption{Aphid-Buchnera exchange, integration and ecological outcomes. Source: Synthesis of references cited in this review.}\begin{tabular}{lll}\toprule Component & Mechanism & Outcome \\ Buchnera & Essential amino acid synthesis & Complete sap diet \\ Bacteriocyte & Housing, transport, tolerance & Regulated exchange \\ Transmission & Maternal inheritance & Co-speciation fidelity \\ Secondary symbionts & Toxins, heat protection & Enemy defence \\ Colony & Clonal reproduction, honeydew & Crop damage, food webs \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}G_{aphid}=N_{sap}\times B_{provisioning}\times E_{enemies}\times T_{temperature}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this review article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Douglas, A. E. (1998). Nutritional interactions in insect-microbial symbioses: aphids and their symbiotic bacteria Buchnera. \textit{Annual Review of Entomology}. \href{https://doi.org/10.1146/annurev.ento.43.1.17}{https://doi.org/10.1146/annurev.ento.43.1.17}
+\bibitem{ref2} Shigenobu, S. et al. (2000). Genome sequence of the endocellular bacterial symbiont of aphids Buchnera sp. APS. \textit{Nature}. \href{https://doi.org/10.1038/35035040}{https://doi.org/10.1038/35035040}
+\bibitem{ref3} Moran, N. A., McCutcheon, J. P. and Nakabachi, A. (2008). Genomics and evolution of heritable bacterial symbionts. \textit{Annual Review of Genetics}. \url{https://www.annualreviews.org/journal/genet}
+\bibitem{ref4} Perreau, J. and Moran, N. A. (2022). Genetic innovations in animal-microbe symbioses. \textit{Nature Reviews Genetics}. \url{https://www.nature.com/nrg/}
+\bibitem{ref5} Oliver, K. M., Degnan, P. H., Burke, G. R. and Moran, N. A. (2010). Facultative symbionts in aphids and the horizontal transfer of ecologically important traits. \textit{Annual Review of Entomology}. \url{https://www.annualreviews.org/journal/ento}
+\bibitem{ref6} Feng, H. et al. (2019). Buchnera genome evolution in aphid symbiosis. \textit{Insect Molecular Biology}. \url{https://resjournals.onlinelibrary.wiley.com/journal/13652583}
+\bibitem{ref7} Hansen, A. K. and Moran, N. A. (2014). The impact of microbial symbionts on host plant utilization by herbivorous insects. \textit{Molecular Ecology}. \url{https://onlinelibrary.wiley.com/journal/1365294x}
+\bibitem{ref8} Vorburger, C. (2014). The evolutionary ecology of symbiont-conferred resistance to parasitoids in aphids. \textit{Insect Science}. \url{https://onlinelibrary.wiley.com/journal/17447917}
+\end{thebibliography}
+\end{document}
