@@ -109,3 +109,8 @@ RESERVED | stem-cells-regeneration-embryos-adults-and-medicine | Biology | ccbui
 RESERVED | dna-repair-damage-mutation-cancer-and-aging | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
 RESERVED | gene-expression-transcription-translation-regulation-and-cells | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
 RESERVED | epigenetics-methylation-chromatin-environment-and-inheritance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:39 -03 | expires 11:39 | EM13CNT101
+RESERVED | heredity-genes-traits-pedigrees-probability-and-variation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
+RESERVED | blood-types-abo-rh-transfusion-pregnancy-and-genetics | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
+RESERVED | chromosomes-karyotypes-syndromes-meiosis-and-inheritance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
+RESERVED | genetic-testing-screening-consent-privacy-and-families | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
+RESERVED | gene-therapy-vectors-trials-risks-and-access | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:42 -03 | expires 11:42 | EM13CNT105
