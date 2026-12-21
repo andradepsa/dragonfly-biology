@@ -27,3 +27,8 @@ RESERVED | neuron-signaling-synapses-action-potentials-and-memory | Biology | cc
 RESERVED | amazon-rainforest-rivers-floodplains-and-species | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT203
 RESERVED | soil-formation-erosion-nutrients-and-food-production | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT309
 RESERVED | genetic-drift-founder-effect-bottlenecks-and-diversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:45 -03 | expires 09:45 | EM13CNT201
+RESERVED | blood-circulation-heart-vessels-and-oxygen-delivery | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT202
+RESERVED | digestion-enzymes-nutrients-and-gut-absorption | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT202
+RESERVED | savanna-cerrado-fire-grasses-and-biodiversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT203
+RESERVED | wetlands-flood-control-water-quality-and-wildlife | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT203
+RESERVED | coevolution-predators-prey-parasites-and-hosts | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:50 -03 | expires 09:50 | EM13CNT201
