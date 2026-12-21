@@ -68,3 +68,9 @@ RESERVED | mitosis-cell-cycle-checkpoints-cancer-and-growth | Biology | ccbuirap
 RESERVED | meiosis-genetic-variation-gametes-and-inheritance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
 RESERVED | mendel-inheritance-alleles-punnett-and-human-traits | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
 RESERVED | stem-cells-differentiation-regeneration-and-medicine | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:12 -03 | expires 11:12 | EM13CNT101
+RESERVED | chloroplast-structure-light-reactions-and-plant-energy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
+RESERVED | enzyme-kinetics-substrates-inhibitors-and-regulation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
+RESERVED | fermentation-yeast-bread-ethanol-and-energy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
+RESERVED | apoptosis-cell-death-development-immunity-and-disease | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
+RESERVED | cytoskeleton-actin-microtubules-movement-and-shape | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
+RESERVED | golgi-vesicles-protein-trafficking-secretion-and-membranes | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:16 -03 | expires 11:16 | EM13CNT101
