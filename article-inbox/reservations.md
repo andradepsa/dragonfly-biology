@@ -151,3 +151,8 @@ RESERVED | lysosomes-digestion-recycling-storage-disease-and-defense | Biology |
 RESERVED | nucleus-chromatin-gene-expression-cells-and-identity | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
 RESERVED | vacuoles-plants-storage-turgor-defense-and-growth | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
 RESERVED | extracellular-matrix-collagen-tissues-mechanics-and-repair | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:10 -03 | expires 12:10 | EM13CNT101
+RESERVED | stem-tissues-meristems-growth-plants-renewal-and-form | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
+RESERVED | roots-absorption-soil-water-minerals-anchorage-and-symbioses | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
+RESERVED | leaves-stomata-gas-exchange-light-water-and-heat | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
+RESERVED | flowers-pollinators-color-scent-nectar-and-reproduction | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
+RESERVED | seeds-germination-dormancy-reserves-water-and-light | Biology | ccbuirapuru@gmail.com | 2026-12-21 10:14 -03 | expires 12:14 | EM13CNT202
