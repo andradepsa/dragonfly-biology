@@ -1,590 +1,46 @@
 {
   "approved": [
     {
-      "slug": "aardvark-termites-burrows-savanna-and-nocturnal-life",
-      "title": "Aardvark termite feeding, burrow engineering and nocturnal life in African savannas",
+      "slug": "ocean-phytoplankton-oxygen-production-biology-review",
+      "title": "Ocean Phytoplankton and the Net Oxygen Balance of the Sea",
       "discipline": "Biology",
       "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how aardvark termite feeding, burrow digging, savanna habitats and nocturnal life form one connected ecological system. The method compares evidence on diet, activity, home ranges, burrow microclimates, soil engineering, drought physiology, genetics and recent distribution monitoring across sub-Saharan Africa. The result shows that specialised ant and termite feeding finances costly digging, while burrows then shelter aardvarks and many other species. Evidence also shows that drought can collapse prey availability, disturb body temperature control and shift activity into dangerous daytime hours. Genetic findings further indicate that arid landscapes restrict movement and divide populations into increasingly isolated regional groups. Therefore, conservation should protect prey-rich feeding grounds, diggable soils, connected savanna corridors and existing burrow networks together. The contribution is a novel framework linking nocturnal energy balance to ecosystem engineering and climate vulnerability. This framework extends single-species protection toward management of feeding landscapes, thermal refuges and burrow-dependent communities. Monitoring daytime activity, prey abundance, burrow occupancy and genetic connectivity can provide early warnings before local losses become irreversible. Such integrated evidence gives managers practical indicators for aardvarks, termites, burrows, savanna resilience and nocturnal wildlife under rapid environmental change.",
+      "published_at": "2026-12-21T12:07:00Z",
+      "published_long": "21 December 2026, 12:07 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify what it means to say that ocean phytoplankton produce about half of Earth's oxygen. The method combines global primary-production estimates, satellite productivity models, cellular photosynthesis research and ocean deoxygenation reviews, distinguishing gross production, net primary production, community respiration and long-term oxygen accumulation. The evidence shows that oceanic net primary production is roughly equal to terrestrial production, near 48.5 of 104.9 petagrams of carbon per year, while respiration in the ocean consumes almost as much oxygen as photosynthesis releases. Results indicate that net atmospheric oxygen gain depends on the small fraction of organic carbon exported and buried rather than respired. The conclusion is that phytoplankton are central to planetary oxygen fluxes and marine food webs, but the popular half-of-our-oxygen claim needs the net-balance correction to avoid implying that ocean photosynthesis alone maintains breathable air each year. This distinction matters for climate policy, fisheries and ocean deoxygenation, where dissolved oxygen distribution rather than atmospheric stock is the immediate ecological risk.",
       "keywords": [
-        "aardvark ecology",
-        "termite feeding",
-        "burrow engineering",
-        "savanna conservation",
-        "nocturnal mammals"
+        "phytoplankton",
+        "oxygen production",
+        "net primary production",
+        "biological pump",
+        "ocean deoxygenation",
+        "photosynthesis"
       ],
-      "code": "uKwIrkPbaAPE"
+      "code": "8uisdTf4lXAP"
     },
     {
-      "slug": "baobab-water-storage-pollinators-savanna-and-longevity",
-      "title": "Baobab water storage, bat and lemur pollinators, savanna ecology and extreme longevity",
+      "slug": "seed-longevity-dormancy-germination-centuries-review",
+      "title": "Ancient Plant Embryos Reviving After Centuries in Dry Storage",
       "discipline": "Biology",
-      "bncc": "EM13CNT202",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "Baobab trees of the genus Adansonia combine massive water storage in a swollen trunk with nocturnal pollinators, savanna ecology and extreme longevity. The objective of this review is to explain how trunk water storage, bat and lemur pollinators, and savanna conditions jointly support baobab survival, reproduction and longevity. The method was a structured review of genomic, physiological, pollination and demographic evidence across African, Malagasy and Australian species. The main result is that stored trunk water mainly supports leaf flushing, flowering and mechanical stability rather than daily transpiration. A second finding is that fruit bats and nocturnal lemurs link isolated savanna and dry forest trees through pollen movement. Evidence also shows that recent drought and climate warming coincide with mortality of the oldest and largest African baobabs. Therefore, conservation must protect water storage function, pollinators, recruitment sites and old trees together. This novel synthesis contributes an integrated framework connecting trunk storage, pollinators, savanna ecology, longevity, drought mortality and conservation priorities for all eight baobab species. Recruitment, seed dispersal, fire, browsing and human use further shape whether stored water and pollination translate into new generations. Monitoring trunk moisture, flowering, fruit set, seedling survival and adult mortality together offers a practical early-warning system for managers.",
+      "published_at": "2026-12-21T12:27:00Z",
+      "published_long": "21 December 2026, 12:27 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why a small minority of plant embryos can remain viable inside dry propagules for a century or longer, and why most cannot. The method compares dated burial experiments, archaeological recoveries and controlled storage studies through the chemistry of ageing, protective tissues, repair after rehydration and the statistics of survival curves. Results show that revival after extreme storage is a tail event governed by initial quality, low moisture, cool surroundings, intact coverings and antioxidant defence, rather than by any suspension of decay. Oxidative injury to membranes, proteins and DNA accumulates slowly even in a glassy cytoplasm, so each accession carries a declining probability of producing a normal seedling. Evidence from lotus fruits, Judean date palms and the long Michigan burial bottles also separates genuine revival from tissue culture and from unsupported tomb legends. The conclusion is that conservation collections should monitor viability as a measurable decline, regenerate accessions before the curve falls steeply, and report denominators alongside record ages. Extreme persistence is therefore best read as slowed deterioration inside a protective package, not as life escaping time.",
       "keywords": [
-        "baobab water storage",
-        "bat pollinators",
-        "lemur pollination",
-        "savanna ecology",
-        "tree longevity"
+        "seed longevity",
+        "seed dormancy",
+        "germination",
+        "imbibition",
+        "seed ageing",
+        "ancient seeds"
       ],
-      "code": "RhEo0e2jx7Ug"
-    },
-    {
-      "slug": "beaver-dams-wetlands-wood-and-flood-control",
-      "title": "Beaver dams as living engineering: ponds, timber, hydrology and landscape change",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how beaver dams act as living engineering that creates ponds, uses timber, reshapes hydrology and drives landscape change. The method is a structured review and analysis of studies on dam construction, wood selection, wetland formation, biodiversity and flood attenuation. The results show that semipermeable dams slow water, store sediment, raise water tables and expand habitat for fish, amphibians, birds and invertebrates. Evidence also shows that peak flows can fall and lag times can lengthen downstream, although effects vary with storm size, valley shape and dam condition. Therefore, this article contributes a novel framework linking animal behaviour, woody material, water storage and catchment management. Beaver restoration works best where space, suitable trees, tolerant land use and monitoring allow dams to persist, while conflict prevention protects infrastructure, crops and valued trees in working landscapes, where early advice, fair compensation and practical prevention devices determine whether ecological benefits endure through changing seasons, colony growth, food depletion and the extreme storms that test every catchment claim made for living dams across headwater streams, farmland valleys, wet woodlands, peatlands and urban parks in Europe and North America today.",
-      "keywords": [
-        "beaver dams",
-        "wetland hydrology",
-        "flood attenuation",
-        "timber selection",
-        "ecosystem engineering"
-      ],
-      "code": "bOpLc9lFZ9GN"
-    },
-    {
-      "slug": "capybara-wetlands-grazing-groups-and-predators",
-      "title": "Wetland grazing, social groups and predators in capybara ecology",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how wetland grazing, social groups and predators shape capybara ecology in South American floodplains. The method is a structured review and analysis of behavioural, ecological and conservation studies, comparing evidence on forage, water, vigilance, dominance and seasonal movement. The results show that capybaras graze grasses near water, live in stable social groups, share vigilance and escape predators by running to water and swimming. Evidence also indicates that group size, dominance, rainfall and shrinking dry season pools alter feeding time, competition, mating access and exposure to jaguars, caimans and other predators. Human modified wetlands can provide forage and refuge, yet roads, hunting, dogs and disease transmission create new risks for dense groups. The review also distinguishes demonstrated behaviour from plausible interpretation, identifies evidence gaps, and proposes measurable indicators for water permanence, grass quality, group cohesion, vigilance, predator exposure and population recovery in fragmented floodplain landscapes across tropical and subtropical South America today. Therefore, this article contributes a novel framework linking wetland grazing, social groups, predators and conservation, and it advances teaching about adaptation, food webs and floodplain interdependence for students and researchers.",
-      "keywords": [
-        "capybara",
-        "wetland grazing",
-        "social groups",
-        "predators",
-        "floodplain ecology",
-        "vigilance"
-      ],
-      "code": "WbpezciWgK3D"
-    },
-    {
-      "slug": "coelacanth-living-fossil-fins-genome-and-deep-reefs",
-      "title": "Coelacanth living fossils link lobe fins, genome change and deep reefs",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how coelacanth living fossils link lobe fins, genome change and deep reefs. The method is a structured synthesis of discovery records, anatomy, genomics, ecology, reproduction and conservation studies of both living species. The results show that muscular lobe fins support slow precise swimming rather than walking on land or reef surfaces. They also show that a slowly changing protein-coding genome coexists with active transposable elements and repeated genomic bursts. Deep reef caves provide daytime shelter, while nocturnal movements expose fish to prey, currents and fishing gear. Viviparous reproduction, late maturity and gestation near five years make population recovery exceptionally slow after accidental capture. The rostral organ adds a specialised electric sense focused close to the mouth during the final feeding strike. Therefore, the coelacanth is not a frozen ancestor, but a modern deep-reef specialist whose ancient body plan persists. Its conservation depends on protecting cave habitats, reducing bycatch and monitoring populations without removing rare breeding adults. Slow swimming, cave shelter and electric prey positioning form one coherent strategy for scarce deep-reef resources. Protecting adults therefore protects the demographic core of both populations.",
-      "keywords": [
-        "Latimeria chalumnae",
-        "lobe-finned fishes",
-        "rostral organ",
-        "transposable elements",
-        "deep reef caves"
-      ],
-      "code": "IyE5yGmrdPiV"
-    },
-    {
-      "slug": "crocodile-nesting-temperature-sex-and-rivers",
-      "title": "Crocodilian nesting, temperature-dependent sex determination and river floodplains under climate change",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how crocodilian nesting, temperature-dependent sex determination and river floodplains interact under climate change. The method compares experimental incubation studies, nest temperature records, field observations of parental guarding and conservation assessments across alligators, caimans, crocodiles and gharials. The result shows that mound and hole nests buffer eggs against daily weather, yet sustained warming can push clutches across pivotal temperatures. In the common female-male-female pattern, moderate warming may first masculinise cohorts, whereas stronger heating can later feminise them or reduce hatching success. Females partly compensate through nest site choice, nest material, laying date and guarding, but flooding, sea-level rise and habitat loss narrow those options. Therefore, conservation should protect whole nesting landscapes, including elevated banks, freshwater wetlands, shade mosaics and safe movement corridors between rivers. The contribution is a novel framework linking nest physics, sex ratios, parental care and human conflict. This framework can extend monitoring beyond adult counts toward nest temperatures, hatchling sex ratios and recruitment. It also identifies practical indicators for ranching, egg harvest, dam management and community safety programmes in crocodilian regions. Seasonal nest monitoring, flood forecasting and sex-ratio surveillance provide leading indicators for adaptive management. These indicators can guide protection before adult populations show irreversible decline.",
-      "keywords": [
-        "crocodilian nesting",
-        "temperature-dependent sex determination",
-        "pivotal temperature",
-        "river floodplains",
-        "human-crocodilian conflict"
-      ],
-      "code": "MGoPdaelbFOw"
-    },
-    {
-      "slug": "cuttlefish-camouflage-hypnotic-display-ink-and-learning",
-      "title": "Cuttlefish camouflage, hypnotic passing displays, ink defence and learning shape survival",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how cuttlefish camouflage, hypnotic passing displays, ink defence and learning jointly shape survival in coastal seas. The method is a structured synthesis of skin optics, visual ecology, hunting behaviour, chemical defence and cognition studies across several Sepia species. The results show that chromatophores, iridophores and leucophores form a layered display controlled directly by the brain within fractions of a second. Passing stripe and passing cloud displays can mask approach toward prey, while deimatic signals, ink clouds and pseudomorphs redirect predator attention during escape. Polarization sensitivity adds a visual channel that colourblind eyes use for contrast, orientation and possibly private signalling among conspecifics. Experiments also demonstrate episodic-like memory, reversal learning and self-control during delayed rewards in animals living only about two years. This novel contribution links display mechanics with memory and fisheries pressure instead of treating camouflage as an isolated trick. Therefore, cuttlefish survival depends on integrating sensing, skin patterning, timed movement, ink release and remembered experience before reproduction ends a short life. Coastal habitat structure, spawning protection and careful fisheries management therefore belong inside any serious account of cuttlefish camouflage, ink defence, passing displays and learning across generations.",
-      "keywords": [
-        "cuttlefish camouflage",
-        "chromatophore display",
-        "passing cloud",
-        "cephalopod ink",
-        "episodic-like memory"
-      ],
-      "code": "YWONuE5tDp24"
-    },
-    {
-      "slug": "flamingo-lagoons-filter-feeding-and-pink-pigments",
-      "title": "Flamingo lagoons, filter feeding and pink pigments in saline wetlands",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how flamingo lagoons, filter feeding and pink pigments form one connected system in saline and alkaline wetlands. The method compares evidence from Mediterranean, East African and Andean sites on bill structure, lamellae, tongue pumping, algal and crustacean food, carotenoid metabolism, colonies, dispersal and threats. The result shows that shallow water level, salinity and alkalinity govern which microscopic food blooms, while bill design decides which particle sizes each species can harvest. Carotenoids from cyanobacteria, algae and small crustaceans are converted toward canthaxanthin and related red pigments, then deposited in feathers, skin and preen secretions. Colour therefore records recent feeding success, moult timing, cosmetic application and exposure to sunlight, not simply species identity. Colonies concentrate thousands of breeders on few safe islets, yet adults move widely among lagoons when food or water conditions change. Therefore, protecting one lagoon is insufficient when water abstraction, salt production, lithium brine pumping, disturbance and climate drying alter the whole site network. The contribution is a novel framework linking hydrology, filtration, pigmentation and movement, and it extends single-site protection toward managed networks of lagoons. This framework gives managers measurable indicators: water depth, food density, feeding time, plumage colour, colony occupancy and movement between sites.",
-      "keywords": [
-        "flamingo lagoons",
-        "filter feeding",
-        "carotenoid pigments",
-        "saline wetlands",
-        "colony networks"
-      ],
-      "code": "fqoGr8bEs7zk"
-    },
-    {
-      "slug": "giant-panda-bamboo-digestion-habitat-and-breeding",
-      "title": "Giant panda bamboo digestion, mountain habitat and breeding recovery",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how giant panda bamboo digestion, mountain habitat and breeding recovery interact. The method compares evidence on bamboo selection, gut microbes, energy expenditure, seasonal movement, fragmented forests, mate choice, denning and protected area performance. The result shows that pandas obtain much energy from bamboo protein while digesting fibre poorly, so abundant bamboo, low activity and microbial assistance must operate together. Evidence also shows that connected mountain habitat supports dispersal, communication, seasonal feeding and access to suitable dens. Breeding findings indicate that female choice, genetic management and quiet old-growth den sites improve reproductive success. Therefore, recovery requires connected bamboo forests, careful captive breeding and protection measured through wild recruitment rather than births alone. The contribution is a novel framework joining digestion, habitat and breeding, extending single-species management toward integrated mountain ecosystem stewardship. This framework helps managers identify limiting factors before small isolated populations decline. Seasonal bamboo quality, den availability, corridor use and cub survival provide leading indicators for adaptive management across reserves. Comparing captive and wild evidence also clarifies which interventions transfer safely to mountain forests and which require local testing before wider application.",
-      "keywords": [
-        "giant panda",
-        "bamboo digestion",
-        "gut microbiome",
-        "mountain habitat",
-        "conservation breeding"
-      ],
-      "code": "iXDaXLN6CcLS"
-    },
-    {
-      "slug": "giant-sequoia-fire-bark-carbon-and-mountain-forests",
-      "title": "Giant sequoia fire adaptation, thick bark, serotinous cones, carbon storage and Sierra Nevada mountain forests",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how giant sequoia fire adaptation, thick bark, serotinous cones and carbon storage sustain Sierra Nevada mountain forests. The method compares evidence on grove distribution, bark insulation, cone opening, seedling regeneration, drought stress, beetle mortality, prescribed fire and conservation practice. The central result is that frequent low severity fire once renewed groves while protecting ancient trunks and long lived carbon pools. Recent hotter drought, dense fuels and high severity wildfire now kill monarch trees, damage crowns and leave too few seedlings in large burned patches. Evidence also shows that prescribed fire, careful thinning, seedling planting and beetle monitoring can restore safer fire patterns. Therefore, conservation must treat fire as a necessary ecological process, not simply as a threat to remove. Protecting giant sequoia mountain forests requires timely fuel treatment, surviving seed trees, moist regeneration sites and patient monitoring across decades. This novel synthesis links bark, cones, carbon, drought, beetles and prescribed fire into one practical conservation framework for Sierra Nevada groves. Grove moisture refuges, surviving monarch crowns and maintenance burning determine whether regeneration replaces losses or grove area contracts after severe wildfire events.\n Coordinated treatment across ownership boundaries protects seed sources, moisture refuges and carbon stocks that isolated grove actions cannot secure alone.",
-      "keywords": [
-        "giant sequoia ecology",
-        "thick bark fire adaptation",
-        "serotinous cones regeneration",
-        "carbon storage mountain forests",
-        "prescribed fire conservation"
-      ],
-      "code": "ey3srv3P4BNQ"
-    },
-    {
-      "slug": "giraffe-neck-heart-feeding-and-savanna-trees",
-      "title": "A tall heart for high leaves: giraffe neck physiology and savanna tree browsing",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the giraffe neck, heart, feeding behaviour and savanna trees form one integrated system. The method is a structured review and comparative analysis of cardiovascular physiology, browse selection, plant defence, vigilance and conservation evidence. The results show that long legs raise the heart and reduce the energetic burden of pumping blood up the long neck, while high arterial pressure and thick ventricular walls remain essential. Evidence also shows that feeding height mainly buys larger bites and seasonal options, because leaf chemistry varies less with canopy height than bite mass, thorn load, ant defence and leaf timing. Findings further indicate that giraffe browsing reshapes trees unevenly across terrain and that population decline is driven by fragmented, unsafe landscapes rather than anatomy alone. Therefore, conservation should protect connected browse portfolios, water access, movement routes and calf and tree recruitment together. This review contributes a novel five domain framework covering browse supply, defence load, water and posture, movement access and recruitment, with fatal weaknesses not averaged away in management decisions. The framework is intended for prospective habitat scoring, translocation planning and adaptive correction, so that physiological limits, botanical evidence and local knowledge jointly shape each conservation decision before animals are moved.",
-      "keywords": [
-        "giraffe",
-        "long neck",
-        "blood pressure",
-        "browsing",
-        "savanna trees",
-        "cardiovascular physiology"
-      ],
-      "code": "1Ip8fqsrQTsw"
-    },
-    {
-      "slug": "gorilla-social-groups-forests-diet-and-protection",
-      "title": "Gorilla social groups, forest diets and protection across African rainforests",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how gorilla social groups, forest diets and protection interact across African rainforests. The method compares evidence on western and eastern gorillas, including group structure, female transfer, feeding ecology, seed dispersal, disease, hunting and monitored population recovery. The result shows that a silverback-centred group can protect infants and organise movement, yet its stability depends on female choices, food distribution and survival of the resident male. Evidence also shows that fruit, leaves, stems, pith and other plant parts link daily feeding to seed movement and forest regeneration. Population findings contrast steep western lowland decline with mountain gorilla growth under intensive guarding, veterinary care and tourism management. Therefore, protection works best when patrols, disease prevention, community benefits and connected habitat defend whole social groups rather than isolated animals. The contribution is a novel framework joining social behaviour, diet and forest protection, so conservation can measure success through group persistence, infant survival, feeding habitat quality and regeneration. This framework extends single-threat planning toward integrated rainforest stewardship for gorillas and neighbouring people. Seasonal food mapping, female transfer routes and disease surveillance provide leading indicators for adaptive management across contrasting gorilla landscapes and neighbouring communities.",
-      "keywords": [
-        "gorilla social groups",
-        "forest diet",
-        "seed dispersal",
-        "rainforest protection",
-        "great ape conservation"
-      ],
-      "code": "wkOpkrV1zdk1"
-    },
-    {
-      "slug": "hagfish-slime-defense-jawless-evolution-and-deep-sea",
-      "title": "Hagfish slime defence links jawless evolution, deep-sea life and biomaterial design",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain hagfish slime defence as a link between jawless evolution and deep-sea life. The method is a structured synthesis of fossil, genomic, anatomical, ecological and materials studies of living and extinct hagfishes. The results show that slime glands release mucin vesicles and keratin-like thread skeins into seawater. Mixing then expands a small exudate into a dilute fibrous network within fractions of a second. That network slows water flow, clogs predator gills and buys time for escape by knotting. Fossils and genomes together indicate an old cyclostome lineage, not a simple unchanged ancestor. Reduced eyes, horny teeth, accessory hearts and near-isosmotic body fluids fit benthic scavenging in cold darkness. Fisheries for meat and eel-skin leather now add pressure to slow-growing populations with poorly known recruitment. Slime-inspired biomaterials try to copy rapid deployment, extreme dilution and fibre reinforcement without harvesting animals. That synthesis also identifies testable priorities for observation, genetics, mechanics and precautionary fishery management. Therefore, hagfish slime defence should be read as an integrated system joining jawless evolution, deep-sea ecology, physiology and biomaterial design.",
-      "keywords": [
-        "hagfish slime",
-        "jawless vertebrates",
-        "cyclostome evolution",
-        "deep-sea ecology",
-        "slime biomaterials"
-      ],
-      "code": "mXtAXxKe89Lf"
-    },
-    {
-      "slug": "hedgehog-spines-hibernation-insects-and-gardens",
-      "title": "Hedgehog spines, winter hibernation, insect prey and garden refuge ecology",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how hedgehog spines, winter hibernation, insect prey and garden refuge ecology form one connected survival system. The method is a structured review and analysis of peer reviewed studies on spine mechanics, body temperature, diet, urban habitat selection and population change. The results show that keratin spines absorb impact and deter predators, while deep torpor cuts winter energy use when insects become scarce. Evidence also shows that connected gardens supply beetles, earthworms, nesting cover and safe movement routes between fragmented green spaces. However, supplementary food, roads, fences, pesticides and badger predation can distort those benefits in towns and farmland. Therefore, this article contributes a novel framework linking armour, seasonal physiology and neighbourhood design. Protecting hedgehogs requires connected refuges, abundant invertebrate prey, quiet hibernation sites and permeable boundaries, not isolated feeding stations alone. Garden management that joins these elements can support reproduction, fattening before winter and survival until spring emergence across increasingly fragmented European landscapes, where housing growth, intensive farming, traffic and climate warming now reshape food supply, shelter quality, movement safety and the timing of seasonal activity for this familiar nocturnal mammal in towns, villages and farmland alike today.",
-      "keywords": [
-        "hedgehog spines",
-        "hibernation",
-        "insect prey",
-        "garden ecology",
-        "urban wildlife"
-      ],
-      "code": "hCZKTlbRHPZ0"
-    },
-    {
-      "slug": "hippopotamus-rivers-skin-microbes-and-conflict",
-      "title": "Hippopotamus rivers, red skin secretion, microbes and conflict with people",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how common hippopotamuses link rivers and lakes, skin secretion, microbes, ecosystem engineering and conflict with people. The method compares evidence on distribution, pigment chemistry, gut and pool microbiomes, nutrient and silicon transport, channel maintenance, crop damage, fishing losses and attacks. The result shows one animal moving between two habitats every day. By day it rests in water, protected partly by red and orange skin pigments. By night it grazes on land, then returns dung, urine, microbes and silica-rich plant remains to aquatic systems. Those subsidies can feed food webs, yet concentrated loading in still pools can remove oxygen and kill fish. The same nightly movements bring hippos into farms, paths and fishing places, where losses and rare attacks provoke retaliation. Therefore, conservation must protect connected water, grazing land and safe passage together, rather than isolated pools alone. The contribution is a novel framework joining skin biology, microbiology, river engineering and human safety in one management picture. This framework extends single-threat planning toward measured flows, seasonal water levels, buffer zones and fair remedies for neighbouring communities. Seasonal oxygen, crop-loss, fish-kill and skin-condition records provide leading indicators for adaptive decisions across contrasting rivers, lakes and neighbouring farming communities.",
-      "keywords": [
-        "common hippopotamus",
-        "hipposudoric acid",
-        "river ecosystem engineering",
-        "gut microbiome",
-        "human-hippo conflict"
-      ],
-      "code": "alw9kXVvEHcA"
-    },
-    {
-      "slug": "horseshoe-crab-blue-blood-eyes-spawning-and-medicine",
-      "title": "Horseshoe crabs link blue blood, circadian eyes, lunar spawning and safer medicine",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to connect blue blood, circadian eyes, lunar spawning and medicine in horseshoe crabs. The method is a structured synthesis of physiology, vision, beach ecology, shorebird studies and endotoxin testing literature. The results show that copper based hemocyanin colours the hemolymph, while amebocyte granules store a sensitive clotting cascade. They also show that lateral compound eyes gain sensitivity at night through circadian signals from the brain. Spawning concentrates near spring tides, placing eggs where migratory red knots can refuel during May stopovers. Harvest for bait and biomedical bleeding therefore affects both crab reproduction and bird migration across distant coasts. Recombinant factor C now offers an animal free route for many endotoxin assays without losing detection sensitivity. This novel contribution links molecular immunity, sensory timing and coastal food webs within one conservation framework. Gaps remain in Asian species, post bleeding survival, egg availability and long term beach change under warming. Therefore, protecting horseshoe crabs requires safer medicine, guarded spawning beaches and monitoring that joins crabs, eggs and birds.",
-      "keywords": [
-        "horseshoe crabs",
-        "hemocyanin",
-        "Limulus amebocyte lysate",
-        "circadian vision",
-        "recombinant factor C"
-      ],
-      "code": "qW9vicYpSR52"
-    },
-    {
-      "slug": "kangaroo-hopping-pouch-grasslands-and-drought",
-      "title": "Kangaroo hopping, pouch development, grasslands and drought: a locomotor and reproductive review",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how kangaroo hopping, pouch development, grasslands and drought interact through movement economy and reproductive timing. The method compares biomechanical, physiological, reproductive and population evidence, mainly from large Australian kangaroos. The results show that elastic tendons keep hopping cost nearly independent of speed, the tail powers slow pentapedal grazing, and pouch development with embryonic diapause stages maternal investment under unpredictable rainfall. Evidence also shows that juveniles face high energy and water demands after pouch exit, while rainfall, forage biomass, density, fences and land use govern survival during drought. Therefore, rangeland management should protect movement routes, monitor forage and juvenile condition, and adjust density decisions before drought, rather than treating locomotion, reproduction or abundance as separate problems. This novel framework contributes a diagnostic tool for matching interventions to the limiting term in each grassland population, while monitoring survival, recruitment, body condition, pasture recovery and animal welfare as explicit outcomes across wet years, drought onset and post-drought recovery in fenced, harvested and open rangeland landscapes, where rainfall history, fence design, predator management, livestock grazing and harvest settings can change the same biological outcome in opposite directions.",
-      "keywords": [
-        "kangaroo hopping",
-        "pouch development",
-        "grasslands",
-        "drought",
-        "embryonic diapause",
-        "rangeland management"
-      ],
-      "code": "ZZbovK5AuzCf"
-    },
-    {
-      "slug": "koala-eucalyptus-sleep-disease-and-habitat-loss",
-      "title": "Koala sleep, eucalyptus specialization, disease and habitat loss: an energy budget review",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how koala sleep, eucalyptus specialization, disease and habitat loss interact through one energy budget. The method compares genomic, behavioural, veterinary, demographic and landscape evidence from eastern and southern Australia. The results show that fibrous, chemically defended leaves reward detoxification, selective feeding, fermentation and prolonged rest, while chlamydial disease reduces survival and fertility and fragmentation raises movement costs, stress and exposure to dogs and vehicles. Evidence also shows that combined predator and disease control can reverse decline, vaccination can reduce chlamydial mortality, and regulated selective harvesting need not reduce density where suitable food trees remain. Therefore, conservation should protect connected high-quality eucalyptus habitat, adult survival, fertility and genetic exchange together, rather than treating sleep, leaves, infection or clearing as separate problems. This novel framework contributes a diagnostic tool for matching interventions to the limiting term in each population, while monitoring survival, fertility, movement, leaf quality and genetic diversity as explicit outcomes, with regional diagnosis preceding any choice among corridors, vaccination, predator control, forestry prescriptions, urban planning or restoration planting in fragmented, fire-prone and rapidly warming eucalypt landscapes across the species range.",
-      "keywords": [
-        "koala",
-        "eucalyptus specialization",
-        "sleep",
-        "chlamydial disease",
-        "habitat loss",
-        "energy budget"
-      ],
-      "code": "rtKN0ustEeoN"
-    },
-    {
-      "slug": "lungfish-air-breathing-aestivation-fins-and-evolution",
-      "title": "Lungfishes breathe air, sleep through drought in cocoons and illuminate tetrapod evolution",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how lungfishes breathe air, endure drought inside cocoons and illuminate tetrapod evolution. The method compares the Australian, South American and African genera through physiology, locomotion, genomics and wetland conservation studies. The result is an integrated account in which lungs, lobed fins, urea handling and giant repetitive genomes form connected responses. Air breathing solves oxygen shortage in warm shallow water, while aestivation reduces activity and nitrogen production during long dry seasons. Pelvic fins can push against substrates in alternating gaits, showing that tetrapod-like locomotion preceded fully terrestrial life. Genomes of about 40, 43 and 91 gigabases reveal active transposable elements and conserved developmental programmes linked to limbs. Therefore, lungfishes are not frozen ancestors but living specialists whose wetlands must retain water, plants, mud and seasonal rhythms. This novel synthesis advances understanding by treating drought survival and land vertebrate origins as parts of one evolutionary problem. Seasonal wetlands therefore connect respiratory physiology with reproduction, dormancy, movement and long-term population persistence across all three genera. Comparing species prevents one specialised lineage from being mistaken for the ancestral condition of tetrapods.",
-      "keywords": [
-        "Dipnoi",
-        "air breathing",
-        "aestivation",
-        "lobed fins",
-        "giant genome"
-      ],
-      "code": "UYihHSj2mvRL"
-    },
-    {
-      "slug": "lynx-snow-hunting-rabbits-and-reintroduction",
-      "title": "Snow hunting, lagomorph prey and lynx reintroduction across northern and Iberian landscapes",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how snow hunting, lagomorph prey and lynx reintroduction interact across northern and Iberian landscapes. The method is a structured comparative review and analysis of Canada lynx hunting snowshoe hares, Iberian lynx depending on European rabbits, and Eurasian lynx releases in human dominated forests. The results show that snow mediates encounter, pursuit and capture rather than simply helping the predator, because shallow snow can admit coyotes and deep or crusted snow can change relative foot loading. Evidence also shows that hare cycles, rabbit disease, mesopredator suppression, connectivity and social licence jointly determine whether released cats merely survive or establish breeding populations. Findings further indicate that Iberian lynx can reduce fox and mongoose abundance enough for rabbits and partridges to recover, challenging zero sum expectations. Therefore, reintroduction should repair limiting factors before release and monitor prey, competitors, mortality, reproduction and attitudes together. This review contributes a novel five domain framework covering prey renewal, snow and cover, competitor balance, connectivity and social licence, with fatal weaknesses not averaged away. The framework is designed for prospective site scoring, transparent stakeholder discussion and adaptive correction after release, so that ecological evidence and local knowledge can jointly improve each subsequent decision.",
-      "keywords": [
-        "lynx",
-        "snow hunting",
-        "snowshoe hare",
-        "European rabbit",
-        "reintroduction",
-        "predator prey cycles"
-      ],
-      "code": "88xcmC89cG3x"
-    },
-    {
-      "slug": "meerkat-cooperation-sentinels-desert-and-predators",
-      "title": "Meerkat cooperation, sentinels, desert life and predators in southern Africa",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how meerkat cooperation, sentinel behaviour, desert life and predators interact in southern Africa. The method compares long-term field evidence on group living, raised guarding, alarm and close calls, pup care, food sharing, dispersal, disease and seasonal climate stress. The result shows that sentinels reduce surprise for foraging companions, while helpers also babysit, feed pups, defend burrows and teach young animals to handle difficult prey. Evidence further shows that cooperation is conditional, because body condition, group size, relatedness, dominance and heat alter who helps and how much. Predators from the air and ground, rival groups, snakes, drought and tuberculosis can each break the same cooperative system. Therefore, meerkat survival depends less on one heroic guard than on a changing network of vigilance, communication, care and shelter. The contribution is a novel framework linking sentinel behaviour to cooperative breeding and climate risk, extending single-behaviour accounts toward whole-group persistence in arid landscapes. Sentinel coverage, helper ratios, body mass, burrow availability and disease signs provide practical indicators for monitoring group persistence before decline becomes irreversible in fragmented dryland habitats.",
-      "keywords": [
-        "meerkat cooperation",
-        "sentinel behaviour",
-        "cooperative breeding",
-        "Kalahari desert",
-        "predator avoidance"
-      ],
-      "code": "EpsjBWDKVltI"
-    },
-    {
-      "slug": "nudibranch-color-toxins-stolen-defenses-and-reefs",
-      "title": "Nudibranch color, toxins and stolen defenses: warning, camouflage and reef ecology",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "Nudibranch sea slugs combine bright color, chemical toxins and stolen defenses on crowded reefs. Some species advertise danger through warning patterns that predators learn to avoid. Others rely on camouflage, matching sponges, algae or sand with remarkable precision. The objective of this review is to explain how color, toxins and stolen defenses interact. The method compares evidence from phylogeny, chemical ecology, predator learning and reef surveys. Special attention goes to kleptocnidae, stinging capsules borrowed from cnidarian prey. Sacoglossan chloroplast retention provides a contrasting case of stolen function without stolen weapons. The result is a framework linking diet, defense chemistry, signal design and habitat structure. Warning color works best when toxins are reliable and predators can learn quickly. Camouflage works best when prey backgrounds stay stable and chemical defense remains weak. Many lineages mix both strategies across life stages, seasons or microhabitats. Therefore reef ecology cannot be understood from color alone or chemistry alone. Diet specialization shapes which defenses are available, affordable and worth advertising. Evolution repeatedly assembled these traits after shell loss exposed soft bodies. Conservation must protect prey communities, reef structure and water quality together. This novel contribution integrates warning, camouflage, toxins and stolen defenses within one ecological account. It offers testable predictions for reef monitoring, education and biodiversity protection.",
-      "keywords": [
-        "nudibranch color",
-        "aposematic warning",
-        "kleptocnidae toxins",
-        "stolen defenses",
-        "reef ecology"
-      ],
-      "code": "AqlrTwfkeP4u"
-    },
-    {
-      "slug": "okapi-rainforest-stripes-hearing-and-conservation",
-      "title": "Okapi rainforest stripes, hearing and conservation in the Congo Basin",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how okapi rainforest stripes, hearing and conservation form one connected survival system in the Congo Basin. The method compares evidence on striped legs, camouflage, follow-me markings, large ears, low-frequency hearing, infrasound communication, selective browsing diet, solitary life, poaching, mining and habitat loss. The result is that stripes probably break the body outline in dappled shade while also guiding calves through dense understory. Large mobile ears and sensitive hearing likely detect leopards, people and distant companions before visual contact becomes possible. Low-frequency calls may carry through vegetation where sight lines end within a few metres. Selective feeding on leaves, fruits, ferns and fungi links daily movement to scattered treefall gaps. Solitary ranging reduces competition yet makes mate finding, calf care and population counting unusually difficult. Evidence shows severe decline from bushmeat hunting, skin trade, artisanal mining, logging roads, settlement and armed conflict. Therefore, conservation must protect intact rainforest blocks, quiet acoustic space, safe movement routes and local livelihoods together. This novel contribution connects sensory ecology with practical monitoring, anti-poaching patrols, mining control and community stewardship for an endangered forest giraffe.",
-      "keywords": [
-        "okapi conservation",
-        "rainforest camouflage",
-        "striped legs",
-        "infrasound communication",
-        "Congo Basin wildlife"
-      ],
-      "code": "7Nl85GSj06oI"
-    },
-    {
-      "slug": "orangutan-canopy-fruit-nests-and-palm-oil",
-      "title": "Orangutan canopy routes, fruit seasons, nests and palm oil landscapes",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how orangutan canopy movement, fruit feeding, nest building and palm oil landscapes interact. The method compares evidence from Borneo and Sumatra on species status, mast fruiting, energy balance, canopy structure, nest selection, plantation use, density surveys and movement models. The result shows that orangutans persist where tall connected canopy, diverse fruit trees, safe nesting sites and low killing coincide. Fruit scarcity can sharply reduce intake, while canopy gaps raise travel costs and ground exposure. Nests reveal habitat use, yet nest counts require decay, detection and builder corrections. Oil palm can provide occasional food, travel routes and nesting palms, but remnant forest patches support much higher densities. Therefore, palm oil coexistence depends on retaining natural forest, corridors, riparian strips and fruiting trees inside production landscapes. The contribution is a novel canopy-fruit-nest framework linking daily behaviour to landscape planning and measurable conservation outcomes. This framework extends single-habitat protection toward integrated management across forests, plantations, smallholdings and neighbouring communities. Monitoring canopy continuity, fruit phenology, nest density, mortality and dispersal can guide adaptive decisions before isolated populations decline further.",
-      "keywords": [
-        "orangutan canopy",
-        "fruit phenology",
-        "nest surveys",
-        "palm oil landscapes",
-        "forest corridors"
-      ],
-      "code": "VInNVe1uRzZk"
-    },
-    {
-      "slug": "polar-bear-sea-ice-seals-and-climate-warming",
-      "title": "Polar bears, sea ice, seals and climate warming in the Arctic",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how polar bears use sea ice, seals and seasonal fasting under climate warming. The method compares evidence on hunting platforms, ringed and bearded seals, land fasting, reproduction, human conflict and harvest management across Arctic subpopulations. The result shows that spring seal hunting builds most annual energy reserves, while longer ice-free periods raise fasting costs that terrestrial foods rarely repay. Evidence also shows strong regional differences, because prey productivity, ice timing and refuge ice modify demographic responses. Therefore, conservation must join emissions reduction, careful harvest limits, conflict prevention and protection of denning and refuge habitats. The contribution is a novel framework linking ice phenology, seal availability, energy balance and governance decisions. This framework extends single-population assessments toward comparable indicators for survival, reproduction, body condition and conflict risk. Managers can use those indicators to adjust quotas, deterrents and monitoring before declines become difficult to reverse. Regional dashboards should report ice timing, seal availability, maternal condition, cub survival, conflict incidents and harvest composition together each year. Such reporting makes uncertainty visible, supports Indigenous co-management and prevents delayed responses when several indicators deteriorate simultaneously across neighbouring subpopulations.",
-      "keywords": [
-        "polar bear",
-        "sea ice habitat",
-        "ringed seal",
-        "climate warming",
-        "Arctic conservation"
-      ],
-      "code": "nn1LByigtKtW"
-    },
-    {
-      "slug": "rhinoceros-horns-grasslands-poaching-and-protection",
-      "title": "Rhinoceros horns, grassland herbivory, poaching and protection in African savannas",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how rhinoceros horns, grassland herbivory, poaching and protection interact. The method compares evidence on horn structure, grazing lawns, population change, illegal trade, dehorning, patrols, fences and community incentives. The result shows that keratin horns grow from skin without a bony core. White rhinoceros grazing also creates short-grass patches used by other herbivores. Poaching nevertheless removes breeding females and their future calves. Recent reserve evidence shows that dehorning can reduce poaching sharply when combined with guarding. Therefore, protection should reduce poacher reward, raise detection risk and sustain local benefits together. The contribution is a novel framework linking horn biology, savanna function and anti-poaching economics. This framework can extend single-tool planning toward measurable, adaptive protection across contrasting reserves. Managers should track births, female survival, horn regrowth, patrol effort, grazing lawns and community outcomes. Such indicators reveal whether fewer carcasses truly mean recovering populations and functioning grasslands. Demand reduction remains necessary because stump poaching and displacement can erode local gains. Integrated protection therefore defends animals, ecological processes and neighbouring livelihoods at the same time. Coordinated action across reserves prevents poachers simply moving toward the weakest neighbouring population.",
-      "keywords": [
-        "rhinoceros horn",
-        "keratin",
-        "grazing lawns",
-        "horn poaching",
-        "dehorning protection"
-      ],
-      "code": "Z2ZveMv3dk9o"
-    },
-    {
-      "slug": "saiga-steppe-nose-migration-disease-and-recovery",
-      "title": "Saiga steppe nose, migration, disease, poaching and recovery in Central Asia",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:40:00Z",
-      "published_long": "21 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the saiga steppe nose, migration, disease, poaching and recovery connect across Central Asia. The method compares anatomy, movement ecology, outbreak investigation, horn trade research, parasite studies, genetics and recent population assessment. The result shows that an inflated proboscis filters dust and conditions harsh air, while long migration tracks seasonal forage. Evidence also shows that humid warmth can turn latent Pasteurella infection into catastrophic mortality within crowded calving aggregations. Horn poaching earlier removed males selectively, distorted breeding structure and deepened a population crash driven by weak governance. Recent protection, open corridors and favourable breeding seasons then allowed exceptionally rapid numerical recovery in Kazakhstan. Therefore, conservation must guard migration routes, calving grounds, disease surveillance, anti-poaching enforcement and genetic diversity together. The contribution is a novel synthesis linking respiratory adaptation to demographic fragility and rebound capacity. This framework treats nose function, steppe movement, disease risk, poaching pressure and recovery as one management system. Monitoring weather, aggregation density, corridor blockage, sex ratios, calf survival and horn seizures can warn managers early. Such integrated evidence supports durable saiga conservation despite climate volatility, infrastructure growth and persistent illegal horn demand.",
-      "keywords": [
-        "saiga antelope",
-        "proboscis nose",
-        "steppe migration",
-        "Pasteurella disease",
-        "horn poaching"
-      ],
-      "code": "LBsJlKPQ1HPK"
-    },
-    {
-      "slug": "sloth-slow-metabolism-algae-and-canopy-life",
-      "title": "Slow metabolism, fur algae and canopy life in three-toed sloths",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:12:00Z",
-      "published_long": "21 December 2026, 16:12 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how slow metabolism, fur algae and canopy life form one integrated survival strategy in three-toed sloths. The method is a structured review and analysis of ecophysiology, symbiosis and forest ecology studies, comparing evidence on temperature, digestion, movement and predation. The results show that low metabolic rate, flexible body temperature, slow leaf fermentation, algal camouflage and cautious canopy movement jointly reduce energy expenditure and detection by predators. Evidence also indicates that moths, nitrogen and algae in fur may supplement a poor leaf diet, although the size of that nutritional benefit remains uncertain. Forest fragmentation, warming and human disturbance threaten this balance because sloths move slowly, depend on connected trees and cannot easily escape ground dangers. The review also distinguishes demonstrated physiology from plausible symbiosis, identifies evidence gaps, and proposes measurable indicators for canopy connectivity, thermal refuge, leaf quality, algal biomass, movement safety and population recovery in fragmented tropical forest landscapes across Central and South America today. Therefore, this article contributes a novel framework linking metabolism, algae, canopy structure and conservation, and it advances teaching about adaptation, energy budgets and ecological interdependence in tropical forests for students and researchers.",
-      "keywords": [
-        "sloth metabolism",
-        "fur algae",
-        "canopy ecology",
-        "heterothermy",
-        "folivory",
-        "symbiosis"
-      ],
-      "code": "vxkpbk0UYNGL"
-    },
-    {
-      "slug": "snow-leopard-mountains-prey-and-pastoral-conflict",
-      "title": "Snow leopard mountains, wild prey and pastoral conflict in high Asia",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how snow leopard mountains, wild prey and pastoral conflict interact across high Asia. The method compares evidence on mountain habitat, wild ungulate prey, livestock depredation, herder attitudes, protected areas and coexistence measures in twelve range countries. The result shows that snow leopards prefer wild prey where bharal, ibex and other ungulates remain abundant, yet livestock losses persist where herds graze rugged slopes with weak guarding. Evidence also shows that recovering wild prey can support more snow leopards, so depredation may rise before it stabilises. Therefore, pastoral conflict cannot be solved by prey recovery, compensation or corrals alone. The contribution is a novel framework joining mountain ecology, prey dynamics and pastoral livelihoods, so conservation can measure success through snow leopard persistence, wild prey recovery, verified livestock losses and herder tolerance together. This framework extends single-threat planning toward shared mountain stewardship for snow leopards, wild prey and pastoral communities. Seasonal grazing maps, predator-proof corrals, rapid compensation and community monitoring provide leading indicators for adaptive management across contrasting Himalayan, Tibetan, Mongolian and Central Asian landscapes.",
-      "keywords": [
-        "snow leopard mountains",
-        "wild prey",
-        "pastoral conflict",
-        "livestock depredation",
-        "mountain coexistence"
-      ],
-      "code": "dTrmYLLbagie"
+      "code": "SUFuMuFduY5A"
     }
   ],
   "rejected": [
@@ -688,13 +144,6 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nucleus-chromatin-gene-expression-cells-and-identity | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'gene-expression-epigenetics-environment-and-cell-identity' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'cell', 'expression', 'gene', 'identity']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'nucleus-chromatin-gene-regulation-and-cell-identity' (title word overlap 70%/54%, must be under 50%; shared words: ['and', 'cell', 'chromatin', 'gene', 'identity', 'nucleus', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "ocean-phytoplankton-oxygen-production-biology-review.json",
-      "reasons": [
-        "PDF missing title: expected text \"Ocean phytoplankton and Earth's oxygen: gross production, respiration and the ne\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ocean-phytoplankton-oxygen-production-biology-review | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Ocean phytoplankton and Earth's oxygen: gross production, respiration and the ne\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
       "file": "pangolin-scales-ants-trafficking-and-protection.json",
       "reasons": [
         "PDF missing title: expected text 'Pangolin scales, ant and termite diets, trafficking and protection' not found in extracted PDF text"
@@ -754,13 +203,6 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: puberty-hormones-growth-brain-reproduction-and-health | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'childhood-growth-brain-nutrition-play-and-development' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'brain', 'development', 'growth']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'menopause-hormones-bones-heart-brain-and-health' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'brain', 'health', 'hormones']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "seed-longevity-dormancy-germination-centuries-review.json",
-      "reasons": [
-        "title too similar to published 'seeds-germination-dormancy-reserves-water-and-light' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'dormancy', 'how', 'seeds', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seed-longevity-dormancy-germination-centuries-review | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'seeds-germination-dormancy-reserves-water-and-light' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'dormancy', 'how', 'seeds', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
       "file": "sperm-production-testes-hormones-fertility-and-health.json",
       "reasons": [
         "PDF missing title: expected text \"Sperm production, testes, hormones, fertility and men's health\" not found in extracted PDF text"
@@ -796,39 +238,12 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 2671526,
+  "batch_inbox_bytes": 1266793,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-uKwIrkPbaAPE",
-    "Dragonfly-RhEo0e2jx7Ug",
-    "Dragonfly-bOpLc9lFZ9GN",
-    "Dragonfly-WbpezciWgK3D",
-    "Dragonfly-IyE5yGmrdPiV",
-    "Dragonfly-MGoPdaelbFOw",
-    "Dragonfly-YWONuE5tDp24",
-    "Dragonfly-fqoGr8bEs7zk",
-    "Dragonfly-iXDaXLN6CcLS",
-    "Dragonfly-ey3srv3P4BNQ",
-    "Dragonfly-1Ip8fqsrQTsw",
-    "Dragonfly-wkOpkrV1zdk1",
-    "Dragonfly-mXtAXxKe89Lf",
-    "Dragonfly-hCZKTlbRHPZ0",
-    "Dragonfly-alw9kXVvEHcA",
-    "Dragonfly-qW9vicYpSR52",
-    "Dragonfly-ZZbovK5AuzCf",
-    "Dragonfly-rtKN0ustEeoN",
-    "Dragonfly-UYihHSj2mvRL",
-    "Dragonfly-88xcmC89cG3x",
-    "Dragonfly-EpsjBWDKVltI",
-    "Dragonfly-AqlrTwfkeP4u",
-    "Dragonfly-7Nl85GSj06oI",
-    "Dragonfly-VInNVe1uRzZk",
-    "Dragonfly-nn1LByigtKtW",
-    "Dragonfly-Z2ZveMv3dk9o",
-    "Dragonfly-LBsJlKPQ1HPK",
-    "Dragonfly-vxkpbk0UYNGL",
-    "Dragonfly-dTrmYLLbagie"
+    "Dragonfly-8uisdTf4lXAP",
+    "Dragonfly-SUFuMuFduY5A"
   ]
 }
