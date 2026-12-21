@@ -12,3 +12,8 @@ RESERVED | immune-system-innate-adaptive-immunity-vaccines-and-memory | Biology 
 RESERVED | carbon-cycle-ocean-uptake-forests-and-climate-feedbacks | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CNT105
 RESERVED | pollinators-bees-pollination-services-and-pesticide-risks | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CNT203
 RESERVED | antibiotic-resistance-selection-hospital-and-farm-pathways | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:30 -03 | expires 09:30 | EM13CNT201
+RESERVED | gene-expression-epigenetics-environment-and-cell-identity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT202
+RESERVED | human-microbiome-gut-bacteria-immunity-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT202
+RESERVED | ocean-acidification-carbon-dioxide-shells-and-reefs | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT105
+RESERVED | forest-restoration-native-trees-carbon-and-biodiversity | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT203
+RESERVED | groundwater-recharge-aquifers-drought-and-water-security | Biology | ccbuirapuru@gmail.com | 2026-12-21 07:35 -03 | expires 09:35 | EM13CNT309
