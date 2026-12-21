@@ -124,3 +124,10 @@ RESERVED | sperm-production-testes-hormones-fertility-and-health | Biology | ccb
 RESERVED | contraception-methods-effectiveness-hormones-and-choice | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
 RESERVED | sexually-transmitted-infections-prevention-testing-treatment-and-stigma | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
 RESERVED | menopause-hormones-bones-heart-brain-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:50 -03 | expires 11:50 | EM13CNT201
+RESERVED | slime-molds-networks-foraging-and-adaptation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | spider-silk-webs-hunting-and-biomaterials | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | fertilization-zygote-embryo-implantation-and-pregnancy | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | breastfeeding-milk-immunity-nutrition-bonding-and-health | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | childhood-growth-brain-nutrition-play-and-development | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | plant-reproduction-pollination-seeds-fruits-and-dispersal | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
+RESERVED | animal-reproduction-mating-parental-care-and-survival | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:54 -03 | expires 11:54 | EM13CNT201
