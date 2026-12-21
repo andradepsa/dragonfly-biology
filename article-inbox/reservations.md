@@ -84,3 +84,8 @@ RESERVED | pituitary-hypothalamus-growth-hormones-and-control | Biology | ccbuir
 RESERVED | heart-development-valves-conduction-and-circulation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
 RESERVED | eye-vision-retina-light-and-color-perception | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
 RESERVED | ear-hearing-balance-sound-and-brain | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:23 -03 | expires 11:23 | EM13CNT202
+RESERVED | nose-smell-taste-flavor-and-memory | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
+RESERVED | touch-pain-temperature-proprioception-and-skin | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
+RESERVED | neuron-synapse-neurotransmitters-learning-and-memory | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
+RESERVED | spinal-cord-reflexes-movement-and-sensation | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
+RESERVED | autonomic-nervous-system-sympathetic-parasympathetic-balance | Biology | ccbuirapuru@gmail.com | 2026-12-21 09:27 -03 | expires 11:27 | EM13CNT202
