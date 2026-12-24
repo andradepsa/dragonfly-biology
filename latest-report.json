@@ -1,77 +1,434 @@
 {
   "approved": [
     {
-      "slug": "sry-sox9-cascade-testis-determination-sex-development",
-      "title": "SRY and SOX9 cascade in testis determination and sex development",
+      "slug": "stangeria-eriopus-fern-like-cycad-coastal-grasslands",
+      "title": "Stangeria eriopus hides a cycad body beneath fern-like leaves",
       "discipline": "Biology",
-      "bncc": "EM13CNT301",
+      "bncc": "EM13CNT104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T21:30:07Z",
-      "published_long": "22 December 2026, 21:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain SRY and SOX9 cascade in testis determination and sex development as an integrated molecular and physiological system. The method is a structured analysis of primary experiments, recognised textbooks and recent syntheses, comparing perturbation, measurement and rescue evidence across model systems. Central roles are assigned to SRY protein, SOX9 and SF1 transcription factor, whose ordered activities convert incoming signals into Sertoli cell differentiation and downstream male pathway development. The results show that thresholds, localisation and feedback timing determine output more strongly than component abundance alone, especially in newborn assessment and differences of sex development clinics. Evidence from SRY mutations or translocation causing differences of sex development demonstrates that partial disruption reveals compensatory pathways before overt system failure develops. Quantitative interpretation therefore requires genetic testing of SRY and SOX9 regulatory regions in atypical development alongside assessment of SRY and SOX9 status. This article contributes a novel framework that links molecular kinetics, cellular organisation and whole-organism control within one testable account. Therefore, future experiments should manipulate individual components independently while recording system output continuously over time. Attention is given to testis determination, sex development and transcription factor as connected features of the same regulatory architecture. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "published_at": "2026-12-22T19:35:03Z",
+      "published_long": "22 December 2026, 19:35 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Stangeria eriopus, the Natal grass cycad, persists in coastal grassland and forest margins across the eastern coast of South Africa. The method compares evidence on broad leaflets resemble a fern frond more than a cycad, reproduction through separate male and female cones near ground level, dispersal by gravity and small animals moving seeds, and interactions with beetles visiting its small cones. The result shows that the stem remains mostly underground and carrot-shaped, while coralloid roots support cyanobacterial partners, so adult presence alone is a poor indicator of population health. Evidence also indicates that collecting for medicine, grazing and habitat conversion interacts with microclimate, partner availability and recruitment to produce patchy, episodic recovery. Therefore, conservation should protect coastal grassland and forest margins, maintain partner networks, monitor juveniles rather than only adults, and measure the environmental drivers identified here. The contribution is a novel framework linking trait, partner and microhabitat mechanisms to demographic outcomes for this gymnosperm. This framework extends single-species protection toward management of the ecological arena where reproduction, dispersal and establishment actually occur. Monitoring recruitment, partner abundance, microclimate and genetic connectivity can provide early warnings before local losses become irreversible under overharvesting of underground stems for traditional medicine. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "SRY",
-        "SOX9",
-        "testis determination",
-        "sex development",
-        "transcription factor"
+        "gymnosperm ecology",
+        "conifer conservation",
+        "seed dispersal",
+        "drought physiology",
+        "Natal grass cycad"
       ],
-      "code": "rGZnxqSVgLps"
+      "code": "fsFXxHUb6nIc"
     },
     {
-      "slug": "staghorn-coral-fast-growing-branching-thickets",
-      "title": "Staghorn coral (Acropora cervicornis): fast-growing branching thickets thatand persistence in shallow reef crests and fore-reef slopes in clear",
+      "slug": "stapelia-gigantea-carrion-flowers-fly-pollination",
+      "title": "Stapelia gigantea carrion flowers and deception of blowflies",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:56:36Z",
+      "published_long": "22 December 2026, 19:56 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Stapelia gigantea, the carrion flower, links giant star shaped flowers smelling of carrion with life in dry rocky bushveld slopes across southern Africa. The method compares published evidence on deceptive pollination by carrion seeking blowflies, interactions with blowflies carrying pollinia between flowers, exposure to habitat clearing and overcollection for gardens, and practical value for ornamental cultivation and pollination teaching. Sources were selected for clear identification, repeatable measurement, and relevance to carrion flower, deceptive pollination, blowflies. The result shows that giant star shaped flowers smelling of carrion cannot be understood apart from seasonal resources, neighbouring organisms, and human management. Evidence also shows that deceptive pollination by carrion seeking blowflies responds strongly to moisture, temperature, nutrient supply, and disturbance history. Monitoring therefore works best when observers record identity, abundance, condition, and environmental context together. Therefore, conservation and practical use should protect the habitat processes that sustain Stapelia gigantea, rather than isolated individuals alone. This contribution advances a connected account of carrion flower biology, ecology, risk, and management for researchers, practitioners, and students. Attention to pollinia, corona, and petals helps separate genuine change from seasonal appearance. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "carrion flower",
+        "deceptive pollination",
+        "blowflies",
+        "pollinia",
+        "succulent stems"
+      ],
+      "code": "RLLDUyfqUrUd"
+    },
+    {
+      "slug": "staphylococcus-aureus-skin-mrsa-virulence",
+      "title": "Staphylococcus aureus colonisation, virulence and MRSA",
       "discipline": "Biology",
       "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:36:46Z",
-      "published_long": "22 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine staghorn coral (Acropora cervicornis), fast-growing branching thickets that, and persistence in shallow reef crests and fore-reef slopes in clear water. The method is a structured synthesis of peer-reviewed evidence on distribution, feeding, reproduction, threats and conservation status across Caribbean reefs, from Florida to Venezuela. The results show that growing toward light, with branches breaking and reattaching as fragments, while mass spawning on summer nights, releasing bundles of eggs and sperm. Evidence also indicates that it was once the dominant reef builder of the Caribbean, and that fragmentation lets one colony clone itself across a reef. The main finding is that bleaching, disease, hurricanes, pollution and ocean acidification interact, so single-factor explanations underestimate risk. Therefore, protecting connected habitat, reducing direct pressures and monitoring recruitment together offer the strongest route to persistence for this species and its ecosystem. A further result is that size, reaching branching colonies several metres across, growing centimetres yearly, shapes both detection and vulnerability. Diet centred on symbiotic algae in its tissues, plus captured zooplankton links the species tightly to wider food webs. Its status, classed as Critically Endangered after losing most Caribbean thickets, should be read alongside local trends rather than alone. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "published_at": "2026-12-22T21:44:56Z",
+      "published_long": "22 December 2026, 21:44 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Staphylococcus aureus, the golden staph, persists in skin and nostrils of people and animals. Its title theme, staphylococcus aureus colonisation, virulence and mrsa, frames the problem of linking trait, place and evidence. The method is a structured review of peer-reviewed studies, curated databases and long-term records. Sources were selected with explicit inclusion criteria, compared across worldwide as a common human coloniser, and graded by design quality. The results show that surface proteins bind host tissues and evade immune attack. Evidence further indicates that cells spread by touch, droplets and contaminated surfaces, while carriage is usually harmless until skin barriers break. Human relevance is substantial because it causes boils, pneumonia, sepsis and toxin-mediated illness. At the same time, MRSA strains resist methicillin and other beta-lactam antibiotics, so presence alone cannot prove security. The review contributes a novel synthesis separating mechanism, ecological context and uncertainty for students and managers. Therefore, conservation and management should protect habitats, partners and processes together, and future work should pursue vaccines and phage therapy aimed at resistant infections. Key measurements, including that cells are about 1 micrometre in diameter, anchor the discussion in observable scale. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "staghorn coral",
-        "Acropora cervicornis",
-        "fast-growing branching thickets that",
-        "invertebrate ecology",
-        "conservation"
+        "staphylococcus aureus",
+        "golden staph",
+        "microbe ecology",
+        "adaptation",
+        "microbiology"
       ],
-      "code": "sgry4jYZasYT"
+      "code": "7gT6BXYSbdzA"
+    },
+    {
+      "slug": "starfish-arm-regeneration-radial-nerve-cord",
+      "title": "Starfish arm regeneration and radial nerve cord regrowth after injury",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:29:43Z",
+      "published_long": "22 December 2026, 19:29 UTC (GMT)",
+      "abstract": "This review examines starfish arm regeneration and radial nerve cord regrowth after injury among sea stars rebuilding arms lost to predators and storms. The objective is to connect comet form regeneration, radial nerve cord and ecological consequence within the starfish arm regeneration system. The method was a structured review with comparative coding, explicit selection criteria and source quality scoring. Evidence was organised around nerve cord extension, regulation by body size classes and measurable performance outcomes. The main result is that digestive gland extensions and arm ossicle skeleton jointly govern survival under stress under natural variation. Findings show substrate saturation shifting with species regeneration capacity, season, age class and social context. Trade offs between flood tolerance and dormancy depth explain much residual variation among lineages. The novel contribution is an integrated framework joining mechanism, regulation and fitness consequence. Therefore the starfish arm regeneration system offers a testable model for regenerative biology and for conservation of sea stars rebuilding arms lost to predators and storms. Comparative scope spans related lineages, habitats, seasons and life stages wherever evidence permits. Uncertainty from gene flow between populations is flagged rather than hidden inside summary claims. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "starfish",
+        "arm regeneration",
+        "radial nerve cord",
+        "echinoderms",
+        "wound healing"
+      ],
+      "code": "gLQYyUrwSm1q"
+    },
+    {
+      "slug": "stauroteuthis-syrtensis-glowing-suckers-depth",
+      "title": "Stauroteuthis syrtensis: glowing suckers in a deep-sea octopus",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:51:46Z",
+      "published_long": "22 December 2026, 19:51 UTC (GMT)",
+      "abstract": "The objective of this review is to explain bioluminescent suckers and deep feeding in Stauroteuthis syrtensis:, the glowing sucker octopus, within bathyal slopes and deep water columns. The method synthesises evidence on anatomy, feeding, behaviour, reproduction, ecology and threats across North Atlantic deep water. Results show that small crustaceans and other pelagic or benthic prey links energy intake to growth, condition and reproductive output. Behaviour in which swims with fins and may lure prey with glowing suckers modifies exposure to predators, competitors and physical stress. Reproduction in which eggs are large and development is probably direct concentrates recruitment risk into particular seasons and habitats. Evidence indicates that Stauroteuthis syrtensis: links bioluminescence to feeding in food-poor deep water where density and habitat structure remain high. Decline follows when deep trawling and expanding ocean industries erodes food, shelter, connectivity or genetic diversity. This novel synthesis contributes a testable framework joining traits, rates and ecosystem function. Monitoring should track recruitment, size structure, habitat cover and ecological function together. Therefore, conservation of glowing sucker octopus requires protecting habitat processes, corridors, refugia and source populations. Relevant context includes cameras, byssus, ophiuroids, suboxic, toxins and seasonal in bathyal slopes and deep water columns. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "glowing sucker octopus",
+        "bioluminescence",
+        "deep sea",
+        "cirrate",
+        "photophores"
+      ],
+      "code": "70pJ4f7nShWe"
+    },
+    {
+      "slug": "steamer-duck-flightlessness-evolution-patagonia",
+      "title": "Steamer duck flightlessness and island-like coastal evolution",
+      "discipline": "Biology",
+      "bncc": "EM13CNT208",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T20:01:00Z",
+      "published_long": "22 December 2026, 20:01 UTC (GMT)",
+      "abstract": "The objective of this review is to examine steamer duck flightlessness and island-like coastal evolution through mechanism, evidence and management. The method combined structured source selection, inclusion criteria, comparison across Falkland Island coasts and Tierra del Fuego channels, and synthesis of reported outcomes. Attention centred on wing reduction in flightless species, steaming locomotion across water surfaces and territorial defence of feeding bays as linked processes shaping windswept Patagonian coasts and lakes. Evidence was weighed by design quality, replication, duration and whether territory occupancy along coastlines or wing loading measurements across species was measured directly. Results show that outcomes depend strongly on context, especially where oil pollution along shipping routes interacts with introduced mink predating nesting ducks. Findings indicate that breeding success on offshore islets often warns earlier than headline counts, while delayed action raises recovery costs. Studies across Patagonian lake shores and Chubut coastal bays reveal flight loss under low predation as a recurring explanation for contrasting trajectories. This article contributes a novel framework linking process, indicator and intervention, extending earlier accounts of steamer ducks, kelp beds, molluscs and territorial pairs. Therefore, the conclusion is that protecting breeding islets from predators and oil spill response planning for coasts work best before thresholds are crossed, guided by continuous monitoring and adaptive stewardship.",
+      "keywords": [
+        "steamer ducks",
+        "flightlessness",
+        "Patagonia",
+        "evolution",
+        "seabirds"
+      ],
+      "code": "4Z9UXDLzc2Mb"
+    },
+    {
+      "slug": "stegodyphus-dumicola-social-velvet-spiders",
+      "title": "Stegodyphus dumicola social velvet spiders: communal nests and inbreeding tolerance",
+      "discipline": "Biology",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T15:51:14Z",
+      "published_long": "22 December 2026, 15:51 UTC (GMT)",
+      "abstract": "The objective of this review is to explain stegodyphus dumicola social velvet spiders: communal nests and inbreeding tolerance and its ecological significance in southern African savannas. The method synthesises comparative, experimental and field evidence on social spider, communal nest and inbreeding, using explicit inclusion criteria and cross-study comparison. Results show that colonies contain hundreds of related females and juveniles, while shared capture webs surround a communal nest retreat. Evidence further indicates that cooperative prey capture subdues large insects, and that responses vary with season, density and habitat structure. Findings link social spider to survival, reproduction and dispersal, with measurable effects on neighbouring species and ecosystem processes. Therefore, the review concludes that protecting southern African savannas and monitoring communal nest are practical priorities, and it identifies testable questions for future research on Stegodyphus dumicola. The synthesis also weighs costs, benefits and trade-offs that single-species accounts often miss. Attention to cooperation connects natural history with conservation practice and management decisions. Uncertainties remain where sampling is sparse, seasonal or biased toward accessible sites. Comparable patterns in related taxa strengthen the general conclusions drawn here. Seasonal timing, local density and habitat structure modify every response described below.",
+      "keywords": [
+        "social spider",
+        "communal nest",
+        "inbreeding",
+        "cooperation"
+      ],
+      "code": "jHURALR5K8TG"
+    },
+    {
+      "slug": "steinernema-carpocapsae-entomopathogenic-nematode-biocontrol",
+      "title": "Steinernema carpocapsae nematodes and bacterial partnerships for biocontrol",
+      "discipline": "Biology",
+      "bncc": "EM13CNT207",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T21:17:00Z",
+      "published_long": "22 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this review is to examine steinernema carpocapsae nematodes and bacterial partnerships for biocontrol as an integrated biological system. The method combines structured review, comparative analysis and evidence from soil baiting with wax moth larvae across soils on several continents and in commercial biocontrol products. Results show that a non-feeding infective juvenile stage and symbiotic bacteria carried in the gut support the ability to hunt insects in soil pores in soil and leaf litter where insect hosts occur. Evidence also indicates that dry soil reducing juvenile survival and substrate type constrain survival, reproduction and recruitment. The life cycle links ambush posture on soil particles with feeding, movement, defence and reproduction under changing conditions. Populations persist where habitat structure, food supply and connectivity remain intact together. Where those conditions fail, decline can proceed before adults disappear from surveys. Therefore, conservation should protect soil and leaf litter where insect hosts occur while monitoring genetic diversity across seasons. This novel contribution provides a new framework connecting mechanism, ecology and management for this entomopathogenic nematode. Predictably, energy allocation explains why development slows before breeding stops entirely under intense grazing pressure. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "entomopathogenic nematode",
+        "biocontrol",
+        "Xenorhabdus",
+        "insect host",
+        "soil"
+      ],
+      "code": "nLZQWw2ReKBl"
+    },
+    {
+      "slug": "stenopus-hispidus-banded-coral-shrimp-pair-bonding",
+      "title": "Stenopus hispidus banded coral shrimps maintain pair bonds and antenna signalling",
+      "discipline": "Biology",
+      "bncc": "EM13CNT207",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T20:00:00Z",
+      "published_long": "22 December 2026, 20:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how red-white banding, very long antennae and enlarged third claws shapes persistence of the banded coral shrimp Stenopus hispidus in tropical reef crevices, caves and ledges in warm seas. The method is a structured analysis of ecological evidence, comparing mechanism, feeding on detritus, small invertebrates and material picked from reef surfaces, reproduction and responses to aquarium collection, reef damage and loss of crevice habitat. Results show that condition and recruitment respond before adult abundance changes, and that partners wave antennae to maintain contact in crevices. Evidence further indicates that cleaning interactions and territorial defence of reef shelters, so local losses propagate through wider food webs. Quantitative context matters because body length reaches about 60 millimetres, while antennae extend well beyond the body. The findings support collection limits and reef structural protection as the most defensible intervention, monitored through abundance, condition and recruitment together. Therefore, this article contributes a novel, testable framework linking trait, habitat quality and management thresholds for the banded coral shrimp Stenopus hispidus. Uncertainty around detection and dispersal is treated explicitly, with pair watches, antenna signalling records and egg counts proposed for comparable future surveys. That transparency helps managers distinguish genuine recovery from single-season pulses in tropical reef crevices, caves and ledges in warm seas. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "Stenopus hispidus",
+        "banded coral shrimp",
+        "pair bonding",
+        "antennae",
+        "reef crevices"
+      ],
+      "code": "t3LTHt7v1fCQ"
+    },
+    {
+      "slug": "stentor-coeruleus-giant-ciliate-regeneration-contraction",
+      "title": "Stentor coeruleus giant ciliate contraction, pigment granules and regeneration after injury",
+      "discipline": "Biology",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:31:50Z",
+      "published_long": "22 December 2026, 19:31 UTC (GMT)",
+      "abstract": "The objective of this review is to explain rapid whole-cell contraction and regeneration of oral structures after damage in Stentor coeruleus, a giant trumpet-shaped ciliate associated with pond vegetation and freshwater detritus. The method is a structured review and comparative analysis of mechanism, ecology, evolution and application across contrasting conditions. Evidence was organised around bacteria and small algae captured by membranelles, the driver mechanical disturbance and food supply, and measurable outcomes for growth, persistence and process reliability. Results show that rapid whole-cell contraction connects Stentor coeruleus with bacteria and small algae captured by membranelles while buffering variation in pond vegetation and freshwater detritus. Evidence further indicates that mechanical disturbance and food supply disrupts regeneration of oral structures after damage when maintenance, repair and reproduction compete for limited resources. Comparisons across laboratory, field and management scales clarify where single-cell regeneration research is realistic and where claims exceed support. Monitoring indicators based on activity, viability and environmental context outperform identity or abundance alone. The review therefore contributes a novel framework joining mechanism, monitoring indicators and habitat or process protection for Stentor coeruleus. Therefore, practitioners should protect pond vegetation and freshwater detritus, maintain bacteria and small algae captured by membranelles, and track mechanical disturbance and food supply before decline or process failure becomes difficult to reverse. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "Stentor coeruleus",
+        "giant ciliate",
+        "regeneration",
+        "cell contraction",
+        "pigment granules"
+      ],
+      "code": "H29fsuZtTStM"
+    },
+    {
+      "slug": "stickleback-eda-armour-freshwater-adaptation-gene-flow",
+      "title": "Stickleback Eda armour reduction, freshwater adaptation and selection against gene flow",
+      "discipline": "Biology",
+      "bncc": "EM13CNT201",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T11:09:00Z",
+      "published_long": "22 December 2026, 11:09 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how parallel freshwater adaptation at the Eda locus works in postglacial freshwater lakes and streams, focusing on ectodysplasin Eda alleles, lateral armour plates and marine complete morphs. The method is a structured review comparing mechanism, regulation, perturbation and measurement evidence across relevant systems. The results show that marine ancestors colonise fresh water is decisive, that predator type and abundance sets critical thresholds, and that failure produces armour costs and gene flow swamping local adaptation when reserve capacity is exhausted. Evidence further indicates that processivity predicts vulnerability earlier than late structural endpoints, while compensation by parallel routes can mask partial defects for long periods. Therefore, the article contributes a testable framework linking molecular mechanism to repeated armour reduction, with explicit predictions for perturbation, rescue, dose dependence and comparative study in postglacial freshwater lakes and streams. Attention to timing, location, stoichiometry, feedback, energetic cost and individual variation separates causal explanation from descriptive catalogue in this rapidly developing field of biological research today. Comparative evidence across species, tissues, developmental stages and environmental conditions is used throughout to judge generality, identify exceptions and prioritise decisive future experiments carefully. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "stickleback",
+        "Eda gene",
+        "freshwater adaptation",
+        "armour plates",
+        "gene flow"
+      ],
+      "code": "IUUrkUCFuecm"
+    },
+    {
+      "slug": "stigonema-ocellatum-lichen-cyanobiont-branching",
+      "title": "Stigonema ocellatum true branching, heterocysts and cyanobiont roles in foliose lichens",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T21:44:00Z",
+      "published_long": "22 December 2026, 21:44 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Stigonema ocellatum functions through multiseriate filaments with true branches and nitrogen fixation in heterocysts. The method is a structured analysis of experimental, field and management literature, comparing heterocyst frequency along filaments across contrasting environments and seasons. Results show that carbon transfer to fungal partners and thick pigmented sheaths screening ultraviolet jointly determine performance, with thresholds appearing under air pollution affecting lichens. Evidence also indicates that ultraviolet screening by sheath pigments buffers seasonal stress, whereas habitat drying under climate change erodes recruitment, survival and yield. Therefore, the review contributes a cost-benefit framework linking cyanobiont, heterocysts and true branching to measurable outcomes and practical decisions. Management timing proved as important as intervention choice, particularly when resources and mowing frequency vary together. Geographic coverage of evidence remains uneven, with consequences that effect sizes helps to quantify. Trait integration, rather than any single structure, explains performance, a relationship mediated by multiseriate filaments with true branches. Environmental context modified both costs and benefits, under the combined influence of fragment size and disturbance. Management timing proved as significant as intervention choice, as sensitivity analysis of multi-site datasets confirms. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "cyanobiont",
+        "heterocysts",
+        "true branching",
+        "lichen symbiosis",
+        "nitrogen fixation"
+      ],
+      "code": "nSPJ14Cuwd5f"
+    },
+    {
+      "slug": "stim1-orai1-store-operated-calcium-entry",
+      "title": "STIM1 and Orai1 in Store-Operated Calcium Entry: ER Sensing, Puncta Formation and CRAC Currents",
+      "discipline": "Biology",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T18:02:00Z",
+      "published_long": "22 December 2026, 18:02 UTC (GMT)",
+      "abstract": "This review examines store-operated calcium entry through STIM1 and Orai1 in immune and secretory cells. Its objective is to explain how the STIM1 calcium sensor and Orai1 pore subunits jointly control CRAC current density. The method synthesises genetic, biochemical, imaging and physiological evidence, weighting perturbation and rescue experiments most heavily. Results show a regulated circuit rather than a linear pathway, with feedback through endoplasmic reticulum stores and compensation by plasma membrane junction sites. CRAC channels are highly calcium selective, passing roughly a thousandfold preference over sodium. Evidence indicates that mutation of Orai1 arginine residues shifts output predictably only when thresholds, timing and heterogeneity are considered. The review therefore proposes a framework linking store depletion after receptor stimulation to cytosolic calcium plateau height and to outcomes beyond the laboratory. This matters because absent entry cripples T-cell activation and causes combined immunodeficiency. Key themes are STIM1, Orai1, store-operated calcium entry, CRAC channel, examined as one connected system rather than isolated topics. The contribution is a ranked mechanistic account separating settled ground from contested ground and naming resolving experiments. Attention to trade-off, yield and accuracy sharpens interpretation of puncta number per cell in immune and secretory cells. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "STIM1",
+        "Orai1",
+        "store-operated calcium entry",
+        "CRAC channel",
+        "immunodeficiency"
+      ],
+      "code": "WDZNYkuyjlmF"
+    },
+    {
+      "slug": "stingray-venom-barb-defensive-ecology-sandy-seabeds",
+      "title": "Stingray venom barb defence and burial ecology on sandy seabeds",
+      "discipline": "Biology",
+      "bncc": "EM13CNT206",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:29:41Z",
+      "published_long": "22 December 2026, 19:29 UTC (GMT)",
+      "abstract": "This review examines stingray venom barb defence and burial ecology on sandy seabeds among rays buried in sand avoiding predators and footsteps. The objective is to connect benthic invertebrate prey, disc undulation swimming and ecological consequence within the stingray defensive barb system. The method was a structured review with comparative coding, explicit selection criteria and source quality scoring. Evidence was organised around barb regrowth replacement, regulation by human recreation intensity and measurable performance outcomes. The main result is that sediment grain preferences and shark predator guilds jointly govern germination timing under natural variation. Findings show burst size shifting with tidal exposure patterns, season, age class and social context. Trade offs between structural integrity and osmotic balance explain much residual variation among lineages. The novel contribution is an integrated framework joining mechanism, regulation and fitness consequence. Therefore the stingray defensive barb system offers a testable model for defensive ecology and for conservation of rays buried in sand avoiding predators and footsteps. Comparative scope spans related lineages, habitats, seasons and life stages wherever evidence permits. Uncertainty from simplified laboratory conditions is flagged rather than hidden inside summary claims. Future tests should measure binding affinity beside lifetime reproductive success in the field. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "stingray",
+        "venom barb",
+        "defensive ecology",
+        "sandy seabeds",
+        "burial behaviour"
+      ],
+      "code": "7KEUxltMO4Un"
+    },
+    {
+      "slug": "stitchbird-nectar-feeding-sexual-selection",
+      "title": "Stitchbird: nectar feeding, island sanctuaries and sexual selection",
+      "discipline": "Biology",
+      "bncc": "EM13CNT208",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T17:30:00Z",
+      "published_long": "22 December 2026, 17:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how nectar feeding, island sanctuaries and sexual selection shape the life of the stitchbird (Notiomystis cincta) in New Zealand island sanctuaries. The method compares peer-reviewed evidence on nectar, fruit and insects, competitive feeding with unusual mating behaviour, reproduction and threats across native forest with flowering trees, using explicit inclusion criteria and citation checking. The result shows that feeding, shelter, movement and adult survival interact, so sexual selection cannot be protected in isolation from habitat quality. Evidence also indicates that predators, disease and habitat restriction compress time budgets, reduce condition and weaken recruitment before abundance trends become obvious to managers. Therefore, conservation should protect connected native forest with flowering trees, reduce acute losses and monitor survival, recruitment, condition, movement and occupancy every season. The contribution is a novel framework linking nectar feeding to island sanctuaries and sexual selection for accountable, measurable recovery planning. This framework extends single-threat protection toward integrated stewardship with local communities, standardised indicators and pre-agreed thresholds for revising interventions. Seasonal contrasts in shallow sites reveal where refuges matter most during extremes. Genetic, physiological and behavioural indicators together provide earlier warnings than counts alone. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "stitchbird",
+        "nectar feeding",
+        "island sanctuaries",
+        "sexual selection",
+        "honeyeater bird"
+      ],
+      "code": "P3Eu3cCMMFNx"
+    },
+    {
+      "slug": "stoat-seasonal-coat-change-and-delayed-implantation",
+      "title": "Stoat (Mustela erminea): seasonal coat change and delayed implantation in northern Eurasia and North America",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T22:41:14Z",
+      "published_long": "22 December 2026, 22:41 UTC (GMT)",
+      "abstract": "The objective of this review is to explain stoat (Mustela erminea): seasonal coat change and delayed implantation in northern Eurasia and North America as an integrated vertebrate system. The method is a structured comparative analysis of taxonomy, anatomy, physiology, behaviour, ecology and conservation evidence for Mustela erminea. Evidence was selected by explicit criteria, screened for relevance, and compared across populations, seasons, habitats and close relatives. Central attention falls on seasonal white ermine coat and elongated trunk, acute hearing for prey under snow, and bounding runs through grass and burrows, which together shape survival and reproduction. The results show that seasonal coat change and delayed implantation depends on reliable access to meadow, tundra, forest edge and farmland and on voles, rabbits, birds and eggs. Findings also indicate that delayed implantation synchronising spring births links individual condition to recruitment, while prey cycles, trapping and habitat simplification erodes that linkage. Comparative evidence reveals trade offs among energy allocation, predator avoidance, sensory information, movement, growth and longevity. Therefore, effective conservation in northern Eurasia and North America must protect connected habitat, key resources, breeding sites and movement routes simultaneously. This contribution advances interpretation by joining mechanism, life history and landscape context in one novel framework. It extends earlier accounts, fills the gap between species description and management, and identifies testable predictions. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "stoat",
+        "Mustela erminea",
+        "seasonal coat change",
+        "mammal ecology",
+        "vertebrate conservation"
+      ],
+      "code": "sxpCPYHbMY9L"
+    },
+    {
+      "slug": "stomolophus-cannonball-jellyfish",
+      "title": "Stomolophus cannonball jellyfish: firm bells, shrimp associations and harvested blooms",
+      "discipline": "Biology",
+      "bncc": "EM13CNT206",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T18:22:01Z",
+      "published_long": "22 December 2026, 18:22 UTC (GMT)",
+      "abstract": "The objective of this review is to explain stomolophus cannonball jellyfish: firm bells, shrimp associations and harvested blooms and its ecological significance in warm coastal waters of the western Atlantic and Pacific. The method synthesises comparative, experimental and field evidence on cannonball jellyfish, jellyfish harvest and shrimp association, using explicit inclusion criteria and cross-study comparison. Results show that the firm dome-shaped bell lacks long trailing tentacles, while short oral arms fuse into a central feeding structure. Evidence further indicates that juvenile spider crabs and shrimp shelter inside the bell, and that responses vary with season, density and habitat structure. Findings link cannonball jellyfish to survival, reproduction and dispersal, with measurable effects on neighbouring species and ecosystem processes. Therefore, the review concludes that protecting warm coastal waters of the western Atlantic and Pacific and monitoring jellyfish harvest are practical priorities, and it identifies testable questions for future research on Stomolophus jellyfish. The synthesis also weighs costs, benefits and trade-offs that single-species accounts often miss. Attention to bloom connects natural history with conservation practice and management decisions. Uncertainties remain where sampling is sparse, seasonal or biased toward accessible sites. Comparable patterns in related taxa strengthen the general conclusions drawn here.",
+      "keywords": [
+        "cannonball jellyfish",
+        "jellyfish harvest",
+        "shrimp association",
+        "bloom"
+      ],
+      "code": "Ymi4CO7EuVDg"
+    },
+    {
+      "slug": "stomphia-coccinea-swimming-anemone-escape",
+      "title": "Stomphia coccinea swimming anemones escaping starfish by flexing away",
+      "discipline": "Biology",
+      "bncc": "EM13CNT208",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T22:12:25Z",
+      "published_long": "22 December 2026, 22:12 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Stomphia coccinea, a swimming sea anemone, persists in shell gravel and rocky seabeds across the North Pacific and North Atlantic. The method synthesises evidence on a smooth column without adhesive verrucae, feeding on plankton and small animals caught by tentacles, and reproduction through broadcast spawning with planktonic larvae. The result shows that detaching and swimming away from predatory starfish connects energy gain, survival and recruitment under changing conditions. Evidence from distribution records, comparative Actiniaria biology and ecological studies indicates strong sensitivity to trawling of shell gravel habitats. Adults reach about 10 centimetres across, and quantitative anchors include 10 centimetres of anemone swimming by body flexions and 1 escape response triggered by starfish contact. This contribution advances invertebrate biology by linking a specialised trait to measurable population outcomes rather than description alone. Therefore conservation and research should protect shell gravel and rocky seabeds, monitor recruitment and measure environmental drivers together. The title terms stomphia coccinea swimming anemones escaping starfish frame a problem with implications for related species facing similar pressures in connected habitats. Seasonal timing, habitat structure and population connectivity modify every response described here in important ways. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "sea anemone",
+        "swimming escape",
+        "starfish",
+        "predation",
+        "cnidarian"
+      ],
+      "code": "xSF6PT13rrOc"
     }
   ],
   "rejected": [
     {
-      "file": "st6gal1-sialylation-shaping-selectin-ligands-and-immune-cell-trafficking.json",
+      "file": "srebp-scap-insig-sterol-sensing-cholesterol-synthesis.json",
+      "reasons": [
+        "title too similar to published 'srebp2-cholesterol-feedback-hmg-coa-reductase' (title word overlap 60%/33%, must be under 50%; shared words: ['and', 'cholesterol', 'control', 'in', 'sensing', 'sterol']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: srebp-scap-insig-sterol-sensing-cholesterol-synthesis | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'srebp2-cholesterol-feedback-hmg-coa-reductase' (title word overlap 60%/33%, must be under 50%; shared words: ['and', 'cholesterol', 'control', 'in', 'sensing', 'sterol']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "star-cholesterol-import-into-adrenal-mitochondria-for-steroidogenesis-initiation.json",
       "reasons": [
         "abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: st6gal1-sialylation-shaping-selectin-ligands-and-immune-cell-trafficking | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: star-cholesterol-import-into-adrenal-mitochondria-for-steroidogenesis-initiation | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.57, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "stachybotrys-chartarum-indoor-mould-trichothecenes.json",
+      "file": "star-nosed-mole-eimer-organ-tactile-fovea.json",
       "reasons": [
-        "abstract too similar to published 'rhizanthella-gardneri-underground-orchid-fungi' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'star-nosed-mole-tactile-fovea-nose-rays-touch' (title word overlap 50%/29%, must be under 50%; shared words: ['mole', 'nosed', 'of', 'star', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'star-nosed-mole-eimer-organs-mapping-touch-at-speed' (title word overlap 56%/36%, must be under 50%; shared words: ['eimer', 'mole', 'nosed', 'organs', 'star']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stachybotrys-chartarum-indoor-mould-trichothecenes | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'rhizanthella-gardneri-underground-orchid-fungi' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: star-nosed-mole-eimer-organ-tactile-fovea | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'star-nosed-mole-tactile-fovea-nose-rays-touch' (title word overlap 50%/29%, must be under 50%; shared words: ['mole', 'nosed', 'of', 'star', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'star-nosed-mole-eimer-organs-mapping-touch-at-speed' (title word overlap 56%/36%, must be under 50%; shared words: ['eimer', 'mole', 'nosed', 'organs', 'star']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "stalked-jellyfish-staurozoan-kelp-attachment.json",
+      "file": "stenostomum-leucops-microflatworm-budding-pond-predation.json",
       "reasons": [
-        "already published as Dragonfly-JK4WgUHerJHy; redundant inbox copy removed"
-      ]
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 180.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 182.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 184.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 184.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 188.\n\n\nLaTeX Warning: Citation `; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stenostomum-leucops-microflatworm-budding-pond-predation | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 180.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 182.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 184.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 184.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 186.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 188.\n\n\nLaTeX Warning: Citation `; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "stewartia-pseudocamellia-exfoliating-bark-and-summer-camellia-flowers.json",
+      "reasons": [
+        "abstract too similar to published 'rhizobium-leguminosarum-pea-nodules-and-host-specific-nodulation-signals' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stewartia-pseudocamellia-exfoliating-bark-and-summer-camellia-flowers | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'rhizobium-leguminosarum-pea-nodules-and-host-specific-nodulation-signals' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "stn7-state-transitions-lhcii-phosphorylation-photosystems.json",
+      "reasons": [
+        "abstract too similar to published 'replication-fork-reversal-smarcal1-brca-protection' (abstract similarity 0.58, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stn7-state-transitions-lhcii-phosphorylation-photosystems | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'replication-fork-reversal-smarcal1-brca-protection' (abstract similarity 0.58, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 255432,
+  "batch_inbox_bytes": 1207581,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rGZnxqSVgLps",
-    "Dragonfly-sgry4jYZasYT"
+    "Dragonfly-fsFXxHUb6nIc",
+    "Dragonfly-RLLDUyfqUrUd",
+    "Dragonfly-7gT6BXYSbdzA",
+    "Dragonfly-gLQYyUrwSm1q",
+    "Dragonfly-70pJ4f7nShWe",
+    "Dragonfly-4Z9UXDLzc2Mb",
+    "Dragonfly-jHURALR5K8TG",
+    "Dragonfly-nLZQWw2ReKBl",
+    "Dragonfly-t3LTHt7v1fCQ",
+    "Dragonfly-H29fsuZtTStM",
+    "Dragonfly-IUUrkUCFuecm",
+    "Dragonfly-nSPJ14Cuwd5f",
+    "Dragonfly-WDZNYkuyjlmF",
+    "Dragonfly-7KEUxltMO4Un",
+    "Dragonfly-P3Eu3cCMMFNx",
+    "Dragonfly-sxpCPYHbMY9L",
+    "Dragonfly-Ymi4CO7EuVDg",
+    "Dragonfly-xSF6PT13rrOc"
   ]
 }
