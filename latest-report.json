@@ -1,114 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "biology-rna-neuroscience-adult-education-history-and-development-78",
-      "title": "Rna and Neuroscience in Adult Education: History And Development",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T03:00:00Z",
-      "published_long": "25 December 2026, 03:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine RNA and neuroscience in adult education through the lens of history and development. The method reviews established literature in living systems, compares contrasting cases, and analyses how concepts, evidence and practice interact in adult education. The result shows that RNA and neuroscience are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in adult education should plan RNA and neuroscience together, sequence activities deliberately, assess understanding formatively, and revisit history and development when designing future work. The article contributes a structured synthesis involving interests, realistic, menu and neighbour, practical implications and questions for further study of soften, paragraphs, competing and maternal in living systems. Attention to RNA also supports equity and sustained participation in adult education.",
-      "keywords": [
-        "RNA",
-        "neuroscience",
-        "history",
-        "biology"
-      ],
-      "code": "HoF2h5QOSRli"
-    },
-    {
-      "slug": "sieve-tube-elements-lose-their-nuclei-and-depend-on-companion-cells",
-      "title": "Sieve tube elements lose their nuclei and depend on companion cells",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:08:00Z",
-      "published_long": "25 December 2026, 22:08 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how sieve tube elements lose their nuclei and depend on companion cells. The method reviews phloem anatomy, transport physiology, and recent cell identity research under a declared protocol. The protocol separates structure, loading, long distance flow, unloading, and maintenance. The result is that enucleation is not degeneration but a division of labour. The sieve element becomes a low resistance conduit by surrendering transcription, ribosomes, and most organelles. The companion cell keeps the nucleus, dense cytoplasm, and membrane transporters that feed and defend the conduit. Plasmodesmata between the pair move proteins, RNA, and metabolites in both directions. The conclusion is that the functional unit of phloem transport is a pair of cells, not a single cell. Textbooks that draw the sieve tube alone hide the partner that keeps it alive. Naming the pair changes how students read every arrow in a transport diagram.",
-      "keywords": [
-        "sieve tube elements",
-        "companion cells",
-        "phloem transport",
-        "enucleation",
-        "plasmodesmata"
-      ],
-      "code": "35GSLjMOpg8Y"
-    },
-    {
-      "slug": "transcription-factor-enhancer-looping-specificity",
-      "title": "Enhancer Looping Delivers Distant Regulatory Information to Target Promoters",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T01:14:00Z",
-      "published_long": "21 December 2026, 01:14 UTC (GMT)",
-      "abstract": "The objective is to examine enhancer looping delivers distant regulatory information as a problem linking transcription factor, enhancer looping and stability in globin locus control region activating beta globin. The method is a structured review and analysis comparing mechanism, allele frequency and outcomes across early systems. Evidence shows that cohesin extrudes chromatin loops until CTCF boundaries stabilise enhancer promoter contacts. Results indicate that enhancers acting over distances exceeding 100 kilobases, a pattern that varies with genome and boundary. Findings demonstrate stronger effects where novel conditions align, and weaker or absent effects where generation constrains transcription factor. The analysis therefore contributes a novel framework connecting transcription factor with enhancer looping, colony and practical decisions about interpretation. Conclusion: enhancer looping delivers distant regulatory information should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about transcription factor in globin locus control region activating beta globin and comparable settings. Future studies measuring methylation percentage directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to acetylation, phosphorus and location keeps interpretation grounded in observable biology.",
-      "keywords": [
-        "transcription factor",
-        "enhancer looping",
-        "intron",
-        "anticodon",
-        "chromatin"
-      ],
-      "code": "M5cZ0AajWcot"
-    },
-    {
-      "slug": "ultraviolet-nectar-guides-steer-bees-toward-hidden-flower-rewards",
-      "title": "Ultraviolet nectar guides steer bees toward hidden flower rewards",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:26:00Z",
-      "published_long": "25 December 2026, 22:26 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how ultraviolet nectar guides steer bees toward hidden flower rewards. The method reviews floral colour, bee vision, and pollinator behaviour research under a declared protocol. The protocol separates pattern production, bee perception, attraction, orientation, and learning. The result is that ultraviolet bullseye patterns mainly increase flower conspicuousness, with orientation effects depending on species and context. Petal bases absorb ultraviolet while tips reflect it, creating contrast invisible to humans but salient to bees. That contrast can guide landing and probing when reward location matches pattern centre. Pigments also protect pollen and tissues from ultraviolet damage. The conclusion is that nectar guides are multifunctional signals, not simple arrows. Their value emerges from bee visual system, floral geometry, reward placement, and learning history together. Naming that interaction explains why pattern removal sometimes reduces visits and sometimes changes little. That conditionality should guide flower breeding, pollinator planting, and classroom teaching about sensory ecology.",
-      "keywords": [
-        "ultraviolet nectar guides",
-        "bee vision",
-        "floral pattern",
-        "pollination",
-        "bullseye pattern"
-      ],
-      "code": "4X2l4VNgZBqr"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "biology-dna-neuroscience-online-courses-methods-and-evidence-77.json",
+      "file": "transitional-fossils-tetrapod-origins.json",
       "reasons": [
-        "title too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'speciation-isolation-divergence-and-new-species' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'of', 'origin', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-dna-neuroscience-online-courses-methods-and-evidence-77 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-proteins-neuroscience-blended-courses-methods-and-evidence-76.json",
-      "reasons": [
-        "title too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-proteins-neuroscience-blended-courses-methods-and-evidence-76 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transitional-fossils-tetrapod-origins | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'speciation-isolation-divergence-and-new-species' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'of', 'origin', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 289500,
+  "batch_inbox_bytes": 49479,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-HoF2h5QOSRli",
-    "Dragonfly-35GSLjMOpg8Y",
-    "Dragonfly-M5cZ0AajWcot",
-    "Dragonfly-4X2l4VNgZBqr"
-  ]
+  "code_check": []
 }
