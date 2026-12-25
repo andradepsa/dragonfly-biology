@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "bioluminescent-fungi-glow-rotting-wood-night",
-      "title": "Bioluminescent fungi glow on rotting wood through the forest night",
+      "slug": "camel-oval-red-cells-survive-dehydration-rehydration",
+      "title": "Camel oval red blood cells keep flowing through dehydration and sudden drinking",
       "discipline": "Biology",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how bioluminescent fungi produce light on decaying wood and why that glow persists in forests. The method is a synthesis of research on luciferin chemistry, fungal ecology, circadian control and genetic engineering of light producing pathways. The result is that fungal glow is a controlled biochemical signal rather than accidental phosphorescence from rotting material. Evidence shows that oxygen, enzymes and daily rhythms regulate brightness, while insects may disperse spores from glowing fruiting bodies. The conclusion is that bioluminescence links decomposition, communication and evolution in one visible trait. Therefore protecting dark forests and dead wood habitats matters for species whose light can guide mates, prey, predators or spore carriers through the night, and engineered glowing plants now borrow a pathway first refined by fungi feeding quietly on fallen trees. The review also considers defence against grazers, metabolic by product explanations, artificial light and dead wood management, because glow persists only where habitat, darkness and ecological receivers remain connected through the forest.",
+      "abstract": "The objective of this review is to explain how oval red blood cells help camels survive dehydration and rapid drinking in arid environments. The method is a synthesis of research on camel haematology, osmotic fragility, membrane mechanics and desert water balance. The result is that elliptical cells resist swelling, pass through narrow capillaries and maintain circulation when plasma volume changes sharply. Evidence from comparative haematology shows camel erythrocytes tolerate osmotic stress that would rupture rounder cells from many other mammals. The conclusion is that cell shape is part of a whole animal water economy involving kidneys, gut, behaviour and temperature regulation. Therefore the camel red cell illustrates how evolution can solve a plumbing problem at microscopic scale, protecting oxygen delivery when an animal loses water for days and then drinks a large volume in minutes without destroying its blood. The review also considers kidney and gut regulation, temperature cycling, domestication and climate change, because oval cells work inside a whole animal economy that can still fail when water and forage disappear.",
       "keywords": [
-        "bioluminescent fungi",
-        "luciferin",
-        "decomposition",
-        "circadian rhythm",
-        "spore dispersal"
+        "camel erythrocytes",
+        "oval red blood cells",
+        "osmotic fragility",
+        "dehydration",
+        "desert adaptation"
       ],
-      "code": "O2iRDhQ2Ep9S"
+      "code": "L3aMXW8btfjM"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49503,
+  "batch_inbox_bytes": 49844,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-O2iRDhQ2Ep9S"
+    "Dragonfly-L3aMXW8btfjM"
   ]
 }
