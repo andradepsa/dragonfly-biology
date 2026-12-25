@@ -1,12 +1,56 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "repair-before-growth-dna-damage-imbibition-old-seeds",
+      "title": "Repair before growth: DNA damage, imbibition timing and old seeds that wake unevenly",
+      "discipline": "Biology",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:09:00Z",
+      "published_long": "25 December 2026, 19:09 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why old seeds wake unevenly after water returns, and why repair before growth matters for germination. A seed stored for years may contain damaged DNA, oxidised proteins and membranes that leak during imbibition, yet some embryos resume division while neighbours stall or produce abnormal seedlings. The method reviews seed physiology, oxidative ageing and genome maintenance literature, then organises the evidence into a timing model from dry storage through imbibition, repair, radicle emergence and seedling establishment. The result is a finding that germination percentage alone hides vigour loss, because repair capacity and damage load determine speed, uniformity and normality after emergence. Evidence shows that early imbibition is a vulnerable window in which metabolism restarts before protective systems are fully restored. The conclusion is that seed testing and conservation should measure repair-linked vigour, not only final germination, especially for gene banks and restoration sowing. This novel contribution reframes old-seed germination as a race between damage, repair and growth, offering diagnostic points where intervention can improve establishment without overstating what a laboratory test can promise.",
+      "keywords": [
+        "seed longevity",
+        "DNA repair",
+        "imbibition",
+        "germination vigour",
+        "seed ageing"
+      ],
+      "code": "pbOaJ32I06nO"
+    },
+    {
+      "slug": "too-small-to-collect-neodymium-losses-earbuds-household-waste",
+      "title": "Too small to collect: neodymium losses when earbuds enter household waste",
+      "discipline": "Biology",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:12:00Z",
+      "published_long": "25 December 2026, 19:12 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why neodymium in earbuds and other small devices is lost when products enter household waste, even though the magnet material is valuable and supply is concentrated. Each earbud contains a tiny neodymium-iron-boron magnet that helps convert electrical signal into sound, yet collection systems are built for larger appliances and batteries. The method reviews rare earth criticality, metal recycling, electronic waste monitoring and life-cycle evidence, then organises losses into design, use, collection, sorting and recovery stages. The result is a finding that smallness itself becomes a recycling barrier: magnets are glued, mixed with plastics and electronics, diluted in waste streams and uneconomic to separate at household scale. Evidence shows that overall electronic waste generation rises faster than documented collection and recycling. The conclusion is that recovery requires design for removal, deposit or take-back for small devices, and sorting technologies that target magnets before shredding destroys value. This novel contribution reframes earbuds as a critical-material leak, offering diagnostic points for producers, municipalities and consumers who currently treat tiny devices as harmless rubbish.",
+      "keywords": [
+        "neodymium",
+        "rare earth elements",
+        "electronic waste",
+        "recycling losses",
+        "small devices"
+      ],
+      "code": "0u4qHwU9cbyI"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 97389,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-pbOaJ32I06nO",
+    "Dragonfly-0u4qHwU9cbyI"
+  ]
 }
