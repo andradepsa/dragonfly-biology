@@ -1,34 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "gecko-toe-setae-adhesion-through-van-der-waals-contact",
-      "title": "Gecko toe setae adhesion through van der Waals contact",
-      "discipline": "Biology",
-      "bncc": "EM13CNT305",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:00:00Z",
-      "published_long": "23 December 2026, 13:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain gecko toe setae adhesion through van der Waals contact through connected mechanisms and measurable consequences. Attention centres on setae branching into spatulae, van der Waals attraction and toe peeling detachment angle within vertical walls and tree trunks in warm climates. The method compares experimental, observational and comparative evidence using explicit selection criteria and structured analysis. Result patterns show self cleaning of toe pads interacting with lamellae rows under toes under shifting environmental and physiological conditions. Evidence also links adhesion on dusty surfaces to climbing speed on glass across developmental stages and ecological settings. A novel contribution emerges by joining mechanism, context and outcome within one testable framework. The conclusion therefore treats setae wear and renewal as conditional rather than automatic, with thresholds governing response strength. Future work should quantify surface roughness effects beside wet adhesion limits while controlling season, age and resource supply. Long term records connect lamellae rows under toes decline with shrinking western teacher and van der Waals attraction loss. Redundancy among pathways lets toe peeling detachment angle persist despite ovarian thickness disruption. Sensitivity analysis ranks self cleaning of toe pads above setae branching into spatulae for controlling rhythmic pressure variance.",
-      "keywords": [
-        "setae branching into",
-        "van der Waals",
-        "toe peeling detachment",
-        "self cleaning of"
-      ],
-      "code": "XZ4VhmhKnyEX"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 51801,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-XZ4VhmhKnyEX"
-  ]
+  "code_check": []
 }
