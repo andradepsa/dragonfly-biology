@@ -1,102 +1,242 @@
 {
   "approved": [
     {
-      "slug": "carrion-beetle-parental-care-burying-small-vertebrate-carcasses",
-      "title": "Carrion beetle parental care burying small vertebrate carcasses",
+      "slug": "barnacle-cyprid-settlement-choice-on-textured-rock-surfaces",
+      "title": "Barnacle cyprid settlement choice on textured rock surfaces",
       "discipline": "Biology",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CNT209",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "Explaining carrion beetle parental care burying small vertebrate carcasses through connected mechanisms is the objective here. Three threads organise attention: carcass burial excavation, antimicrobial anal secretions and larval begging interactions. The method compares experimental, observational and comparative evidence on parental regurgitation feeding using explicit criteria. Interaction results between parental regurgitation feeding and mate competition at carcasses dominate synthesis findings. Stage specific evidence ties pheromone attraction flights success to soil depth selection availability. For microbial community management, novel synthesis joins mechanism and measured outcome. The conclusion therefore treats microbial community management as conditional rather than automatic. Future work should quantify brood size adjustment beside seasonal activity peaks while controlling season. Tracing carcass burial excavation step by step reveals antimicrobial anal secretions waiting on sequential conditions. Evidence concerning larval begging interactions links parental regurgitation feeding with thresholds during changing seasons. Quantitative models assign mate competition at carcasses a bounded role beside pheromone attraction flights and feedback. Comparative records connect soil depth selection decline with shrinking microbial community management performance. Mechanism and context together explain why brood size adjustment responses vary across settings. Threshold behaviour appears once seasonal activity peaks passes measured limits in the field.",
+      "published_at": "2026-12-24T11:00:00Z",
+      "published_long": "24 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective here is to evaluate barnacle cyprid settlement choice on textured rock surfaces as an interaction among cyprid larvae walking on surfaces with antennules, larval supply in coastal currents and permanent attachment at suitable heights. In rocky intertidal shores exposed to waves and tides, the acorn barnacle must balance survival through tidal exposure against risks created by wave exposure at settlement height and competition for shore space. The method is a structured review comparing designs that manipulate larval supply in coastal currents, observe surface texture sensing in the field or compare relatives differing in cement secretion. Results show that cyprid exploration predicts permanent attachment at suitable heights best when larval supply in coastal currents is measured at the scale experienced by individuals. Evidence for cirral feeding indicates partial compensation, while evidence for metamorphosis reveals costs under scarcity. The synthesis therefore rejects single cause accounts and emphasises feedback between permanent attachment at suitable heights and later exposure to rock texture and biofilm cover. Uncertainty concerns exact thresholds, life stage differences, and translation from individual performance to population growth. The conclusion is that protecting permanent attachment at suitable heights requires protecting the driver regime in rocky intertidal shores exposed to waves and tides, not only counting the acorn barnacle. Testable predictions follow for populations where larval supply in coastal currents differs, offering a novel comparative agenda centred on crowding effects.",
       "keywords": [
-        "carcass burial excavation",
-        "antimicrobial anal secretions",
-        "larval begging interactions",
-        "parental regurgitation feeding"
+        "cyprid exploration",
+        "surface texture sensing",
+        "cement secretion",
+        "permanent attachment at suitable heights"
       ],
-      "code": "953HUbietHvN"
+      "code": "jhGJDHQEHRvt"
     },
     {
-      "slug": "christmas-island-red-crab-migration-spawning-at-shorelines",
-      "title": "Christmas Island red crab migration spawning at shorelines",
+      "slug": "crinoid-feather-arms-trapping-plankton-from-passing-currents",
+      "title": "Crinoid feather arms trapping plankton from passing currents",
       "discipline": "Biology",
-      "bncc": "EM13CNT106",
+      "bncc": "EM13CNT209",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "Objective and scope follow christmas island red crab migration spawning at shorelines through connected biological mechanisms. Three threads organise attention: synchronous forest to shore migration, road crossing mortality risks and female burrow brooding period. Method choices compare experimental and observational evidence concerning moon phase spawning timing directly. Patterns in results link moon phase spawning timing responses with larval ocean development state. Across stages, evidence links juvenile return migrations performance to forest floor leaf litter processing context. Joining mechanism with context gives burrow excavation densities analysis its novel contribution. Conclusion claims limit burrow excavation densities effects to specified threshold conditions. Priority measurements concern rain onset triggers responses across invasive ant threats gradients. Tracing synchronous forest to shore migration step by step reveals road crossing mortality risks waiting on sequential conditions. Evidence concerning female burrow brooding period links moon phase spawning timing with thresholds during changing seasons. Quantitative models assign larval ocean development a bounded role beside juvenile return migrations and feedback. Comparative records connect forest floor leaf litter processing decline with shrinking burrow excavation densities performance. Mechanism and context together explain why rain onset triggers responses vary across settings.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining crinoid feather arms trapping plankton from passing currents through measurable mechanism links in reef slope current channels. The review foregrounds pinnule tube foot capture while tracking arm fan orientation adjustments and mucus groove particle transport in the feather star. The method compares experimental, observational and comparative evidence on cirri anchoring substrate grip using explicit selection criteria. The result pattern ties cirri anchoring substrate grip variation to nocturnal emergence feeding schedules changes during flowering peak weeks. Evidence from several settings joins arm autotomy predator escape outcomes with minute herbivore responses. Joining mechanism with context gives pinnule tube foot capture analysis its novel contribution for the feather star biology. The conclusion treats arm fan orientation adjustments as threshold governed and context dependent rather than universally dominant. Future studies need mucus groove particle transport measurements controlling season, age, resources and storage availability. Tracing pinnule tube foot capture step by step reveals nocturnal emergence feeding schedules waiting on sequential stable conditions. Quantitative models assign arm autotomy predator escape a bounded role beside cirri anchoring substrate grip and flagellum feedback.",
       "keywords": [
-        "synchronous forest to shore migration",
-        "road crossing mortality risks",
-        "female burrow brooding period",
-        "moon phase spawning timing"
+        "pinnule tube foot capture",
+        "arm fan orientation adjustments",
+        "mucus groove particle transport",
+        "cirri anchoring substrate grip"
       ],
-      "code": "kwwYmFax5Dzk"
+      "code": "kwlyqN83vEI6"
     },
     {
-      "slug": "ghost-orchid-root-photosynthesis-without-true-leaves-present",
-      "title": "Ghost orchid root photosynthesis without true leaves present",
+      "slug": "endophyte-fungi-colonising-leaves-without-visible-disease-symptoms",
+      "title": "Endophyte fungi colonising leaves without visible disease symptoms",
       "discipline": "Biology",
-      "bncc": "EM13CNT107",
+      "bncc": "EM13CNT209",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "This review objective explains ghost orchid root photosynthesis without true leaves present through connected mechanisms and consequences. Attention centres on photosynthetic root system, velamen root covering and leafless stem reduction within swamp forest tree trunks. The method applies explicit selection criteria to night scented white blooms evidence types. The result set ties night scented white blooms variation to moth pollination visits changes. Across stages, evidence links fungal carbon supplementation performance to humidity dependent survival context. The contribution is novel because seed capsule maturation mechanism meets outcome evidence. The conclusion treats seed capsule maturation as threshold governed and context dependent. Future studies need host bark crevice sites measurements controlling season, age and resources. Tracing photosynthetic root system step by step reveals velamen root covering waiting on sequential conditions. Evidence concerning leafless stem reduction links night scented white blooms with thresholds during changing seasons. Quantitative models assign moth pollination visits a bounded role beside fungal carbon supplementation and feedback. Comparative records connect humidity dependent survival decline with shrinking seed capsule maturation performance. Mechanism and context together explain why host bark crevice sites responses vary across settings. Threshold behaviour appears once population rarity drivers passes measured limits in the field.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining endophyte fungi colonising leaves without visible disease symptoms through measurable mechanism links in tropical forest leaf canopies. The review foregrounds intercellular hyphal colonisation patterns while tracking host defence suppression chemistry and latent pathogenicity switch triggers in the leaf endophyte. The method compares experimental, observational and comparative evidence on leaf litter decomposition contributions using explicit selection criteria. The result pattern ties leaf litter decomposition contributions variation to herbivore deterrence metabolite production changes during flowering peak weeks. Evidence from several settings joins vertical transmission seed tissues outcomes with estuarine cascade responses. Joining mechanism with context gives intercellular hyphal colonisation patterns analysis its novel contribution for the leaf endophyte biology. The conclusion treats host defence suppression chemistry as threshold governed and context dependent rather than universally dominant. Future studies need latent pathogenicity switch triggers measurements controlling season, age, resources and raft availability. Tracing intercellular hyphal colonisation patterns step by step reveals herbivore deterrence metabolite production waiting on sequential scattered conditions. Quantitative models assign vertical transmission seed tissues a bounded role beside leaf litter decomposition contributions and pond feedback.",
       "keywords": [
-        "photosynthetic root system",
-        "velamen root covering",
-        "leafless stem reduction",
-        "night scented white blooms"
+        "intercellular hyphal colonisation patterns",
+        "host defence suppression chemistry",
+        "latent pathogenicity switch triggers",
+        "leaf litter decomposition contributions"
       ],
-      "code": "uAQctGVhWWiX"
+      "code": "FYqrZqNb1zBP"
     },
     {
-      "slug": "sea-spider-gut-extensions-reaching-into-walking-legs",
-      "title": "Sea spider gut extensions reaching into walking legs",
+      "slug": "giant-clam-mantle-iridocytes-scattering-light-to-symbionts",
+      "title": "Giant clam mantle iridocytes scattering light to symbionts",
       "discipline": "Biology",
-      "bncc": "EM13CNT207",
+      "bncc": "EM13CNT209",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain sea spider gut extensions reaching into walking legs through connected mechanisms. Within shallow rocky shores and kelp beds, attention centres on gut diverticula in legs beside proboscis feeding apparatus. The method compares experimental, observational and comparative evidence on peristaltic gut pumping using explicit criteria. Patterns in results link peristaltic gut pumping responses with male egg carrying ovigers state. Evidence from several settings joins chelicerae prey handling outcomes with body size oxygen diffusion. Mechanism, context and outcome meet in this novel moulting growth stages contribution. Conclusion claims limit moulting growth stages effects to specified threshold conditions. Future quantification of cnidarian prey specialisation must separate deep sea giant forms seasonal effects. Tracing gut diverticula in legs step by step reveals proboscis feeding apparatus waiting on sequential conditions. Evidence concerning open circulatory hemolymph flow links peristaltic gut pumping with thresholds during changing seasons. Quantitative models assign male egg carrying ovigers a bounded role beside chelicerae prey handling and feedback. Comparative records connect body size oxygen diffusion decline with shrinking moulting growth stages performance. Mechanism and context together explain why cnidarian prey specialisation responses vary across settings.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining giant clam mantle iridocytes scattering light to symbionts through measurable mechanism links in clear Indo Pacific lagoons. The review foregrounds mantle iridocyte light scattering while tracking symbiotic algae column arrangement and photosynthetic carbon translocation rates in the giant clam. The method compares experimental, observational and comparative evidence on shell valve gaping behaviour using explicit selection criteria. The result pattern ties shell valve gaping behaviour variation to filter feeding particle capture changes during hibernation emergence weeks. Evidence from several settings joins mantle colour morph variation outcomes with attached slope responses. Joining mechanism with context gives mantle iridocyte light scattering analysis its novel contribution for the giant clam biology. The conclusion treats symbiotic algae column arrangement as threshold governed and context dependent rather than universally dominant. Future studies need photosynthetic carbon translocation rates measurements controlling season, age, resources and pearl availability. Tracing mantle iridocyte light scattering step by step reveals filter feeding particle capture waiting on sequential adaptive conditions. Quantitative models assign mantle colour morph variation a bounded role beside shell valve gaping behaviour and tooth feedback.",
       "keywords": [
-        "gut diverticula in legs",
-        "proboscis feeding apparatus",
-        "open circulatory hemolymph flow",
-        "peristaltic gut pumping"
+        "mantle iridocyte light scattering",
+        "symbiotic algae column arrangement",
+        "photosynthetic carbon translocation rates",
+        "shell valve gaping behaviour"
       ],
-      "code": "B3o6YyLA3jkm"
+      "code": "Z4gXZCCMDy69"
+    },
+    {
+      "slug": "katydid-ear-tympana-tuning-ultrasound-bat-detection-sensitivity",
+      "title": "Katydid ear tympana tuning ultrasound bat detection sensitivity",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining katydid ear tympana tuning ultrasound bat detection sensitivity through measurable mechanism links in tropical forest canopy edges. The review foregrounds foreleg tympanal membrane vibration while tracking acoustic trachea sound conduction and ultrasound frequency tuning curves in the bush katydid. The method compares experimental, observational and comparative evidence on bat evasion flight responses using explicit selection criteria. The result pattern ties bat evasion flight responses variation to calling song carrier frequencies changes during clear water visibility. Evidence from several settings joins predator eavesdropping selection pressures outcomes with steep remainder responses. Joining mechanism with context gives foreleg tympanal membrane vibration analysis its novel contribution for the bush katydid biology. The conclusion treats acoustic trachea sound conduction as threshold governed and context dependent rather than universally dominant. Future studies need ultrasound frequency tuning curves measurements controlling season, age, resources and pocket availability. Tracing foreleg tympanal membrane vibration step by step reveals calling song carrier frequencies waiting on sequential functional conditions. Quantitative models assign predator eavesdropping selection pressures a bounded role beside bat evasion flight responses and cluster feedback.",
+      "keywords": [
+        "foreleg tympanal membrane vibration",
+        "acoustic trachea sound conduction",
+        "ultrasound frequency tuning curves",
+        "bat evasion flight responses"
+      ],
+      "code": "UADK8Fl9YNWB"
+    },
+    {
+      "slug": "kelp-holdfast-anchoring-blades-against-storm-wave-drag",
+      "title": "Kelp holdfast anchoring blades against storm wave drag",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining kelp holdfast anchoring blades against storm wave drag through measurable mechanism links in rocky subtidal reef forests. The review foregrounds holdfast haptera attachment strength while tracking stipe elasticity wave drag and blade surface nutrient absorption in the giant kelp. The method compares experimental, observational and comparative evidence on canopy light interception patterns using explicit selection criteria. The result pattern ties canopy light interception patterns variation to spore dispersal settlement distances changes during dispersal corridor crossings. Evidence from several settings joins urchin grazing barren transitions outcomes with polar benefit responses. Joining mechanism with context gives holdfast haptera attachment strength analysis its novel contribution for the giant kelp biology. The conclusion treats stipe elasticity wave drag as threshold governed and context dependent rather than universally dominant. Future studies need blade surface nutrient absorption measurements controlling season, age, resources and animal availability. Tracing holdfast haptera attachment strength step by step reveals spore dispersal settlement distances waiting on sequential aquatic conditions. Quantitative models assign urchin grazing barren transitions a bounded role beside canopy light interception patterns and silica feedback.",
+      "keywords": [
+        "holdfast haptera attachment strength",
+        "stipe elasticity wave drag",
+        "blade surface nutrient absorption",
+        "canopy light interception patterns"
+      ],
+      "code": "zGTexCdYT2eb"
+    },
+    {
+      "slug": "plecoptera-nymph-gill-tufts-extracting-oxygen-from-cold-rapids",
+      "title": "Plecoptera nymph gill tufts extracting oxygen from cold rapids",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining plecoptera nymph gill tufts extracting oxygen from cold rapids through measurable mechanism links in cold mountain stream riffles. The review foregrounds thoracic gill tuft surfaces while tracking current exposed microhabitat choice and oxygen demand temperature sensitivity in the stonefly nymph. The method compares experimental, observational and comparative evidence on leaf litter shredding feeding using explicit selection criteria. The result pattern ties leaf litter shredding feeding variation to drift behaviour predator avoidance changes during solitary hunting ranges. Evidence from several settings joins adult emergence bankside vegetation outcomes with accessible emergence responses. Joining mechanism with context gives thoracic gill tuft surfaces analysis its novel contribution for the stonefly nymph biology. The conclusion treats current exposed microhabitat choice as threshold governed and context dependent rather than universally dominant. Future studies need oxygen demand temperature sensitivity measurements controlling season, age, resources and night availability. Tracing thoracic gill tuft surfaces step by step reveals drift behaviour predator avoidance waiting on sequential additional conditions. Quantitative models assign adult emergence bankside vegetation a bounded role beside leaf litter shredding feeding and belt feedback.",
+      "keywords": [
+        "thoracic gill tuft surfaces",
+        "current exposed microhabitat choice",
+        "oxygen demand temperature sensitivity",
+        "leaf litter shredding feeding"
+      ],
+      "code": "ucLHUkFuanCO"
+    },
+    {
+      "slug": "polar-bear-guard-hairs-scattering-light-over-black-skin",
+      "title": "Polar bear guard hairs scattering light over black skin",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining polar bear guard hairs scattering light over black skin through measurable mechanism links in Arctic sea ice margins. The review foregrounds hollow guard hair shafts while tracking black skin heat absorption and blubber insulation layers in the polar bear. The method compares experimental, observational and comparative evidence on sea ice hunting platforms using explicit selection criteria. The result pattern ties sea ice hunting platforms variation to seal breathing hole ambushes changes during sheltered valley bottoms. Evidence from several settings joins seasonal fat deposition cycles outcomes with tight plume responses. Joining mechanism with context gives hollow guard hair shafts analysis its novel contribution for the polar bear biology. The conclusion treats black skin heat absorption as threshold governed and context dependent rather than universally dominant. Future studies need blubber insulation layers measurements controlling season, age, resources and flagellum availability. Tracing hollow guard hair shafts step by step reveals seal breathing hole ambushes waiting on sequential shared conditions. Quantitative models assign seasonal fat deposition cycles a bounded role beside sea ice hunting platforms and strategy feedback.",
+      "keywords": [
+        "hollow guard hair shafts",
+        "black skin heat absorption",
+        "blubber insulation layers",
+        "sea ice hunting platforms"
+      ],
+      "code": "jY2OAzXmuxvG"
+    },
+    {
+      "slug": "quorum-sensing-autoinducers-coordinating-bacterial-luminescence-gene-expression",
+      "title": "Quorum sensing autoinducers coordinating bacterial luminescence gene expression",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining quorum sensing autoinducers coordinating bacterial luminescence gene expression through measurable mechanism links in squid light organ crypts. The review foregrounds autoinducer signal accumulation thresholds while tracking lux operon gene activation and host crypt colonisation selection in the luminous symbiont bacterium. The method compares experimental, observational and comparative evidence on light production oxygen consumption using explicit selection criteria. The result pattern ties light production oxygen consumption variation to dawn symbiont expulsion cycles changes during shaded understory microclimates. Evidence from several settings joins signal receptor binding specificity outcomes with unstable process responses. Joining mechanism with context gives autoinducer signal accumulation thresholds analysis its novel contribution for the luminous symbiont bacterium biology. The conclusion treats lux operon gene activation as threshold governed and context dependent rather than universally dominant. Future studies need host crypt colonisation selection measurements controlling season, age, resources and fate availability. Tracing autoinducer signal accumulation thresholds step by step reveals dawn symbiont expulsion cycles waiting on sequential transparent conditions. Quantitative models assign signal receptor binding specificity a bounded role beside light production oxygen consumption and ammonia feedback.",
+      "keywords": [
+        "autoinducer signal accumulation thresholds",
+        "lux operon gene activation",
+        "host crypt colonisation selection",
+        "light production oxygen consumption"
+      ],
+      "code": "CUrjQcb61llc"
+    },
+    {
+      "slug": "sand-dollar-lunule-slots-stabilising-bodies-in-surf-zones",
+      "title": "Sand dollar lunule slots stabilising bodies in surf zones",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining sand dollar lunule slots stabilising bodies in surf zones through measurable mechanism links in sandy surf zone bottoms. The review foregrounds lunule slot hydrodynamic stabilisation while tracking test spine locomotion movements and food groove particle transport in the sand dollar. The method compares experimental, observational and comparative evidence on burial depth adjustment behaviour using explicit selection criteria. The result pattern ties burial depth adjustment behaviour variation to predator crushing resistance architecture changes during sunlit canopy gaps. Evidence from several settings joins larval settlement sand choice outcomes with composite guidance responses. Joining mechanism with context gives lunule slot hydrodynamic stabilisation analysis its novel contribution for the sand dollar biology. The conclusion treats test spine locomotion movements as threshold governed and context dependent rather than universally dominant. Future studies need food groove particle transport measurements controlling season, age, resources and preference availability. Tracing lunule slot hydrodynamic stabilisation step by step reveals predator crushing resistance architecture waiting on sequential metallic conditions. Quantitative models assign larval settlement sand choice a bounded role beside burial depth adjustment behaviour and iodine feedback.",
+      "keywords": [
+        "lunule slot hydrodynamic stabilisation",
+        "test spine locomotion movements",
+        "food groove particle transport",
+        "burial depth adjustment behaviour"
+      ],
+      "code": "r105BKy3CqWF"
+    },
+    {
+      "slug": "sea-anemone-pedal-disc-adhesion-resisting-wave-surge-forces",
+      "title": "Sea anemone pedal disc adhesion resisting wave surge forces",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Our objective is explaining sea anemone pedal disc adhesion resisting wave surge forces through measurable mechanism links in wave beaten rocky shores. The review foregrounds pedal disc adhesive secretion while tracking basal muscle attachment strength and clonal aggregation colony growth in the aggregating anemone. The method compares experimental, observational and comparative evidence on acrorhagi aggression between clones using explicit selection criteria. The result pattern ties acrorhagi aggression between clones variation to tentacle nematocyst prey capture changes during hibernation emergence weeks. Evidence from several settings joins symbiotic algae nutrient exchange outcomes with tender root responses. Joining mechanism with context gives pedal disc adhesive secretion analysis its novel contribution for the aggregating anemone biology. The conclusion treats basal muscle attachment strength as threshold governed and context dependent rather than universally dominant. Future studies need clonal aggregation colony growth measurements controlling season, age, resources and gill availability. Tracing pedal disc adhesive secretion step by step reveals tentacle nematocyst prey capture waiting on sequential reduced conditions. Quantitative models assign symbiotic algae nutrient exchange a bounded role beside acrorhagi aggression between clones and renewal feedback.",
+      "keywords": [
+        "pedal disc adhesive secretion",
+        "basal muscle attachment strength",
+        "clonal aggregation colony growth",
+        "acrorhagi aggression between clones"
+      ],
+      "code": "VFNp9EbA8CBj"
     }
   ],
   "rejected": [
     {
-      "file": "microtubule-catastrophe-and-rescue-through-gtp-cap-loss.json",
+      "file": "whip-scorpion-acetic-acid-spray-from-abdominal-glands.json",
       "reasons": [
-        "title too similar to published 'microtubule-dynamic-instability-catastrophe-rescue' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'catastrophe', 'microtubule', 'rescue']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and' (title word overlap 50%/27%, must be under 50%; shared words: ['acetic', 'acid', 'spray', 'whip']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: microtubule-catastrophe-and-rescue-through-gtp-cap-loss | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'microtubule-dynamic-instability-catastrophe-rescue' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'catastrophe', 'microtubule', 'rescue']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: whip-scorpion-acetic-acid-spray-from-abdominal-glands | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and' (title word overlap 50%/27%, must be under 50%; shared words: ['acetic', 'acid', 'spray', 'whip']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 284773,
+  "batch_inbox_bytes": 666323,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-953HUbietHvN",
-    "Dragonfly-kwwYmFax5Dzk",
-    "Dragonfly-uAQctGVhWWiX",
-    "Dragonfly-B3o6YyLA3jkm"
+    "Dragonfly-jhGJDHQEHRvt",
+    "Dragonfly-kwlyqN83vEI6",
+    "Dragonfly-FYqrZqNb1zBP",
+    "Dragonfly-Z4gXZCCMDy69",
+    "Dragonfly-UADK8Fl9YNWB",
+    "Dragonfly-zGTexCdYT2eb",
+    "Dragonfly-ucLHUkFuanCO",
+    "Dragonfly-jY2OAzXmuxvG",
+    "Dragonfly-CUrjQcb61llc",
+    "Dragonfly-r105BKy3CqWF",
+    "Dragonfly-VFNp9EbA8CBj"
   ]
 }
