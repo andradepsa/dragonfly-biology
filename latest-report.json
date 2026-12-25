@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "root-pressure-guttation-droplets-leaf-margins",
-      "title": "Root pressure pushes guttation droplets from leaf margins before dawn",
+      "slug": "a-shoot-tip-holds-axillary-buds-dormant-through-auxin-and-strigolactones",
+      "title": "A shoot tip holds axillary buds dormant through auxin and strigolactones",
       "discipline": "Biology",
-      "bncc": "EM13CNT202",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:10:00Z",
-      "published_long": "25 December 2026, 21:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how root pressure pushes guttation droplets from leaf margins before dawn, and to explain why a plant that usually pulls water upward sometimes pushes it out at the edges. The method reviews plant water relations, xylem transport and hydathode research, then applies a declared protocol that follows water from soil through roots to leaf margin pores during a humid night. The result shows that guttation appears when transpiration is low, soil is moist and root ion uptake builds positive pressure, forcing xylem sap through hydathodes as droplets that later evaporate and leave mineral crusts. Evidence from comparative studies indicates that guttation relieves pressure, moves nutrients and can also invite pathogens or lose solutes. The conclusion is that root pressure, hydathode anatomy and night conditions together explain guttation, and that reading droplets correctly prevents confusion with dew, disease, spray residue or simple leakage in gardens, greenhouses and field crops.",
+      "published_at": "2026-12-25T22:20:00Z",
+      "published_long": "25 December 2026, 22:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how a shoot tip holds axillary buds dormant through auxin and strigolactones. The method reviews hormonal, sugar, and genetic research on shoot branching under a declared protocol. The protocol separates auxin transport, second messengers, bud activation, and environmental modulation. The result is that apical dominance is a network decision, not a single hormone command. Auxin from the tip promotes strigolactone synthesis and suppresses cytokinin supply. Strigolactones act in buds to restrain outgrowth. Cytokinins and sugars promote activation when tip control weakens. Buds also need auxin export capacity to sustain growth once released. The conclusion is that branching emerges from competing signals integrated inside each bud. Pruning, light, nutrients, and genotype shift that integration. Naming the network explains why removing a tip sometimes releases many branches and sometimes releases none. That prediction can be tested by pruning matched shoots under different light, nutrient, and reserve conditions.",
       "keywords": [
-        "guttation",
-        "root pressure",
-        "hydathodes",
-        "xylem sap",
-        "leaf margins"
+        "apical dominance",
+        "axillary buds",
+        "auxin",
+        "strigolactones",
+        "shoot branching"
       ],
-      "code": "nbeCQQtIGYMv"
-    },
-    {
-      "slug": "shark-skeleton-cartilage-tesserae-stiffen-jaws",
-      "title": "A shark skeleton remains cartilage while mineralised tesserae stiffen its jaws",
-      "discipline": "Biology",
-      "bncc": "EM13CNT201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:34:00Z",
-      "published_long": "25 December 2026, 21:34 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a shark skeleton remains cartilage while mineralised tesserae stiffen its jaws, and to explain why a flexible skeleton can still bite with force. The method reviews chondrichthyan skeletal biology, tesserae microstructure research and feeding biomechanics, then applies a declared protocol that follows load from jaw muscles through tessellated cartilage to teeth and prey. The result shows that tesserae act as mineralised tiles in a compliant matrix, raising stiffness and strength where loads concentrate while preserving flexibility, growth and repair elsewhere. Evidence from comparative studies indicates that tessellation varies by species, body region and life stage according to mechanical demand. The conclusion is that cartilage, tesserae and jaw suspension together explain shark feeding performance, and that reading the skeleton as engineered composite prevents the error of calling cartilage simply primitive, unfinished or weak in feeding, swimming, growth, swimming efficiency or lifelong repair of feeding structures.",
-      "keywords": [
-        "shark skeleton",
-        "tesserae",
-        "cartilage",
-        "jaw mechanics",
-        "biomaterials"
-      ],
-      "code": "iVU0R2uE4zLY"
+      "code": "mI6wO5GJ5yHj"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97217,
+  "batch_inbox_bytes": 50709,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-nbeCQQtIGYMv",
-    "Dragonfly-iVU0R2uE4zLY"
+    "Dragonfly-mI6wO5GJ5yHj"
   ]
 }
