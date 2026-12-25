@@ -1,28 +1,8 @@
 {
   "approved": [
     {
-      "slug": "hibernating-bear-preserves-muscle-recycles-urea",
-      "title": "A hibernating bear preserves muscle for months while recycling urea nitrogen",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how hibernating bears preserve muscle and recycle urea nitrogen during months without food or urination. The method is a synthesis of research on bear physiology, protein metabolism, gut microbes and seasonal energy balance. The result is that bears suppress protein breakdown, reuse nitrogen for amino acid synthesis and emerge with strength largely intact. Evidence from field and laboratory studies shows reduced muscle atrophy compared with inactive humans, alongside major changes in fat metabolism and insulin sensitivity. The conclusion is that hibernation is controlled metabolic reprogramming rather than simple sleep or starvation. Therefore bears offer a natural model for protecting muscle during immobility, illness and spaceflight, while also showing how evolution can turn waste nitrogen into a resource when winter closes the forest and food disappears for months at a time. The review also considers maternal lactation, bone and cardiovascular protection, den disturbance and climate change, because winter survival depends on autumn preparation and quiet habitat as much as cellular mechanisms.",
-      "keywords": [
-        "hibernating bear",
-        "muscle preservation",
-        "urea recycling",
-        "protein metabolism",
-        "metabolic reprogramming"
-      ],
-      "code": "osgTeH0v4IRb"
-    },
-    {
-      "slug": "octopus-edits-rna-cold-water-nerve-proteins",
-      "title": "An octopus edits RNA in cold water and retunes nerve proteins",
+      "slug": "male-pufferfish-builds-sand-circles-seabed",
+      "title": "A male pufferfish builds huge sand circles on the seabed to attract a mate",
       "discipline": "Biology",
       "bncc": "EM13CNT201",
       "article_type": "review",
@@ -30,27 +10,34 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how octopuses edit RNA in nervous tissue and why cold water changes that editing. The method is a synthesis of research on adenosine to inosine recoding, ion channels, cephalopod genomics and temperature dependent proteome change. The result is that RNA editing lets an octopus alter nerve proteins without changing the DNA sequence in every cell. Evidence shows extensive recoding in coleoid cephalopods and rapid adjustment of editing levels when temperature shifts. The conclusion is that editing trades genomic flexibility for proteomic plasticity in animals with complex brains. Therefore cold water octopuses reveal an evolutionary strategy in which information is revised after transcription, allowing nerves to keep working as seasons change while the genome remains comparatively conservative around heavily edited sites. The review also considers arm nerve cords, climate warming, immune functions and biomedical translation, because editing links molecular regulation to behaviour, ecology and the limits of plasticity under rapid environmental change.",
+      "abstract": "The objective of this review is to explain why a male pufferfish builds huge geometric sand circles on the seabed. The method is a synthesis of research on Torquigener albomaculosus, sexual selection, nest construction and female choice in fishes. The result is that the circles function as extended courtship structures that advertise male effort, condition and nest quality. Evidence shows that males spend days shaping ridges and valleys, decorate the centre with shell fragments and maintain the structure until spawning. The conclusion is that the sand circle links architecture, signalling and reproduction in a single reproductive strategy. Therefore the behaviour should not be read as decoration alone. It is a costly, repeatable display whose geometry may help females assess males while also preparing a protected site for eggs on the seabed floor. Understanding that architecture also helps protect seabed breeding habitat where males need undisturbed sand, time and safety to complete courtship before females arrive.",
       "keywords": [
-        "RNA editing",
-        "octopus",
-        "adenosine deaminase",
-        "ion channels",
-        "temperature adaptation"
+        "pufferfish",
+        "sand circles",
+        "sexual selection",
+        "female choice",
+        "nest building"
       ],
-      "code": "pLUXVCqGwUmX"
+      "code": "tsw7BGbeKLsk"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "fennec-fox-large-ears-shed-desert-heat.json",
+      "reasons": [
+        "title too similar to published 'fennec-fox-huge-ears-sahara-burrows-and-water-economy' (title word overlap 50%/28%, must be under 50%; shared words: ['ears', 'fennec', 'fox', 'huge', 'sahara']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fennec-fox-large-ears-shed-desert-heat | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fennec-fox-huge-ears-sahara-burrows-and-water-economy' (title word overlap 50%/28%, must be under 50%; shared words: ['ears', 'fennec', 'fox', 'huge', 'sahara']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100394,
+  "batch_inbox_bytes": 102656,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-osgTeH0v4IRb",
-    "Dragonfly-pLUXVCqGwUmX"
+    "Dragonfly-tsw7BGbeKLsk"
   ]
 }
