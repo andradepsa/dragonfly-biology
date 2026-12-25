@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "reindeer-eyes-change-colour-winter-darkness",
-      "title": "Reindeer eyes change colour with the seasons to cope with Arctic winter darkness",
+      "slug": "young-salmon-changes-body-river-sea-migration",
+      "title": "A young salmon changes its whole body before migrating from river to sea",
       "discipline": "Biology",
-      "bncc": "EM13CNT202",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how reindeer eyes change colour with the seasons in Arctic light conditions. The method is a synthesis of research on the tapetum lucidum, retinal reflection, ultraviolet vision and circadian adaptation in Rangifer tarandus. The result is that the reflective layer behind the retina shifts from gold in summer to blue in winter, increasing sensitivity during prolonged darkness. Evidence shows that winter pupils remain dilated, pressure changes alter collagen spacing in the tapetum and reflected wavelengths shift accordingly. The conclusion is that seasonal eye colour is an adaptive optical adjustment rather than a change in iris pigment. Therefore reindeer vision illustrates how anatomy, physics and ecology interact. The same eye that protects against bright summer light becomes more sensitive when winter twilight, snow reflection and ultraviolet contrasts govern foraging and predator detection. That seasonal flexibility may also make reindeer sensitive to artificial light introduced into winter grazing lands.",
+      "abstract": "The objective of this review is to explain how a young salmon changes its body before migrating from river to sea. The method is a synthesis of research on smoltification, gill ion transport, endocrine control and osmoregulation in salmonid fishes. The result is that smoltification is a coordinated transformation of appearance, behaviour, metabolism and salt balance in preparation for seawater. Evidence shows that photoperiod and hormones remodel gill chloride cells, increase sodium potassium ATPase activity and reverse the direction of ion regulation. The conclusion is that migration succeeds only when internal preparation matches environmental timing. Therefore a salmon does not simply swim downstream and adapt on arrival. It rebuilds its physiology in freshwater so that the ocean, which would kill an unprepared juvenile, becomes a habitat for growth. Protecting migration timing, estuary habitat and river flow is therefore as important as protecting adult salmon returning to spawn in home rivers.",
       "keywords": [
-        "reindeer eyes",
-        "tapetum lucidum",
-        "Arctic vision",
-        "seasonal adaptation",
-        "ultraviolet"
+        "salmon smoltification",
+        "osmoregulation",
+        "gill ion transport",
+        "migration",
+        "seawater adaptation"
       ],
-      "code": "BJu36eyXiQQ4"
+      "code": "oQnaFxiG3qfv"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 52196,
+  "batch_inbox_bytes": 53927,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-BJu36eyXiQQ4"
+    "Dragonfly-oQnaFxiG3qfv"
   ]
 }
