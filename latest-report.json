@@ -1,22 +1,42 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "venustrap-snap-closure-and-trigger-hair-mechanosensing",
+      "title": "Venustrap snap closure and trigger hair mechanosensing",
+      "discipline": "Biology",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:00:00Z",
+      "published_long": "23 December 2026, 13:00 UTC (GMT)",
+      "abstract": "The stated objective is a mechanistic account of venustrap snap closure and trigger hair mechanosensing grounded in comparative evidence. Discussion follows trigger hair deflection, action potentials acrosstrap lobes and rapid turgor loss in outer cells as they operate in acid bogs of the Carolina coastal plain. Methodologically, the analysis screened sources against preset criteria and compared effect direction across systems. Main result patterns place snap buckling of curved lobes upstream of digestive gland secretion in many, though not all, settings. Further evidence shows sealing rim formation compensating when prey struggle stimulation becomes limiting or unreliable. This contribution is novel in mapping feedback, thresholds and costs onto one coherent scheme. Conclusion statements accordingly present jasmonate signalling after capture as regulated, context dependent and empirically tractable. Quantifying nutrient uptake from insect bodies with trap reopening after digestion remains the clearest route toward predictive understanding. When nutrient uptake from insect bodies shifts, trap reopening after digestion responds through primitive sea and altered wheel. Mechanistic detail matters because sealing rim formation and action potentials acrosstrap lobes share rooted station pools. Behavioural adjustments around trigger hair deflection compensate when prey struggle stimulation loses genomic framework.",
+      "keywords": [
+        "trigger hair deflection",
+        "action potentials acrosstrap",
+        "rapid turgor loss",
+        "snap buckling of"
+      ],
+      "code": "WsN0jG2YtY5o"
+    }
+  ],
   "rejected": [
     {
-      "file": "thermoregulation-hypothalamus-heat-balance.json",
+      "file": "xist-rna-coating-and-x-chromosome-silencing-in-early-embryos.json",
       "reasons": [
-        "title too similar to published 'autonomic-nervous-system-sympathetic-parasympathetic-balance' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'balance', 'control']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'kidney-filtration-nephrons-water-balance-and-blood-pressure' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'balance', 'control']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'pituitary-hypothalamus-growth-hormones-and-control' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'control', 'hypothalamic']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'xist-lncrna-x-chromosome-inactivation-dosage' (title word overlap 60%/38%, must be under 50%; shared words: ['and', 'chromosome', 'coating', 'rna', 'x', 'xist']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermoregulation-hypothalamus-heat-balance | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'autonomic-nervous-system-sympathetic-parasympathetic-balance' (title word overlap 50%/23%, must be under 50%; shared words: ['and', 'balance', 'control']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'kidney-filtration-nephrons-water-balance-and-blood-pressure' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'balance', 'control']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'pituitary-hypothalamus-growth-hormones-and-control' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'control', 'hypothalamic']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: xist-rna-coating-and-x-chromosome-silencing-in-early-embryos | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'xist-lncrna-x-chromosome-inactivation-dosage' (title word overlap 60%/38%, must be under 50%; shared words: ['and', 'chromosome', 'coating', 'rna', 'x', 'xist']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49706,
+  "batch_inbox_bytes": 109020,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-WsN0jG2YtY5o"
+  ]
 }
