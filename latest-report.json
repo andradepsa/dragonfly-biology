@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "camel-oval-red-cells-survive-dehydration-rehydration",
-      "title": "Camel oval red blood cells keep flowing through dehydration and sudden drinking",
+      "slug": "hibernating-bear-preserves-muscle-recycles-urea",
+      "title": "A hibernating bear preserves muscle for months while recycling urea nitrogen",
       "discipline": "Biology",
       "bncc": "EM13CNT202",
       "article_type": "review",
@@ -10,26 +10,47 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how oval red blood cells help camels survive dehydration and rapid drinking in arid environments. The method is a synthesis of research on camel haematology, osmotic fragility, membrane mechanics and desert water balance. The result is that elliptical cells resist swelling, pass through narrow capillaries and maintain circulation when plasma volume changes sharply. Evidence from comparative haematology shows camel erythrocytes tolerate osmotic stress that would rupture rounder cells from many other mammals. The conclusion is that cell shape is part of a whole animal water economy involving kidneys, gut, behaviour and temperature regulation. Therefore the camel red cell illustrates how evolution can solve a plumbing problem at microscopic scale, protecting oxygen delivery when an animal loses water for days and then drinks a large volume in minutes without destroying its blood. The review also considers kidney and gut regulation, temperature cycling, domestication and climate change, because oval cells work inside a whole animal economy that can still fail when water and forage disappear.",
+      "abstract": "The objective of this review is to explain how hibernating bears preserve muscle and recycle urea nitrogen during months without food or urination. The method is a synthesis of research on bear physiology, protein metabolism, gut microbes and seasonal energy balance. The result is that bears suppress protein breakdown, reuse nitrogen for amino acid synthesis and emerge with strength largely intact. Evidence from field and laboratory studies shows reduced muscle atrophy compared with inactive humans, alongside major changes in fat metabolism and insulin sensitivity. The conclusion is that hibernation is controlled metabolic reprogramming rather than simple sleep or starvation. Therefore bears offer a natural model for protecting muscle during immobility, illness and spaceflight, while also showing how evolution can turn waste nitrogen into a resource when winter closes the forest and food disappears for months at a time. The review also considers maternal lactation, bone and cardiovascular protection, den disturbance and climate change, because winter survival depends on autumn preparation and quiet habitat as much as cellular mechanisms.",
       "keywords": [
-        "camel erythrocytes",
-        "oval red blood cells",
-        "osmotic fragility",
-        "dehydration",
-        "desert adaptation"
+        "hibernating bear",
+        "muscle preservation",
+        "urea recycling",
+        "protein metabolism",
+        "metabolic reprogramming"
       ],
-      "code": "L3aMXW8btfjM"
+      "code": "osgTeH0v4IRb"
+    },
+    {
+      "slug": "octopus-edits-rna-cold-water-nerve-proteins",
+      "title": "An octopus edits RNA in cold water and retunes nerve proteins",
+      "discipline": "Biology",
+      "bncc": "EM13CNT201",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how octopuses edit RNA in nervous tissue and why cold water changes that editing. The method is a synthesis of research on adenosine to inosine recoding, ion channels, cephalopod genomics and temperature dependent proteome change. The result is that RNA editing lets an octopus alter nerve proteins without changing the DNA sequence in every cell. Evidence shows extensive recoding in coleoid cephalopods and rapid adjustment of editing levels when temperature shifts. The conclusion is that editing trades genomic flexibility for proteomic plasticity in animals with complex brains. Therefore cold water octopuses reveal an evolutionary strategy in which information is revised after transcription, allowing nerves to keep working as seasons change while the genome remains comparatively conservative around heavily edited sites. The review also considers arm nerve cords, climate warming, immune functions and biomedical translation, because editing links molecular regulation to behaviour, ecology and the limits of plasticity under rapid environmental change.",
+      "keywords": [
+        "RNA editing",
+        "octopus",
+        "adenosine deaminase",
+        "ion channels",
+        "temperature adaptation"
+      ],
+      "code": "pLUXVCqGwUmX"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49844,
+  "batch_inbox_bytes": 100394,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-L3aMXW8btfjM"
+    "Dragonfly-osgTeH0v4IRb",
+    "Dragonfly-pLUXVCqGwUmX"
   ]
 }
