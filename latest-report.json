@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "trained-immunity-innate-memory-epigenetic-reprogramming",
-      "title": "Trained Immunity Reprogrammes Innate Cells for Stronger Secondary Responses",
+      "slug": "blue-blood-on-a-budget-hemocyanin-octopus-jets-rests",
+      "title": "Blue blood on a budget: hemocyanin oxygen loading when an octopus jets and rests",
       "discipline": "Biology",
-      "bncc": "",
+      "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T04:58:00Z",
-      "published_long": "21 December 2026, 04:58 UTC (GMT)",
-      "abstract": "The objective is to examine trained immunity reprogrammes innate cells stronger as a problem linking trained immunity, innate memory and species in monocytes responding to unrelated pathogens. The method is a structured review and analysis comparing mechanism, cytokine concentration and outcomes across recent systems. Evidence shows that BCG vaccination leaves epigenetic marks enhancing cytokine production months later. Results indicate that enhanced responses persisting beyond cell lifespan through progenitors, a pattern that varies with dendritic cell and recruitment. Findings demonstrate stronger effects where parallel conditions align, and weaker or absent effects where habitat constrains trained immunity. The analysis therefore contributes a novel framework connecting trained immunity with innate memory, water table and practical decisions about duration. Conclusion: trained immunity reprogrammes innate cells stronger should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about trained immunity in monocytes responding to unrelated pathogens and comparable settings. Future studies measuring neutralisation potency directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to interleukin, infiltration and migration keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-25T19:10:00Z",
+      "published_long": "25 December 2026, 19:10 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how an octopus loads oxygen onto blue, copper-based hemocyanin and spends that oxygen when it jets, crawls, hunts and rests. Three hearts and a closed circulation look extravagant until the budget is examined: hemocyanin carries less oxygen than haemoglobin in many vertebrates, jet propulsion is powerful but expensive, and gill ventilation must serve both breathing and movement. The method reviews cephalopod physiology, respiratory pigment function and metabolic scaling, then organises evidence into states of rest, crawling, jetting and recovery. The result is a finding that octopus activity is governed by oxygen loading at the gills, delivery by branchial and systemic hearts, and repayment of oxygen debt after bursts. Evidence shows that temperature, body size and activity pattern change the budget sharply. The conclusion is that blue blood is not a curiosity but a constraint that shapes behaviour, habitat choice and vulnerability to warming, low-oxygen water. This novel contribution reframes the three-heart system as an oxygen budget with behavioural consequences, offering diagnostic points for aquarium care, fisheries handling and climate risk assessment.",
       "keywords": [
-        "trained immunity",
-        "innate memory",
-        "plasma cell",
-        "complement",
-        "apoptosis"
+        "octopus circulation",
+        "hemocyanin",
+        "oxygen transport",
+        "jet propulsion",
+        "metabolic budget"
       ],
-      "code": "qMNVkYyDOmrz"
+      "code": "0kRVYk7EMADk"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "grass-carries-fire-further-fuel-continuity-cerrado-seedlings.json",
+      "reasons": [
+        "title too similar to published 'exotic-pasture-grass-invading-native-cerrado-review' (title word overlap 55%/35%, must be under 50%; shared words: ['and', 'cerrado', 'exotic', 'fire', 'grass', 'pasture']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grass-carries-fire-further-fuel-continuity-cerrado-seedlings | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'exotic-pasture-grass-invading-native-cerrado-review' (title word overlap 55%/35%, must be under 50%; shared words: ['and', 'cerrado', 'exotic', 'fire', 'grass', 'pasture']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48335,
+  "batch_inbox_bytes": 96671,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-qMNVkYyDOmrz"
+    "Dragonfly-0kRVYk7EMADk"
   ]
 }
