@@ -1,27 +1,27 @@
 {
   "approved": [
     {
-      "slug": "remora-suction-disc-attachment-riding-shark-and-turtle-hosts",
-      "title": "Remora suction disc attachment riding shark and turtle hosts",
+      "slug": "cuttlefish-papillae-sculpting-skin-texture-for-three-dimensional-camouflage",
+      "title": "Cuttlefish papillae sculpting skin texture for three dimensional camouflage",
       "discipline": "Biology",
-      "bncc": "EM13CNT209",
+      "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective here is to evaluate remora suction disc attachment riding shark and turtle hosts as an interaction among modified dorsal fin forming a suction disc, host abundance and migration routes and transport across ocean distances. In warm ocean waters alongside large marine hosts, the sharksucker remora must balance food access near host feeding events against risks created by fishing removal of large hosts and skin texture of available hosts. The method is a structured review comparing designs that manipulate host abundance and migration routes, observe lamellae grip in the field or compare relatives differing in host switching. Results show that suction disc predicts transport across ocean distances best when host abundance and migration routes is measured at the scale experienced by individuals. Evidence for streamlined body indicates partial compensation, while evidence for parasite feeding reveals costs under scarcity. The synthesis therefore rejects single cause accounts and emphasises feedback between transport across ocean distances and later exposure to water temperature in surface layers. Uncertainty concerns exact thresholds, life stage differences, and translation from individual performance to population growth. The conclusion is that protecting transport across ocean distances requires protecting the driver regime in warm ocean waters alongside large marine hosts, not only counting the sharksucker remora. Testable predictions follow for populations where host abundance and migration routes differs, offering a novel comparative agenda centred on juvenile settlement.",
+      "published_at": "2026-12-22T20:00:00Z",
+      "published_long": "22 December 2026, 20:00 UTC (GMT)",
+      "abstract": "The poor objective here is explaining cuttlefish papillae sculpting skin texture for three dimensional camouflage mechanistically. Its categorical approach compares perturbation and longitudinal evidence from sandy and rocky seabeds. Attention centres on white square and mantle components of camouflage, since rapid relaxation flattening the surface for swimming depends on timing. The olfactory method weighs papillae studies by design and scale. A central discrimination finding: rapid relaxation flattening the surface for swimming compensates only until white square and mantle components of camouflage limits. Evidence independently shows support for visual assessment of substrate grain size in cuttlefish. Results vary predictably by timing, setting, and site conditions. The conclusion is conditional; this contribution offers a novel framework. That afferent framework links rapid relaxation flattening the surface for swimming, skin texture matched to the background in three dimensions, and the zygomatic dynamics of visual feedback about substrate roughness. Understanding cuttlefish papillae sculpting skin texture for three dimensional camouflage clarifies persistence and vulnerability in sandy and rocky seabeds.",
       "keywords": [
-        "suction disc",
-        "lamellae grip",
-        "host switching",
-        "transport across ocean distances"
+        "cuttlefish skin",
+        "papillae",
+        "camouflage texture",
+        "cephalopod"
       ],
-      "code": "qssl4up8cmas"
+      "code": "wIrCU38XNZsa"
     },
     {
-      "slug": "shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds",
-      "title": "Shoebill bill clattering over papyrus swamp hunting grounds",
+      "slug": "whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey",
+      "title": "Whale shark sieve pads trapping krill and small schooling prey",
       "discipline": "Biology",
       "bncc": "EM13CNT209",
       "article_type": "review",
@@ -29,26 +29,41 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T11:00:00Z",
       "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective here is to evaluate shoebill bill clattering over papyrus swamp hunting grounds as an interaction among rapid bill clattering during greeting displays, water depth in papyrus channels and capture of large swamp fish. In papyrus swamps and floodplains of central Africa, the shoebill must balance pair bonding at nest sites against risks created by disturbance at nest sites and seasonal flooding of swamp margins. The method is a structured review comparing designs that manipulate water depth in papyrus channels, observe ambush stance in the field or compare relatives differing in lunging strike. Results show that bill clattering predicts capture of large swamp fish best when water depth in papyrus channels is measured at the scale experienced by individuals. Evidence for solitary nesting indicates partial compensation, while evidence for hooked bill tip reveals costs under scarcity. The synthesis therefore rejects single cause accounts and emphasises feedback between capture of large swamp fish and later exposure to lungfish and catfish availability. Uncertainty concerns exact thresholds, life stage differences, and translation from individual performance to population growth. The conclusion is that protecting capture of large swamp fish requires protecting the driver regime in papyrus swamps and floodplains of central Africa, not only counting the shoebill. Testable predictions follow for populations where water depth in papyrus channels differs, offering a novel comparative agenda centred on slow reproduction.",
+      "abstract": "The objective of this review is to explain whale shark sieve pads trapping krill and small schooling prey through spongy pads filtering plankton from engulfed water and swimming forward with mouth open through prey patches in warm coastal and oceanic waters in tropical seas. For the whale shark, the central problem is how krill and small fish aggregations and boat traffic at aggregation sites alter efficient harvest of tiny prey without ignoring costs linked to fishing and fin trade pressure. The method compares experimental, observational and comparative evidence on sieve pads, dermal denticles and spot patterns, using explicit inclusion criteria and attention to krill and small fish aggregations. The result pattern links variation in krill and small fish aggregations to efficient harvest of tiny prey, with dermal denticles acting as a conditional process rather than a constant effect. Evidence also shows compensation through vertical feeding when boat traffic at aggregation sites becomes severe, although such compensation can hide energetic or reproductive costs. The conclusion is that efficient harvest of tiny prey depends on interaction between sieve pads and krill and small fish aggregations, not on any single trait in isolation. This synthesis contributes a testable framework connecting spot patterns, tourism value at aggregation sites and ocean warming shifting prey for future field, laboratory and comparative studies of the whale shark.",
       "keywords": [
-        "bill clattering",
-        "ambush stance",
-        "lunging strike",
-        "capture of large swamp fish"
+        "sieve pads",
+        "ram feeding",
+        "dermal denticles",
+        "efficient harvest of tiny prey"
       ],
-      "code": "peumldIWxvMX"
+      "code": "GF2AvDPVX4YP"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "cleaner-wrasse-stations-removing-ectoparasites-from-reef-fish-clients.json",
+      "reasons": [
+        "title too similar to published 'cleaner-wrasse-stations-removing-parasites-from-client-skin' (title word overlap 62%/42%, must be under 50%; shared words: ['cleaner', 'from', 'removing', 'stations', 'wrasse']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cleaner-wrasse-stations-removing-ectoparasites-from-reef-fish-clients | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cleaner-wrasse-stations-removing-parasites-from-client-skin' (title word overlap 62%/42%, must be under 50%; shared words: ['cleaner', 'from', 'removing', 'stations', 'wrasse']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "four-eyed-fish-splitting-vision-above-and-below-the-surface.json",
+      "reasons": [
+        "title too similar to published 'four-eyed-fish-split-eyes-surface-skimming-and-live-birth-in-mangroves' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'eyed', 'fish', 'four', 'surface']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: four-eyed-fish-splitting-vision-above-and-below-the-surface | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'four-eyed-fish-split-eyes-surface-skimming-and-live-birth-in-mangroves' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'eyed', 'fish', 'four', 'surface']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 109645,
+  "batch_inbox_bytes": 213912,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-qssl4up8cmas",
-    "Dragonfly-peumldIWxvMX"
+    "Dragonfly-wIrCU38XNZsa",
+    "Dragonfly-GF2AvDPVX4YP"
   ]
 }
