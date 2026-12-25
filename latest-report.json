@@ -1,20 +1,148 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "bioluminescent-dinoflagellate-flashes-deter-grazing-copepods-at-night",
+      "title": "Bioluminescent dinoflagellate flashes deter grazing copepods at night",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:25:00Z",
+      "published_long": "25 December 2026, 21:25 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how bioluminescent dinoflagellate flashes deter grazing copepods at night. The method reviews bioluminescence ecology and grazer behaviour research under a declared protocol. The protocol separates flash production, copepod contact, rejection, escape jumps, predator attraction, and competitive effect. The result is that a brief flash protects the individual cell and can endanger its grazer. Copepods reject flashing cells, feed elsewhere, and jump in ways that attract their own predators. Induced bioluminescence therefore gives dinoflagellates a competitive edge over non flashing prey. The conclusion is that startle defence is primary, burglar alarm effects are secondary, and light pollution threatens the signal. Dark nights are habitat for plankton defence. Protecting coastal darkness, monitoring bloom toxicity, and measuring grazer behaviour together will show whether that defence still works under warming, eutrophication, and artificial light at night. That evidence should guide coastal lighting, bloom monitoring, and plankton teaching in coming years.",
+      "keywords": [
+        "dinoflagellate flashes",
+        "copepod grazing",
+        "burglar alarm",
+        "induced defence",
+        "night plankton"
+      ],
+      "code": "NPmKiZdAoIR1"
+    },
+    {
+      "slug": "bracken-fern-litter-leaches-compounds-that-suppress-competing-seedlings",
+      "title": "Bracken fern litter leaches compounds that suppress competing seedlings",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:30:00Z",
+      "published_long": "25 December 2026, 21:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how bracken fern litter leaches compounds that suppress competing seedlings. The method reviews allelopathy, bracken ecology, and forest regeneration research under a declared protocol. The protocol separates litter chemistry, shade, rhizome competition, soil legacy, seedling stage, and species sensitivity. The result is that chemical suppression is real but conditional, and rarely acts alone. Extracts inhibit germination strongly in laboratory assays. Field effects are weaker, species specific, and entangled with shade and litter depth. Pioneer trees suffer most, late successional species sometimes benefit. The conclusion is that bracken acts as an ecological filter arresting succession through combined chemical, physical, and competitive effects. Restoration must remove litter, rhizomes, and shade together, then assist desired seedlings through the vulnerable stage. Site diagnosis of litter depth, rhizome density, seed source, and compound dose should therefore precede any cutting, spraying, planting, or grazing prescription in bracken dominated land.",
+      "keywords": [
+        "bracken fern",
+        "allelopathy",
+        "litter leachate",
+        "seedling suppression",
+        "arrested succession"
+      ],
+      "code": "FqTxupoAA4tk"
+    },
+    {
+      "slug": "transposon-mobilisation-genome-size-expansion",
+      "title": "Transposable Elements Expand Genomes Through Copy and Paste Mobilisation",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T00:44:00Z",
+      "published_long": "21 December 2026, 00:44 UTC (GMT)",
+      "abstract": "The objective is to examine transposable elements expand genomes copy paste as a problem linking transposon mobilisation, genome size and transport in maize genomes dominated by retrotransposon sequences. The method is a structured review and analysis comparing mechanism, recombination rate in centimorgans and outcomes across discrete systems. Evidence shows that retrotransposons reverse transcribe their RNA into new insertions that accumulate when silencing weakens. Results indicate that transposons forming over 80 percent of some plant genomes, a pattern that varies with phenotype and stage. Findings demonstrate stronger effects where coastal conditions align, and weaker or absent effects where estimate constrains transposon mobilisation. The analysis therefore contributes a novel framework connecting transposon mobilisation with genome size, colony and practical decisions about migration. Conclusion: transposable elements expand genomes copy paste should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about transposon mobilisation in maize genomes dominated by retrotransposon sequences and comparable settings. Future studies measuring mutation rate per generation directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "keywords": [
+        "transposon mobilisation",
+        "genome size",
+        "chromatin",
+        "acetylation",
+        "polymerase"
+      ],
+      "code": "AxEAB0QAcQ5O"
+    },
+    {
+      "slug": "trichome-defence-herbivore-deterrence-chemistry",
+      "title": "Glandular Trichomes Deter Herbivores with Stored Defensive Chemistry",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T02:34:00Z",
+      "published_long": "21 December 2026, 02:34 UTC (GMT)",
+      "abstract": "The objective is to examine glandular trichomes deter herbivores stored defensive as a problem linking trichome defence, herbivore deterrence and equilibrium in tomato leaves resisting caterpillar feeding. The method is a structured review and analysis comparing mechanism, photosynthetic rate and outcomes across marine systems. Evidence shows that hair like structures rupture to release sticky terpenes and toxins onto insect mouthparts. Results indicate that trichome density increasing after jasmonate signalling, a pattern that varies with guard cell and identity. Findings demonstrate stronger effects where linear conditions align, and weaker or absent effects where slope constrains trichome defence. The analysis therefore contributes a novel framework connecting trichome defence with herbivore deterrence, fragmentation and practical decisions about sensitivity. Conclusion: glandular trichomes deter herbivores stored defensive should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about trichome defence in tomato leaves resisting caterpillar feeding and comparable settings. Future studies measuring growth rate per day directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to pollen, keratin and treatment keeps interpretation grounded in observable biology.",
+      "keywords": [
+        "trichome defence",
+        "herbivore deterrence",
+        "meristem",
+        "embryo",
+        "pollen"
+      ],
+      "code": "nkkwA0QL6uuQ"
+    }
+  ],
   "rejected": [
     {
-      "file": "transitional-fossils-tetrapod-origins.json",
+      "file": "biology-anatomy-neuroscience-urban-neighbourhoods-history-and-development-82.json",
       "reasons": [
-        "title too similar to published 'speciation-isolation-divergence-and-new-species' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'of', 'origin', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'neighbourhoods', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transitional-fossils-tetrapod-origins | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'speciation-isolation-divergence-and-new-species' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'of', 'origin', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-anatomy-neuroscience-urban-neighbourhoods-history-and-development-82 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'neighbourhoods', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-bacteria-neuroscience-summer-schools-history-and-development-80.json",
+      "reasons": [
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-bacteria-neuroscience-summer-schools-history-and-development-80 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-cells-reproduction-maker-spaces-history-and-development-84.json",
+      "reasons": [
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-cells-reproduction-maker-spaces-history-and-development-84 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-fungi-neuroscience-secondary-schools-history-and-development-81.json",
+      "reasons": [
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-fungi-neuroscience-secondary-schools-history-and-development-81 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-homeostasis-neuroscience-open-courses-history-and-development-83.json",
+      "reasons": [
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-homeostasis-neuroscience-open-courses-history-and-development-83 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-viruses-neuroscience-tutoring-programmes-history-and-development-79.json",
+      "reasons": [
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-viruses-neuroscience-tutoring-programmes-history-and-development-79 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'neuroscience']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49479,
+  "batch_inbox_bytes": 491645,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-NPmKiZdAoIR1",
+    "Dragonfly-FqTxupoAA4tk",
+    "Dragonfly-AxEAB0QAcQ5O",
+    "Dragonfly-nkkwA0QL6uuQ"
+  ]
 }
