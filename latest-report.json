@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "young-salmon-changes-body-river-sea-migration",
-      "title": "A young salmon changes its whole body before migrating from river to sea",
+      "slug": "mould-forgotten-orange-school-lunchbox-pocket",
+      "title": "Mould on a forgotten orange inside a school lunchbox pocket",
       "discipline": "Biology",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how a young salmon changes its body before migrating from river to sea. The method is a synthesis of research on smoltification, gill ion transport, endocrine control and osmoregulation in salmonid fishes. The result is that smoltification is a coordinated transformation of appearance, behaviour, metabolism and salt balance in preparation for seawater. Evidence shows that photoperiod and hormones remodel gill chloride cells, increase sodium potassium ATPase activity and reverse the direction of ion regulation. The conclusion is that migration succeeds only when internal preparation matches environmental timing. Therefore a salmon does not simply swim downstream and adapt on arrival. It rebuilds its physiology in freshwater so that the ocean, which would kill an unprepared juvenile, becomes a habitat for growth. Protecting migration timing, estuary habitat and river flow is therefore as important as protecting adult salmon returning to spawn in home rivers.",
+      "published_at": "2026-12-25T21:23:00Z",
+      "published_long": "25 December 2026, 21:23 UTC (GMT)",
+      "abstract": "The objective of this review is to examine mould on a forgotten orange inside a school lunchbox pocket, where fungi convert neglect into a biology lesson. The method compares sealed and ventilated lunchboxes, weekly washing and holiday forgetting through declared spoilage scenarios. Results show that warmth, moisture and a bruised peel decide how fast green mould colonises the fruit. Evidence indicates that opening the pocket releases the spore cloud that hygiene routines exist to prevent. The conclusion is that the mouldy orange teaches fungal life cycles better than a diagram, provided disposal is safe. A novel contribution is a lunchbox audit counting forgotten fruit before it becomes a hazard. Therefore schools should teach washing routines and safe disposal alongside fungal biology. The review links mycology, food safety and school practice, showing how one orange maps the boundary between curiosity and contamination. Days to visible mould, patch diameter, spore release and forgotten fruit waste are counted for each lunchbox condition.",
       "keywords": [
-        "salmon smoltification",
-        "osmoregulation",
-        "gill ion transport",
-        "migration",
-        "seawater adaptation"
+        "mould",
+        "fungi",
+        "food spoilage",
+        "lunchbox",
+        "spores"
       ],
-      "code": "oQnaFxiG3qfv"
+      "code": "nNHt1yAU969C"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "fungal-growth-damp-cardboard-market-storage-rooms.json",
+      "reasons": [
+        "title too similar to published 'damp-bathrooms-mould-ventilation-spore-exposure-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'damp', 'growth', 'spore']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fungal-growth-damp-cardboard-market-storage-rooms | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'damp-bathrooms-mould-ventilation-spore-exposure-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'damp', 'growth', 'spore']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 53927,
+  "batch_inbox_bytes": 95555,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-oQnaFxiG3qfv"
+    "Dragonfly-nNHt1yAU969C"
   ]
 }
