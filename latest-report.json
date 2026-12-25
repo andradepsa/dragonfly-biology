@@ -1,36 +1,56 @@
 {
   "approved": [
     {
-      "slug": "frog-carrying-tadpoles-to-water-on-its-back",
-      "title": "A frog carrying its tadpoles to water on its back",
+      "slug": "duck-sheds-flight-feathers-hides-quills-regrow",
+      "title": "A duck sheds every flight feather at once and hides while quills regrow",
       "discipline": "Biology",
       "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:18:00Z",
-      "published_long": "25 December 2026, 21:18 UTC (GMT)",
-      "abstract": "The objective of this review is to explain a frog carrying its tadpoles to water on its back as parental care shaped by drying land, scattered pools and predation risk. The method compares amphibian parental care research, transport behaviour, pool choice and habitat threats, focusing on the journey from eggs laid away from water to release in a suitable nursery pool. The result shows that back carrying links terrestrial egg laying safety with aquatic larval development, but success depends on moisture, distance, pool persistence and adult survival. The conclusion offers a new framework, the tadpole journey audit, whose contribution is a field checklist for observing transport without disturbance and protecting the small waters that complete the journey. Egg site shade, transport corridor moisture, host plants, pool variety, clean water and non invasive observation are treated as connected protection duties for students, guides and land managers. Metamorphosis from a persistent clean pool, not arrival alone, is proposed as the success criterion for the whole tadpole journey.",
+      "published_at": "2026-12-25T21:22:00Z",
+      "published_long": "25 December 2026, 21:22 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a duck sheds every flight feather at once and hides while quills regrow, and to explain why losing flight can be a successful life history strategy. The method reviews waterfowl moult research, feather growth physiology and predation ecology, then applies a declared protocol that follows one duck from breeding through simultaneous wing moult to renewed flight. The result shows that synchronous shedding shortens the vulnerable period, concentrates feather growth into a food rich season and forces habitat choices that balance safety, nutrition and concealment. Evidence from comparative studies indicates that flightless ducks select shallow wetlands, dense cover and reliable food while protein and energy demands peak. The conclusion is that simultaneous moult, feather replacement and hiding behaviour together explain duck survival, and that protecting quiet moulting wetlands, shallow feeding areas and dense escape cover protects a stage as critical as breeding, staging or migration itself.",
       "keywords": [
-        "frog",
-        "tadpole transport",
-        "parental care",
-        "ephemeral water",
-        "amphibian ecology",
-        "habitat protection"
+        "duck moult",
+        "flight feathers",
+        "simultaneous moult",
+        "wetland refuge",
+        "feather growth"
       ],
-      "code": "LTbsdtg4Hdzw"
+      "code": "7C1qidvWAJEI"
+    },
+    {
+      "slug": "firefly-lanterns-flash-species-code-luciferin",
+      "title": "Firefly lanterns flash a species code written in luciferin chemistry",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:58:00Z",
+      "published_long": "25 December 2026, 20:58 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how firefly lanterns flash a species code written in luciferin chemistry, and to explain why a light signal must be chemically expensive, precisely timed and honestly readable. The method reviews bioluminescence biochemistry, flash communication research and sexual selection theory, then applies a declared protocol that follows one signal from luciferin oxidation in lantern cells to female response in darkness. The result shows that the flash code works because enzyme control, oxygen gating and neural timing convert a costly chemical reaction into a brief, species specific pulse that rivals and predators can also read. Evidence from comparative studies indicates that signal duration, interval and colour carry identity while predatory mimicry exploits the same code. The conclusion is that luciferin chemistry, lantern anatomy and flash timing together explain firefly communication, and that protecting dark habitats, moist breeding ground and unlit display meadows protects the code itself for future generations of signallers and receivers.",
+      "keywords": [
+        "firefly",
+        "luciferin",
+        "bioluminescence",
+        "flash communication",
+        "species code"
+      ],
+      "code": "ke12OOfovYCp"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50141,
+  "batch_inbox_bytes": 95888,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LTbsdtg4Hdzw"
+    "Dragonfly-7C1qidvWAJEI",
+    "Dragonfly-ke12OOfovYCp"
   ]
 }
