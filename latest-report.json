@@ -1,12 +1,36 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "frog-carrying-tadpoles-to-water-on-its-back",
+      "title": "A frog carrying its tadpoles to water on its back",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:18:00Z",
+      "published_long": "25 December 2026, 21:18 UTC (GMT)",
+      "abstract": "The objective of this review is to explain a frog carrying its tadpoles to water on its back as parental care shaped by drying land, scattered pools and predation risk. The method compares amphibian parental care research, transport behaviour, pool choice and habitat threats, focusing on the journey from eggs laid away from water to release in a suitable nursery pool. The result shows that back carrying links terrestrial egg laying safety with aquatic larval development, but success depends on moisture, distance, pool persistence and adult survival. The conclusion offers a new framework, the tadpole journey audit, whose contribution is a field checklist for observing transport without disturbance and protecting the small waters that complete the journey. Egg site shade, transport corridor moisture, host plants, pool variety, clean water and non invasive observation are treated as connected protection duties for students, guides and land managers. Metamorphosis from a persistent clean pool, not arrival alone, is proposed as the success criterion for the whole tadpole journey.",
+      "keywords": [
+        "frog",
+        "tadpole transport",
+        "parental care",
+        "ephemeral water",
+        "amphibian ecology",
+        "habitat protection"
+      ],
+      "code": "LTbsdtg4Hdzw"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 50141,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-LTbsdtg4Hdzw"
+  ]
 }
