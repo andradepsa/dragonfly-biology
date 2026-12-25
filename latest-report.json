@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-shoot-tip-holds-axillary-buds-dormant-through-auxin-and-strigolactones",
-      "title": "A shoot tip holds axillary buds dormant through auxin and strigolactones",
+      "slug": "iron-plaque-coats-rice-roots-and-traps-arsenic-in-flooded-paddies",
+      "title": "Iron plaque coats rice roots and traps arsenic in flooded paddies",
       "discipline": "Biology",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT105",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:20:00Z",
-      "published_long": "25 December 2026, 22:20 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how a shoot tip holds axillary buds dormant through auxin and strigolactones. The method reviews hormonal, sugar, and genetic research on shoot branching under a declared protocol. The protocol separates auxin transport, second messengers, bud activation, and environmental modulation. The result is that apical dominance is a network decision, not a single hormone command. Auxin from the tip promotes strigolactone synthesis and suppresses cytokinin supply. Strigolactones act in buds to restrain outgrowth. Cytokinins and sugars promote activation when tip control weakens. Buds also need auxin export capacity to sustain growth once released. The conclusion is that branching emerges from competing signals integrated inside each bud. Pruning, light, nutrients, and genotype shift that integration. Naming the network explains why removing a tip sometimes releases many branches and sometimes releases none. That prediction can be tested by pruning matched shoots under different light, nutrient, and reserve conditions.",
+      "published_at": "2026-12-25T22:14:00Z",
+      "published_long": "25 December 2026, 22:14 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how iron plaque coats rice roots and traps arsenic in flooded paddies. The method reviews root oxygen release, iron chemistry, arsenic speciation, and water management research under a declared protocol. The protocol separates plaque formation, arsenic sorption, root uptake, grain loading, and management trade offs. The result is that plaque is neither simple shield nor simple source. Fresh amorphous iron oxides adsorb arsenic strongly and can lower uptake. Aged crystalline plaque, competing ions, and methylated thioarsenates weaken that protection. Plaque can also release arsenic when redox conditions shift. The conclusion is that plaque should be managed as a reactive interface, not celebrated as a barrier. Water regime, silicon supply, cultivar oxygen release, and soil iron together decide whether the orange coating protects grain or merely stores poison beside the root. That distinction should guide breeding, fertiliser advice, drainage schedules, and grain monitoring in arsenic affected rice regions.",
       "keywords": [
-        "apical dominance",
-        "axillary buds",
-        "auxin",
-        "strigolactones",
-        "shoot branching"
+        "iron plaque",
+        "rice roots",
+        "arsenic",
+        "flooded paddies",
+        "radial oxygen loss"
       ],
-      "code": "mI6wO5GJ5yHj"
+      "code": "sh2vLIQQDc9f"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50709,
+  "batch_inbox_bytes": 49204,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mI6wO5GJ5yHj"
+    "Dragonfly-sh2vLIQQDc9f"
   ]
 }
