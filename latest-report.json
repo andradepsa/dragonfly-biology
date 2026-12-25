@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "reindeer-eyes-change-colour-winter-darkness",
+      "title": "Reindeer eyes change colour with the seasons to cope with Arctic winter darkness",
+      "discipline": "Biology",
+      "bncc": "EM13CNT202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how reindeer eyes change colour with the seasons in Arctic light conditions. The method is a synthesis of research on the tapetum lucidum, retinal reflection, ultraviolet vision and circadian adaptation in Rangifer tarandus. The result is that the reflective layer behind the retina shifts from gold in summer to blue in winter, increasing sensitivity during prolonged darkness. Evidence shows that winter pupils remain dilated, pressure changes alter collagen spacing in the tapetum and reflected wavelengths shift accordingly. The conclusion is that seasonal eye colour is an adaptive optical adjustment rather than a change in iris pigment. Therefore reindeer vision illustrates how anatomy, physics and ecology interact. The same eye that protects against bright summer light becomes more sensitive when winter twilight, snow reflection and ultraviolet contrasts govern foraging and predator detection. That seasonal flexibility may also make reindeer sensitive to artificial light introduced into winter grazing lands.",
+      "keywords": [
+        "reindeer eyes",
+        "tapetum lucidum",
+        "Arctic vision",
+        "seasonal adaptation",
+        "ultraviolet"
+      ],
+      "code": "BJu36eyXiQQ4"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 52196,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-BJu36eyXiQQ4"
+  ]
 }
