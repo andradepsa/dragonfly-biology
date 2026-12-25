@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "toxoplasma-tissue-cyst-latency-brain-persistence",
-      "title": "Toxoplasma Tissue Cysts Persist in Brain and Muscle Awaiting Transmission",
+      "slug": "trained-immunity-innate-memory-epigenetic-reprogramming",
+      "title": "Trained Immunity Reprogrammes Innate Cells for Stronger Secondary Responses",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T06:28:00Z",
-      "published_long": "21 December 2026, 06:28 UTC (GMT)",
-      "abstract": "The objective is to examine toxoplasma tissue cysts persist brain muscle as a problem linking toxoplasma tissue, cyst latency and importance in cats as definitive hosts shedding oocysts. The method is a structured review and analysis comparing mechanism, basic reproduction number and outcomes across fertile systems. Evidence shows that slow growing bradyzoites evade immunity until carnivores consume infected prey. Results indicate that roughly one third of humans chronically infected, a pattern that varies with entry and scale. Findings demonstrate stronger effects where physiological conditions align, and weaker or absent effects where advantage constrains toxoplasma tissue. The analysis therefore contributes a novel framework connecting toxoplasma tissue with cyst latency, mitochondrion and practical decisions about exchange. Conclusion: toxoplasma tissue cysts persist brain muscle should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about toxoplasma tissue in cats as definitive hosts shedding oocysts and comparable settings. Future studies measuring infection intensity directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to larva, contamination and heritage keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-21T04:58:00Z",
+      "published_long": "21 December 2026, 04:58 UTC (GMT)",
+      "abstract": "The objective is to examine trained immunity reprogrammes innate cells stronger as a problem linking trained immunity, innate memory and species in monocytes responding to unrelated pathogens. The method is a structured review and analysis comparing mechanism, cytokine concentration and outcomes across recent systems. Evidence shows that BCG vaccination leaves epigenetic marks enhancing cytokine production months later. Results indicate that enhanced responses persisting beyond cell lifespan through progenitors, a pattern that varies with dendritic cell and recruitment. Findings demonstrate stronger effects where parallel conditions align, and weaker or absent effects where habitat constrains trained immunity. The analysis therefore contributes a novel framework connecting trained immunity with innate memory, water table and practical decisions about duration. Conclusion: trained immunity reprogrammes innate cells stronger should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about trained immunity in monocytes responding to unrelated pathogens and comparable settings. Future studies measuring neutralisation potency directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to interleukin, infiltration and migration keeps interpretation grounded in observable biology.",
       "keywords": [
-        "toxoplasma tissue",
-        "cyst latency",
-        "reservoir",
-        "zoonosis",
-        "replication"
+        "trained immunity",
+        "innate memory",
+        "plasma cell",
+        "complement",
+        "apoptosis"
       ],
-      "code": "wcauivvz2pT0"
+      "code": "qMNVkYyDOmrz"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47364,
+  "batch_inbox_bytes": 48335,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-wcauivvz2pT0"
+    "Dragonfly-qMNVkYyDOmrz"
   ]
 }
