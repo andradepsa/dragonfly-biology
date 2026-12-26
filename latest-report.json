@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "painted-turtle-anoxia-shell-buffering-lactate-chrysemys",
-      "title": "Shell Carbonate Buffering Lets Painted Turtles Endure Months Without Oxygen",
+      "slug": "platypus-electroreception-bill-prey-detection-ornithorhynchus",
+      "title": "Electroreceptors in the Platypus Bill Locate Buried Prey in Turbid Rivers",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:32:00Z",
-      "published_long": "24 December 2026, 19:32 UTC (GMT)",
-      "abstract": "The objective is to examine shell carbonate buffering lets painted turtles as a problem linking painted turtle, anoxia shell and exposure in Chrysemys picta hibernating beneath ice covered ponds. The method is a structured review and analysis comparing mechanism, metabolic rate and outcomes across southern systems. Evidence shows that anaerobic glycolysis produces lactate that shell and bone carbonate neutralise while metabolism is profoundly depressed. Results indicate that survival without oxygen can exceed one hundred days at near freezing temperatures, a pattern that varies with osmoregulation and pressure. Findings demonstrate stronger effects where precise conditions align, and weaker or absent effects where profile constrains painted turtle. The analysis therefore contributes a novel framework connecting painted turtle with anoxia shell, olfaction and practical decisions about soil. Conclusion: shell carbonate buffering lets painted turtles should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about painted turtle in Chrysemys picta hibernating beneath ice covered ponds and comparable settings. Future studies measuring body temperature directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:33:00Z",
+      "published_long": "24 December 2026, 19:33 UTC (GMT)",
+      "abstract": "The objective is to examine electroreceptors platypus bill locate buried prey as a problem linking platypus electroreception, bill prey and memory in Ornithorhynchus anatinus foraging along muddy Australian riverbeds. The method is a structured review and analysis comparing mechanism, heart rate and outcomes across limited systems. Evidence shows that mechanoreceptors and electroreceptors in bill skin detect tiny fields from prey muscle contractions during sweeping dives. Results indicate that eyes, ears and nostrils close underwater while the bill still maps prey position, a pattern that varies with kidney and evolution. Findings demonstrate stronger effects where independent conditions align, and weaker or absent effects where criterion constrains platypus electroreception. The analysis therefore contributes a novel framework connecting platypus electroreception with bill prey, pigment and practical decisions about sensitivity. Conclusion: electroreceptors platypus bill locate buried prey should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about platypus electroreception in Ornithorhynchus anatinus foraging along muddy Australian riverbeds and comparable settings. Future studies measuring heart rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "painted turtle",
-        "anoxia shell",
-        "pancreas",
-        "hibernation",
-        "moulting"
+        "platypus electroreception",
+        "bill prey",
+        "nerve",
+        "osmoregulation",
+        "hibernation"
       ],
-      "code": "ImyLYgEkZMET"
+      "code": "EIekQhcnHEYJ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48400,
+  "batch_inbox_bytes": 50592,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ImyLYgEkZMET"
+    "Dragonfly-EIekQhcnHEYJ"
   ]
 }
