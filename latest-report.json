@@ -1,56 +1,28 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation",
-      "title": "Spaced division of labour in Anabaena: HetR activation, PatS inhibition, septal junctions and heterocyst patterning",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:43:00Z",
-      "published_long": "26 December 2026, 16:43 UTC (GMT)",
-      "abstract": "Objective: this review examines how filamentous cyanobacteria such as Anabaena sp. PCC 7120 pattern heterocysts, specialised cells that fix nitrogen while neighbouring vegetative cells perform oxygenic photosynthesis. Method: the analysis compares genetics, peptide signalling, reaction-diffusion models, septal junction transport, and mutant phenotypes across nitrogen starvation experiments. Result: the evidence shows an activator-inhibitor circuit centred on HetR, restrained by PatS and HetN derived peptides, refined by HetZ, PatA, and HetF, and coupled to metabolic exchange through septal junctions. Finding: heterocyst spacing is therefore neither rigid blueprint nor random differentiation. It is a self-organising pattern maintained as filaments grow, break, and experience changing nitrogen supply. Conclusion: therefore heterocyst formation is best explained as multicellular division of labour governed by local signalling and resource exchange. This framework contributes design principles for synthetic consortia, nitrogen-fixing crops, and understanding bacterial multicellularity. Boundary leakage at filament ends, promoter architecture, and carbon supply are treated as integral parts of patterning rather than secondary details. The review ranks mechanisms by mutant, peptide, tracer, and modelling evidence.",
-      "keywords": [
-        "Anabaena heterocysts",
-        "HetR",
-        "PatS peptide",
-        "septal junctions",
-        "nitrogen fixation"
+      "file": "astyanax-mexicanus-cavefish-eye-degeneration-hedgehog-lens-regressive-evolution.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
       ],
-      "code": "TNLrXuTrYtHV"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: astyanax-mexicanus-cavefish-eye-degeneration-hedgehog-lens-regressive-evolution | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement",
-      "title": "A selfish drive against dengue: Wolbachia cytoplasmic incompatibility, cifA cifB and Aedes aegypti replacement",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:31:00Z",
-      "published_long": "26 December 2026, 13:31 UTC (GMT)",
-      "abstract": "Objective: this review examines Wolbachia cytoplasmic incompatibility as a reproductive drive that can replace Aedes aegypti populations and suppress dengue transmission. Method: the analysis compares classical crossing experiments, population models, cifA and cifB molecular studies, cage invasions, and field deployments of wMel and wAlbB. Results: evidence shows that infected males sterilise uninfected females, infected females rescue embryos, and this asymmetry creates a frequency threshold above which Wolbachia spreads despite fitness costs. The finding that prophage WO cif genes encode modification and rescue functions links a selfish bacterial phenotype to measurable public health outcomes, including reduced dengue incidence in randomised deployment. Conclusion: cytoplasmic incompatibility is therefore both an evolutionary mechanism and a controllable intervention, provided that strain, temperature, maternal transmission, virus blocking, and community monitoring are treated as one coupled system. This novel synthesis contributes a framework for predicting when replacement will persist, when suppression will fail, and which measurements should trigger corrective releases.",
-      "keywords": [
-        "Wolbachia",
-        "cytoplasmic incompatibility",
-        "Aedes aegypti",
-        "cifA cifB",
-        "dengue control"
+      "file": "pink-nodule-leghemoglobin-oxygen-paradox-nitrogenase-protection-audit.json",
+      "reasons": [
+        "theme already published or too similar to published 'bean-root-nodules-rhizobia-nitrogen-fixation-review' title 'Small balls on bean roots that fix nitrogen from air: rhizobia, nodules and the oxygen paradox' (title word overlap 44%/24%, must be under 40%; shared words: ['bean', 'oxygen', 'paradox', 'roots']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection' title 'Legume root nodule leghemoglobin and nitrogenase oxygen protection' (title word overlap 43%/23%, must be under 40%; shared words: ['leghemoglobin', 'nodule', 'oxygen']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "code": "VL2csM9DJHEk"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pink-nodule-leghemoglobin-oxygen-paradox-nitrogenase-protection-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'bean-root-nodules-rhizobia-nitrogen-fixation-review' title 'Small balls on bean roots that fix nitrogen from air: rhizobia, nodules and the oxygen paradox' (title word overlap 44%/24%, must be under 40%; shared words: ['bean', 'oxygen', 'paradox', 'roots']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection' title 'Legume root nodule leghemoglobin and nitrogenase oxygen protection' (title word overlap 43%/23%, must be under 40%; shared words: ['leghemoglobin', 'nodule', 'oxygen']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94542,
+  "batch_inbox_bytes": 94462,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-TNLrXuTrYtHV",
-    "Dragonfly-VL2csM9DJHEk"
-  ]
+  "code_check": []
 }
