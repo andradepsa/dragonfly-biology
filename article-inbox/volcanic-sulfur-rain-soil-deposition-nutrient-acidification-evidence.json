@@ -1,0 +1,271 @@
+{
+  "title": "Volcanic Sulfur in Rain and Soil: Nutrient, Acid Load and Evidence for Deposition",
+  "slug": "volcanic-sulfur-rain-soil-deposition-nutrient-acidification-evidence",
+  "discipline": "Biology",
+  "bncc": "EM13CNT105",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T13:17:50Z",
+  "article_type": "theoretical",
+  "abstract": "Volcanic sulfur reaches rain and soil after gases oxidise into sulfate particles and dissolved sulfate. The objective of this theoretical article is to separate nutrient supply from acid load in volcanic sulfur deposition. The approach reviews plume chemistry, wet and dry deposition, soil sulfate retention, plant uptake and ecosystem acidification evidence. It also applies a clearly labelled illustrative budget with invented teaching numbers. Evidence shows that sulfur dioxide and hydrogen sulfide can become sulfate aerosol during atmospheric transport [1,2]. Downwind Andosols can retain large sulfate pools while losing base cations under prolonged acid inputs [3]. Plants near fumaroles may accumulate extreme sulfur and still survive through detoxification and exclusion strategies [4]. Persistent degassing can also coincide with defoliation, species loss and a mapped vegetation kill zone [5]. The same deposition therefore feeds sulfur nutrition at low dose and damages roots, leaves and waters at high dose. Soil mineralogy, rainfall, wind direction, exposure time and buffering decide which outcome dominates locally. In conclusion, volcanic sulfur in rain and soil is neither simple fertiliser nor simple poison. Therefore, this new framework judges deposition by dose, chemical form, retention, acidity and biological response together.",
+  "keywords": [
+    "volcanic sulfur",
+    "sulfate deposition",
+    "soil acidification",
+    "sulfur cycle",
+    "plant nutrition",
+    "Andosols"
+  ],
+  "classification": [
+    "Biogeochemistry",
+    "Plant Ecology",
+    "Soil Science"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A volcano can fertilise a field and injure the same field. Its plume carries sulfur gases upward, sideways and eventually back toward the ground. Rain then delivers part of that sulfur to leaves, roofs, streams and soil pores. The familiar school image is simple: sulfur leaves the volcano and returns dissolved in rain. That image is correct, but it hides the decisive biological question. When does returned sulfur nourish plants, and when does it acidify their rooting environment?\n\nSulfur is essential for proteins, enzymes, vitamins and defensive compounds in living cells. Plants normally absorb sulfate through roots and reduce it for amino acid synthesis. A modest atmospheric input can therefore replace part of the sulfur removed by harvest. Yet volcanic emissions are rarely modest near a persistently degassing vent. Concentrated sulfur dioxide can enter stomata, form toxic sulfite and overwhelm leaf detoxification. Acid deposition can also leach calcium, magnesium and potassium from soil exchange sites.\n\nThe problem is a problem of dose, timing, chemical form and receiving surface. A global average cannot tell a farmer whether a particular hillside is gaining nutrient sulfur. A green canopy cannot prove that soil acidity is harmless below the roots. A high soil sulfate value cannot by itself prove plant benefit or plant injury. Each observation answers one part of a longer causal chain. The chain begins with magma degassing and ends with growth, reproduction, leaching or death.\n\nVolcanic sulfur gases are oxidised in the atmosphere into sulfate aerosols and acids [1]. Global models still disagree about background sulfur burdens and deposition because emissions and removal are uncertain [2]. Those uncertainties grow near individual volcanoes, where terrain channels plumes into narrow downwind corridors. One slope may receive chronic fumigation while a neighbouring valley remains comparatively clean. Rainfall can wash gases from air in intense local episodes rather than gentle uniform deposition. Dry deposition can add sulfur directly to leaves and soil between rainy periods.\n\nField evidence from volcanic Andosols shows strong sulfate retention under prolonged acid emissions [3]. That retention complicates any simple claim that deposited sulfur quickly washes away. Some sulfate enters mineral-associated pools and remains stored for years or longer. Stored sulfate may later become available, move downward or accompany cation loss. The soil is therefore both a pantry and a ledger of past acid exposure. Reading only present rainfall misses the accumulated history stored in that ledger.\n\nThis article asks three linked questions about volcanic sulfur deposition. First, which chemical transformations connect volcanic gases with sulfate in rain and soil? Second, which soil and plant processes turn that sulfate into nutrition or toxicity? Third, what evidence would justify calling a site fertilised, acidified, both or neither? The objective is an evidence audit, not a new field experiment. Its contribution is a new framework that separates input, storage, acidity and biological effect. That separation prevents one measurement from carrying a conclusion it cannot support.\n\nThe argument proceeds from atmosphere to soil, then from soil to organism. Theoretical background explains oxidation, deposition, adsorption, uptake, detoxification and acid neutralisation. The approach defines inclusion criteria, source selection and an illustrative deposition budget. Development and discussion tests the framework against volcanic soils, fumarole plants and degassing landscapes. It also compares volcanic deposition with wider atmospheric sulfur deposition and critical load research. The conclusion returns to teaching, monitoring and land management near active volcanoes.\n\nA central distinction runs through every section that follows. Sulfur as an element is not identical with acidity as a process. Sulfate can arrive with protons, ammonium, base cations, ash minerals or sea salt. Those accompanying ions change whether deposition acidifies soil or partly neutralises itself. Likewise, sulfate stored on mineral surfaces is not identical with sulfate in soil solution. Roots encounter solution concentration, aluminium activity, nutrient balance and water status together.\n\nThis distinction also protects against romantic claims about volcanic fertility. Young volcanic soils can be productive because weathering releases phosphorus, potassium, calcium and micronutrients. Their fertility does not prove that every sulfur input is beneficial. Conversely, acid injury near a vent does not prove that distant sulfur deposition harms crops. Distance, plume height, rainfall and soil buffering transform the same emission into different exposures. Biology begins where the average emission becomes a local dose received by organisms.\n\nA useful analogy is a medicine whose dose changes with weather and soil. The same compound can correct deficiency, do nothing measurable or poison tissue. Volcanic sulfur differs because nobody prescribes the dose or controls its timing. Communities living downwind inherit exposure from geology, wind and rainfall together. Their crops, forests, water supplies and health concerns cannot wait for perfect certainty. Evidence must therefore be strong enough for decisions while honestly marking uncertainty. That practical need shapes the framework, tables and monitoring protocol proposed here."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Magma contains dissolved volatiles that escape as pressure falls during ascent. Water vapour and carbon dioxide usually dominate volcanic gas by volume. Sulfur gases form a smaller but chemically powerful fraction of the plume. Sulfur dioxide is commonly the main sulfur gas in high-temperature emissions. Hydrogen sulfide becomes more important in some hydrothermal and lower-temperature systems. Their proportions vary with magma composition, oxygen fugacity, temperature and scrubbing by groundwater [1].\n\nOnce emitted, sulfur dioxide begins several competing atmospheric journeys. Some gas deposits directly onto vegetation, soil, water or built surfaces. Some dissolves in cloud droplets and reacts with hydrogen peroxide or ozone. Some reacts with hydroxyl radicals in gas phase to form sulfuric acid vapour. Sulfuric acid condenses onto particles or helps nucleate new sulfate aerosol. Hydrogen sulfide also oxidises, generally through intermediate sulfur species toward sulfur dioxide and sulfate [1,2].\n\nAltitude changes the meaning of those reactions for ecosystems below. Low plumes expose nearby slopes to concentrated gas, acid droplets and ash. Higher plumes travel farther and dilute sulfur across wider regions. Stratospheric injections can spread sulfate around the planet for months or years. Tropospheric deposition usually returns sulfur faster and more locally. A deposition study must therefore record plume height, wind, season and rainfall, not emission alone [2].\n\nWet deposition occurs when rain, snow, fog or cloud water delivers dissolved sulfate. Fog interception can be especially important on forested volcanic ridges. Leaves comb droplets from moving air and concentrate solutes through evaporation. Throughfall then carries sulfate, protons and leached leaf nutrients to the soil. Stemflow focuses part of that load near trunks and major roots. Average rainfall chemistry can consequently underestimate exposure beneath a canopy.\n\nDry deposition occurs without precipitation through gas uptake and particle settling. Sulfur dioxide enters leaves mainly through open stomata during daylight. Inside the leaf apoplast it forms bisulfite and sulfite in water. Sulfite is reactive and can damage proteins, membranes and photosynthetic machinery. Plants oxidise sulfite to sulfate, reduce it for assimilation or emit reduced sulfur compounds. Species differ greatly in the speed and capacity of those detoxification routes [4].\n\nSoil receives sulfate in rain, throughfall, litter, ash leachate and dry deposition. Sulfate is an anion, so it is not held by ordinary cation exchange sites. It can remain in soil solution and move downward with drainage water. It can adsorb onto iron and aluminium oxide surfaces under acidic conditions. In Andosols, allophane and aluminium-humus complexes provide abundant reactive surfaces. Sulfate retention there can be large, depth-dependent and mineralogically specific [3].\n\nDelmelle and colleagues studied Andosols downwind of Masaya volcano in Nicaragua [3]. Volcanic acid inputs increased inorganic sulfate throughout the sampled soil profiles. Extractable sulfate rose with allophane content, showing mineral control over storage. Much sulfate appeared incorporated into an aluminium hydroxy sulfate phase. Prolonged inputs also lowered pH and reduced exchangeable base cation concentrations. Importantly, hydrochloric acid, not sulfuric acid alone, was the primary acidifying agent there [3].\n\nThat Masaya result teaches a general lesson about mixed volcanic emissions. Plumes may carry hydrogen chloride and hydrogen fluoride beside sulfur gases. Fluoride can be retained even more strongly than sulfate in Andosols. Chloride is usually more mobile and can leach with base cations. Ash adds silica, calcium, magnesium, potassium, phosphorus, metals and soluble salts. Attributing every soil change to sulfur without measuring companions invites error.\n\nPlant sulfur nutrition begins with sulfate transporters in root cell membranes. Sulfate moves through xylem to leaves, where reduction occurs mainly in chloroplasts. The pathway produces sulfide for cysteine, then methionine, glutathione and other compounds. Glutathione supports redox control, detoxification and stress signalling. Sulfur also enters iron-sulfur proteins, sulfolipids, vitamins and secondary metabolites. Deficiency restricts protein synthesis, chlorophyll formation, growth and seed quality.\n\nExcess sulfur follows a different logic from deficiency. Roots may encounter high sulfate together with low pH and soluble aluminium. Aluminium damages root tips, restricts elongation and reduces water and nutrient uptake. Base cation depletion can create calcium or magnesium limitation despite abundant sulfate. Leaves may receive sulfur dioxide directly and suffer injury before roots respond. Whole-plant outcome integrates root chemistry, leaf exposure, carbon reserves and repair capacity [4].\n\nBaillie and colleagues compared plants on Vulcano and nearby Lipari in Italy [4]. Vulcano soils had lower pH, very high sulfur and abundant plant-available sulfate. Plants there accumulated extreme sulfur, especially herbaceous species with lower dry matter content. Woody species accumulated less sulfur and appeared better protected. Leaf concentrations of several potentially toxic elements also rose on Vulcano. Survival therefore reflected exclusion, dilution, detoxification and tissue construction, not absence of stress [4].\n\nPersistent degassing can push vegetation beyond those coping strategies. At Turrialba volcano in Costa Rica, rising sulfur dioxide emissions coincided with declining vegetation health [5]. Defoliation and species decrease corresponded spatially with plume fumigation. Satellite vegetation indices helped define the affected kill zone. Ground surveys connected remote signals with composition and physiological damage. That convergence strengthens causal inference beyond a single greenness map [5]. Soil sulfur supply and plant demand must still be measured before calling any lower dose beneficial [6].\n\nAcidification theory explains why recovery can lag behind reduced deposition. Soil buffering first consumes carbonates, then exchangeable base cations, then aluminium-bearing minerals. As base saturation falls, soil solution aluminium rises and roots face greater toxicity. Sulfate adsorption can delay leaching, but stored sulfate may later desorb. Weathering slowly replaces lost calcium and magnesium from primary minerals. Biological recovery waits for chemistry, propagules, mycorrhizae and food webs to realign [7,8].\n\nCritical load research formalises the idea of tolerable acid deposition. A critical load is deposition below which specified harmful effects should not occur. It depends on weathering, uptake, leaching, soil depth and chosen biological endpoint. Exceedance does not mean instant death, and non-exceedance does not guarantee pristine conditions. Long Canadian records show sulfur deposition falling and critical load exceedances declining at many sites [8]. Those sites were shaped mainly by industrial emissions, yet the soil mechanisms remain instructive.\n\nIsotopes can help trace sulfur sources and oxidation pathways. Sulfur and oxygen isotope ratios differ among magmatic, marine, industrial and biological sources. Mass-independent fractionation can mark sulfate formed under particular ultraviolet conditions. Savarino and colleagues found such signatures in stratospheric volcanic sulfate [9]. Isotope evidence is powerful when source signatures are distinct and mixing is constrained. It is weaker when several sources share similar ratios or reactions fractionate sulfur.\n\nThe wider sulfur cycle links volcanoes with oceans, sediments, microbes and industry. Schlesinger placed volcanic emissions within a global budget of reservoirs and fluxes [10]. Marine dimethyl sulfide, sea salt, biomass burning and fossil fuels also supply atmospheric sulfur. Microbes reduce sulfate in anoxic sediments and oxidise sulfide at redox boundaries. Plants and animals move sulfur through food webs and return it in waste. Volcanic deposition is one input into that coupled biological and geological cycle [10].\n\nThree theoretical expectations follow from this background. First, benefit should peak where sulfur is limiting and acidity is buffered. Second, injury should rise where gas exposure, acid load and aluminium coincide. Third, stored sulfate should create memory, delaying both benefit and recovery. These expectations are testable with deposition collectors, soil profiles and plant measurements. They also warn against classifying a whole volcano flank with one label. The framework developed here keeps those expectations separate until evidence joins them.\n\nSeasonality can move a site across those expectations without any eruption. Wet-season rain may wash sulfur dioxide from air and deliver sulfate to soil. Dry-season fumigation may expose leaves directly while roots receive little new sulfate. Plant demand also changes with growth stage, fruiting, leaf flush and harvest. A deposition pulse during dormancy may leach before roots can use it. The same pulse during rapid growth may enter proteins within weeks. Timing is therefore a biological variable, not merely a meteorological detail.\n\nTopography creates further contrasts over short distances. Ridges intercept fog and plume material more efficiently than sheltered hollows. Slopes facing prevailing winds receive different loads from leeward slopes. Gullies concentrate runoff, ash and dissolved sulfate after storms. Soil depth varies with erosion, deposition and past lava or lahar surfaces. Sampling designs that ignore terrain can average away the very exposure causing injury. Maps should show plume corridors, drainage lines and soil units together."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical article based on structured literature review and evidence audit. No new field sampling, laboratory analysis or human participant research was performed. The method had six steps, each designed to prevent category mistakes. Step one defined the catalogue theme as volcanic sulfur returning to soil in rain. Step two separated atmospheric input, soil storage, acidity and biological response. Step three selected sources for mechanism, field evidence, wider deposition context and theory.\n\nSource selection favoured peer-reviewed studies and reviews with identifiable methods. Inclusion criteria required relevance to volcanic sulfur, sulfate deposition, soil retention or plant response. Studies of industrial acid deposition were included only for transferable soil mechanisms. Exclusion criteria removed unsupported claims, duplicate reports and sources without traceable publication details. Each retained source was assigned one primary role in the argument [1,3,4]. That role discipline prevents a global model from substituting for local biological evidence.\n\nThe analysis compared claims at four scales of organisation. Molecular scale covered oxidation, sulfite toxicity, sulfate transport and assimilation. Soil scale covered adsorption, base saturation, aluminium mobilisation and leaching. Organism scale covered leaf injury, root growth, accumulation and detoxification. Ecosystem scale covered species loss, vegetation indices, critical loads and recovery. A claim was considered strong only when adjacent scales told a compatible story.\n\nCitation practice follows first-appearance order throughout the article. Atmospheric chemistry sources appear before soil retention and plant response sources. Wider critical load and isotope studies enter after local volcanic evidence. This ordering mirrors the causal chain from emission to ecosystem consequence. It also makes gaps visible where a mechanism lacks field confirmation. Every reference is cited in the text, and no reference is decorative.\n\nAn illustrative budget clarifies arithmetic without pretending to measure a real volcano. The model uses invented teaching numbers, declared here and in the tables. One hundred sulfur units arrive at a hypothetical one-hectare plot during one year. Forty units enter plant uptake, twenty enter mineral-associated storage and twenty-five leach downward. Ten units leave in harvested biomass and five remain in soil solution. The invented partition sums to one hundred and shows why input alone is ambiguous.\n\nA second invented comparison varies buffering while holding deposition constant. Both plots receive fifty sulfur units and fifty accompanying acid units. The buffered plot neutralises forty acid units through weathering and base cation exchange. The poorly buffered plot neutralises only ten acid units by those routes. Remaining acid pressure is therefore ten units in one case and forty in the other. Identical sulfur deposition produces different acidification risk because receiving soils differ.\n\nEquations in the article use those declared teaching values only. They are not emission estimates, deposition measurements or regulatory thresholds. Percentages are calculated from stated invented totals to keep arithmetic transparent. Ratios compare scenarios inside the model, not sites in nature. Real application would require measured deposition, soil mineralogy, pH, base saturation and plant status. The model contributes logic, not empirical magnitude.\n\nEvidence grading used four questions for every major claim. Was sulfur input measured, modelled or merely inferred from distance? Was soil sulfate distinguished by depth, extractant and mineral association? Was acidity separated from sulfate concentration and companion acids? Was biological response measured directly rather than assumed from chemistry? Claims answering more questions received greater weight in discussion. Claims answering none were treated as hypotheses, however plausible they sounded.\n\nAlternative explanations were checked before accepting volcanic causation. Drought, ash burial, heat, fluoride, chloride, metals and land use can injure vegetation. Nutrient enrichment from ash can mask sulfur toxicity by stimulating growth. Species turnover can make a damaged community look green from satellites. Soil parent material can create acidity without recent volcanic deposition. The audit therefore asks what pattern each alternative predicts and whether observations match it.\n\nThe approach also distinguishes absence of evidence from evidence of safety. A site without monitoring cannot be declared unharmed by default. A short survey after rain cannot capture chronic dry deposition or stored acidity. A tolerant species cannot represent sensitive crops, seedlings or soil microbes. Conversely, visible leaf injury cannot quantify whole-ecosystem sulfur balance. Uncertainty is reported as a boundary on conclusions, not as decorative caution.\n\nReproducibility rests on transparent definitions rather than hidden data. Another researcher can apply the same four-part framework to a named volcano. Required data are deposition chemistry, soil profile properties, plant tissue and response endpoints. Required comparisons include upwind controls, distance gradients and repeated seasons. Required reporting includes companion ions, ash inputs and land management. The protocol is deliberately usable by schools, agencies and local monitoring groups.\n\nQuality control rules were applied to numbers quoted from cited studies. Values were used only when their units, location and method were clear. Modelled global fluxes were not converted into local deposition claims. Site-specific percentages were not generalised beyond their soil and vegetation context. Invented teaching values were labelled every time they entered tables or equations. That labelling prevents classroom arithmetic from migrating into policy as false measurement. It also lets readers reproduce calculations without mistaking them for observations.\n\nTerminology was standardised to avoid hidden shifts in meaning. Deposition means sulfur arriving at a surface during a stated interval. Storage means sulfur retained in soil pools after arrival. Acid load means proton input and acid-generating processes, not sulfate alone. Injury means measured damage or reduced performance in organisms. Benefit means measured improvement linked to relief of sulfur limitation. Keeping those definitions apart is the methodological core of the article."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The evidence supports a dose-and-buffer model of volcanic sulfur deposition. At low input, sulfate can relieve sulfur limitation and support protein synthesis. At high input, sulfur dioxide injures leaves and acid deposition depletes soil bases. Between those poles, storage and detoxification can hide accumulating stress. The transition is not a universal number printed on the volcano. It moves with soil mineralogy, rainfall, species traits, exposure history and companion emissions.\n\nAtmospheric transformation is the first gate in the causal chain. Sulfur dioxide oxidation creates sulfate aerosol, sulfuric acid and dissolved sulfate [1]. Global background models show large uncertainty in burdens and deposition fluxes [2]. That uncertainty matters because deposition, not emission, is what organisms receive. A tall plume may export sulfur while nearby farms receive little. A low plume trapped by terrain may fumigate one valley repeatedly. Monitoring should therefore pair emission estimates with ground-level deposition collectors.\n\nRain chemistry alone still gives an incomplete exposure record. Wet deposition misses dry sulfur dioxide uptake between storms. Throughfall adds canopy leaching and fog interception to open-field rainfall. Stemflow concentrates solutes near trunks, creating hotspots within a plot. Soil solution then integrates those inputs with adsorption, uptake and drainage. A single rain gauge cannot represent that spatial and temporal complexity.\n\nMasaya Andosols show why soil memory deserves central attention [3]. Sulfate accumulated through profiles under prolonged volcanic acid emissions. Allophane-rich horizons retained more sulfate than less reactive horizons. Aluminium hydroxy sulfate phases stored a large share of inorganic sulfate. Yet pH fell and exchangeable base cations declined under continued inputs. Storage protected drainage water temporarily while the soil ledger grew more acidic [3].\n\nThat result overturns two opposite simplifications at once. The first simplification says sulfate is mobile and therefore disappears quickly. Andosol mineralogy can retain sulfate strongly enough to build deep pools. The second simplification says retained sulfate must be a harmless nutrient reserve. Retention accompanied acidification and base cation loss at Masaya. A pool can be both future nutrient supply and evidence of past acid loading.\n\nPlant evidence from Vulcano adds organism-level complexity [4]. Species survived where soils contained very high sulfur and available sulfate. Herbaceous plants accumulated more sulfur than woody plants with denser tissues. Leaf element patterns suggested exclusion, accumulation and detoxification strategies. Lower soil pH likely increased availability of several potentially toxic elements. Presence of living plants therefore did not prove benign deposition. It proved that some lineages can pay the physiological cost of persistence [4].\n\nTurrialba shows the landscape end of the same gradient [5]. Increased sulfur dioxide emissions coincided with declining vegetation health downwind. Defoliation and reduced species richness matched plume exposure patterns. Satellite indices defined a vegetation kill zone consistent with ground observations. Here deposition and fumigation exceeded community coping capacity. The contrast with Vulcano is not contradiction; it is dose, duration, species pool and exposure route.\n\nSulfur nutrition explains why moderate deposition can be genuinely beneficial. Sulfate supports cysteine, methionine, glutathione, enzymes and defensive metabolites [6]. Crops on sulfur-poor, highly weathered soils may respond to atmospheric inputs. Reduced industrial emissions in some regions have revealed sulfur deficiency in agriculture. Volcanic input could offset part of that deficiency at safe distances. Benefit claims still require tissue analysis, yield response and acidity monitoring.\n\nThe invented budget makes the accounting problem concrete. One hundred arriving sulfur units do not become one hundred units of plant nutrition. In the teaching model, forty units enter uptake and ten leave in harvest. Twenty units enter mineral storage, twenty-five leach and five remain in solution. Those invented fractions are not field data and must not be quoted as measurements. They show why input, uptake, storage and loss need separate columns.\n\nBuffering changes the meaning of the same input. Fifty sulfur units with fifty acid units leave ten acid units after strong buffering. The same invented input leaves forty acid units after weak buffering. The fourfold difference arises from soil, not from the volcano. Carbonate content, weatherable minerals, clay, organic matter and base saturation matter. Land management, liming, fertilisation and harvest export further alter the balance.\n\nCompanion ions can dominate outcomes that sulfur alone would not predict. Hydrogen chloride contributed strongly to acidification in the Masaya Andosols [3]. Fluoride retention and toxicity can injure plants and grazing animals near some volcanoes. Ash can add bases and nutrients that partly neutralise acid inputs. Sea salt can add sulfate with sodium and magnesium near coasts. Chemical speciation is therefore not an optional refinement; it is causal identification.\n\nSoil acidification research from industrial regions supplies mechanism and recovery timescales. Atmospheric deposition can deplete base cations, mobilise aluminium and accumulate soil sulfur [7]. Recovery after deposition falls may lag because stored sulfate and depleted bases persist. Canadian monitoring shows declining sulfur deposition and fewer critical load exceedances over time [8]. Volcanic systems differ because emissions can rise again without policy control. Their recovery clock can be reset by renewed degassing or eruption.\n\nCritical loads remain useful if their assumptions are made explicit. A threshold for tree roots may not protect soil microbes or aquatic invertebrates. A steady-state load may miss episodic fumigation that kills leaves in days. A regional map may miss plume corridors narrower than its grid cells. Critical load exceedance should trigger investigation, not automatic claims of death. Non-exceedance should not cancel direct evidence of leaf injury or aluminium toxicity.\n\nIsotope tools can strengthen source attribution where chemistry alone is ambiguous. Oxygen and sulfur isotopes track oxidation pathways in volcanic sulfate [9]. Stratospheric sulfate can carry mass-independent signatures from ultraviolet processing. Local soil sulfate may mix volcanic, marine, fertiliser and bedrock sources. Isotopes help only when end-members are measured and fractionation is modelled. They complement deposition collectors rather than replacing biological endpoints.\n\nThe global sulfur cycle sets scale without settling local judgement [10]. Volcanoes are important natural emitters, especially during major eruptions. Industry, oceans, biomass burning and microbes also move large sulfur fluxes. Global importance does not imply local safety or local harm. A small fraction of global emissions can devastate a downwind valley. A large eruption can spread dilute sulfate across continents with climatic effects. Scale must match the question being asked.\n\nMicrobes mediate much of the sulfur that plants eventually encounter. Sulfate-reducing bacteria use sulfate as electron acceptor in anoxic microsites. Sulfur-oxidising bacteria convert sulfide and elemental sulfur back toward sulfate. Mycorrhizal fungi alter root exploration, nutrient uptake and aluminium tolerance. Soil food webs respond to pH, carbon supply and metal availability. A plant-only survey can miss belowground changes that later affect regeneration.\n\nSeedlings and reproduction may be more sensitive than adult survival. Acid soil can reduce germination, root elongation and mycorrhizal colonisation. Pollinators may avoid flowers damaged by fumigation or altered nectar chemistry. Herbivores may prefer sulfur-rich foliage or avoid toxic accumulators. Community composition can shift toward tolerant species while total cover stays high. Ecosystem function changes before a landscape looks empty.\n\nManagement near volcanoes should begin with exposure mapping. Collectors should measure sulfate, acidity, chloride, fluoride, ammonium and base cations. Sites should span upwind controls, plume centre, plume edge and distance gradients. Soil pits should report pH, base saturation, aluminium, sulfate pools and mineralogy. Plant monitoring should include tissue sulfur, visible injury, growth and reproduction. Repeated seasons matter because wind and rainfall redirect deposition.\n\nAgricultural advice must avoid both alarm and false reassurance. Liming can raise pH and reduce aluminium toxicity on acidified fields. Gypsum adds calcium and sulfate without neutralising acidity like lime. Sulfur fertiliser is wasteful where deposition already supplies abundant sulfate. Crop choice should favour acid-tolerant varieties only with yield and quality evidence. Food safety testing matters where fluoride or metals accompany sulfur deposition.\n\nTeaching can use volcanic sulfur to connect biogeochemical cycles with evidence. Students can trace one sulfur atom from magma to gas, aerosol, rain and cysteine. They can then ask where acidity enters and where buffering resists it. A second exercise can compare Masaya storage, Vulcano accumulation and Turrialba defoliation. Those cases prevent memorised cycle diagrams from becoming empty arrows. Every arrow gains a rate, a reservoir, a condition and a possible failure.\n\nResearch priorities follow directly from the gaps identified here. Long-term paired deposition and soil solution records remain rare near degassing volcanoes. Sulfate pool turnover needs tracers that distinguish new input from stored sulfur. Plant studies should measure fitness, not only leaf concentration and survival. Microbial and mycorrhizal responses deserve the same attention as canopy greenness. Open data would let communities compare volcanoes without repeating incompatible methods.\n\nThe strongest conclusion is conditional rather than dramatic. Volcanic sulfur deposition nourishes when sulfate supply matches biological demand and acidity is buffered. It injures when gas exposure, acid load, aluminium and base depletion overwhelm coping capacity. It can do both in different horizons, species or seasons at one site. Evidence must therefore specify dose, form, storage, acidity and response. Without those five terms, fertiliser and poison are slogans, not findings.\n\nClimate change may alter volcanic sulfur impacts without changing magma chemistry. Warmer air can hold more moisture and intensify rainfall episodes. Stronger downpours may wash plumes locally, increasing wet deposition near vents. Longer dry spells may prolong leaf fumigation and concentrate soil solution salts. Shifting winds can move plume corridors toward settlements or protected forests. Vegetation already stressed by heat and drought may detoxify sulfite more slowly. Future assessments should therefore combine volcanic monitoring with climate and land-use scenarios.\n\nBiodiversity conservation adds another reason to measure sublethal effects. Rare plants may persist as adults while failing to recruit seedlings. Soil microbes and fungi may shift before canopy species disappear. Streams may receive sulfate and aluminium pulses after storms, affecting invertebrates and fish. Corridors away from plume corridors can protect source populations for recolonisation. Restoration planting should match species tolerance to measured deposition, not scenic preference. Assisted migration of tolerant genotypes raises genetic and ethical questions needing local consent.\n\nPublic communication should present uncertainty without paralysing action. Residents need to know which measurements trigger advice about crops, water or grazing. Maps should distinguish measured deposition from modelled plume probability. Reports should state companion hazards, especially fluoride, ash and gases, beside sulfur. Schools can maintain rain collectors and phenology records as part of monitoring. Such participation builds local knowledge while teaching biogeochemical cycles through real data. Trust grows when agencies publish methods, failures and revisions openly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Volcanic sulfur in rain and soil should be judged by dose, form, storage, acidity and biological response. The objective was to separate nutrient supply from acid load in volcanic sulfur deposition. The approach reviewed plume chemistry, wet and dry deposition, soil sulfate retention, plant uptake and ecosystem acidification evidence. An illustrative budget with invented teaching numbers clarified why input alone cannot prove benefit. Evidence shows sulfate formation during atmospheric transport, strong Andosol retention, extreme plant accumulation and vegetation decline under persistent degassing. Those findings support a conditional model rather than a single label.\n\nModerate sulfate input can nourish plants where sulfur limits protein synthesis and growth. High sulfur dioxide exposure can injure leaves through sulfite formation and detoxification overload. Prolonged acid deposition can deplete base cations, mobilise aluminium and damage roots. Stored sulfate creates soil memory that delays both nutrient release and recovery. Companion chloride, fluoride, ash minerals and sea salt can change the outcome. Buffering by weathering, exchange sites and management decides how much acidity remains.\n\nTherefore, this new framework treats fertiliser and poison as endpoints of one deposition gradient. Monitoring should measure deposition chemistry, soil pools, pH, aluminium, tissue sulfur and reproduction together. Teaching should trace sulfur from magma to rain, soil, roots, proteins and leaching. Management should lime acidified soil where appropriate and avoid extra sulfur where deposition is abundant. Future research should pair long-term collectors with isotope tracers and fitness endpoints. In conclusion, volcanic sulfur becomes understandable only when chemistry, soil memory and living response are read together.\n\nThe five-term test can be applied to any downwind field, forest or catchment. Dose asks how much sulfur arrives by rain, fog, gas and particles. Form asks whether sulfur travels as sulfur dioxide, sulfate aerosol, dissolved sulfate or ash salts. Storage asks where sulfate accumulates, how strongly minerals retain it and when it moves. Acidity asks how many protons accompany deposition and how much buffering remains. Response asks whether organisms grow, reproduce, accumulate sulfur, lose leaves or die.\n\nThose questions also reveal what not to claim from incomplete monitoring. Rain sulfate without soil data cannot prove fertilisation or acidification. Soil sulfate without plant data cannot prove nutrition or toxicity. Leaf injury without deposition chemistry cannot identify sulfur as the sole cause. Green vegetation without recruitment data cannot prove ecosystem safety. Each missing term narrows the conclusion that evidence can honestly support.\n\nThe catalogue theme began with sulfur returning to soil dissolved in rain. The fuller story includes oxidation, dry deposition, mineral storage, root uptake and detoxification. It includes companion acids, ash nutrients, microbes, seedlings, streams and human decisions. That fuller story is more demanding, but it is also more useful. It tells students why cycles have rates and reservoirs, not only arrows. It tells managers which measurements matter before advice is given. It tells researchers where uncertainty still blocks confident judgement.\n\nVolcanoes will continue supplying sulfur to atmosphere, rain, soil and living tissue. The task is not to praise or condemn that supply in advance. The task is to measure dose, identify form, track storage, quantify acidity and observe response. When those five terms align, benefit and injury become testable findings. Until then, volcanic sulfur remains a conditional gift and a conditional hazard. Reading chemistry, soil memory and living response together is the conclusion and the method. That discipline protects both livelihoods and ecosystems from confident claims built on a single rain sample, a single soil value or a single green hillside photographed after favourable weather."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Five terms required before calling volcanic sulfur deposition beneficial or harmful.",
+      "source": "Audit criteria defined in this article from plume chemistry [1], Andosol retention [3] and plant response [4].",
+      "rows": [
+        [
+          "Term",
+          "Required observation",
+          "Common confounder"
+        ],
+        [
+          "Dose",
+          "Wet and dry deposition flux",
+          "Emission mistaken for exposure"
+        ],
+        [
+          "Form",
+          "Gas, aerosol, sulfate and companion ions",
+          "Sulfate reported without acidity"
+        ],
+        [
+          "Storage",
+          "Soil sulfate by depth and mineral pool",
+          "Solution sulfate mistaken for total pool"
+        ],
+        [
+          "Acidity",
+          "pH, base saturation and aluminium",
+          "Sulfate concentration alone"
+        ],
+        [
+          "Response",
+          "Growth, injury, reproduction and survival",
+          "Green canopy without fitness data"
+        ]
+      ]
+    },
+    {
+      "caption": "Illustrative sulfur budget with invented teaching numbers, not field measurements.",
+      "source": "Invented values stated in this article: one hundred arriving sulfur units partitioned as forty, twenty, twenty-five, ten and five.",
+      "rows": [
+        [
+          "Invented pathway",
+          "Sulfur units",
+          "Share of input"
+        ],
+        [
+          "Plant uptake",
+          "40 units",
+          "40 percent"
+        ],
+        [
+          "Mineral-associated storage",
+          "20 units",
+          "20 percent"
+        ],
+        [
+          "Leaching downward",
+          "25 units",
+          "25 percent"
+        ],
+        [
+          "Harvest export",
+          "10 units",
+          "10 percent"
+        ],
+        [
+          "Soil solution remainder",
+          "5 units",
+          "5 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Illustrative buffering comparison with invented teaching numbers, not regulatory thresholds.",
+      "source": "Invented values stated in this article: fifty sulfur units and fifty acid units in both scenarios.",
+      "rows": [
+        [
+          "Invented scenario",
+          "Acid neutralised",
+          "Acid remaining"
+        ],
+        [
+          "Strong buffering",
+          "40 units",
+          "10 units"
+        ],
+        [
+          "Weak buffering",
+          "10 units",
+          "40 units"
+        ],
+        [
+          "Difference",
+          "30 units",
+          "4 times more remaining"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Invented sulfur input: 100 units",
+    "Invented partition: 40 + 20 + 25 + 10 + 5 = 100 units",
+    "Plant uptake share: 40 / 100 = 40 percent",
+    "Storage share: 20 / 100 = 20 percent",
+    "Leaching share: 25 / 100 = 25 percent",
+    "Harvest export share: 10 / 100 = 10 percent",
+    "Solution remainder share: 5 / 100 = 5 percent",
+    "Strong buffering remainder: 50 - 40 = 10 acid units",
+    "Weak buffering remainder: 50 - 10 = 40 acid units",
+    "Buffering contrast: 40 / 10 = 4 times more acid remaining"
+  ],
+  "references": [
+    {
+      "authors": "Martin, Erwan",
+      "year": 2018,
+      "title": "Volcanic Plume Impact on the Atmosphere and Climate: O- and S-Isotope Insight into Sulfate Aerosol Formation",
+      "source": "Geosciences",
+      "database": "mdpi",
+      "url": "https://www.mdpi.com/2076-3263/8/6/198",
+      "source_site": "https://www.mdpi.com/2076-3263/8/6/198",
+      "doi": "10.3390/geosciences8060198"
+    },
+    {
+      "authors": "Brodowsky, Christina V.; Sukhodolov, Timofei; Chiodo, Gabriel; Aquila, Valentina; Bekki, Slimane; Dhomse, Sandip S.",
+      "year": 2024,
+      "title": "Analysis of the global atmospheric background sulfur budget in a multi-model framework",
+      "source": "Atmospheric Chemistry and Physics",
+      "database": "copernicus publications",
+      "url": "https://acp.copernicus.org/articles/24/5513/2024/",
+      "source_site": "https://acp.copernicus.org/articles/24/5513/2024/",
+      "doi": "10.5194/acp-24-5513-2024"
+    },
+    {
+      "authors": "Delmelle, Pierre; Delfosse, Thomas; Delvaux, Bruno",
+      "year": 2003,
+      "title": "Sulfate, chloride and fluoride retention in Andosols exposed to volcanic acid emissions",
+      "source": "Environmental Pollution",
+      "database": "elsevier",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0269749103001969",
+      "source_site": "https://www.sciencedirect.com/science/article/pii/S0269749103001969",
+      "doi": "10.1016/s0269-7491(03)00196-9"
+    },
+    {
+      "authors": "Baillie, Christin-Kirsty; Kaufholdt, David; Meinen, Rieke; Hu, Bin; Rennenberg, Heinz; Hänsch, Robert",
+      "year": 2018,
+      "title": "Surviving Volcanic Environments—Interaction of Soil Mineral Content and Plant Element Composition",
+      "source": "Frontiers in Environmental Science",
+      "database": "frontiers",
+      "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2018.00052/full",
+      "source_site": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2018.00052/full",
+      "doi": "10.3389/fenvs.2018.00052"
+    },
+    {
+      "authors": "Tortini, R.; van Manen, S. M.; Parkes, B. R. B.; Carn, S. A.",
+      "year": 2017,
+      "title": "The impact of persistent volcanic degassing on vegetation: A case study at Turrialba volcano, Costa Rica",
+      "source": "International Journal of Applied Earth Observation and Geoinformation",
+      "database": "elsevier",
+      "url": "https://www.sciencedirect.com/science/article/pii/S030324341730065X",
+      "source_site": "https://www.sciencedirect.com/science/article/pii/S030324341730065X",
+      "doi": "10.1016/j.jag.2017.03.002"
+    },
+    {
+      "authors": "Scherer, Heinrich Wilhelm",
+      "year": 2009,
+      "title": "Sulfur in soils",
+      "source": "Journal of Plant Nutrition and Soil Science",
+      "database": "wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/jpln.200900037",
+      "source_site": "https://onlinelibrary.wiley.com/doi/10.1002/jpln.200900037",
+      "doi": "10.1002/jpln.200900037"
+    },
+    {
+      "authors": "Cecchini, G.; Andreetta, A.; Marchetto, A.; Carnicelli, S.",
+      "year": 2019,
+      "title": "Atmospheric deposition control of soil acidification in central Italy",
+      "source": "CATENA",
+      "database": "elsevier",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0341816219302156",
+      "source_site": "https://www.sciencedirect.com/science/article/abs/pii/S0341816219302156",
+      "doi": "10.1016/j.catena.2019.104102"
+    },
+    {
+      "authors": "Cheng, Irene; Zhang, Leiming; He, Zhuanshi; Cathcart, Hazel; Houle, Daniel; Cole, Amanda",
+      "year": 2022,
+      "title": "Long-term declines in atmospheric nitrogen and sulfur deposition reduce critical loads exceedances at multiple Canadian rural sites, 2000–2018",
+      "source": "Atmospheric Chemistry and Physics",
+      "database": "copernicus publications",
+      "url": "https://acp.copernicus.org/articles/22/14631/2022/",
+      "source_site": "https://acp.copernicus.org/articles/22/14631/2022/",
+      "doi": "10.5194/acp-22-14631-2022"
+    },
+    {
+      "authors": "Savarino, J.; Romero, A.; Cole-Dai, J.; Bekki, S.; Thiemens, M. H.",
+      "year": 2003,
+      "title": "UV induced mass-independent sulfur isotope fractionation in stratospheric volcanic sulfate",
+      "source": "Geophysical Research Letters",
+      "database": "wiley",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2003GL018134",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2003GL018134",
+      "doi": "10.1029/2003gl018134"
+    },
+    {
+      "authors": "Schlesinger, William H.",
+      "year": 1991,
+      "title": "The Global Sulfur Cycle",
+      "source": "Biogeochemistry: An Analysis of Global Change",
+      "database": "elsevier",
+      "url": "https://www.sciencedirect.com/science/article/pii/B9780126251579500186",
+      "source_site": "https://www.sciencedirect.com/science/article/pii/B9780126251579500186",
+      "doi": "10.1016/b978-0-12-625157-9.50018-6"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and the numerical deposition model uses invented teaching values declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the illustrative model values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
