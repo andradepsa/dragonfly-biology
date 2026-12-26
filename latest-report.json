@@ -1,55 +1,110 @@
 {
   "approved": [
     {
-      "slug": "virus-lytic-lysogenic-replication-cycles",
-      "title": "Viral Lytic and Lysogenic Replication Cycles",
+      "slug": "cicada-wings-pierce-bacteria-with-nanoscale-pillars",
+      "title": "Cicada wings pierce bacteria with nanoscale pillars",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines viral lytic and lysogenic replication cycles as a problem in evidence, mechanism, and interpretation rather than as a list of definitions. Bacteriophages either replicate and lyse hosts or integrate as prophages, decisions governed by molecular switches sensing host state. The objective is to explain how temperate phages integrate genomes into bacterial chromosomes and why induction triggers prophage excision under DNA damage. The approach reviews comparative evidence from lambda phage genetic switch, T4 phage infection cycle, and prophage toxin genes in pathogens, organised around measurable variables and explicit criteria. Results show that lifecycles differ in burst size and latency, while virulent phages always proceed to lysis under conditions that simpler accounts overlook. Evidence also indicates that burst sizes of tens to hundreds of virions and latent periods under an hour for many phages constrain plausible explanations. The contribution is a novel synthesis linking viruses, bacteriophages, and lysogeny to decisions in phage therapy development. In conclusion, viruses is best understood through mechanism, scale, tradeoff, and context, and therefore teaching and practice should change accordingly. Keywords such as replication recur because precision about process prevents misleading generalisation across systems.",
+      "published_at": "2026-12-26T02:45:00Z",
+      "published_long": "26 December 2026, 02:45 UTC (GMT)",
+      "abstract": "Cicada wings pierce bacteria with nanoscale pillars because a transparent flight surface that must stay clean in humid forests carries a forest of tiny spikes able to stretch and rupture microbial membranes. The objective of this review is to explain how pillar height, spacing and sharpness kill bacteria without antibiotics, why Gram negative and Gram positive cells respond differently, and how engineers copy the surface in silicon, polymers and titanium. The method is a structured review of surface science, microbiology and biomaterials, comparing killing rates, pillar geometry, bacterial envelope mechanics, fouling and durability across natural and synthetic surfaces. The result is a physical weapon with limits, since pillars work only on contact, dead cells can shield living ones, and some species bend rather than break. Evidence shows that black silicon and cicada inspired patterns kill a wide range of bacteria and even fungal spores, while raising little classical resistance. The conclusion is that the wing contributes a model of passive defence, joining antiwetting flight surfaces to contact killing, and a design brief for hospital, water and food surfaces that must stay clean without chemicals.",
       "keywords": [
-        "viruses",
-        "bacteriophages",
-        "lysogeny",
-        "replication"
+        "cicada wings",
+        "nanoscale pillars",
+        "bacteria",
+        "mechano-bactericidal",
+        "nanostructure",
+        "bioinspired surfaces"
       ],
-      "code": "Shb6DCcS6MDU"
+      "code": "kLWpBtcjb1wb"
     },
     {
-      "slug": "vitamin-d-activation-calcium-homeostasis-pathway",
-      "title": "Sequential Hydroxylation Activates Vitamin D for Calcium Homeostasis",
+      "slug": "electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek",
+      "title": "Electric eel discharges stun fish in a muddy Amazon creek",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T01:48:00Z",
-      "published_long": "21 December 2026, 01:48 UTC (GMT)",
-      "abstract": "The objective is to examine sequential hydroxylation activates vitamin calcium homeostasis as a problem linking vitamin activation, calcium homeostasis and sensitivity in bone mineralisation during childhood growth. The method is a structured review and analysis comparing mechanism, metabolite concentration and outcomes across conditional systems. Evidence shows that liver and kidney enzymes convert cholecalciferol into calcitriol that increases intestinal calcium absorption. Results indicate that parathyroid hormone stimulating renal activation when calcium falls, a pattern that varies with Michaelis constant and contribution. Findings demonstrate stronger effects where selective conditions align, and weaker or absent effects where ancestry constrains vitamin activation. The analysis therefore contributes a novel framework connecting vitamin activation with calcium homeostasis, sessile and practical decisions about ecology. Conclusion: sequential hydroxylation activates vitamin calcium homeostasis should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vitamin activation in bone mineralisation during childhood growth and comparable settings. Future studies measuring ATP yield per glucose directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-26T02:41:00Z",
+      "published_long": "26 December 2026, 02:41 UTC (GMT)",
+      "abstract": "Electric eel discharges stun fish in a muddy Amazon creek where eyes are nearly useless, because thousands of electrocytes stacked in series can turn a long body into a living battery. The objective of this review is to explain how weak pulses probe the surroundings, how strong volleys remotely activate prey nerves and muscles, and how curling the body concentrates the field on struggling fish. The method is a structured review of electrogenesis, sensory physiology, taxonomy and predatory behaviour, comparing discharge voltage, pulse timing, prey size, water conductivity and eel posture across experimental and field accounts. The result is a weapon that works at a distance yet depends on geometry, since distance, orientation and creek conductivity decide whether a volley merely startles prey or locks its muscles in tetanus. Evidence shows that doublets and triplets can reveal hidden fish by forcing a twitch, while high frequency volleys fatigue prey before capture. The conclusion is that the eel contributes a model of remote control in evolution, joining battery anatomy, neural timing and body posture into one predatory instrument tuned to turbid water.",
       "keywords": [
-        "vitamin activation",
-        "calcium homeostasis",
-        "NADH",
-        "cofactor",
-        "oxidative phosphorylation"
+        "electric eel",
+        "electric organ",
+        "discharge",
+        "Amazon creek",
+        "predation",
+        "electrocytes"
       ],
-      "code": "3AEodO62b4Yj"
+      "code": "JmlUbulW7Ow1"
+    },
+    {
+      "slug": "frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf",
+      "title": "Frog skin peptides kill bacteria on a damp rainforest leaf",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:43:00Z",
+      "published_long": "26 December 2026, 02:43 UTC (GMT)",
+      "abstract": "Frog skin peptides kill bacteria on a damp rainforest leaf because permeable skin that breathes and drinks is also an open door to microbes in warm wet litter. The objective of this review is to explain how granular glands store peptide cocktails, how discharge coats the skin after stress or infection, and how membrane disruption, immune signalling and friendly skin bacteria combine against pathogens. The method is a structured review of peptide biochemistry, amphibian immunology and disease ecology, comparing peptide families, minimum inhibitory concentrations, resistance patterns, chytrid outcomes and costs to the frog. The result is a chemical shield with trade offs, since potent peptides protect against fungi and bacteria yet production is energetically expensive and resistance can evolve when exposure is constant. Evidence shows that species with stronger peptide defences often resist chytridiomycosis better, while skin bacteria add a second living layer of protection. The conclusion is that frog skin contributes a model of layered innate defence, joining glands, peptides, mucus and microbiota, and a warning that drying, pollution and habitat loss can strip a shield evolution built for wet leaves.",
+      "keywords": [
+        "frog skin",
+        "antimicrobial peptides",
+        "bacteria",
+        "rainforest leaf",
+        "innate immunity",
+        "chytrid fungus"
+      ],
+      "code": "AatoxBYZQxIq"
+    },
+    {
+      "slug": "honeyguide-birds-lead-people-toward-wild-bee-nests-in-woodland",
+      "title": "Honeyguide birds lead people toward wild bee nests in woodland",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:47:00Z",
+      "published_long": "26 December 2026, 02:47 UTC (GMT)",
+      "abstract": "Honeyguide birds lead people toward wild bee nests in woodland because a small brown bird knows where bees hide in tree cavities, while people carry axes, fire and smoke that can open a nest the bird cannot reach alone. The objective of this review is to explain the reciprocal signalling between greater honeyguides and honey hunters, the local calls that start and sustain guiding, and the wax reward that keeps the partnership honest across generations. The method is a structured review of behavioural ecology, anthropology and mutualism theory, comparing guiding flights, chattering calls, human recruitment signals, nest opening, reward sharing and cultural variation between communities. The result is cooperation without domestication, since neither partner controls the other, yet each reads the other intentions well enough to travel together through dangerous woodland. Evidence shows that hunters using a traditional recruitment call find nests faster and more often, while birds adjust guiding to human responses. The conclusion is that the honeyguide contributes a rare model of wild interspecies communication, joining evolved predisposition to cultural learning, and a reminder that mutualism can be negotiated anew on every walk.",
+      "keywords": [
+        "honeyguide birds",
+        "wild bee nests",
+        "woodland",
+        "mutualism",
+        "interspecies communication",
+        "honey hunting"
+      ],
+      "code": "psE8u2nrUW0H"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "vitamin-d-deficiency-bone-immune-consequences.json",
+      "reasons": [
+        "title too similar to published 'fgf23-phosphate-balance-kidney-bone-axis' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'bone', 'd', 'regulation', 'vitamin']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vitamin-d-deficiency-bone-immune-consequences | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fgf23-phosphate-balance-kidney-bone-axis' (title word overlap 56%/31%, must be under 50%; shared words: ['and', 'bone', 'd', 'regulation', 'vitamin']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99509,
+  "batch_inbox_bytes": 247629,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Shb6DCcS6MDU",
-    "Dragonfly-3AEodO62b4Yj"
+    "Dragonfly-kLWpBtcjb1wb",
+    "Dragonfly-JmlUbulW7Ow1",
+    "Dragonfly-AatoxBYZQxIq",
+    "Dragonfly-psE8u2nrUW0H"
   ]
 }
