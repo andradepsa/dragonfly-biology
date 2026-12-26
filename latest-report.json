@@ -1,102 +1,35 @@
 {
   "approved": [
     {
-      "slug": "goblin-sharks-shoot-their-jaws-forward-to-snap-deep-reef-prey",
-      "title": "Goblin sharks shoot their jaws forward to snap deep reef prey",
+      "slug": "vacuolar-storage-plant-cell-turgor-expansion",
+      "title": "The Central Vacuole Drives Plant Cell Expansion Through Turgor Pressure",
       "discipline": "Biology",
-      "bncc": "EM13CNT201",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:08:00Z",
-      "published_long": "26 December 2026, 00:08 UTC (GMT)",
-      "abstract": "A goblin shark looks like a museum relic until its jaws shoot forward faster than the body behind them. The objective of this review is to examine how Mitsukurina owstoni captures prey by slingshot jaw protrusion, and what that mechanism reveals about feeding evolution in deep water sharks. The method reviews anatomical, kinematic and distributional evidence, coding each claim by whether it rests on direct observation, specimen mechanics or inference from relatives. The results show a feeding system built for reach rather than pursuit: an elongated rostrum crowded with sensory pores, a flabby low density body, and jaws that protrude dramatically to snatch prey the shark barely approaches. Evidence from rare live encounters indicates protrusion far beyond that of other sharks, compensating for slow swimming in dark, prey sparse habitat. The conclusion is that goblin sharks shoot their jaws forward because the deep reef rewards a sudden mouth more than a fast body, and that protecting such slow, rarely seen sharks requires treating every record as data.",
+      "published_at": "2026-12-21T00:34:00Z",
+      "published_long": "21 December 2026, 00:34 UTC (GMT)",
+      "abstract": "The objective is to examine central vacuole drives plant cell expansion as a problem linking vacuolar storage, plant cell and plasticity in elongating root cells pushing through soil. The method is a structured review and analysis comparing mechanism, vesicle diameter in nanometres and outcomes across perennial systems. Evidence shows that tonoplast pumps accumulate solutes so water entry presses the protoplast against a loosening wall. Results indicate that turgor pressures commonly between 0 point 3 and 1 point 0 megapascals, a pattern that varies with cytoskeleton and failure. Findings demonstrate stronger effects where external conditions align, and weaker or absent effects where rhythm constrains vacuolar storage. The analysis therefore contributes a novel framework connecting vacuolar storage with plant cell, estuary and practical decisions about increase. Conclusion: central vacuole drives plant cell expansion should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vacuolar storage in elongating root cells pushing through soil and comparable settings. Future studies measuring diffusion coefficient directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "goblin shark",
-        "Mitsukurina owstoni",
-        "slingshot feeding",
-        "jaw protrusion",
-        "deep sea sharks",
-        "electroreception"
+        "vacuolar storage",
+        "plant cell",
+        "endoplasmic reticulum",
+        "mitochondrion",
+        "chaperone"
       ],
-      "code": "K7bh853KfG6J"
-    },
-    {
-      "slug": "hatchetfish-match-downwelling-light-with-belly-photophores-in-dark-water",
-      "title": "Hatchetfish match downwelling light with belly photophores in dark water",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:20:00Z",
-      "published_long": "26 December 2026, 00:20 UTC (GMT)",
-      "abstract": "A hatchetfish hanging in dark water erases its own shadow by glowing from below. The objective of this review is to examine how hatchetfish match downwelling light with belly photophores, reflective skin and eye-facing reference organs, so predators looking upward see water instead of prey. The method reviews optical, anatomical and ecological evidence, coding claims by whether they rest on measurement, microscopy, modelling or comparative inference. The results show a layered camouflage system: laterally compressed silvery bodies scatter side light, ventral photophores replace the silhouette with matched radiance, and a small eye-facing photophore may let the fish calibrate its own glow. Evidence from photonic skin structure indicates scattering that also defeats predatory searchlights in deeper darkness. The conclusion is that hatchetfish counterillumination is active camouflage requiring continuous measurement and adjustment, not a fixed glow, and that protecting mesopelagic life requires understanding light as habitat, with depth, spectrum and viewing angle treated as ecological variables in their own right.",
-      "keywords": [
-        "hatchetfish",
-        "counterillumination",
-        "photophores",
-        "mesopelagic zone",
-        "bioluminescence",
-        "photonic skin"
-      ],
-      "code": "sxncMpI8rLx2"
-    },
-    {
-      "slug": "mangrove-killifish-fertilise-their-own-eggs-in-crab-burrow-pools",
-      "title": "Mangrove killifish fertilise their own eggs in crab burrow pools",
-      "discipline": "Biology",
-      "bncc": "EM13CNT201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:14:00Z",
-      "published_long": "26 December 2026, 00:14 UTC (GMT)",
-      "abstract": "A mangrove killifish alone in a crab burrow pool can still found a population, because it fertilises its own eggs. The objective of this review is to examine how Kryptolebias marmoratus and its self-fertilising relatives reproduce, disperse and persist in mangrove habitats that strand fish in isolated pools. The method reviews genetic, ecological and phylogeographic evidence, coding claims by whether they rest on field sampling, laboratory stocks or genomic analysis. The results show a mixed strategy rather than pure selfing: hermaphrodites usually fertilise themselves, producing near clonal lineages, while occasional males enable outcrossing that refreshes genetic variation. Evidence from nuclear and mitochondrial markers reveals deep subdivisions across the range, and recent surveys extend known distribution along South American mangroves. The conclusion is that self-fertilisation in crab burrow pools is reproductive assurance for a fish whose habitat repeatedly isolates individuals, balanced by rare outcrossing that keeps lineages from genetic decay. Protecting mangrove mosaics protects the whole strategy.",
-      "keywords": [
-        "mangrove killifish",
-        "Kryptolebias marmoratus",
-        "self-fertilisation",
-        "reproductive assurance",
-        "mixed mating",
-        "mangrove ecology"
-      ],
-      "code": "0RDrLB59M88l"
-    },
-    {
-      "slug": "pitcher-plants-trade-daytime-roosts-for-bat-droppings-in-borneo-forests",
-      "title": "Pitcher plants trade daytime roosts for bat droppings in Borneo forests",
-      "discipline": "Biology",
-      "bncc": "EM13CNT203",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:26:00Z",
-      "published_long": "26 December 2026, 00:26 UTC (GMT)",
-      "abstract": "A pitcher plant that houses a bat by day and eats its droppings is not quite a carnivore in the usual sense. The objective of this review is to examine how Nepenthes hemsleyana trades daytime roosts for bat droppings in Borneo forests, and how that mutualism reshapes ideas about carnivorous plant nutrition. The method reviews ecological, morphological and experimental evidence, coding claims by whether they rest on field observation, isotope or nutrient analysis, or comparative inference. The results show a resource service mutualism: pitchers are shaped and positioned as bat roosts, bats gain shelter, and plants gain nitrogen rich faeces that can supply a large share of foliar nitrogen. Evidence from related Nepenthes species shows parallel toilet mutualisms with tree shrews, suggesting repeated evolution where prey are scarce and mammal partners reliable. The conclusion is that pitcher plants trade roosts for droppings because nitrogen, not insects, is the currency, and protecting Borneo peat swamp forests protects both partners.",
-      "keywords": [
-        "Nepenthes hemsleyana",
-        "bat pitcher mutualism",
-        "Kerivoula hardwickii",
-        "nitrogen sequestration",
-        "carnivorous plants",
-        "peat swamp forest"
-      ],
-      "code": "EePieSSjAKmC"
+      "code": "zeUHxEn2zvhu"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 200288,
+  "batch_inbox_bytes": 47900,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-K7bh853KfG6J",
-    "Dragonfly-sxncMpI8rLx2",
-    "Dragonfly-0RDrLB59M88l",
-    "Dragonfly-EePieSSjAKmC"
+    "Dragonfly-zeUHxEn2zvhu"
   ]
 }
