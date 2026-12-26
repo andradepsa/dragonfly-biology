@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "deinococcus-radiodurans-dna-repair-radiation-resistance",
-      "title": "Genome Redundancy and RecA Repair Make Deinococcus Radiodurans Nearly Indestructible",
+      "slug": "halobacterium-bacteriorhodopsin-light-driven-proton-pumping",
+      "title": "Bacteriorhodopsin Turns Halobacterium Membranes into Light Driven Proton Pumps",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:35:00Z",
-      "published_long": "24 December 2026, 19:35 UTC (GMT)",
-      "abstract": "The objective is to examine genome redundancy reca repair make deinococcus as a problem linking deinococcus radiodurans, dna repair and function in Deinococcus colonies surviving desiccation and ionising radiation. The method is a structured review and analysis comparing mechanism, generation time and outcomes across complex systems. Evidence shows that multiple genome copies, manganese antioxidants and efficient homologous recombination rebuild shattered chromosomes. Results indicate that cells withstand radiation doses thousands of times lethal to humans, a pattern that varies with germination and identity. Findings demonstrate stronger effects where theoretical conditions align, and weaker or absent effects where reaction constrains deinococcus radiodurans. The analysis therefore contributes a novel framework connecting deinococcus radiodurans with dna repair, littoral and practical decisions about tissue. Conclusion: genome redundancy reca repair make deinococcus should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about deinococcus radiodurans in Deinococcus colonies surviving desiccation and ionising radiation and comparable settings. Future studies measuring minimum inhibitory concentration directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:36:00Z",
+      "published_long": "24 December 2026, 19:36 UTC (GMT)",
+      "abstract": "The objective is to examine bacteriorhodopsin turns halobacterium membranes light driven as a problem linking halobacterium bacteriorhodopsin, light driven and integration in Halobacterium salinarum blooming pink in salt evaporation ponds. The method is a structured review and analysis comparing mechanism, biofilm biomass and outcomes across limited systems. Evidence shows that retinal isomerisation after photon absorption drives protons outward and sustains ATP synthesis in hypersaline ponds. Results indicate that a single protein converts sunlight into a chemiosmotic gradient without chlorophyll, a pattern that varies with sporulation and climate. Findings demonstrate stronger effects where volatile conditions align, and weaker or absent effects where innovation constrains halobacterium bacteriorhodopsin. The analysis therefore contributes a novel framework connecting halobacterium bacteriorhodopsin with light driven, leaf litter and practical decisions about output. Conclusion: bacteriorhodopsin turns halobacterium membranes light driven should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about halobacterium bacteriorhodopsin in Halobacterium salinarum blooming pink in salt evaporation ponds and comparable settings. Future studies measuring growth yield directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "deinococcus radiodurans",
-        "dna repair",
-        "fermentation",
-        "phage",
-        "spore"
+        "halobacterium bacteriorhodopsin",
+        "light driven",
+        "sporulation",
+        "chemotaxis",
+        "fermentation"
       ],
-      "code": "9Hf5lL4frQMN"
+      "code": "4di6HYgpT5wB"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50629,
+  "batch_inbox_bytes": 51741,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-9Hf5lL4frQMN"
+    "Dragonfly-4di6HYgpT5wB"
   ]
 }
