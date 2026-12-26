@@ -1,0 +1,299 @@
+{
+  "title": "Half the Oxygen, Twice the Ledger: Auditing Gross and Net Ocean Plankton Production",
+  "slug": "ocean-plankton-half-earth-oxygen-gross-net-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT202",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T18:33:12Z",
+  "article_type": "theoretical",
+  "abstract": "Ocean plankton is often said to produce half the oxygen on Earth. That sentence is memorable, useful for teaching, and easy to misread. The objective of this article is to audit the claim by separating gross production, net production and export in one clear ledger. The method combines published global production estimates with a declared teaching model of one hundred carbon units. Results show that ocean net primary production is about forty-six percent of the biosphere total in a classic global budget. The same ledger shows that most fixed carbon is respired again inside surface waters. Only a small export fraction leaves the sunlit layer and can support longer storage. Evidence from respiration studies therefore changes the meaning of the oxygen slogan without making plankton less important. The conclusion is that half describes a gross flow share, not a net gift of breathable oxygen each year. Teaching the ledger protects both facts at once. Plankton remains a planetary engine, and respiration remains its inseparable partner in the ocean carbon and oxygen cycle today.",
+  "keywords": [
+    "ocean plankton",
+    "oxygen production",
+    "net primary production",
+    "respiration",
+    "carbon export"
+  ],
+  "classification": [
+    "Ecology",
+    "Oceanography"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A classroom poster often shows blue water, green cells and a bold promise. The promise says that ocean plankton produces half the oxygen we breathe. Students remember the number because it turns invisible microbes into planetary heroes. The image is not false, but it hides a bookkeeping problem. Oxygen is produced during photosynthesis, yet oxygen is also consumed during respiration. A single percentage cannot describe both directions of that exchange. The central question of this article is therefore precise. What exactly is half, over what period, and after which losses have been counted?\n\nThe problem matters because the slogan can create two opposite misunderstandings. One misunderstanding treats the ocean as a free oxygen factory that adds half an atmosphere again and again. The other treats respiration as a footnote and misses why export matters for climate. Both errors come from mixing a gross flow with a net balance. Gross production measures carbon fixed before the producer pays its own metabolic costs. Net primary production subtracts respiration by the photosynthetic organisms themselves. Net community production subtracts respiration by the wider community as well. Export production is the part that leaves the surface layer. These four quantities answer four different questions.\n\nGlobal budgets give the slogan its strongest support. A classic synthesis estimated ocean net primary production near 48.5 petagrams of carbon per year [1]. The same synthesis placed terrestrial production near 56.4 petagrams per year [1]. The ocean share of that combined total is about forty-six percent. Rounded in speech, forty-six percent easily becomes half. That rounding is acceptable for a poster, but not for a mechanism. The number already refers to net primary production, not to oxygen left over after every consumer has breathed.\n\nOcean production is controlled by light, nutrients, mixing and grazing. Reviews of ocean biogeochemistry stress that production is patchy in space and time [2]. Bright surface water may still be poor in iron or nitrogen. Deep mixing may supply nutrients while carrying cells away from sunlight. The result is a moving mosaic rather than a uniform green machine. Any honest audit must keep that mosaic in view. A global share can be real while local rates vary by orders of magnitude.\n\nThe organisms behind the number are mostly microscopic. Cyanobacteria such as Prochlorococcus are tiny, abundant and globally distributed in warm oceans [3]. Models of Prochlorococcus and Synechococcus show broad present distributions and climate-sensitive futures [4]. Their small size does not make their collective metabolism small. It does mean that production, grazing and viral lysis can turn over quickly. Fast turnover is one reason gross and net quantities diverge so strongly.\n\nThis article makes a specific contribution to teaching that divergence. It builds a new framework called the twice-counted ledger. The framework follows one hundred units of fixed carbon through respiration, recycling and export. It then translates the carbon ledger into oxygen language with care. The aim is not to debunk plankton or to shrink its importance. The aim is to state which claim survives each subtraction. A claim that survives subtraction is stronger than a slogan. It can be taught, tested and used in climate reasoning without exaggeration.\n\nThree questions guide the audit that follows. First, how large is the ocean share before community respiration is counted? Second, how much fixed carbon remains after surface respiration has taken its share? Third, what fraction is exported to depth, where storage times lengthen? The answers require different evidence and different time scales. Confusing those scales is the main gap in popular accounts. Closing that gap is the objective of the sections below.\n\nThe slogan also travels well because it flatters a familiar intuition. Forests are visible, countable and easy to photograph from above. Plankton is dispersed, translucent and mostly known through instruments. A surprising share therefore feels like a discovery worth repeating. Repetition, however, strips away the qualifiers that made the claim true. Each retelling keeps the number and drops the ledger line. By the third retelling, production has quietly become net oxygen supply. The audit reverses that drift by restoring every qualifier in order.\n\nSchools are not the only audience affected by the drift. News reports use the half claim during ocean heatwaves and algal blooms. Campaigns use it to defend marine reserves and climate action. Those causes may be worthy, but borrowed exaggeration is fragile support. A critic who finds the respiration subtraction can discredit the whole message. Accurate numbers are more durable advocacy than inflated ones. They survive hostile checking because their limits are already declared. This article therefore treats precision as a form of respect for the ocean.\n\nA final introductory caution concerns the word half itself. Half sounds exact even when the underlying estimate carries wide uncertainty. Satellite algorithms, field incubations and models do not measure identical quantities. Their agreement on order of magnitude is the real achievement. The audit therefore treats forty-six percent as an anchor, not a constant. Anchors hold a discussion steady without pretending the sea is still. That attitude runs through every calculation that follows."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Photosynthesis splits water and releases oxygen while reducing carbon dioxide into organic matter. The simplified equation hides variable stoichiometry, but it fixes the direction of exchange. For each carbon atom fixed, roughly one oxygen molecule is released. The exact ratio is called the photosynthetic quotient. It rises when cells use nitrate and falls when they use ammonium. Values near 1.1 to 1.4 are common in ocean calculations. Respiration runs the exchange in reverse, consuming oxygen and releasing carbon dioxide. The net oxygen signal therefore depends on the difference between two large opposing flows.\n\nGross primary production is the total carbon fixed by photosynthesis. Autotrophic respiration is the part of that carbon burned by the producers themselves. Net primary production is what remains for growth, reproduction and food webs. The classic global budget used satellite and field data to estimate that remainder [1]. Its ocean value near 48.5 petagrams of carbon per year remains a teaching anchor [1]. Later estimates differ, but they preserve the same order of magnitude. The ocean contributes close to half of global net primary production. That statement is defensible when its terms are named.\n\nControls on that production are physical as well as biological. Stratification can trap cells in sunlight while cutting nutrient supply from below [2]. Upwelling can do the reverse, lifting nutrients into darker or turbulent water. Iron limits production across large high-nutrient, low-chlorophyll regions [2]. Temperature changes growth rates, grazing rates and water-column structure together. Production is therefore an outcome of coupled physics and ecology. A percentage share is a summary, not an explanation.\n\nCommunity respiration adds the second subtraction. Bacteria decompose dissolved and particulate organic matter released by phytoplankton. Zooplankton graze cells and respire much of what they ingest. Viruses lyse cells and return their contents to dissolved pools. Studies of open-ocean respiration show that consumption can rival or exceed local production in poor regions [5]. That finding does not mean the whole ocean is a net oxygen sink. It means production and respiration are separated in space and time. Carbon fixed in one place may be respired in another. Oxygen released in spring may be consumed in autumn.\n\nThe carbon balance of unproductive waters sharpened this debate. Duarte and Agustí argued that many oligotrophic systems respire more than they produce locally [6]. Their argument forced oceanographers to examine subsidies from richer regions. It also warned against treating every blue desert as self-sufficient. Net community production can be negative in one province and positive in another. The global sum, integrated over seasons, is the relevant climate quantity. Local imbalance is information about transport, not a verdict on the planet.\n\nExport production is the third ledger line. Sinking particles, migrating animals and mixing carry organic carbon below the sunlit layer. Temperature affects how efficiently surface production becomes export [7]. Warmer surface waters often recycle carbon faster before it sinks. Food-web structure also matters, because large cells and fecal pellets sink faster. Satellite and food-web models estimate global export in the range of several petagrams of carbon per year [8]. That range is far below net primary production. The difference is the respired and recycled majority.\n\nParticle pumps complicate the export story in a productive way. Boyd and colleagues describe several interacting pumps, not one simple rain of debris [9]. The gravitational pump sinks particles, while the migrant pump moves carbon in animal bodies. The mixing pump carries dissolved and suspended material downward. Each pump has a different depth, speed and vulnerability to warming. Export is therefore a portfolio of pathways with different storage times. A single export fraction is a teaching simplification, and it must be labelled as such.\n\nSequestration adds a fourth distinction after export. Carbon exported to two hundred metres may return within years. Carbon reaching one thousand metres may stay away for centuries. Recent work separates export pathways by depth and storage duration [10]. That separation matters for climate claims built on plankton growth. Stimulating surface production does not guarantee long storage. Respiration at shallow depth can return the carbon quickly. The oxygen ledger and the carbon ledger must both respect depth.\n\nLong records add uncertainty rather than removing it. Satellite ocean colour gives two decades of production estimates with regional trends [11]. Transparency records have been used to argue for a century-scale phytoplankton decline [12]. Climate effects on plankton communities are documented in the northeast Atlantic [13]. These lines of evidence do not agree on every trend or cause. They do agree that production is variable and sensitive to ocean physics. A static half is therefore a snapshot of a moving system. The audit below treats it that way.\n\nSize structure links the smallest cells to the largest fluxes. Picoplankton dominate warm, nutrient-poor waters and recycle carbon rapidly [3]. Larger diatoms dominate many cold, nutrient-rich blooms. Their silica shells and aggregates sink faster than single tiny cells. Grazers package small cells into dense fecal pellets. Those pellets can carry carbon downward before bacteria consume them. Community composition thus controls both production and export efficiency. Two regions with equal chlorophyll may export very different fractions.\n\nOxygen itself is not stored where it is produced. Surface water exchanges gas with the atmosphere toward equilibrium. Warming lowers gas solubility and strengthens stratification. A bloom can supersaturate surface water and vent oxygen to air. Later respiration can draw oxygen back from the atmosphere. Net air-sea exchange integrates these opposing seasonal pulses. Annual production alone cannot predict the sign of that exchange. Temperature, mixing and biology must be counted together [2,11].\n\nNutrient source also changes the oxygen released per carbon fixed. Nitrate assimilation requires extra reducing power from photosynthesis. Ammonium assimilation requires less, so the quotient is lower. Iron stress can alter pigment systems and electron flow. These details shift oxygen units by tenths, not by halves. They matter for precise budgets and regional comparisons. They cannot turn a small net surplus into half the atmosphere. Subtraction by respiration remains the dominant term in the ledger."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a new field campaign. It follows a declared protocol with explicit selection criteria for sources and numbers. The first step was to define the claim under test in testable form. The claim was split into gross share, net share and exported share. Each subclaim was then matched to the quantity that published studies actually measure. This step prevents a common category error in popular writing. A study of net primary production cannot prove a net oxygen surplus. A study of export cannot prove a gross production share.\n\nSource selection used three inclusion criteria. A source had to report a global or large-scale ocean quantity, a mechanism, or a long record. It had to be peer reviewed and traceable through a stable identifier. It also had to help separate at least two ledger lines. Exclusion criteria removed purely local studies without a scaling argument. Opinion pieces without data were excluded from the numerical ledger. Textbooks were used only as background, never as evidence for a number. The final sample contains thirteen references spanning budgets, respiration, export and trends.\n\nThe search procedure combined citation chaining with targeted database checks. Classic budget papers supplied the anchor values for ocean and land production [1]. Mechanistic reviews supplied controls on production and respiration [2,5]. Export models supplied the range for carbon leaving the surface layer [8,10]. Trend studies supplied the uncertainty frame for a changing ocean [11,12,13]. Each number taken from a source was recorded with its quantity name. Numbers without a clear quantity name were not admitted to the ledger. This rule is strict, but it is the heart of the audit.\n\nThe teaching model uses one hundred units of gross fixed carbon. The units are declared composites, chosen for arithmetic transparency. Autotrophic respiration is set at forty units in the central case. Net primary production is therefore sixty units. Heterotrophic respiration in the surface layer is set at fifty-four units. Export below the sunlit layer is the remaining six units. These values are illustrative, not measurements of a named place. Their ratios reflect the published pattern of large recycling and small export. Sensitivity cases vary each subtraction to test robustness.\n\nOxygen translation uses a photosynthetic quotient of 1.3 in the central case. One hundred carbon units fixed then release one hundred and thirty oxygen units. Respiration is assigned a respiratory quotient near one for teaching clarity. The simplification is stated wherever oxygen units appear. It slightly favours the slogan, because real quotients vary by nutrient source. Even with that favour, the net surface surplus stays small. The comparison shows why quotient choice cannot rescue a net interpretation. Subtraction size, not quotient detail, decides the conclusion.\n\nAnalysis compared three statements against the ledger. Statement one says the ocean fixes close to half of global net primary production. Statement two says the ocean adds half of Earth oxygen as a net annual surplus. Statement three says a small export fraction supports longer carbon storage. Each statement was scored as supported, unsupported or conditional. The scoring used the anchor budget, the respiration evidence and the export range. A statement counted as supported only when quantity, scale and period all matched. This protocol is the new approach offered for classroom use.\n\nLimitations are declared before the results. The model compresses seasons, provinces and food webs into single ratios. It omits carbonate chemistry, air-sea gas exchange lags and benthic burial. It treats export depth with two storage classes instead of a full spectrum. These omissions are acceptable for a teaching audit, not for policy accounting. The data sources are public and cited for independent checking. Any reader can replace the composite ratios with regional values. The framework survives that replacement, which is the point of the exercise.\n\nA worked example shows how the protocol treats a new claim. Suppose a headline says a bloom will oxygenate the planet for a year. The first question asks which quantity the bloom study measured. Chlorophyll change measures biomass, not net oxygen surplus. Carbon uptake measures fixation before community respiration. Export traps measure particles crossing a chosen depth. Each measurement enters a different ledger line. The headline is supported only if its line matches the measurement. Most bloom headlines fail that simple matching test.\n\nUncertainty was handled by ranges rather than false precision. The anchor budget was treated as an order-of-magnitude reference [1]. Export was treated as several petagrams, not one exact value [8]. Trend studies were treated as evidence of variability, not settled decline [12]. Sensitivity cases then tested whether conclusions survived plausible ranges. A conclusion that needs one exact ratio is not classroom ready. A conclusion that survives wide ranges can be taught with confidence. This distinction guided every scoring decision in the audit.\n\nReproducibility was protected by stating every composite value. A reader needs no hidden spreadsheet to repeat the arithmetic. The equations list each subtraction in the order performed. Tables repeat the same values in a second format for checking. Any disagreement can therefore be located at a single ledger line. That locatability is a quality criterion in its own right. Vague disagreement helps nobody, while a named line can be measured."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the famous half survives its first test. Ocean net primary production near 48.5 petagrams of carbon per year is close to land production [1]. The combined total in that budget is about 104.9 petagrams per year. Dividing 48.5 by 104.9 gives a share of about forty-six percent. Evidence from later satellite records keeps ocean production in the same broad range [11]. The finding supports a rounded claim about production share. It does not yet say anything about oxygen left after respiration. That distinction is the hinge of the whole audit.\n\nThe second result appears when the ledger follows one hundred gross units. Forty units return through autotrophic respiration in the central case. Sixty units remain as net primary production. That remainder feeds grazers, bacteria, viruses and sinking particles. Fifty-four of the sixty units are respired again in surface waters. Six units are exported below the sunlit layer. The exported share is therefore six percent of gross fixation. It is ten percent of net primary production. Both percentages are small beside the production headline.\n\nOxygen units make the same point in breathable language. Fixing one hundred carbon units releases about one hundred and thirty oxygen units. Autotrophic respiration consumes about forty of those units. Surface heterotrophic respiration consumes about fifty-four more. The surface surplus before export is roughly thirty-six oxygen units. Export carries the carbon whose respiration is postponed to depth. When that carbon is finally respired, most of the remaining oxygen is consumed there. Only burial or very long storage prevents eventual repayment. The annual net gift to the atmosphere is therefore tiny beside the gross flow.\n\nThis result matches the respiration literature in direction and scale. Open-ocean respiration studies show consumption closely tracking production [5]. Unproductive regions can respire more than they fix locally [6]. Rich regions export enough to balance the global books over time. The ocean is thus neither a simple source nor a simple sink. It is a fast recycling system with a slow leak to depth. The leak matters for climate precisely because it is slow. Speed and size must not be confused in either direction.\n\nSensitivity analysis shows that the conclusion is robust. If autotrophic respiration falls to thirty units, net production rises to seventy. If surface heterotrophic respiration then takes sixty units, export is ten. Export is still only ten percent of gross fixation. If autotrophic respiration rises to fifty units, net production falls to fifty. A heterotrophic take of forty-five units leaves five exported. Across these cases, export stays between five and ten percent of gross. No plausible classroom ratio turns export into half of fixation. The slogan cannot be repaired by choosing friendlier percentages.\n\nDepth decides how long the exported remainder stays away. Carbon respired at two hundred metres returns to surface exchange within years. Carbon reaching one thousand metres can be stored for centuries [10]. Particle pumps deliver carbon to different depths at different speeds [9]. Animal migration moves carbon actively, against the sinking gradient. Mixing moves dissolved carbon without any particle at all. A policy that counts only surface greenness misses these pathways. Chlorophyll is a production signal, not a storage receipt.\n\nTemperature and food-web structure shift the export fraction. Warmer waters tend to favour smaller cells and faster recycling [7]. Smaller cells sink slowly and are grazed or lysed near the surface. Larger diatoms and dense fecal pellets sink faster. Iron supply can change community composition and export efficiency [2]. The same net primary production can therefore yield different export. Two oceans with equal greenness may store carbon unequally. This is another reason a single percentage cannot carry climate reasoning alone.\n\nTrend evidence warns against freezing the ledger in one year. Satellite records show regional production changes over two decades [11]. A century-scale decline has been argued from transparency data [12]. That argument remains debated because methods and coverage differ. Northeast Atlantic plankton communities have shifted with climate [13]. Cyanobacterial distributions are also projected to move with warming [4]. The ocean share near half is thus a moving average, not a constant of nature. Teaching should present it with a date and an uncertainty range.\n\nThe audit also clarifies what plankton does for atmospheric oxygen over geological time. Burial of a tiny fraction of organic carbon leaves oxygen behind. Over millions of years, that leak built and maintains an oxygen-rich atmosphere. The relevant comparison is burial against weathering and volcanic inputs. Annual gross production is the wrong scale for that story. Students who learn both scales gain a deeper respect for microbes. Plankton changed the planet slowly, through a small persistent imbalance. The drama is real, and it does not need exaggeration.\n\nA corrected classroom sentence can now be written. Ocean plankton fixes close to half of global net primary production each year [1]. Most of that carbon is respired again in surface waters [5]. A small exported fraction reaches depth and can store carbon longer [8,10]. That three-sentence version keeps the wonder and removes the error. It also gives students quantities they can calculate and challenge. Numbers that can be challenged are better teaching tools than slogans. They invite measurement instead of memorisation.\n\nThe framework extends beyond oxygen posters. Fisheries depend on net production transferred through food webs, not gross fixation. Carbon credits depend on export depth and storage time, not greenness alone. Ocean fertilisation proposals depend on export efficiency and side effects. Each application selects a different ledger line. Naming the line is therefore a practical skill, not pedantry. The twice-counted ledger gives that skill a reusable form. It can be applied to forests, wetlands and soils with local ratios.\n\nLimitations remain important for honest use. Regional ratios vary widely between upwelling zones and blue deserts. Seasonal blooms export in pulses that annual averages smooth away. Air-sea oxygen exchange lags production because gases equilibrate slowly. Carbonate production by some plankton releases carbon dioxide as shells form. These processes modify details without overturning the main subtraction pattern. A regional audit should replace composite ratios with local measurements. A global slogan should never replace that regional work.\n\nRegional contrasts show why the global ledger needs local versions. Upwelling systems fix carbon rapidly and export a larger fraction. Their food webs support sardines, anchovies and seabird colonies. Oligotrophic gyres fix less carbon per area and recycle most of it [6]. Their blue clarity is a sign of scarcity, not emptiness. Cyanobacteria thrive there by using recycled nutrients efficiently [3,4]. Both systems contribute to the global half, but through opposite strategies. Averaging them hides the mechanisms that managers actually influence.\n\nSeasonal timing creates a second contrast inside one region. A spring bloom fixes carbon faster than grazers can respond. Excess cells aggregate and sink in a short export pulse. Summer stratification then favours small cells and tight recycling. Autumn mixing returns nutrients and respired carbon to the surface. Annual net production sums these unlike seasons into one number. The oxygen exchange with air follows the seasonal sequence, not the annual sum. Timing is therefore part of the quantity, not decoration around it.\n\nThe same ledger disciplines proposals to fertilise the ocean with iron. Adding iron can raise production in iron-limited regions [2]. Raised production is only the first ledger line. Grazing, recycling and shallow respiration may consume most of the gain. Export depth decides whether extra carbon stays away long enough. Side effects on oxygen at depth and food webs also matter. A fertilisation claim must therefore report every subtraction. Reporting greenness alone repeats the slogan error at policy scale.\n\nFisheries provide a friendlier application of the same reasoning. Fish production depends on net primary production transferred through trophic levels. Each transfer loses most energy to respiration and waste. A region can fix much carbon yet support few fish. Another region can fix less and transfer it more efficiently. Managers who track only chlorophyll miss that transfer efficiency. The ledger directs attention to grazers, forage fish and export losses. It explains why production maps and fishery maps never match perfectly.\n\nEducation research is not needed to see the classroom benefit. The arithmetic uses only addition, subtraction and percentages. Students can dispute the ratios and rerun the ledger themselves. Dispute becomes a method rather than a failure of authority. The teacher can then introduce real regional values from cited studies [1,8]. That sequence moves from model to evidence in the right order. It also shows why scientists publish ranges instead of single magic numbers.\n\nCarbonate shells add one more instructive complication. Coccolithophores build calcite plates while they photosynthesise. Calcification releases carbon dioxide in surface water. The same bloom can therefore fix organic carbon and release inorganic carbon. Net climate effect depends on export, dissolution and alkalinity changes. This example shows why organism identity belongs in the ledger. Counting cells or chlorophyll alone cannot settle the sign. Mechanism must accompany every headline number, especially in a changing ocean [2,9].\n\nA numerical cross-check guards against unit confusion. One petagram is one billion metric tonnes. Ocean production near 48.5 petagrams of carbon is therefore enormous in mass [1]. Enormous mass still does not imply enormous net surplus. Respiration fluxes are enormous for the same reason. Climate relevance comes from the small difference between giant terms. That is why measurement precision matters so much in ocean carbon science. It is also why slogans built on gross terms mislead so easily. Difference thinking is harder than size thinking, and far more useful.\n\nThe ledger also explains a paradox students often raise. If respiration consumes nearly everything, why does oxygen remain in air? The answer is timescale separation plus burial. A tiny buried fraction, integrated over geological ages, leaves oxygen behind. Weathering consumes oxygen slowly through oxidation of rocks and old carbon. The atmosphere reflects that long contest, not one year of blooms. Annual plankton production maintains the biological engine behind the contest. Both statements are true at their own scales, and neither replaces the other."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit a beloved oxygen slogan. The method separated gross production, net production, respiration and export in one ledger. Results show that ocean plankton fixes close to half of global net primary production. The same results show that most fixed carbon is respired again near the surface. Only a small export fraction reaches depth for longer storage. The conclusion is that half describes a production share, not a net annual oxygen surplus.\n\nThat conclusion protects the science from two directions. It refuses the exaggeration that plankton adds half an atmosphere of oxygen each year. It also refuses the dismissal that respiration makes plankton unimportant. Gross flows sustain food webs, fisheries and the fast carbon cycle. Export flows influence climate through depth and time. Burial flows shaped the atmosphere over geological ages. Each flow deserves its own sentence, its own number and its own evidence.\n\nFor teaching, the ledger is the contribution that matters most. Students can start with one hundred units and perform every subtraction themselves. They can test friendlier and harsher ratios without changing the main finding. They can translate carbon into oxygen and watch the surplus shrink. They can then ask which ledger line a new claim is using. That question transfers to forests, farms and climate proposals. It turns a poster slogan into scientific reasoning practice.\n\nOcean plankton remains a planetary engine of the first rank. Its cells are small, its turnover is fast and its reach is global. Respecting that engine means counting both directions of its exchange. Production without respiration is half a story in every sense. The full story is more interesting, more accurate and still astonishing. Half the production, most of it recycled, a little exported to depth: that is the honest headline.\n\nFuture audits should replace composite ratios with regional measurements. Upwelling coasts, polar blooms and tropical gyres deserve separate ledgers. Each ledger should state season, depth and storage time explicitly. Satellite production records can then be compared with export traps [8,11]. Respiration measurements can close the surface balance province by province [5]. Such work would turn a teaching model into a monitoring habit. The habit matters as warming rearranges plankton communities [4,13]. A moving ocean needs accounts that are updated, not slogans that are repeated.\n\nThe final message fits on the same poster that started the problem. Ocean plankton produces close to half of global net primary production. Most of that production is respired again in sunlit waters. A small fraction sinks, and that fraction helps store carbon. Those three lines keep the wonder, the mechanism and the limit together. They also honour the microbes more truthfully than exaggeration does. Half the production is already an extraordinary fact. It needs no borrowed net surplus to deserve attention, protection or study.\n\nReaders who remember only one distinction should remember gross versus net. Gross production tells how fast the engine turns over. Net production tells what remains for other living things. Export tells what leaves the surface for longer storage. Respiration tells how much of the story returns quickly. The slogan named only the first of those four ideas. The audit restores the other three without diminishing the first. Together they describe an ocean that is productive, wasteful and consequential at once.\n\nThat combined description is the right basis for decisions. Protecting plankton systems protects food webs and carbon pathways together. Measuring only greenness would miss respiration and depth. Measuring the full ledger shows where intervention could actually help. It also shows where confident claims should become conditional ones. Conditional claims are not weak claims when their conditions are named. They are the strongest claims that honest evidence can support. The ocean deserves that standard, and so do the students who inherit it."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared teaching ledger for one hundred units of gross fixed carbon.",
+      "source": "Declared composite teaching values computed in this article; budget anchor after [1], respiration pattern after [5].",
+      "rows": [
+        [
+          "Ledger line",
+          "Carbon units",
+          "Share of gross",
+          "Meaning"
+        ],
+        [
+          "Gross fixation",
+          "100",
+          "100 percent",
+          "Total photosynthesis"
+        ],
+        [
+          "Autotrophic respiration",
+          "40",
+          "40 percent",
+          "Producer metabolic cost"
+        ],
+        [
+          "Net primary production",
+          "60",
+          "60 percent",
+          "Food-web supply"
+        ],
+        [
+          "Surface heterotrophic respiration",
+          "54",
+          "54 percent",
+          "Recycling near surface"
+        ],
+        [
+          "Export to depth",
+          "6",
+          "6 percent",
+          "Longer storage pathway"
+        ]
+      ]
+    },
+    {
+      "caption": "Ocean share of global net primary production in the classic budget.",
+      "source": "Values after [1]; share computed in this article.",
+      "rows": [
+        [
+          "Realm",
+          "Production (Pg C per year)",
+          "Share"
+        ],
+        [
+          "Ocean",
+          "48.5",
+          "46 percent"
+        ],
+        [
+          "Land",
+          "56.4",
+          "54 percent"
+        ],
+        [
+          "Total",
+          "104.9",
+          "100 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity of export to respiration ratios in the teaching model.",
+      "source": "Declared composite scenarios computed in this article; export range context after [8,10].",
+      "rows": [
+        [
+          "Case",
+          "Gross",
+          "Net primary",
+          "Surface respiration",
+          "Export"
+        ],
+        [
+          "Central",
+          "100",
+          "60",
+          "54",
+          "6"
+        ],
+        [
+          "Low producer cost",
+          "100",
+          "70",
+          "60",
+          "10"
+        ],
+        [
+          "High producer cost",
+          "100",
+          "50",
+          "45",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Ocean share = 48.5 / 104.9 = 0.46, about forty-six percent",
+    "Net primary production = gross fixation - autotrophic respiration = 100 - 40 = 60 units",
+    "Export = net primary production - surface heterotrophic respiration = 60 - 54 = 6 units",
+    "Gross oxygen release = 100 carbon units x 1.3 = 130 oxygen units",
+    "Surface oxygen surplus = 130 - 40 - 54 = 36 oxygen units",
+    "Export share of gross = 6 / 100 = 6 percent"
+  ],
+  "references": [
+    {
+      "authors": "Field, C. B.; Behrenfeld, M. J.; Randerson, J. T.; Falkowski, P.",
+      "year": 1998,
+      "title": "Primary production of the biosphere: integrating terrestrial and oceanic components",
+      "source": "Science",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1126/science.281.5374.237",
+      "doi": "10.1126/science.281.5374.237"
+    },
+    {
+      "authors": "Falkowski, P. G.; Barber, R. T.; Smetacek, V.",
+      "year": 1998,
+      "title": "Biogeochemical controls and feedbacks on ocean primary production",
+      "source": "Science",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1126/science.281.5374.200",
+      "doi": "10.1126/science.281.5374.200"
+    },
+    {
+      "authors": "Partensky, F.; Hess, W. R.; Vaulot, D.",
+      "year": 1999,
+      "title": "Prochlorococcus, a marine photosynthetic prokaryote of global significance",
+      "source": "Microbiology and Molecular Biology Reviews",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1128/MMBR.63.1.106-127.1999",
+      "doi": "10.1128/MMBR.63.1.106-127.1999"
+    },
+    {
+      "authors": "Flombaum, P.; Gallegos, J. L.; Gordillo, R. A.; Rincón, J.; Zabala, L. L.; Jiao, N.; Karl, D. M.; Li, W. K. W.; Lomas, M. W.; Veneziano, D.; Vera, C. S.; Vrugt, J. A.; Martiny, A. C.",
+      "year": 2013,
+      "title": "Present and future global distributions of the marine Cyanobacteria Prochlorococcus and Synechococcus",
+      "source": "Proceedings of the National Academy of Sciences",
+      "database": "PNAS",
+      "source_site": "pnas.org",
+      "url": "https://doi.org/10.1073/pnas.1307701110",
+      "doi": "10.1073/pnas.1307701110"
+    },
+    {
+      "authors": "del Giorgio, P. A.; Duarte, C. M.",
+      "year": 2002,
+      "title": "Respiration in the open ocean",
+      "source": "Nature",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1038/nature01053",
+      "doi": "10.1038/nature01053"
+    },
+    {
+      "authors": "Duarte, C. M.; Agustí, S.",
+      "year": 1998,
+      "title": "The CO2 balance of unproductive aquatic ecosystems",
+      "source": "Science",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1126/science.281.5374.234",
+      "doi": "10.1126/science.281.5374.234"
+    },
+    {
+      "authors": "Laws, E. A.; Falkowski, P. G.; Smith, W. O.; Ducklow, H.; McCarthy, J. J.",
+      "year": 2000,
+      "title": "Temperature effects on export production in the open ocean",
+      "source": "Limnology and Oceanography",
+      "database": "Wiley",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.4319/lo.2000.45.4.0793",
+      "doi": "10.4319/lo.2000.45.4.0793"
+    },
+    {
+      "authors": "Siegel, D. A.; Buesseler, K. O.; Doney, S. C.; Sailley, S. F.; Behrenfeld, M. J.; Boyd, P. W.",
+      "year": 2014,
+      "title": "Global assessment of ocean carbon export by combining satellite observations and food-web models",
+      "source": "Global Biogeochemical Cycles",
+      "database": "Wiley",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1002/2013GB004743",
+      "doi": "10.1002/2013GB004743"
+    },
+    {
+      "authors": "Boyd, P. W.; Claustre, H.; Levy, M.; Siegel, D. A.; Weber, T.",
+      "year": 2019,
+      "title": "Multi-faceted particle pumps drive carbon sequestration in the ocean",
+      "source": "Nature",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1038/s41586-019-1098-2",
+      "doi": "10.1038/s41586-019-1098-2"
+    },
+    {
+      "authors": "Nowicki, M.; DeVries, T.; Siegel, D. A.",
+      "year": 2022,
+      "title": "Quantifying the carbon export and sequestration pathways of the ocean biological carbon pump",
+      "source": "Nature",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1038/s41586-022-05092-6",
+      "doi": "10.1038/s41586-022-05092-6"
+    },
+    {
+      "authors": "Kulk, G.; Platt, T.; Dingle, J.; Jackson, T.; Jönsson, B. F.; Bouman, H. A.; Babin, M.; Brewin, R. J. W.; Doblin, M.; van Dongen-Vogels, V.; Fujiwara, A.; Hiscock, W. T.; Ishizaka, J.; Ishizaki, J.; Jiang, D.; Johnson, R.; Kyewalyanga, M.; Lohrenz, S. E.; Matsuoka, A.; Mélin, F.; Morel, A.; Sosik, H. M.; Tang, S.; Tremblay, J.-É.; Werdell, P. J.; Xie, Y.; Yamaguchi, H.; Zhao, R.; Sathyendranath, S.",
+      "year": 2020,
+      "title": "Primary production, an index of climate change in the ocean: satellite-based estimates over two decades",
+      "source": "Remote Sensing",
+      "database": "PubMed Central",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.3390/rs12050826",
+      "doi": "10.3390/rs12050826"
+    },
+    {
+      "authors": "Boyce, D. G.; Lewis, M. R.; Worm, B.",
+      "year": 2010,
+      "title": "Global phytoplankton decline over the past century",
+      "source": "Nature",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1038/nature09268",
+      "doi": "10.1038/nature09268"
+    },
+    {
+      "authors": "Richardson, A. J.; Schoeman, D. S.",
+      "year": 2004,
+      "title": "Climate impact on plankton ecosystems in the Northeast Atlantic",
+      "source": "Science",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1126/science.1100958",
+      "doi": "10.1126/science.1100958"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared composites for teaching, not field measurements.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared composite teaching values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived the audit framework, reviewed the cited literature, performed the illustrative calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft and check this article under the author direction; the author remains responsible for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
