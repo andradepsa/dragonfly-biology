@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "alvinella-pompejana-endures-steep-thermal-gradients-inside-its-tube",
-      "title": "Alvinella pompejana endures steep thermal gradients inside its tube",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:44:00Z",
-      "published_long": "25 December 2026, 23:44 UTC (GMT)",
-      "abstract": "The Pompeii worm lives with its head in cool seawater and its tail inside a tube bathed by near-boiling vent fluid. The objective of this review is to explain how Alvinella pompejana endures one of the steepest thermal gradients experienced by any animal, and which parts of the famous temperature claims survive scrutiny. The method compares field temperature measurements, respiratory physiology, epibiotic microbiology and tube ecology under a declared protocol, coding head temperature, tail temperature, oxygen binding, bacterial cover and tube position as separate variables. The results show that the worm is not uniformly heat-proof: its gill-like head stays in tolerable water, its posterior tolerates far hotter conditions for limited periods, its haemoglobins load oxygen eagerly in hypoxic mixing water, and its dorsal bacterial fleece likely detoxifies metals and sulphide at the body surface. The gradient is therefore managed by anatomy, behaviour and symbionts together, not by a single miraculous protein. The conclusion is that Alvinella pompejana is best understood as a gradient specialist, an animal that rents the boundary between two hostile chemistries and pays for the position with constant physiological work. Its lesson for extremophile biology is that tolerance is usually a system, not a substance.",
-      "keywords": [
-        "Alvinella pompejana",
-        "Pompeii worm",
-        "thermal gradient",
-        "hydrothermal vents",
-        "epibiotic bacteria",
-        "haemoglobin"
-      ],
-      "code": "ybsmPMs1stbl"
-    },
-    {
-      "slug": "flightless-kakapo-boom-at-night-leks-on-predator-free-islands",
-      "title": "Flightless kakapo boom at night leks on predator-free islands",
-      "discipline": "Biology",
-      "bncc": "EM13CNT203",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:41:00Z",
-      "published_long": "25 December 2026, 23:41 UTC (GMT)",
-      "abstract": "On a predator-free island off New Zealand, a moss-green parrot that cannot fly walks the forest floor at night, climbs trees to feed, and in breeding years gathers at a traditional arena where males boom like distant foghorns. The objective of this review is to explain how the kakapo, Strigops habroptilus, survives as a flightless, nocturnal, lek-breeding parrot, and what intensive management has changed. The method compares natural history, breeding biology, conservation genetics and disease studies under a declared protocol, coding body condition, breeding frequency, sex ratio, genetic diversity and mortality as separate variables. The results show that supplementary feeding raised breeding frequency but skewed chick sex ratios until sex-allocation theory redesigned the regime, that island survivors are inbred yet carry fewer deleterious mutations than the extinct mainland population, and that a single fungal strain caused the 2019 aspergillosis outbreak. A novel synthesis treats feeding, genetics and disease as one management system. The conclusion is that kakapo recovery is real but conditional, depending on predator-free islands, rimu fruiting and genomic vigilance.",
-      "keywords": [
-        "kakapo",
-        "Strigops habroptilus",
-        "lek breeding",
-        "supplementary feeding",
-        "conservation genetics",
-        "aspergillosis"
-      ],
-      "code": "2Jk9IFJvJK9t"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99843,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ybsmPMs1stbl",
-    "Dragonfly-2Jk9IFJvJK9t"
-  ]
+  "code_check": []
 }
