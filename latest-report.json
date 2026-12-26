@@ -1,35 +1,58 @@
 {
   "approved": [
     {
-      "slug": "viral-vector-gene-therapy-aav-delivery",
-      "title": "Adeno Associated Virus Vectors Deliver Therapeutic Genes to Retinal Cells",
+      "slug": "hydrogen-peroxide-bubbles-on-a-scraped-knee-and-the-limits-of-antisepsis",
+      "title": "Hydrogen peroxide bubbles on a scraped knee and the limits of antisepsis",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T06:36:00Z",
-      "published_long": "21 December 2026, 06:36 UTC (GMT)",
-      "abstract": "The objective is to examine adeno associated virus vectors deliver therapeutic as a problem linking viral vector, gene therapy and architecture in patients regaining light sensitivity after treatment. The method is a structured review and analysis comparing mechanism, shedding duration and outcomes across resilient systems. Evidence shows that engineered capsids target photoreceptors carrying functional RPE65 copies for inherited blindness. Results indicate that episomal genomes persisting in nondividing cells, a pattern that varies with trophozoite and continuity. Findings demonstrate stronger effects where underlying conditions align, and weaker or absent effects where species constrains viral vector. The analysis therefore contributes a novel framework connecting viral vector with gene therapy, habitat patch and practical decisions about recovery. Conclusion: adeno associated virus vectors deliver therapeutic should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about viral vector in patients regaining light sensitivity after treatment and comparable settings. Future studies measuring basic reproduction number directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to reactivation, speciation and storage keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-26T02:27:00Z",
+      "published_long": "26 December 2026, 02:27 UTC (GMT)",
+      "abstract": "Hydrogen peroxide bubbles on a scraped knee look like proof of disinfection, yet that white foam mostly reports catalase splitting peroxide into water and oxygen on damaged tissue. The objective of this review is to explain why a familiar brown bottle antiseptic cleans superficial debris while also injuring fibroblasts, keratinocytes and new capillaries that a shallow wound needs for repair. The method reviews redox biochemistry, wound irrigation trials, antiseptic comparisons and modern first aid guidance, separating microbial killing in a dish from healing outcomes on living skin. The result is a narrow therapeutic window, because low physiological peroxide signals guide cell migration and defence, whereas bottled concentrations overwhelm antioxidant enzymes, delay epithelial closure and add pain without reliably preventing infection in clean minor wounds. Evidence favours prompt irrigation with clean running water, gentle removal of grit, moist dressings and tetanus review over repeated peroxide applications. The conclusion is that bubbles should be read as chemistry, not as a score, and that antisepsis serves healing only when dose, contact time and tissue toxicity are weighed together rather than inherited from household habit.",
       "keywords": [
-        "viral vector",
-        "gene therapy",
-        "schistosome",
-        "definitive host",
-        "spillover"
+        "hydrogen peroxide",
+        "scraped knee",
+        "catalase",
+        "antisepsis",
+        "wound healing",
+        "redox biology"
       ],
-      "code": "mvU0QIqQDeP3"
+      "code": "tuE1PO6Sdl8D"
+    },
+    {
+      "slug": "nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant",
+      "title": "Nitrate in a corral side well and blue lips in a bottle fed infant",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:25:00Z",
+      "published_long": "26 December 2026, 02:25 UTC (GMT)",
+      "abstract": "Blue lips in a bottle fed infant can begin far from the clinic, with nitrate in a corral side well that looks clear, tastes ordinary and sits downhill from manure, urine and fertilised soil. The objective of this review is to explain how nitrate moves from a corral into shallow groundwater, how gut bacteria reduce nitrate to nitrite in a young infant, and why foetal haemoglobin and immature enzyme defences turn that chemistry into methaemoglobinaemia. The method is a structured review of toxicology, paediatric physiology, hydrogeology and drinking water guidance, comparing exposure routes, age windows, diagnostic signs and well protection measures. The result is a causal chain with several breakable links, because well depth, casing integrity, distance from animals, rainfall timing, formula preparation and infant gut infection each change the dose that finally reaches haemoglobin. Evidence shows that boiling concentrates nitrate rather than removing it, while testing, source protection and alternative low nitrate water prevent recurrence more reliably than treatment after cyanosis appears. The conclusion is that prevention belongs at the wellhead and the feeding bottle together, joining farm layout, water testing and caregiver advice into one protective routine.",
+      "keywords": [
+        "nitrate",
+        "well water",
+        "methaemoglobinaemia",
+        "infant health",
+        "corral runoff",
+        "drinking water"
+      ],
+      "code": "jMPLckyST5qs"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47468,
+  "batch_inbox_bytes": 97042,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mvU0QIqQDeP3"
+    "Dragonfly-tuE1PO6Sdl8D",
+    "Dragonfly-jMPLckyST5qs"
   ]
 }
