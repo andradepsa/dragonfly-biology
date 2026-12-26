@@ -1,0 +1,278 @@
+{
+  "title": "The Field That Drank the Flood: Auditing Storage Loss in a Drained Floodplain",
+  "slug": "drained-floodplain-flood-buffer-storage-loss-peak-flow-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT203",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T18:25:30Z",
+  "article_type": "theoretical",
+  "abstract": "A drained floodplain field can look like dry, productive land for most of the year. During a flood, however, that same field once acted as a shallow reservoir beside the river. The objective of this article is to audit how drainage removes flood buffer storage and speeds water downstream. The method combines published floodplain ecology with a declared teaching model of one hundred hectares. Results show that intact storage reaches 600,000 cubic metres in the model, while drained fields retain only 150,000. A leveed and drained field retains just 40,000 cubic metres, a loss of about ninety-three percent. Evidence also indicates that smoother drained surfaces move floodwater roughly two and a half times faster. The conclusion is that drainage does not abolish floodwater; it exports the flood sooner and sharper. This contribution offers a three-ledger framework covering storage, speed and living surface for judging floodplain conversion. Teachers and planners can rescale the model, challenge each assumption and test saturated or extreme-flood cases without changing the underlying accounting identity.",
+  "keywords": [
+    "floodplain",
+    "drainage",
+    "flood storage",
+    "peak flow",
+    "connectivity",
+    "wetland"
+  ],
+  "classification": [
+    "Ecology",
+    "Ecohydrology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A floodplain field in the dry season can look like ordinary farmland. Fences cross it, cattle graze it and crops may cover it in neat rows. Nothing in that calm scene announces a reservoir. Yet when the river rises, the same flat land receives water that the channel cannot carry. It spreads the flood sideways, holds it for hours or days, and releases it slowly. Drainage ditches, embankments and levees interrupt that quiet service. The field becomes easier to plant, but the river loses room exactly when room matters most. Riverine floodplains are among the most altered ecosystems on Earth, and their remaining functions are easily overlooked [1].\n\nThe problem addressed here is a problem of accounting. A drained field is usually judged by what it produces in a normal year. Its lost flood storage rarely appears in that ledger. Downstream residents then meet the missing storage as a faster, higher flood peak. They may blame rainfall alone, although land conversion changed the timing of the water. Global wetland loss over recent centuries shows how large this cumulative conversion has become [2]. Each individual ditch looks small and rational. Together, thousands of ditches can remove the shallow storage of an entire valley. The question is therefore quantitative, not merely rhetorical. How much buffer disappears when a floodplain is drained, and where does that water go?\n\nThis article asks that question through a deliberately simple audit. The objective is to separate three effects that are often confused in public debate. The first effect is storage, meaning the volume a floodplain can hold above its soil. The second effect is speed, meaning how quickly floodwater crosses a rough vegetated surface or a smooth drained one. The third effect is the living surface, meaning roots, microbes, fish nurseries and carbon-rich soils. A conversion may change all three ledgers at once. Counting only hectares planted therefore misses most of the ecological change. Wetlands do not affect every flood in the same way, which is precisely why their position and connection matter [3].\n\nA common misunderstanding treats floodwater as something that drainage destroys. Ditches do not destroy water; they move it. Levees do not abolish a flood wave; they confine it. If water cannot spread over a field, it must stay in the channel or go somewhere else. That somewhere else may be a downstream town, a road crossing or a neighbouring farm. The timing also changes, because water that once waited in grass and shallow pools now travels through straight channels. A flood peak is a race between arrival and departure. Removing storage while increasing speed makes arrivals bunch together. The result can be a sharper peak even when total rainfall is unchanged.\n\nThe contribution of this article is a novel framework for teaching that distinction. It uses a declared composite floodplain of one hundred hectares, not a claim about one named river. Every number in the model is stated openly so that students can repeat the arithmetic. Intact, drained and leveed states are compared under the same incoming flood. This design prevents a frequent trick in environmental argument. Nobody can rescue a preferred conclusion by quietly changing the storm between scenarios. The storm stays fixed; only the land surface changes. Published floodplain ecology supplies the mechanisms, while the model supplies transparent magnitudes.\n\nThe biological stakes extend beyond flood height. Seasonal inundation feeds fish, invertebrates, birds and floodplain trees. It deposits sediment, recharges shallow groundwater and processes nutrients in wet soils. Drainage reverses many of those exchanges by keeping water away from roots and microbes. A field that no longer floods may still be green, but it is ecologically disconnected. Its soil organisms experience a different oxygen regime, and its plants lose flood-borne nutrients. Aquatic animals lose refuge and feeding habitat during the very season when production pulses. Thus the flood buffer is not empty space waiting for disaster. It is a living system whose ordinary ecological work creates the buffer.\n\nUncertainty remains, and this audit does not hide it. Real floodplains differ in slope, soil, vegetation, antecedent wetness and connection to the channel. A wetland already saturated before a storm stores less additional water than a dry one. A floodplain far downstream may help a town, while one below the town cannot. Large floods can overwhelm storage that easily absorbs small events. These limits argue against slogans in both directions. Drainage is not automatically catastrophic everywhere, and restoration is not magic. The useful question is conditional: how much connected storage is lost, how much faster does water move, and who receives the difference?\n\nThe following sections build that conditional answer step by step. Theoretical background explains the flood pulse, lateral connectivity and fragmentation. The approach defines the three ledgers and the declared numerical scenarios. Development and discussion then compute storage, filling time, travel speed and nutrient exchange. It also examines counterarguments, including saturated soils and very large floods. The conclusion returns to the field that once drank the flood. Its central claim is modest but consequential. When a floodplain is drained for planting, the flood is not cancelled; it is forwarded, sooner and sharper, to somebody downstream.\nA classroom map can make the transfer visible before any equation appears. Students can shade the connected floodplain blue, then erase the area behind a proposed levee. The erased blue area is not merely lost scenery; it is lost volume multiplied by depth. Adding arrows for ditch flow shows why timing changes alongside area. That simple exercise prepares the quantitative audit that follows. It also respects local knowledge, because residents often remember where water used to wait. Memory, maps and arithmetic together give a fuller account than any one source alone."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A river is not only the water visible inside its banks. In a natural valley, the channel and its floodplain form one connected system. Low flows stay in the channel, while high flows spill laterally over flat land. That seasonal expansion and contraction is often called the flood pulse. Large river floodplain ecosystems depend on the timing, duration and extent of inundation [4]. Fish move onto flooded land to feed and spawn. Trees release seeds into receding water, and invertebrates colonise temporary pools. The pulse is therefore both a hydrological event and a biological calendar.\n\nLateral connectivity names the exchange between channel and floodplain. Water, sediment, nutrients, seeds and animals cross the boundary in both directions. A connected floodplain receives floodwater and returns it more slowly. It also receives organisms that later recolonise the channel. Connectivity and biocomplexity in floodplain waterbodies depend on how often such exchanges occur [5]. A levee breaks the exchange even when the land behind it remains low. The field may lie beside the river geographically, yet be absent hydrologically. On a map it looks close; during a flood it behaves as if it were in another catchment.\n\nFragmentation operates at larger scales as well. Dams, diversions, levees and channelisation divide river systems into managed pieces. The world's large rivers have been extensively fragmented and regulated [6]. Each structure may serve a local purpose such as irrigation, navigation or town protection. Their combined effect, however, is a river with fewer places to spread, slow and deposit sediment. Floodplain drainage belongs to the same family of interventions. It does not block the main channel, but it removes side storage from the network. The valley becomes a pipe where it once behaved partly like a sponge and partly like a shallow lake.\n\nWetland hydrology warns against treating storage as a fixed tank. A floodplain stores water in surface depressions, soil pores and shallow groundwater. Its available capacity depends on how wet it already is before rain begins. Vegetation also slows flow, promotes infiltration and traps sediment. Reviews of wetlands in the hydrological cycle emphasise this dependence on position, soil and season [7]. A headwater wetland, a floodplain beside a town and a coastal marsh do different work. The same area can therefore have very different flood value. Area alone is a weak currency unless depth, connection and timing are also counted.\n\nEcologically functional floodplains require more than occasional wetness. They need connection at flows that organisms and geomorphic processes can actually use. Flow regime, connectivity and spatial scale jointly determine whether a floodplain functions [8]. A rare catastrophic spill over a levee is not equivalent to regular seasonal inundation. The first may damage crops and houses without sustaining fish nurseries or wetland plants. The second maintains the living surface that slows water and processes nutrients. This distinction matters when compensation is proposed after drainage. A deep pond dug elsewhere may store volume, but it may not reproduce lateral exchange, shallow habitat or sediment deposition.\n\nDams and diversions show what happens when the pulse is suppressed. Floodplain wetlands in regulated Australian rivers declined when flooding became rarer and shorter [9]. Trees stressed, waterbirds lost breeding habitat and salinity problems intensified in some systems. The mechanism is instructive for drained fields elsewhere. Organisms adapted to wetting and drying cannot persist under permanent dryness simply because the soil remains fertile. Nor can they persist under permanent deep water. Many floodplain species need the alternation itself. Drainage removes one half of that alternation, while a reservoir removes the other half.\n\nThe economic value of flood mitigation can be substantial when storage protects settlements. A study of Otter Creek wetlands and floodplains estimated avoided flood damages for a Vermont town [10]. Such valuation is useful, but it can also mislead if treated as universal. Avoided damage depends on what buildings stand downstream and how often floods reach them. A remote floodplain may have high ecological value and low avoided-damage value. Conversely, a small urban wetland may protect expensive infrastructure. The present audit therefore keeps physical ledgers separate from monetary ones. Cubic metres, hours and kilograms can be compared before anyone assigns prices.\n\nSoil carbon adds a slower ledger beneath the flood. Wet soils accumulate organic matter because waterlogging limits oxygen and slows decomposition. United States wetlands store large quantities of carbon in their soils [11]. Drainage admits oxygen, microbes respire faster and part of that stored carbon returns to the atmosphere. Organic soils may also subside as they oxidise and compact. Subsidence can eventually make drainage harder, requiring deeper ditches or pumping. The field then needs continual engineering to remain dry. What began as a one-time conversion becomes a permanent maintenance obligation.\n\nThese mechanisms converge on a simple physical identity. Flood volume must be stored, infiltrated, evaporated or passed downstream. Over the hours of a flood peak, evaporation is usually negligible. Infiltration matters, but saturated floodplain soils limit how much more they can accept. Surface storage and downstream passage therefore dominate the short-term balance. If connected storage shrinks, downstream passage must increase during the event. If surface roughness also falls, that passage arrives earlier. Biology enters because vegetation, roots and soil structure create roughness and maintain storage. Removing the living surface changes both the volume term and the timing term.\n\nThe theory also predicts thresholds rather than smooth proportional harm. Small floods may never reach a drained field, so conversion changes little for them. Medium floods are where floodplain storage matters most, because spill begins but capacity is not yet overwhelmed. Extreme floods may fill every depression and overtop every levee, reducing the relative difference between states. This hump-shaped importance is often missed in debate. A resident who saw no benefit during a record flood may conclude that floodplains never help. A farmer who lost a crop in a moderate flood may conclude that connection is always costly. Both observations can be honest while neither describes the full distribution of events."
+    },
+    {
+      "title": "Approach",
+      "text": "This article is a theoretical audit, not a report of new field measurements. Its method combines a structured review of published mechanisms with declared arithmetic. The review criteria were relevance to floodplain connection, storage, flow speed and ecological function. Sources were selected from recognised scientific journals and indexes, with preference for syntheses and widely cited studies. Inclusion required a clear mechanism that could be translated into a ledger. Exclusion removed purely local case reports whose numbers could not be generalised responsibly. The analysis then compares three land states under one fixed flood. This procedure is transparent, repeatable and deliberately conservative.\n\nThe declared site is a composite floodplain of one hundred hectares. One hundred hectares equal one million square metres, which keeps the arithmetic easy to check. The land is assumed flat enough for shallow sheet flooding. A river runs along one edge, and a town lies downstream. No claim is made that a particular real valley has exactly these dimensions. The composite is a teaching instrument, similar to a frictionless plane in physics. Its purpose is to isolate mechanisms before local complications are added. Readers can rescale every result linearly for a larger or smaller floodplain, provided depth and connection remain similar.\n\nThree scenarios define the comparison. In the intact scenario, the whole one hundred hectares connect to the river. Mean storage depth above the soil is sixty centimetres during the flood. In the drained scenario, ditches lower the water table and speed field drainage. The land still receives some spill, but effective mean storage depth falls to fifteen centimetres. In the leveed and drained scenario, an embankment disconnects most of the field. Only ten hectares remain connected, with mean storage depth of forty centimetres. These depths are declared assumptions, not measurements. They represent the combined effect of depression storage, vegetation and connection.\n\nThe incoming flood is also fixed across scenarios. Excess flow above bankfull capacity is twenty cubic metres per second. That excess lasts twelve hours on the rising and peak phase. Multiplying discharge by time gives an excess volume of 864,000 cubic metres. The audit asks what fraction of that volume each land state could hold. It also asks how long each storage volume would take to fill at the excess rate. Filling time is an idealised upper bound, because real inflow spreads unevenly. Even so, it reveals the order of magnitude that drainage removes. A buffer that fills in minutes cannot shave a peak lasting half a day.\n\nSpeed is estimated with the Manning relationship for open-channel flow. Velocity rises with hydraulic radius and slope, and falls as roughness increases. The model uses a hydraulic radius of half a metre and a slope of 0.0004. Intact vegetated floodplain roughness is set at 0.10, reflecting grass, shrubs and uneven microtopography. Drained smooth surface roughness is set at 0.04, reflecting cropped fields and maintained ditches. These are standard-order values chosen for comparison, not site calibration. Travel time is then computed over a five-kilometre reach. The ratio between scenarios matters more than the absolute velocity.\n\nThe living-surface ledger uses two simple indicators. First, nutrient exchange is estimated from a declared total nitrogen concentration of two milligrams per litre. Multiplying concentration by exchanged flood volume gives the nitrogen mass entering the floodplain. Retention fractions are declared separately for intact and drained states. Second, habitat connection is described by connected hectares and inundation duration. No attempt is made to price species or predict population sizes. Such predictions would require local data that a composite model cannot honestly supply. The ledger instead shows which ecological exchanges shrink when connection is cut.\n\nSeveral safeguards prevent overclaiming. Storage is not treated as water destruction, because stored water eventually drains back. Peak reduction is therefore discussed as delay and spreading, not disappearance. Saturated antecedent conditions are tested as a sensitivity case. Very large floods are also considered, because relative storage benefits shrink when capacity is overwhelmed. Economic valuation is kept qualitative, since avoided damage depends on downstream assets. Carbon is discussed mechanistically without inventing a site-specific emission rate. Each limitation is stated beside the result it affects.\n\nThe comparison follows the mechanisms established in the literature. Flood pulse theory explains why timing and lateral exchange matter biologically [4]. Connectivity research explains why a leveed field can be adjacent yet functionally absent [5]. Wetland hydrology explains why antecedent wetness and position condition storage [7]. Functional floodplain criteria explain why volume alone cannot replace a living surface [8]. The model's contribution is to put those mechanisms into one set of comparable numbers. Students can challenge any assumption and recompute the outcome immediately. That openness is the method's main defence against rhetoric.\nSensitivity checks vary one assumption at a time. Saturated intact depth is halved, extreme excess volume is tripled, and connected area is reduced stepwise. These checks show which conclusions depend on precise inputs and which survive broad changes. Storage ranking survives every check, because area and depth differences are large. Exact peak height does not survive, because channel geometry and tributary timing are not modelled. The audit therefore claims direction and order of magnitude, not a forecast for a named town."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Begin with storage, because it is the easiest ledger to verify. One hundred hectares equal 1,000,000 square metres. An intact mean depth of 0.60 metres therefore stores 600,000 cubic metres. The drained state keeps the same area but only 0.15 metres of effective depth. Its storage falls to 150,000 cubic metres, exactly one quarter of the intact value. The leveed and drained state connects only ten hectares, or 100,000 square metres. At 0.40 metres mean depth, it stores 40,000 cubic metres. Compared with the intact floodplain, drainage alone removes seventy-five percent of storage. Adding a levee removes about ninety-three percent. These results show that connection area and depth multiply; losing both is far worse than losing either one alone.\n\nNow compare storage with the incoming flood. Excess flow is twenty cubic metres per second for twelve hours. The excess volume is 20 multiplied by 43,200 seconds, giving 864,000 cubic metres. Intact storage could hold about sixty-nine percent of that excess volume. Drained storage could hold about seventeen percent. Leveed storage could hold under five percent. The evidence indicates a qualitative change, not a marginal adjustment. An intact floodplain can absorb most of a medium flood's excess. A leveed field is almost absent from the same event. This is why residents may experience conversion as a sudden change in flood behaviour. The valley crosses a threshold where side storage stops mattering.\n\nFilling time makes the same point in hours. At twenty cubic metres per second, intact storage takes 30,000 seconds to fill. That is about 8.3 hours, comparable to the twelve-hour excess phase. Drained storage fills in 7,500 seconds, or about 2.1 hours. Leveed storage fills in 2,000 seconds, roughly thirty-three minutes. After storage fills, additional water must pass downstream or rise higher locally. A buffer lasting eight hours can spread a peak across a working day. A buffer lasting half an hour mainly delays the first arrival. Emergency managers care about that difference, because warning, evacuation and road closure all consume hours.\n\nStorage does not delete the flood, and the audit must not pretend otherwise. Stored water returns to the channel as levels fall. The benefit lies in separating the floodplain release from the channel peak. If release occurs on the falling limb, downstream maximum stage can be lower. If many tributaries release simultaneously, benefits can partly cancel. Timing across a basin therefore matters as much as local volume. This is consistent with warnings that wetlands affect floods conditionally rather than universally [3]. A floodplain upstream of a town, filling during the rising limb, is valuable. The same floodplain downstream of the town cannot protect it. Position is part of the mechanism, not a footnote.\n\nSpeed is the second ledger. Manning velocity equals roughness inverse multiplied by hydraulic radius to the two-thirds power and slope square root. With hydraulic radius 0.5 metres, its two-thirds power is about 0.63. Slope 0.0004 has square root 0.02. For intact roughness 0.10, velocity is about 0.126 metres per second. For drained roughness 0.04, velocity is about 0.315 metres per second. The drained surface therefore moves water two and a half times faster. Over five kilometres, intact travel time is about 11.0 hours. Drained travel time falls to about 4.4 hours. The flood arrives roughly six and a half hours earlier in this idealised reach.\n\nEarlier arrival can be as damaging as larger volume. Flood peaks from separate tributaries cause the worst stage when they coincide. A rough floodplain naturally desynchronises arrivals by holding and slowing water. Drainage networks do the opposite, collecting field water and delivering it efficiently. Efficiency for the farm becomes synchronisation for the basin. This finding helps explain why local drainage can be individually sensible yet collectively harmful. Each landowner removes water from a field a little faster. Downstream, those small accelerations add into a sharper combined peak. The externality is temporal, which makes it easy to miss in annual accounts.\n\nThe living surface is the third ledger, and it begins with connection. Intact flooding covers one hundred hectares with shallow water, roots, litter and microbes. Fish can leave the channel, feed over flooded land and return as water recedes. Invertebrates colonise pools, and birds exploit concentrated prey. The flood pulse sustains this production by alternating aquatic and terrestrial phases [4]. Drainage shortens inundation and lowers the water table between floods. Levees prevent most exchange altogether. Connected habitat falls from one hundred hectares to ten in the leveed scenario. That ninety percent loss cannot be compensated by deeper water in a ditch. Shallow, vegetated, temporary habitat is a different ecological object from a permanent channel.\n\nNutrient exchange shows a similar contraction. At two milligrams of nitrogen per litre, each cubic metre carries two grams. Intact exchange of 600,000 cubic metres therefore brings 1,200 kilograms of nitrogen onto the floodplain. If thirty percent is retained or transformed, about 360 kilograms do not return immediately downstream. Drained exchange of 150,000 cubic metres brings 300 kilograms. At a declared five percent retention, only fifteen kilograms are retained. The difference is roughly twenty-four-fold in this teaching model. Real retention varies with residence time, temperature, carbon supply and plant uptake. Longer, slower inundation generally gives microbes more opportunity to denitrify. Drainage attacks both terms by reducing volume and shortening residence time.\n\nSediment follows the same logic. Slow water over vegetation drops part of its suspended load. That deposition builds floodplain soil and can bury nutrients and contaminants. Fast water in ditches keeps sediment moving and may erode ditch banks. Connectivity research links these material exchanges to floodplain biocomplexity [5]. A drained field may therefore export soil that an intact floodplain would have received. Over decades, the field loses elevation relative to the channel if organic matter also oxidises. Lower land then floods more deeply when levees overtop. Protection creates its own future risk by preventing the deposition that once maintained elevation.\n\nCarbon storage reinforces the long-term warning. Wetland soils hold carbon because saturation restricts oxygen supply to decomposers [11]. Drainage reverses that protection and accelerates respiration of organic matter. The immediate flood ledger and the slow climate ledger point in the same direction. Keeping a floodplain wet preserves storage above ground and carbon below ground. Draining it sacrifices both, although on very different timescales. Flood loss appears in the next medium storm. Carbon loss accumulates quietly over years. Decision processes that discount the future will undervalue both services. The audit makes the fast service visible first, because downstream residents notice it first.\n\nCounterarguments deserve direct testing rather than dismissal. Suppose the intact floodplain is already saturated before the storm. Effective storage depth might fall from 0.60 to 0.30 metres. Storage then becomes 300,000 cubic metres, still double the drained scenario. Suppose instead that the flood is extreme, with excess volume three times larger. Intact storage then holds only about twenty-three percent of the excess. Its relative benefit shrinks, although 600,000 cubic metres still delay part of the wave. Suppose the drained field is far from any settlement. Avoided damage may be small, even if ecological losses remain large. These cases refine the conclusion; they do not overturn the mechanism.\n\nScale also matters when many fields are converted. One hundred hectares losing 450,000 cubic metres of storage is a local change. One hundred such conversions along a valley lose 45 million cubic metres. That equals about twenty-six hours of excess flow at twenty cubic metres per second. Basin-scale fragmentation research shows how individually modest structures accumulate into systemic change [6]. The same accumulation applies to ditches and levees. Planning that assesses each parcel in isolation will systematically underestimate flood consequences. A basin ledger must sum storage loss and travel-time change across parcels. Otherwise, every project passes while the valley fails.\n\nRestoration should therefore be judged by recovered function, not by cosmetic wetness. Reconnecting a field at moderate flows restores storage, roughness and habitat together. Functional floodplain criteria require connection, suitable flow regime and adequate scale [8]. A narrow buffer strip may help water quality yet store little flood volume. A deep retention pond may store volume yet provide poor shallow habitat. Compensatory storage dug offline can help flood peaks if operated at the right time. It should not be marketed as ecological replacement without evidence. The three ledgers prevent that substitution from passing unnoticed. Each ledger must be repaid in its own currency.\n\nEconomic comparison can now be framed honestly. Drainage gains crop area, earlier planting and fewer waterlogged roots. Those gains are real, especially where land is scarce and incomes are low. Floodplain protection gains avoided damage, fisheries, nutrient retention and carbon storage. Valuation studies show avoided flood damage alone can be economically significant near settlements [10]. Regulated-river experience shows ecological losses can become severe when flooding is suppressed for decades [9]. Neither side should be caricatured. The policy question is who gains, who pays and over what period. A farmer may gain annually while downstream households pay rarely but catastrophically. Without compensation or regulation, the ledger is split unfairly.\n\nPractical design can soften the trade-off. Setback levees reconnect part of the floodplain while protecting buildings. Controlled drainage keeps ditches but raises outlet levels outside critical planting periods. Flood-compatible crops, grazing or agroforestry can use land that floods occasionally. Easements can pay landowners for storage services during medium floods. Such arrangements treat the field as infrastructure that sometimes farms, rather than farmland that occasionally fails. Wetland hydrology suggests design must match local soil, position and season [7]. Global wetland loss shows why remaining connected floodplains deserve priority protection [2]. Preventing disconnection is usually cheaper than rebuilding function later. Catchment-based natural flood management evidence supports such storage and slowing measures, while warning that effects depend on scale and placement [12].\n\nThe audit's central result is therefore threefold. Drainage removes storage volume, increases water speed and disconnects the living surface. In the declared model, storage falls by seventy-five to ninety-three percent. Travel time over five kilometres falls from about eleven hours to under four and a half. Nitrogen retention falls from hundreds of kilograms to a small fraction. These are not three separate accidents; they are one conversion seen from three sides. A field that no longer drinks the flood sends the water onward. The downstream peak is the receipt for storage that the valley used to provide free."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A drained floodplain field can still look like dry, productive land for most of the year. The audit shows why that appearance is incomplete. During a flood, the intact field acted as a shallow reservoir beside the river. Its storage reached 600,000 cubic metres in the declared one-hundred-hectare model. Drained fields retained only 150,000 cubic metres under the same flood. A leveed and drained field retained just 40,000 cubic metres. That loss of about ninety-three percent transforms a valley buffer into a near absence. The objective of separating storage, speed and living surface has therefore been met with comparable numbers.\n\nSpeed confirms the storage result rather than repeating it. Smoother drained surfaces moved floodwater roughly two and a half times faster. Travel time over five kilometres fell from about eleven hours to under four and a half. Earlier arrival makes tributary peaks more likely to coincide downstream. Filling time fell from about 8.3 hours to roughly thirty-three minutes in the leveed state. A buffer that fills in minutes cannot spread a twelve-hour flood excess. Evidence from the model thus indicates both a larger downstream share and a sharper timing. Drainage exports the flood sooner as well as sending more of it onward.\n\nThe living surface explains why volume alone is an insufficient currency. Connected habitat fell from one hundred hectares to ten behind the levee. Nitrogen retention fell from about 360 kilograms to about fifteen in the teaching scenarios. Fish refuge, sediment deposition, microbial processing and soil carbon protection shrink together. A retention pond may repay cubic metres without repaying shallow habitat or lateral exchange. Compensation should therefore be audited ledger by ledger. Storage, speed and living surface each require their own evidence. This contribution offers that three-ledger framework for judging floodplain conversion before damage is done.\n\nLimits remain clear and should guide application. Saturated soils store less, extreme floods overwhelm capacity, and position determines who benefits. A remote drained field may cause little avoided-damage loss while still harming ecology. A floodplain below a town cannot protect that town from an upstream peak. Local design must therefore measure connection, depth, roughness and downstream exposure. The composite model supplies magnitudes and questions, not a permit decision. Its arithmetic can be rescaled and challenged with site data. That openness makes the framework useful for classrooms, planners and landowners alike.\n\nThe conclusion is that drainage does not abolish floodwater. It removes the field that once drank the flood and forwards the water downstream. Farmers gain dry planting conditions, but downstream residents inherit timing and volume. Fair policy should recognise both sides of that transfer. Setback levees, controlled drainage, flood-compatible land use and storage easements can share costs more honestly. Protecting remaining connected floodplains is usually simpler than restoring lost function. When a valley keeps room for its river, the river needs less room in people's houses. The flood buffer is not empty land; it is working ecological infrastructure.\nFuture work should replace composite depths with surveyed depression storage in real valleys. Gauges above and below converted reaches could test arrival-time predictions directly. Fish, sediment and nutrient sampling during medium floods would complete the living-surface ledger. Such evidence would refine thresholds for easements and setback design. Until then, the declared model already prevents a common accounting error. Dry land in August can still be flood infrastructure in the rainy season.\n\nSensitivity checks protect these results from fragile assumptions. If intact depth were only 0.40 metres, storage would still reach 400,000 cubic metres. If drained depth were generously raised to 0.25 metres, storage would reach 250,000. The ranking remains, although the gap narrows. If leveed connection doubled to twenty hectares, storage would rise to 80,000 cubic metres. That remains under ten percent of the declared excess volume. Reasonable parameter changes alter percentages without rescuing the leveed state."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Flood storage by land state in the declared one-hundred-hectare teaching model.",
+      "source": "Declared composite teaching values computed in this article; storage mechanism after [3,7].",
+      "rows": [
+        [
+          "State",
+          "Connected area (ha)",
+          "Mean depth (m)",
+          "Storage (cubic metres)",
+          "Loss versus intact"
+        ],
+        [
+          "Intact",
+          "100",
+          "0.60",
+          "600000",
+          "0 percent"
+        ],
+        [
+          "Drained",
+          "100",
+          "0.15",
+          "150000",
+          "75 percent"
+        ],
+        [
+          "Leveed and drained",
+          "10",
+          "0.40",
+          "40000",
+          "93 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Share of the declared flood excess held and idealised filling time at twenty cubic metres per second.",
+      "source": "Excess volume 864000 cubic metres computed in this article; conditional flood effects after [3].",
+      "rows": [
+        [
+          "State",
+          "Storage (cubic metres)",
+          "Share of excess",
+          "Filling time"
+        ],
+        [
+          "Intact",
+          "600000",
+          "69 percent",
+          "8.3 hours"
+        ],
+        [
+          "Drained",
+          "150000",
+          "17 percent",
+          "2.1 hours"
+        ],
+        [
+          "Leveed and drained",
+          "40000",
+          "5 percent",
+          "0.56 hours"
+        ]
+      ]
+    },
+    {
+      "caption": "Manning travel speed over a five-kilometre reach in the declared model.",
+      "source": "Declared roughness, hydraulic radius and slope computed in this article; roughness role after [7,8].",
+      "rows": [
+        [
+          "Surface",
+          "Roughness n",
+          "Velocity (m per s)",
+          "Travel time over 5 km"
+        ],
+        [
+          "Vegetated floodplain",
+          "0.10",
+          "0.126",
+          "11.0 hours"
+        ],
+        [
+          "Drained smooth surface",
+          "0.04",
+          "0.315",
+          "4.4 hours"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Storage volume = connected area x mean storage depth",
+    "Intact storage = 1000000 square metres x 0.60 metres = 600000 cubic metres",
+    "Drained storage = 1000000 x 0.15 = 150000 cubic metres",
+    "Leveed storage = 100000 x 0.40 = 40000 cubic metres",
+    "Excess flood volume = 20 cubic metres per second x 43200 seconds = 864000 cubic metres",
+    "Filling time = storage volume / excess discharge = 600000 / 20 = 30000 seconds = 8.3 hours",
+    "Manning velocity = (1/n) x R^(2/3) x S^(1/2)",
+    "Velocity ratio drained to intact = 0.10 / 0.04 = 2.5"
+  ],
+  "references": [
+    {
+      "authors": "Tockner, K.; Stanford, J. A.",
+      "year": 2002,
+      "title": "Riverine flood plains: present state and future trends",
+      "source": "Environmental Conservation",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.1017/S037689290200022X",
+      "doi": "10.1017/S037689290200022X"
+    },
+    {
+      "authors": "Fluet-Chouinard, E.; Stocker, B. D.; Zhang, Z.; Malhotra, A.; Melton, J. R.; Poulter, B.; Kaplan, J. O.; Goldewijk, K. K.; Siebert, S.; Minayeva, T.; Hugelius, G.; Joosten, H.; Barthelmes, A.; Prigent, C.; Aires, F.; Hoyos, I. C.; Davidson, N. C.; Finlayson, C. M.; Leifeld, J.; McIntyre, P. B.",
+      "year": 2023,
+      "title": "Extensive global wetland loss over the past three centuries",
+      "source": "Nature",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1038/s41586-022-05572-6",
+      "doi": "10.1038/s41586-022-05572-6"
+    },
+    {
+      "authors": "Acreman, M. C.; Holden, J.",
+      "year": 2013,
+      "title": "How wetlands affect floods",
+      "source": "Wetlands",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.1007/s13157-013-0473-2",
+      "doi": "10.1007/s13157-013-0473-2"
+    },
+    {
+      "authors": "Bayley, P. B.",
+      "year": 1995,
+      "title": "Understanding large river-floodplain ecosystems",
+      "source": "BioScience",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.2307/1312554",
+      "doi": "10.2307/1312554"
+    },
+    {
+      "authors": "Amoros, C.; Bornette, G.",
+      "year": 2002,
+      "title": "Connectivity and biocomplexity in waterbodies of riverine floodplains",
+      "source": "Freshwater Biology",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.1046/j.1365-2427.2002.00905.x",
+      "doi": "10.1046/j.1365-2427.2002.00905.x"
+    },
+    {
+      "authors": "Nilsson, C.; Reidy, C. A.; Dynesius, M.; Revenga, C.",
+      "year": 2005,
+      "title": "Fragmentation and flow regulation of the world's large river systems",
+      "source": "Science",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1126/science.1107887",
+      "doi": "10.1126/science.1107887"
+    },
+    {
+      "authors": "Bullock, A.; Acreman, M.",
+      "year": 2003,
+      "title": "The role of wetlands in the hydrological cycle",
+      "source": "Hydrology and Earth System Sciences",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.5194/hess-7-358-2003",
+      "doi": "10.5194/hess-7-358-2003"
+    },
+    {
+      "authors": "Opperman, J. J.; Galloway, G. E.; Fargione, J.; Mount, J. F.; Richter, B. D.; Secchi, S.",
+      "year": 2009,
+      "title": "Sustainable floodplains through large-scale reconnection to rivers",
+      "source": "Science",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1126/science.1173954",
+      "doi": "10.1126/science.1173954"
+    },
+    {
+      "authors": "Kingsford, R. T.",
+      "year": 2000,
+      "title": "Ecological impacts of dams, water diversions and river management on floodplain wetlands in Australia",
+      "source": "Austral Ecology",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.1046/j.1442-9993.2000.01063.x",
+      "doi": "10.1046/j.1442-9993.2000.01063.x"
+    },
+    {
+      "authors": "Watson, K. B.; Ricketts, T.; Galford, G.; Polasky, S.; O'Niel-Dunne, J.",
+      "year": 2016,
+      "title": "Quantifying flood mitigation services: the economic value of Otter Creek wetlands and floodplains to Middlebury, VT",
+      "source": "Ecological Economics",
+      "database": "Europe PMC",
+      "source_site": "europepmc.org",
+      "url": "https://doi.org/10.1016/j.ecolecon.2016.05.015",
+      "doi": "10.1016/j.ecolecon.2016.05.015"
+    },
+    {
+      "authors": "Nahlik, A. M.; Fennessy, M. S.",
+      "year": 2016,
+      "title": "Carbon storage in US wetlands",
+      "source": "Nature Communications",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1038/ncomms13835",
+      "doi": "10.1038/ncomms13835"
+    },
+    {
+      "authors": "Dadson, S. J.; Hall, J. W.; Murgatroyd, A.; Acreman, M.; Bates, P.; Beven, K.; Heathwaite, L.; Holden, J.; Holman, I. P.; Lane, S. N.; O'Connell, E.; Penning-Rowsell, E.; Reynard, N.; Sear, D.; Thorne, C.; Wilby, R.",
+      "year": 2017,
+      "title": "A restatement of the natural science evidence base concerning catchment-based natural flood management in the UK",
+      "source": "Proceedings of the Royal Society A",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1098/rspa.2016.0706",
+      "doi": "10.1098/rspa.2016.0706"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared composites for teaching, not field measurements.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared composite teaching values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived the audit framework, reviewed the cited literature, performed the illustrative calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft and check this article under the author direction; the author remains responsible for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
