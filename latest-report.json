@@ -1,66 +1,36 @@
 {
   "approved": [
     {
-      "slug": "azolla-anabaena-nitrogen-fixing-fern-rice-paddies",
-      "title": "Azolla Ferns Shelter Anabaena Cyanobacteria That Fertilize Rice Paddies",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:44:00Z",
-      "published_long": "24 December 2026, 19:44 UTC (GMT)",
-      "abstract": "The objective is to examine azolla ferns shelter anabaena cyanobacteria fertilize as a problem linking azolla anabaena, nitrogen fixing and size in Azolla mats floating on flooded rice fields across Asia. The method is a structured review and analysis comparing mechanism, transmission fidelity and outcomes across central systems. Evidence shows that leaf cavities house nitrogen fixing cyanobacteria passed vertically through fern reproduction. Results indicate that the partnership can supply much of the nitrogen a rice crop needs, a pattern that varies with holobiont and origin. Findings demonstrate stronger effects where spatial conditions align, and weaker or absent effects where estimate constrains azolla anabaena. The analysis therefore contributes a novel framework connecting azolla anabaena with nitrogen fixing, activation and practical decisions about abundance. Conclusion: azolla ferns shelter anabaena cyanobacteria fertilize should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about azolla anabaena in Azolla mats floating on flooded rice fields across Asia and comparable settings. Future studies measuring microbial diversity directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
-      "keywords": [
-        "azolla anabaena",
-        "nitrogen fixing",
-        "antibiotic disruption",
-        "facultative symbiont",
-        "bioluminescent bacteria"
-      ],
-      "code": "jLhAiPNFtxxU"
-    },
-    {
-      "slug": "paramecium-bursaria-chlorella-photosynthetic-endosymbiosis",
-      "title": "Chlorella Algae Inside Paramecium Bursaria Trade Photosynthate for Shelter",
+      "slug": "bean-root-nodules-house-nitrogen-fixing-bacteria-feeding-the-plant",
+      "title": "Bean root nodules house nitrogen fixing bacteria feeding the plant",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:45:00Z",
-      "published_long": "24 December 2026, 19:45 UTC (GMT)",
-      "abstract": "The objective is to examine chlorella algae inside paramecium bursaria trade as a problem linking paramecium bursaria, chlorella photosynthetic and succession in green Paramecium populations in sunlit freshwater ponds. The method is a structured review and analysis comparing mechanism, host fitness effect and outcomes across periodic systems. Evidence shows that hundreds of algal cells in perialgal vacuoles export sugars while host supplies carbon dioxide and nitrogen. Results indicate that hosts survive longer in light and gain oxygen from their symbionts, a pattern that varies with microbiota and isolation. Findings demonstrate stronger effects where independent conditions align, and weaker or absent effects where deposition constrains paramecium bursaria. The analysis therefore contributes a novel framework connecting paramecium bursaria with chlorella photosynthetic, microclimate and practical decisions about susceptibility. Conclusion: chlorella algae inside paramecium bursaria trade should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about paramecium bursaria in green Paramecium populations in sunlit freshwater ponds and comparable settings. Future studies measuring symbiont density directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-26T09:10:00Z",
+      "published_long": "26 December 2026, 09:10 UTC (GMT)",
+      "abstract": "Bean root nodules house nitrogen fixing bacteria feeding the plant in a symbiosis that trades sugars for ammonia inside a purpose built organ. The objective is to review how common bean roots recruit rhizobia, build nodules and regulate fixation across a growing season. The method compares molecular signalling studies, agronomic field trials and symbiosis theory, separating infection, organogenesis and nutrient exchange. Results show that fixation succeeds when flavonoid signals, infection threads and oxygen control align, because nitrogenase is powerful yet fragile in free oxygen. Findings also show that the plant sanctions underperforming nodules and limits total nodule number through systemic signalling. The conclusion is that the nodule is a negotiated market organ, shaped by bacterial cooperation, plant control and soil nitrogen supply. Therefore explaining the pink nodule interior without the exchange economy misses the biology. Across root nodules, nitrogen fixation and rhizobia, the analysis keeps mechanism, evidence, limits and practical consequences in the same frame throughout.",
       "keywords": [
-        "paramecium bursaria",
-        "chlorella photosynthetic",
-        "horizontal transmission",
-        "faecal transplant",
-        "holobiont"
+        "root nodules",
+        "nitrogen fixation",
+        "rhizobia",
+        "common bean",
+        "legume symbiosis",
+        "soil fertility"
       ],
-      "code": "leShuj9dgKiK"
+      "code": "FJdWy2wzquzd"
     }
   ],
-  "rejected": [
-    {
-      "file": "biology-ecosystems-heredity-evening-classes-design-and-evaluation-127.json",
-      "reasons": [
-        "title too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'classes', 'evening', 'heredity', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'biology-botany-heredity-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'design', 'evaluation', 'heredity', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-botany-heredity-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-ecosystems-heredity-evening-classes-design-and-evaluation-127 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'classes', 'evening', 'heredity', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'biology-botany-heredity-science-fairs-design-and-evaluation-118' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'design', 'evaluation', 'heredity', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'biology-botany-heredity-science-fairs-design-and-evaluation-118' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 146691,
+  "batch_inbox_bytes": 48970,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jLhAiPNFtxxU",
-    "Dragonfly-leShuj9dgKiK"
+    "Dragonfly-FJdWy2wzquzd"
   ]
 }
