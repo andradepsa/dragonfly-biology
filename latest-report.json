@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "whale-baleen-filter-feeding-keratin-plates",
-      "title": "Baleen Plates Filter Tonnes of Krill from Seawater in Lunge Feeding Whales",
+      "slug": "whale-fall-succession-deep-sea-community",
+      "title": "Whale Falls Sustain Succession of Scavengers and Chemosynthetic Communities",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:34:00Z",
-      "published_long": "21 December 2026, 13:34 UTC (GMT)",
-      "abstract": "The objective is to examine baleen plates filter tonnes krill seawater as a problem linking whale baleen, filter feeding and interval in blue whales consuming four tonnes daily. The method is a structured review and analysis comparing mechanism, surface area and outcomes across contrasting systems. Evidence shows that keratin fringes strain prey as engulfed water exits the mouth. Results indicate that lunge volumes exceeding body mass proportions, a pattern that varies with joint and colonisation. Findings demonstrate stronger effects where diverse conditions align, and weaker or absent effects where community constrains whale baleen. The analysis therefore contributes a novel framework connecting whale baleen with filter feeding, nitrogen and practical decisions about analysis. Conclusion: baleen plates filter tonnes krill seawater should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about whale baleen in blue whales consuming four tonnes daily and comparable settings. Future studies measuring surface area directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to nose, immunity and competition keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-21T09:28:00Z",
+      "published_long": "21 December 2026, 09:28 UTC (GMT)",
+      "abstract": "The objective is to examine whale falls sustain succession scavengers chemosynthetic as a problem linking whale fall, succession deep and quantity in deep Pacific whale fall observatories. The method is a structured review and analysis comparing mechanism, catch per unit effort and outcomes across recent systems. Evidence shows that carcasses pass through mobile scavenger, enrichment opportunist and sulfophilic stages. Results indicate that single carcasses supporting communities for decades, a pattern that varies with salinity and turnover. Findings demonstrate stronger effects where lateral conditions align, and weaker or absent effects where lineage constrains whale fall. The analysis therefore contributes a novel framework connecting whale fall with succession deep, niche and practical decisions about transport. Conclusion: whale falls sustain succession scavengers chemosynthetic should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about whale fall in deep Pacific whale fall observatories and comparable settings. Future studies measuring fish biomass directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to seabird, macrophyte and prevalence keeps interpretation grounded in observable biology.",
       "keywords": [
-        "whale baleen",
-        "filter feeding",
-        "posture",
-        "scale",
-        "gill"
+        "whale fall",
+        "succession deep",
+        "dolphin",
+        "whale",
+        "pelagic"
       ],
-      "code": "Lj0fKZwBytAK"
+      "code": "yb1XR0S1LWsG"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46252,
+  "batch_inbox_bytes": 46315,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Lj0fKZwBytAK"
+    "Dragonfly-yb1XR0S1LWsG"
   ]
 }
