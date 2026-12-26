@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "arctic-terns-chase-two-summers-between-polar-breeding-and-wintering-seas",
-      "title": "Arctic terns chase two summers between polar breeding and wintering seas",
-      "discipline": "Biology",
-      "bncc": "EM13CNT203",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:52:00Z",
-      "published_long": "25 December 2026, 23:52 UTC (GMT)",
-      "abstract": "Arctic terns chase two summers between polar breeding grounds and Antarctic wintering seas, travelling farther each year than any other animal known. The objective of this review is to explain how a bird weighing less than a paperback book sustains a pole to pole migration, and what its routes reveal about wind, productivity and daylight. The method compares geolocator tracking studies from Greenland, Iceland, the Netherlands, the Baltic, Svalbard and North America, coding distance, timing, stopovers and seasonal strategy. The results show annual journeys commonly between fifty thousand and eighty thousand kilometres, with slower fuelling southbound travel and faster wind assisted northbound return. Evidence indicates that terns experience most of the annual daylight on Earth, easing diurnal foraging across both polar summers. The conclusion is that two summers are not a luxury but an energy strategy, bought with precise timing and shared flyways. Protecting breeding colonies alone cannot protect a bird whose year spans the planet.",
-      "keywords": [
-        "Arctic tern",
-        "pole to pole migration",
-        "geolocator tracking",
-        "ocean productivity",
-        "daylight",
-        "flyway conservation"
-      ],
-      "code": "ptiLpvfCPXMY"
-    },
-    {
-      "slug": "epaulette-sharks-walk-between-reef-pools-and-endure-oxygen-poor-water",
-      "title": "Epaulette sharks walk between reef pools and endure oxygen poor water",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:54:00Z",
-      "published_long": "25 December 2026, 23:54 UTC (GMT)",
-      "abstract": "Epaulette sharks walk between reef pools and endure oxygen poor water that would kill most fishes within minutes. The objective of this review is to explain how paired fin walking, brain protection and metabolic suppression together open a nocturnal reef flat niche. The method compares anatomical, physiological and thermal studies of Hemiscyllium ocellatum, coding fin structure, gait, hypoxia tolerance, embryonic development and climate sensitivity. The results show a shark that pushes with muscular paired fins, survives hours of severe hypoxia and about two hours of anoxia, and maintains brain energy by selective shutdown. Evidence also indicates limits: embryos reared near thirty one degrees hatch earlier, smaller and with reduced metabolic performance. The conclusion is that walking and waiting are complementary solutions to a draining reef, but warming narrows the margin that made the niche safe. Resilience in one stressor does not guarantee resilience in another. Protecting shallow nursery habitat is therefore as important as admiring adult endurance on the reef flat at night.",
-      "keywords": [
-        "epaulette shark",
-        "Hemiscyllium ocellatum",
-        "paired fin walking",
-        "hypoxia tolerance",
-        "reef pools",
-        "thermal development"
-      ],
-      "code": "JeEqrLQVbUpr"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98132,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ptiLpvfCPXMY",
-    "Dragonfly-JeEqrLQVbUpr"
-  ]
+  "code_check": []
 }
