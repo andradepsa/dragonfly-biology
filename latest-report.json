@@ -1,34 +1,145 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events",
+      "title": "Coral polyps expelling algae during marine heatwave bleaching events",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T14:20:00Z",
+      "published_long": "26 December 2026, 14:20 UTC (GMT)",
+      "abstract": "Coral polyps expelling algae during marine heatwave bleaching events reveal a partnership collapsing under thermal stress. The objective of this review is to explain how symbiont photosynthesis, host immunity, reactive oxygen, nutrient exchange and reef ecology determine whether bleached corals recover or die. The method compares bleaching physiology, global event surveys, ecological assessments, adaptation modelling and assisted-evolution research, separating heat exposure, symbiont loss, energy starvation and subsequent disease or algal overgrowth. Results show that expulsion can be a short-term defence against damaged algae yet becomes lethal when heat persists, reserves are exhausted and herbivores or cool intervals are absent. Findings also indicate that tolerant symbionts, shading, upwelling, water quality and intact food webs improve survival, while repeated marine heatwaves shorten recovery windows. Therefore bleaching is best understood as a threshold process linking cell biology to reef-scale resilience. The conclusion contributes a diagnostic framework for distinguishing recoverable paling from trajectories toward mortality, framework loss and ecosystem reorganisation.",
+      "keywords": [
+        "coral bleaching",
+        "marine heatwave",
+        "zooxanthellae",
+        "symbiosis",
+        "reef resilience",
+        "thermal stress"
+      ],
+      "code": "vAiLcRzWtQoA"
+    },
+    {
+      "slug": "firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators",
+      "title": "Firefly larvae glowing in leaf litter to warn hungry predators",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T14:20:00Z",
+      "published_long": "26 December 2026, 14:20 UTC (GMT)",
+      "abstract": "Firefly larvae glowing in leaf litter to warn hungry predators present a paradox of concealment and advertisement. The objective of this review is to explain how luciferin chemistry, defensive steroids, nocturnal hunting, predator learning and habitat moisture make a small green light an effective aposematic signal. The method compares evolutionary phylogenetics, chemical ecology, neurophysiology, field natural history and conservation assessments, separating signal production, signal honesty, receiver psychology and environmental transmission. Results show that larval glow is not primarily courtship; it advertises unpalatability before contact, reducing attacks by predators able to associate light with bitter lucibufagins. Findings also indicate that moisture, intact litter, darkness and alternative prey strengthen protection, whereas artificial light, drought, pesticides and naive predators weaken it. Therefore the glow should be read as an ecological negotiation among prey chemistry, predator memory and forest-floor conditions. The conclusion contributes a framework for interpreting larval bioluminescence and for protecting the damp, dark microhabitats on which firefly life cycles depend.",
+      "keywords": [
+        "firefly larvae",
+        "bioluminescence",
+        "aposematic glow",
+        "leaf litter",
+        "luciferin",
+        "predator warning"
+      ],
+      "code": "NZdfpASNPbic"
+    },
+    {
+      "slug": "hibernating-marmots-dropping-body-temperature-near-freezing-point",
+      "title": "Hibernating marmots dropping body temperature near freezing point",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T14:20:00Z",
+      "published_long": "26 December 2026, 14:20 UTC (GMT)",
+      "abstract": "When alpine snow seals a burrow for months, hibernating marmots dropping body temperature near freezing point must finance survival from stored fat. This review asks how autumn condition, deep torpor, brief periodic arousals, insulated hibernacula, family huddling and spring snowmelt jointly shape overwinter survival and later reproduction; that question is its objective. Its method synthesises mammalian hibernation physiology, marmot social ecology, metabolic comparisons, climate research and freeze-tolerance studies, treating entry, maintenance, rewarming and emergence as distinct phases. Evidence and findings show a paradox: profound cooling saves energy, while short returns to warm body temperature consume most reserves, implying restorative roles for immunity, neural upkeep or waste clearance. Results further indicate that snow cover, burrow stability, group composition and forage at emergence can outweigh the precise minimum temperature attained. Therefore winter success reflects balanced suppression and restoration, not cold alone. The conclusion contributes a predictive framework for marmots facing warmer, less predictable winters.",
+      "keywords": [
+        "marmot hibernation",
+        "torpor",
+        "body temperature",
+        "fat reserves",
+        "alpine winter",
+        "arousal"
+      ],
+      "code": "It16RhUDC0cy"
+    },
+    {
+      "slug": "yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas",
+      "title": "Yeast cells fermenting dough and inflating gluten bubbles with gas",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T14:20:00Z",
+      "published_long": "26 December 2026, 14:20 UTC (GMT)",
+      "abstract": "Yeast cells fermenting dough and inflating gluten bubbles with gas link microbiology to the architecture of bread. The objective of this review is to explain how Saccharomyces cerevisiae metabolism, wheat protein hydration, bubble nucleation, temperature, salt, acidity and handling jointly determine loaf volume and crumb texture. The method compares genomic domestication studies, cereal chemistry, sourdough research and bakery process evidence, tracing carbon dioxide from sugar transport through glycolysis to expanding alveoli. Results show that gas production alone rarely limits a well-fed dough; retention by extensible gluten films, survival of tiny air nuclei incorporated during mixing, and timely starch gelatinisation during baking matter at least as much. Findings also indicate that warmth accelerates fermentation while weakening films, that salt restrains enzymes yet firms the network, and that bran, acidity and overproofing puncture or coalesce bubbles. Therefore leavening is best understood as coupled production and containment rather than yeast activity alone. The conclusion contributes a practical framework for diagnosing dense, torn, sour or collapsed loaves by separating metabolic rate, film mechanics, bubble population and thermal setting.",
+      "keywords": [
+        "yeast fermentation",
+        "bread dough",
+        "gluten network",
+        "carbon dioxide",
+        "Saccharomyces cerevisiae",
+        "dough rising"
+      ],
+      "code": "laxXf51q0cZw"
+    }
+  ],
   "rejected": [
     {
-      "file": "biology-adaptation-ecosystems-community-workshops-curriculum-and-progression-210.json",
+      "file": "antipredator-grouping-bottlenose-dolphin-mesocosm-warming.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antipredator-grouping-bottlenose-dolphin-mesocosm-warming | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "antipredator-grouping-european-robin-wetland-creation.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antipredator-grouping-european-robin-wetland-creation | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "antipredator-grouping-fire-ant-citizen-science.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antipredator-grouping-fire-ant-citizen-science | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-biodiversity-adaptation-examination-preparation-curriculum-and-progression-212.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-biodiversity-adaptation-examination-preparation-curriculum-and-progression-212 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-photosynthesis-adaptation-distance-learning-curriculum-and-progression-213.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-adaptation-ecosystems-community-workshops-curriculum-and-progression-210 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-photosynthesis-adaptation-distance-learning-curriculum-and-progression-213 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "biology-ecosystems-adaptation-vocational-training-curriculum-and-progression-211.json",
+      "file": "biology-respiration-adaptation-university-classrooms-curriculum-and-progression-214.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-ecosystems-adaptation-vocational-training-curriculum-and-progression-211 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "volcanic-sulfur-rain-soil-deposition-nutrient-acidification-evidence.json",
-      "reasons": [
-        "theme already published or too similar to published 'volcanic-sulphur-rain-soil-deposition-biology-review' title 'Volcanic sulphur returning in rain: soil retention, plant nutrition and acid deposition' (title word overlap 56%/36%, must be under 40%; shared words: ['acid', 'deposition', 'rain', 'soil', 'volcanic']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: volcanic-sulfur-rain-soil-deposition-nutrient-acidification-evidence | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'volcanic-sulphur-rain-soil-deposition-biology-review' title 'Volcanic sulphur returning in rain: soil retention, plant nutrition and acid deposition' (title word overlap 56%/36%, must be under 40%; shared words: ['acid', 'deposition', 'rain', 'soil', 'volcanic']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-respiration-adaptation-university-classrooms-curriculum-and-progression-214 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 147703,
+  "batch_inbox_bytes": 484733,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-vAiLcRzWtQoA",
+    "Dragonfly-NZdfpASNPbic",
+    "Dragonfly-It16RhUDC0cy",
+    "Dragonfly-laxXf51q0cZw"
+  ]
 }
