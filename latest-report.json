@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "turritopsis-medusa-transdifferentiation-life-cycle-reversal",
-      "title": "Transdifferentiation Returns Turritopsis Medusae to Polyps and Reverses the Jellyfish Life Cycle",
+      "slug": "notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing",
+      "title": "Antifreeze Glycoproteins Keep Notothenioid Blood Liquid in Subzero Antarctic Seas",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:30:00Z",
-      "published_long": "24 December 2026, 19:30 UTC (GMT)",
-      "abstract": "The objective is to examine transdifferentiation returns turritopsis medusae polyps reverses as a problem linking turritopsis medusa, transdifferentiation life and dominance in immortal jellyfish colonies in temperate coastal waters. The method is a structured review and analysis comparing mechanism, morphogen concentration and outcomes across longitudinal systems. Evidence shows that medusa cells dedifferentiate and reorganise into a polyp colony when starvation, injury or ageing stresses the adult stage. Results indicate that reversal can repeat many times, making senescence avoidable under laboratory conditions, a pattern that varies with germ layer and proportion. Findings demonstrate stronger effects where ecological conditions align, and weaker or absent effects where pattern constrains turritopsis medusa. The analysis therefore contributes a novel framework connecting turritopsis medusa with transdifferentiation life, threatened species and practical decisions about membrane. Conclusion: transdifferentiation returns turritopsis medusae polyps reverses should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about turritopsis medusa in immortal jellyfish colonies in temperate coastal waters and comparable settings. Future studies measuring gene expression domain directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:31:00Z",
+      "published_long": "24 December 2026, 19:31 UTC (GMT)",
+      "abstract": "The objective is to examine antifreeze glycoproteins keep notothenioid blood liquid as a problem linking notothenioid antifreeze, glycoproteins antarctic and trend in Antarctic icefish swimming below floating sea ice. The method is a structured review and analysis comparing mechanism, blood osmolality and outcomes across efficient systems. Evidence shows that repetitive glycoproteins adsorb onto embryonic ice crystals and block their growth by thermal hysteresis. Results indicate that blood stays unfrozen near minus two degrees Celsius despite ice laden seawater, a pattern that varies with blood pressure and rhythm. Findings demonstrate stronger effects where individual conditions align, and weaker or absent effects where occurrence constrains notothenioid antifreeze. The analysis therefore contributes a novel framework connecting notothenioid antifreeze with glycoproteins antarctic, keystone and practical decisions about carbon. Conclusion: antifreeze glycoproteins keep notothenioid blood liquid should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about notothenioid antifreeze in Antarctic icefish swimming below floating sea ice and comparable settings. Future studies measuring ventilation frequency directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "turritopsis medusa",
-        "transdifferentiation life",
-        "segmentation",
-        "organogenesis",
-        "angiogenesis"
+        "notothenioid antifreeze",
+        "glycoproteins antarctic",
+        "muscle",
+        "nerve",
+        "ventilation"
       ],
-      "code": "Xc029ggGyrBo"
+      "code": "glO8ygjerwzk"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50487,
+  "batch_inbox_bytes": 50444,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Xc029ggGyrBo"
+    "Dragonfly-glO8ygjerwzk"
   ]
 }
