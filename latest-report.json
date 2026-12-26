@@ -1,60 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "wollemi-pine-living-fossil-clonal-coppicing-gorges",
-      "title": "Clonal Coppicing Preserves Wollemi Pines in a Single Hidden Gorge System",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:43:00Z",
-      "published_long": "24 December 2026, 19:43 UTC (GMT)",
-      "abstract": "The objective is to examine clonal coppicing preserves wollemi pines single as a problem linking wollemi pine, living fossil and recovery in Wollemia nobilis stands discovered in Australian sandstone canyons. The method is a structured review and analysis comparing mechanism, photosynthetic rate and outcomes across ancient systems. Evidence shows that multi stemmed coppicing and vegetative spread maintain genetically uniform trees in fire sheltered gorges. Results indicate that fewer than one hundred mature wild trees were known at discovery, a pattern that varies with cuticle and community. Findings demonstrate stronger effects where familiar conditions align, and weaker or absent effects where output constrains wollemi pine. The analysis therefore contributes a novel framework connecting wollemi pine with living fossil, maturation and practical decisions about architecture. Conclusion: clonal coppicing preserves wollemi pines single should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about wollemi pine in Wollemia nobilis stands discovered in Australian sandstone canyons and comparable settings. Future studies measuring leaf area index directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
-      "keywords": [
-        "wollemi pine",
-        "living fossil",
-        "dormancy",
-        "seed",
-        "thylakoid"
-      ],
-      "code": "kRXnBWnEhJvQ"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "biology-ecology-heredity-extension-programmes-challenges-and-responses-115.json",
-      "reasons": [
-        "title too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'challenges', 'in', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-ecology-heredity-extension-programmes-challenges-and-responses-115 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'challenges', 'in', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-evolution-heredity-maker-spaces-challenges-and-responses-114.json",
-      "reasons": [
-        "title too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'challenges', 'in', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-evolution-heredity-maker-spaces-challenges-and-responses-114 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'challenges', 'in', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-genetics-heredity-open-courses-challenges-and-responses-113.json",
-      "reasons": [
-        "title too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'challenges', 'in', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-genetics-heredity-open-courses-challenges-and-responses-113 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'challenges', 'in', 'responses']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-dna-reproduction-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 190898,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-kRXnBWnEhJvQ"
-  ]
+  "code_check": []
 }
