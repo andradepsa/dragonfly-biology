@@ -1,0 +1,270 @@
+{
+  "title": "A Planted Forest Corridor Is Not Yet Rescue: Auditing Movement, Gene Flow and Demography",
+  "slug": "planted-forest-corridor-movement-gene-flow-demographic-rescue-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT203",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T17:36:35Z",
+  "article_type": "theoretical",
+  "abstract": "A planted forest corridor between two fragments is often announced as rescue before any animal has crossed, settled or bred. The objective of this theoretical article is to audit that claim for a planted forest corridor, separating movement, gene flow and demographic rescue into distinct evidentiary levels. The method is a structured analysis of corridor experiments, meta-analyses and genetic studies, combined with declared composite calculations for crossing survival, settlement, breeding and corridor core width. The results show that corridors commonly increase interpatch movement, that plant colonization and extinction rates can shift over decades, and that gene flow is harder to prove than a camera record of crossing. A composite ledger shows how 100 attempted crossings can shrink to only 16 effective breeders once survival, settlement and reproduction are multiplied. The conclusion is therefore conditional: a planted corridor deserves credit level by level, not as instant demographic rescue. Managers should report which level was measured, over what period, against which unconnected control, and for which species. This audit contributes a practical ladder that protects real corridor gains from inflated language while keeping long-term connectivity restoration worth funding.",
+  "keywords": [
+    "habitat corridor",
+    "forest fragments",
+    "gene flow",
+    "demographic rescue",
+    "landscape connectivity",
+    "conservation audit"
+  ],
+  "classification": [
+    "Landscape Ecology",
+    "Conservation Biology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A strip of young trees appears on a map between two forest fragments. Within a year, a sign beside the planting may already call it a wildlife corridor. A photograph shows green touching green across a former pasture. The image is persuasive, and it may even mark the start of something valuable. Yet the biological question remains open: connected for whom, by what route, and with what demographic consequence?\n\nThat question is the problem addressed here. Habitat fragmentation reduces biodiversity and impairs ecosystem functions, with effects that often grow stronger over time [1]. Long-term experiments show losses that continue for decades after fragments are isolated [1]. Against that background, reconnecting fragments is an understandable and often necessary response. The danger is not the planting itself. The danger is a vocabulary that spends tomorrow's evidence today.\n\nPublic claims about corridors often compress several different events into one word: rescue. An animal enters a planted strip. Another animal crosses to the far fragment. A third animal survives, finds a territory and mates there. Its offspring carry genes from the source population into the recipient population. Only later, if births and immigration offset deaths and emigration, does the recipient population gain demographic security. Each step can fail while the previous step succeeds.\n\nThe gap between these steps is well documented in the corridor literature. A meta-analysis of 78 experiments from 35 studies found about 50 percent more movement between patches connected by corridors than between unconnected patches [2]. That is a strong result about movement. It is not, by itself, a measurement of breeding, gene flow or population persistence. Treating a movement effect as a rescue effect quietly changes the claim being tested.\n\nPlants make the same point from the opposite direction. Seeds and pollen do not walk, yet corridors can raise pollination and seed dispersal between patches [3]. Connected patches can retain more native plant species than isolated patches [4]. Over 18 years, connected fragments accumulated nearly 14 percent more plant species than unconnected fragments [5]. Those results are demographic and community-level outcomes, but they required years of censuses. They could not have been read from the planting map in the first season.\n\nThis article therefore proposes an audit ladder for a planted forest corridor. The ladder has six levels: structure, entry, crossing, settlement and breeding, gene flow, and demographic effect. A claim may stand firmly on one level and remain unproven on the next. The contribution of this framework is practical rather than rhetorical. It tells a manager exactly which measurement would promote a claim to the next level. It also tells a funder which promise has actually been delivered so far.\n\nThe objective is not to argue against corridors. Evidence that corridors increase movement is broad, and later reviews continue to support their efficacy [2]. The objective is to protect that evidence from overstatement. Inflated claims create a predictable backlash. When a promised rescue does not appear on a short political timetable, the whole idea of connectivity can be judged a failure. Honest level-by-level reporting gives slow ecological processes the time they need.\n\nThree uncertainties make the audit necessary. First, species differ. A corridor used daily by a generalist bird may be invisible to a shade-loving amphibian. Meta-analytic results already show weaker movement effects for birds than for invertebrates, nonavian vertebrates and plants [2]. Second, planted corridors differ from natural corridors. Young plantings may lack canopy closure, leaf litter, food plants or safe refuges for years. Third, the surrounding matrix matters. Roads, dogs, fire, pesticides and hunting can turn a green strip into a route that animals enter but rarely survive.\n\nThe unknown is therefore not whether corridors can work. The unknown in any single project is which level has been reached, for which organisms, and compared with what alternative. A corridor beside an already permeable landscape may add little. The same corridor across an otherwise hostile barrier may be decisive. Without an unconnected control or a before-and-after design, even genuine change is hard to attribute to the planting.\n\nThis article is theoretical. It introduces no new field data and invents no site history. Its numerical scenarios are declared composites, built to expose arithmetic that real projects should perform with their own measurements. Published studies supply the empirical anchors. The composite ledger supplies the bookkeeping discipline. Together they form an audit that a school, municipality, reserve manager or funding agency could apply before printing the word rescue on a sign.\n\nThe argument proceeds in four moves. First, the theoretical background separates fragmentation, movement, gene flow and demography. Second, the approach defines inclusion criteria, the six-level ladder and the composite calculations. Third, the development and discussion test common claims against experiments, genetic studies and edge geometry. Finally, the conclusion restates what a planted forest corridor can honestly promise at each stage of its life.\nA second reason for caution is that corridor success can be real for the landscape and still disappointing for the named target. Seed rain may rise while a rare mammal remains isolated by a road crossing inside the strip. Pollinators may move freely while an amphibian waits for moist leaf litter that young trees have not yet produced. Reporting by species group prevents a general green success from hiding a specific failure. It also shows where a small design change, such as a culvert, a pond or a wider bottleneck, could unlock the next level."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fragmentation is more than habitat loss drawn in smaller pieces. When continuous forest is divided, each fragment gains edge and loses interior. Wind, light, predators, invasive species and human disturbance penetrate from the boundary. Small populations inside fragments face demographic accidents, inbreeding and local catastrophes with fewer neighbours to replace losses. A synthesis of long-term fragmentation experiments found biodiversity reductions between 13 and 75 percent [1]. The same synthesis reported that about 70 percent of remaining forest lies within one kilometre of an edge [1]. Isolation is therefore not a rare condition. It is the ordinary setting in which corridor claims must be judged.\n\nIsland biogeography and metapopulation theory supply the first expectation. A patch receives immigrants, loses individuals to death and emigration, and may go locally extinct. Recolonization from another patch can restart the population. Connectivity raises the chance that empty habitat is found again. It also allows a declining population to receive newcomers before it disappears. This is the theoretical root of demographic rescue: immigration that changes a population trajectory, not merely a visit recorded by a camera.\n\nMovement is the most direct corridor function. Animals may use a strip of habitat to travel with more cover, food or orientation cues than the open matrix provides. Pollinators and seed dispersers can carry plant genes while moving for their own reasons. In a large replicated experiment, corridors increased animal exchange and also facilitated pollination and seed dispersal [3]. Fruit set and seed movement were higher in connected patches than in unconnected patches [3]. Movement thus links animal behaviour to plant reproduction, but the link must still be measured rather than assumed.\n\nThe meta-analytic evidence supports a general movement effect while warning against universal language. Corridors increased interpatch movement by approximately 50 percent across the experiments reviewed [2]. Effects differed among taxa, being clearer for invertebrates, nonavian vertebrates and plants than for birds [2]. Natural corridors showed more movement than manipulated corridors after statistical controls [2]. A newly planted strip should therefore expect a weaker or slower effect than an old riparian forest. Age, width, vegetation structure and disturbance history are part of the treatment, not decorative details.\n\nPlant community theory adds a slower clock. A corridor can raise colonization by delivering seeds and pollinators more often. It can lower local extinction by supplementing small populations and their mutualists. Early results from the Savannah River experiment showed connected patches retaining more native plant species [4]. After 18 years, annual colonization was about 5 percent higher and annual extinction about 2 percent lower in connected fragments [5]. Small yearly differences compounded into nearly 14 percent more species [5]. The lesson is temporal: absence of a richness effect after two seasons does not refute connectivity, and presence of seedlings does not yet prove persistence.\n\nGene flow is stricter than movement. An immigrant contributes genes only if it reproduces and its offspring survive to enter the breeding pool. Genetic studies can detect migrants, cross-boundary mating and changes in population structure. In an Australian freeway study, crossing structures restored gene flow for squirrel gliders within five years at the site where a strong barrier effect had existed [6]. The same study found that the freeway was not a complete genetic barrier at every site [6]. Both halves matter. Structures can work, and background routes around a barrier can make naive before-and-after claims misleading.\n\nGenetic rescue is stricter still. It requires that incoming genes improve fitness or reduce harmful inbreeding effects in the recipient population. Reviews of genetic mixing distinguish gene flow, genetic rescue, evolutionary rescue and provenancing as related but different strategies [7]. Assisted or natural gene flow can help small isolated populations, yet outcomes depend on local adaptation, population size and the source of migrants [7]. A corridor that moves individuals between very different environments is not automatically beneficial. The audit must ask whether immigrants breed, whether offspring survive, and whether fitness changes.\n\nDemographic rescue sits at the top of the ladder because it concerns numbers through time. A recipient population is rescued demographically when immigration prevents decline or extinction that would otherwise occur. That claim needs a counterfactual: what would have happened without the corridor? It also needs enough years to separate a trend from a good breeding season. Essays on reconnecting nature stress that even simple connections can diminish genetic and demographic problems of small isolated populations [8]. The same literature notes that direct tests of genetic rescue by corridor construction remain few [8]. Optimism is justified; automatic credit is not.\n\nEdge geometry explains why a planted corridor may function as habitat for some species and only as a risky path for others. A narrow strip is mostly edge. If edge influence penetrates 15 metres from each side, a 30-metre corridor has no interior core at all. A 60-metre corridor under the same assumption retains a 30-metre core. Species that need shade, humidity or protection from predators may cross quickly or refuse to enter. Species that favour edges may thrive and even dominate the planting. Width is therefore a biological variable, not only a land-purchase variable.\n\nFinally, corridors can move undesirable organisms as well as desired ones. Pathogens, predators, fire and exotic species may also travel along connected habitat. The long-term plant experiment found no promotion of exotic plant richness by corridors in its setting [4]. That reassuring result is context-specific rather than a universal guarantee. A serious audit monitors native gains and unwanted arrivals in the same design. Connectivity is a change in exchange rates, and exchange has more than one passenger.\nSuccession adds a moving baseline to every corridor theory. The planting itself changes each year as trees grow, shrubs fill gaps and litter deepens. The fragments at both ends also change through drought, storms, hunting pressure and surrounding land use. A corridor effect measured in year three may therefore grow, shrink or change identity by year ten. Theory predicts direction more confidently than timetable. Managers should expect the list of corridor users to turn over as shade replaces grass and fruiting trees begin to bear. A species absent from early surveys may be a late beneficiary rather than a permanent refuser."
+    },
+    {
+      "title": "Approach",
+      "text": "This article uses a theoretical audit method with three components: source selection, a claim ladder and declared composite calculations. The method is designed for a planted forest corridor linking two fragments, the situation named in the catalogue theme behind this article. It can also be adapted to riparian strips, hedgerows and wildlife crossing structures. The unit of analysis is not the corridor as a green shape. The unit is a claim made about the corridor, tested against the evidence offered for it.\n\nSource selection followed four criteria. First, priority went to replicated experiments and meta-analyses rather than single anecdotes. Second, genetic claims required studies that measured migrants, mating or population structure directly. Third, recent syntheses were included so that older corridor enthusiasm could be checked against later evidence. Fourth, at least one source had to address unwanted effects, because an audit that only searches for benefits is not an audit. Global connectivity mapping was used to place local plantings in a wider landscape context [9]. A later meta-analysis of corridor efficacy provided a check on whether conclusions changed after the first major review [10]. A study of invasion through corridors supplied the necessary negative case [11].\n\nThe claim ladder has six levels. Level 0 is structure: the strip was planted, survived and has stated width, length and vegetation composition. Level 1 is entry: target organisms use the strip. Level 2 is crossing: individuals move from one fragment to the other through or because of the corridor. Level 3 is settlement and breeding: immigrants establish and reproduce in the recipient fragment. Level 4 is gene flow: immigrant genes enter the recipient breeding pool. Level 5 is demographic effect: colonization, extinction, abundance or persistence changes relative to a credible unconnected comparison. A project may report several levels at once, but each level needs its own evidence.\n\nThree comparison designs can support promotion up the ladder. The strongest is a replicated design with connected and unconnected fragments of similar area and shape. The Savannah River experiment used equal-area fragments and winged controls to separate connectivity from added area and edge effects [5]. A second design is before-after-control-impact sampling around corridor creation. Genetic sampling in that framework helped evaluate crossing structures for squirrel gliders [6]. A third design is a gradient study across corridors of different width, age or quality. Gradient evidence is weaker for causation but useful for management thresholds.\n\nThe composite calculations use invented teaching numbers, declared as such wherever they appear. They are not measurements from a named site. Their purpose is to show how fractions multiply. If 100 animals attempt a crossing, 80 percent survive the corridor, 50 percent of survivors settle, and 40 percent of settlers breed successfully, then effective breeders equal 100 times 0.80 times 0.50 times 0.40. The result is 16 effective breeders. A camera that counted 80 crossings would be reporting a real event. It would still overstate breeding input by a factor of five.\n\nA second calculation concerns corridor core width. Core width equals corridor width minus twice the edge-penetration distance, with a floor of zero. Under a declared edge penetration of 15 metres, widths of 20, 30, 60 and 100 metres give cores of 0, 0, 30 and 70 metres. The numbers are illustrative, because real edge penetration varies by organism and landscape. The equation forces the right question: interior for which species, under which disturbance regime? A planting plan that reports only total hectares cannot answer it.\n\nA third calculation compounds colonization and extinction differences through time. It borrows the direction and approximate size of effects reported after 18 years of plant censuses [5]. The composite model starts two fragments at 100 native plant species. The unconnected fragment gains 4 species and loses 5 each year. The connected fragment gains 5 and loses 4 each year, a deliberately simple teaching contrast. After ten years the counts are 90 and 110 species. The point is not the exact forecast. The point is that small annual differences become visible only when monitoring lasts long enough to compound them.\n\nExclusion rules were applied throughout. A photograph of vegetation touching two fragments counts as level 0 only. Presence of a species inside the corridor counts as entry, not crossing. A single marked animal on the far side counts as crossing, not settlement. Offspring without parentage or genetic assignment suggest breeding but do not prove immigrant gene flow. Rising abundance without a control suggests demographic change but does not attribute it to the corridor. These exclusions are strict by design. They prevent the most common promotion errors in corridor reporting.\n\nQuality checks were also specified in advance. Every empirical number taken from the literature is tied to a citation. Every invented number is labelled composite or teaching. Sentences were kept short enough for non-specialist managers and students. Tables separate evidence levels, core-width arithmetic and the effective-breeder ledger. Equations are stated in words and symbols so that a reader can replace the teaching values with local measurements. The audit succeeds if a reader can classify a real project claim within minutes and name the next measurement required.\nThe audit also records who benefits and who pays. A corridor may raise native plant richness while increasing crop damage by a recovering herbivore. It may help a predator reach nests that were previously safe inside an isolated fragment. These outcomes do not invalidate connectivity, but they belong in the same public ledger as the gains. Each annual classification should therefore include a short adverse-effects line, even when the entry is that none were detected. Silence about harm is not evidence of absence. It is usually evidence that nobody looked."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first finding is that movement claims are usually the easiest to support and the easiest to oversell. Across 78 experiments, corridors increased movement between patches by about 50 percent [2]. If an unconnected pair of fragments exchanged 20 recorded crossings in a season, a 50 percent increase would mean 30 crossings. That difference may matter greatly for a rare species. It may also be three extra crossings by the same bold individual. The audit therefore asks for individual identity, direction, season and fate after crossing. A percentage without a denominator is a headline, not a ledger.\n\nTaxon differences sharpen the point. The meta-analysis found corridors more important for invertebrates, nonavian vertebrates and plants than for birds [2]. A planted corridor monitored only with bird point counts could miss its main beneficiaries. Conversely, a bird-rich planting could be declared successful while the flightless target species never enters. Monitoring must begin from the organisms whose isolation motivated the project. Umbrella language should be earned by data across groups, not borrowed from the most visible group.\n\nNatural and planted corridors should not be given the same prior expectation. Natural corridors showed more movement than manipulated corridors in the meta-analysis [2]. A mature riparian strip already contains food, shelter, microclimate and learned routes. A two-year-old planting may offer little more than a line of saplings in hot grass. This does not make planting futile. It makes the timetable honest. Structure improves as canopy closes, litter accumulates and food plants mature. Early monitoring should measure survival and entry, while later monitoring tests crossing, breeding and demography.\n\nThe plant evidence shows why patience can be rewarded. Connected patches retained more native species than isolated patches in the large-scale experiment [4]. The difference increased over time, and corridors did not promote exotic species richness in that system [4]. After 18 years, connected fragments held nearly 14 percent more species than unconnected fragments [5]. Annual colonization was about 5 percent higher and annual extinction about 2 percent lower [5]. These results demonstrate a community-level demographic effect, not merely seed movement. They also demonstrate the cost of proof: replicated landscapes, equal-area controls and almost two decades of censuses.\n\nA composite richness ledger makes the compounding visible for managers. Start both fragments at 100 native species. Let the unconnected fragment gain 4 species and lose 5 per year, ending year 10 at 90 species. Let the connected fragment gain 5 and lose 4 per year, ending year 10 at 110 species. The teaching gap is 20 species after 10 years, although the yearly contrast is only 2 species of net change. Real systems will not move in such straight lines. Drought, fire, succession and invasion will bend both trajectories. The ledger still teaches the central lesson: short monitoring windows systematically undervalue slow connectivity effects.\n\nAnimal interactions can accelerate or complicate that plant story. Corridors increased pollination and seed dispersal between patches in experimental landscapes [3]. More fruit set can attract more seed dispersers, which can move more seeds in a positive feedback. The same feedback can favour common species with abundant fruit over rare species with few parents. Richness, composition and rarity therefore need separate reporting. A corridor that raises total species count while losing the rarest fragment specialists has not delivered the conservation outcome its sign probably promised.\n\nGene flow evidence sits between behaviour and demography, and it is less common than either. Genetic sampling showed that a crossing structure restored gene flow for squirrel gliders within 5 years where the freeway had been a strong barrier [6]. At other sites, the freeway was not a complete barrier, probably because animals could detour through surrounding habitat [6]. The finding warns against two opposite errors. Do not assume a barrier is absolute because it looks wide on a map. Do not assume a structure caused gene flow if animals were already moving around it. Baseline genetics turns both assumptions into measurements.\n\nThe effective-breeder ledger shows why crossing counts cannot substitute for genetics. In the declared composite, 100 attempted crossings produce 80 survivors inside or beyond the corridor. Half of those survivors settle, giving 40 settlers. Forty percent of settlers breed successfully, giving 16 effective breeders. If each effective breeder contributes genes to the next generation, gene flow may be substantial. If the 16 are all close relatives from one source family, genetic diversity gains are smaller. Numbers, identity and relatedness all belong in the report. A corridor programme that counts only crossings knows the least informative third of the story.\n\nGenetic rescue requires one more step: fitness must improve, or harmful inbreeding must decline. Reviews of genetic mixing separate these outcomes from simple movement of genotypes [7]. Incoming genes can mask deleterious alleles and raise offspring survival. They can also disrupt local adaptation if source and recipient environments differ strongly. For a planted corridor between nearby fragments of the same forest type, outbreeding risk is usually a lesser concern than isolation. The audit does not demand a fitness experiment for every hedgerow. It demands that the word rescue be reserved for cases where fitness, recruitment or persistence was actually assessed.\n\nDemographic rescue is the claim most often implied and least often tested. It requires showing that immigration changed a population trajectory relative to a credible alternative. Reconnecting habitats can diminish the genetic and demographic problems of small isolated populations [8]. Yet direct tests of genetic rescue through corridor construction remain few [8]. A rising count after planting may reflect rainfall, reduced hunting, succession or a regional population increase. A falling count may hide a corridor benefit during a drought that harmed all fragments. Controls are not academic decoration. They are the difference between attribution and storytelling.\n\nLandscape context decides where a corridor dollar works hardest. Global mapping of functional connectivity for mammals shows that many protected areas remain poorly connected through human-dominated land [9]. A local planting that closes the last gap between two large fragments can have value far beyond its area. A similar planting between two tiny, degraded fragments may mainly connect two sinking populations. Corridor planning should therefore report fragment size, fragment quality, distance, matrix resistance and alternative routes. The strip itself is only one term in the connectivity equation.\n\nLater evidence has not overturned the basic corridor conclusion. A meta-analysis of studies from 2008 to 2018 found that corridors increased response variables, reinforcing earlier conclusions [10]. That review also noted that few studies measured responses beyond abundance and species richness to assess extinction risk directly [10]. The field has thus become more confident about movement and community responses, while remaining thin at the top of the ladder. This pattern is exactly what the audit predicts. Lower levels are cheaper and faster to measure. Higher levels need years, controls and individual-based data.\n\nNegative effects must be entered in the same ledger. In one experimental system, corridors increased invasion by an exotic species and reduced native diversity under particular conditions [11]. Fire ants and other aggressive invaders can exploit connected habitat and disturb native communities. A planted corridor can also guide predators toward nests, or guide livestock and people into sensitive fragments. None of this cancels the general evidence for connectivity. It does mean that monitoring plans need exotic species, predator activity and human disturbance as standard variables. A benefit-only dashboard will eventually be surprised.\n\nEdge geometry gives managers a design lever before planting begins. With declared edge penetration of 15 metres from each side, a 20-metre corridor has 0 metres of core. A 30-metre corridor also has 0 metres of core. A 60-metre corridor has 30 metres of core, and a 100-metre corridor has 70 metres. These are teaching numbers, but the threshold behaviour is real. Doubling width from 30 to 60 metres does not merely double value for interior species. It creates interior habitat where none existed. Where land is scarce, widening a short bottleneck may beat lengthening a uniformly narrow strip.\n\nWidth also interacts with time. A narrow planting may close canopy quickly and shade out grasses, while a wide planting takes longer to mature across its whole area. Fast closure can help shade-loving species enter sooner. Wide mature corridors can later support breeding territories inside the corridor itself. At that point the corridor stops being only a route and becomes habitat. The ladder should then record a second function: resident reproduction within the strip. That function can raise effective population size even before cross-fragment breeding is proven.\n\nReporting format can enforce honesty without discouraging action. Each annual report should state the highest level proven, the evidence for it, and the next level under test. For example: level 2 proven for three mammal species by marked crossings in 2025 and 2026; level 3 under test through nest monitoring; level 4 not yet assessed. Such a sentence is more informative than declaring the corridor a success. It also protects the project when a higher level takes longer than a funding cycle. Progress remains visible, and promises remain calibrated.\n\nFunding rules should follow the same ladder. Early payments can reward planting survival, width, native composition and control of fire or grazing. Middle payments can reward documented entry and crossing by target species. Later payments can reward settlement, breeding, gene flow or colonization gains against controls. Paying the full rescue price at planting invites inflated language. Paying nothing until demographic proof arrives starves slow projects. Milestone funding matched to evidence levels solves both problems.\n\nEducation is a final, underused function of the audit. Students can measure corridor width, estimate core width and classify claims from signs and news stories. They can compare a camera record, a seedling count and a genetic migrant as different kinds of evidence. The biology lesson is richer than a simple slogan about connecting nature. It teaches that ecological claims have levels, denominators, controls and clocks. A planted corridor then becomes a living laboratory rather than a green ribbon in a photograph."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A planted forest corridor should be praised for what it has proven and questioned about what it has not. That discipline is the conclusion of this audit. The objective was to separate movement, gene flow and demographic rescue, because each level demands different evidence and a different waiting time. The method combined corridor experiments, meta-analyses, genetic studies and declared composite calculations. The results show a consistent pattern: movement responds first, plant colonization and extinction can shift over decades, and gene flow requires immigrants that settle and breed.\n\nThe composite ledger remains the simplest warning. One hundred attempted crossings became 80 survivors, 40 settlers and only 16 effective breeders under the stated teaching fractions. A camera record of crossing is therefore valuable evidence, but it is not demographic rescue. Likewise, a green strip on a map is structure, not yet connectivity for a named species. Core width, matrix resistance, fragment quality and unwanted passengers all decide whether the structure becomes a functioning route.\n\nTherefore, managers should report the highest level measured, the period covered, the unconnected control used and the species actually observed. Funders should pay by milestones as evidence climbs from planting survival to entry, crossing, breeding, gene flow and demographic effect. Researchers should keep monitoring long enough for small annual colonization and extinction differences to compound. Communities should be told plainly that a young corridor is a promise under test, not a finished rescue.\n\nThis framework contributes protection for real gains. Corridors that increase movement deserve credit for movement. Corridors that raise native richness over decades deserve stronger credit. Corridors that restore gene flow or prevent a population decline deserve the strongest language of all. Keeping those credits distinct makes connectivity restoration more credible, more fundable and more likely to survive its first disappointing season. A planted forest corridor is not yet rescue, but audited honestly, it can become the route by which rescue arrives.\nThe practical test for any project sign, report or press release is simple. Replace the word rescue with the exact level that was measured, and see whether the sentence still sounds impressive. If it does, the claim is probably honest. If the sentence collapses, the original wording was borrowing evidence from the future. Borrowed evidence is expensive, because repayment arrives as public distrust when slow ecology misses a fast deadline.\n\nNone of this argues for waiting until proof is complete before planting. Fragmentation losses continue while committees deliberate, and connected fragments can accumulate diversity for decades once routes exist. The argument is for planting early and claiming carefully. Early planting starts the successional clock. Careful claiming keeps faith with the people who funded the trees, the neighbours who live beside them and the species whose movements will decide the verdict. Movement first, breeding next, gene flow after that, and demographic rescue last: that order is not pessimism. It is the biology of how a planted forest corridor earns its name.\n\nFor students, the ladder turns a walk beside young trees into a set of testable questions. Who entered, who crossed, who stayed, who bred, and whose numbers changed? Those five questions carry the whole article in miniature. They also carry a habit worth keeping beyond biology: never let a hopeful noun do the work of a measured verb.\nThat habit protects both the forest and the credibility of everyone speaking for it in public."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Six-level audit ladder for a planted forest corridor claim.",
+      "source": "Audit framework defined in this article; movement and demographic contrasts after [2,5].",
+      "rows": [
+        [
+          "Level",
+          "Claim",
+          "Minimum evidence"
+        ],
+        [
+          "0 Structure",
+          "Strip planted and surviving",
+          "Width, length, composition, survival"
+        ],
+        [
+          "1 Entry",
+          "Target species uses strip",
+          "Identified records inside corridor"
+        ],
+        [
+          "2 Crossing",
+          "Movement between fragments",
+          "Marked, tracked or genetic crossings"
+        ],
+        [
+          "3 Settlement and breeding",
+          "Immigrants reproduce",
+          "Territory, nest or offspring records"
+        ],
+        [
+          "4 Gene flow",
+          "Immigrant genes enter pool",
+          "Parentage or population genetics"
+        ],
+        [
+          "5 Demographic effect",
+          "Trajectory changes",
+          "Colonization, extinction or persistence versus control"
+        ]
+      ]
+    },
+    {
+      "caption": "Composite effective-breeder ledger for 100 attempted crossings.",
+      "source": "Declared composite teaching values computed in this article; not field measurements.",
+      "rows": [
+        [
+          "Stage",
+          "Teaching fraction",
+          "Remaining individuals"
+        ],
+        [
+          "Attempted crossings",
+          "starting count",
+          "100"
+        ],
+        [
+          "Survive corridor",
+          "0.80",
+          "80"
+        ],
+        [
+          "Settle in recipient fragment",
+          "0.50 of survivors",
+          "40"
+        ],
+        [
+          "Breed successfully",
+          "0.40 of settlers",
+          "16 effective breeders"
+        ]
+      ]
+    },
+    {
+      "caption": "Corridor core width under a declared edge penetration of 15 metres per side.",
+      "source": "Teaching geometry computed in this article; real edge penetration varies by species and landscape.",
+      "rows": [
+        [
+          "Corridor width (m)",
+          "Edge taken from both sides (m)",
+          "Core width (m)"
+        ],
+        [
+          "20",
+          "30",
+          "0"
+        ],
+        [
+          "30",
+          "30",
+          "0"
+        ],
+        [
+          "60",
+          "30",
+          "30"
+        ],
+        [
+          "100",
+          "30",
+          "70"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Effective breeders = attempted crossings x survival fraction x settlement fraction x breeding fraction",
+    "Teaching case: 100 x 0.80 x 0.50 x 0.40 = 16 effective breeders",
+    "Core width = maximum of 0 and (corridor width - 2 x edge penetration)",
+    "Teaching case: core width at 60 m = 60 - 2 x 15 = 30 m",
+    "Net richness change per year = species gained - species lost",
+    "Teaching case after 10 years: connected 100 + 10 x (5 - 4) = 110 species; unconnected 100 + 10 x (4 - 5) = 90 species"
+  ],
+  "references": [
+    {
+      "authors": "Haddad, N. M.; Brudvig, L. A.; Clobert, J.; Davies, K. F.; Gonzalez, A.; Holt, R. D.; Lovejoy, T. E.; Sexton, J. O.; Austin, M. P.; Collins, C. D.; Cook, W. M.; Damschen, E. I.; Ewers, R. M.; Foster, B. L.; Jenkins, C. N.; King, A. J.; Laurance, W. F.; Levey, D. J.; Margules, C. R.; Melbourne, B. A.; Nicholls, A. O.; Orrock, J. L.; Song, D.-X.; Townshend, J. R.",
+      "year": 2015,
+      "title": "Habitat fragmentation and its lasting impact on Earth's ecosystems",
+      "source": "Science Advances",
+      "database": "science advances",
+      "url": "https://doi.org/10.1126/sciadv.1500052",
+      "doi": "10.1126/sciadv.1500052"
+    },
+    {
+      "authors": "Gilbert-Norton, L.; Wilson, R.; Stevens, J. R.; Beard, K. H.",
+      "year": 2010,
+      "title": "A meta-analytic review of corridor effectiveness",
+      "source": "Conservation Biology",
+      "database": "wiley",
+      "url": "https://doi.org/10.1111/j.1523-1739.2010.01450.x",
+      "doi": "10.1111/j.1523-1739.2010.01450.x"
+    },
+    {
+      "authors": "Tewksbury, J. J.; Levey, D. J.; Haddad, N. M.; Sargent, S.; Orrock, J. L.; Weldon, A.; Danielson, B. J.; Brinkerhoff, J.; Damschen, E. I.; Townsend, P.",
+      "year": 2002,
+      "title": "Corridors affect plants, animals, and their interactions in fragmented landscapes",
+      "source": "Proceedings of the National Academy of Sciences",
+      "database": "pnas",
+      "url": "https://doi.org/10.1073/pnas.202242699",
+      "doi": "10.1073/pnas.202242699"
+    },
+    {
+      "authors": "Damschen, E. I.; Haddad, N. M.; Orrock, J. L.; Tewksbury, J. J.; Levey, D. J.",
+      "year": 2006,
+      "title": "Corridors increase plant species richness at large scales",
+      "source": "Science",
+      "database": "science",
+      "url": "https://doi.org/10.1126/science.1130098",
+      "doi": "10.1126/science.1130098"
+    },
+    {
+      "authors": "Damschen, E. I.; Brudvig, L. A.; Burt, M. A.; Fletcher, R. J.; Haddad, N. M.; Levey, D. J.; Orrock, J. L.; Resasco, J.; Tewksbury, J. J.",
+      "year": 2019,
+      "title": "Ongoing accumulation of plant diversity through habitat connectivity in an 18-year experiment",
+      "source": "Science",
+      "database": "science",
+      "url": "https://doi.org/10.1126/science.aax8992",
+      "doi": "10.1126/science.aax8992"
+    },
+    {
+      "authors": "Soanes, K.; Taylor, A. C.; Sunnucks, P.; Vesk, P. A.; Cesarini, S.; van der Ree, R.",
+      "year": 2018,
+      "title": "Evaluating the success of wildlife crossing structures using genetic approaches and an experimental design: Lessons from a gliding mammal",
+      "source": "Journal of Applied Ecology",
+      "database": "wiley",
+      "url": "https://doi.org/10.1111/1365-2664.12966",
+      "doi": "10.1111/1365-2664.12966"
+    },
+    {
+      "authors": "Hoffmann, A. A.; Miller, A. D.; Weeks, A. R.",
+      "year": 2021,
+      "title": "Genetic mixing for population management: From genetic rescue to provenancing",
+      "source": "Evolutionary Applications",
+      "database": "wiley",
+      "url": "https://doi.org/10.1111/eva.13154",
+      "doi": "10.1111/eva.13154"
+    },
+    {
+      "authors": "Pimm, S. L.; Willigan, E.; Kolarova, A.; Huang, R.",
+      "year": 2021,
+      "title": "Reconnecting nature",
+      "source": "Current Biology",
+      "database": "current biology",
+      "url": "https://doi.org/10.1016/j.cub.2021.07.040",
+      "doi": "10.1016/j.cub.2021.07.040"
+    },
+    {
+      "authors": "Brennan, A.; Naidoo, R.; Greenstreet, L.; Mehrabi, Z.; Ramankutty, N.; Kremen, C.",
+      "year": 2022,
+      "title": "Functional connectivity of the world's protected areas",
+      "source": "Science",
+      "database": "science",
+      "url": "https://doi.org/10.1126/science.abl8974",
+      "doi": "10.1126/science.abl8974"
+    },
+    {
+      "authors": "Resasco, J.",
+      "year": 2019,
+      "title": "Meta-analysis on a decade of testing corridor efficacy: What new have we learned?",
+      "source": "Current Landscape Ecology Reports",
+      "database": "springer",
+      "url": "https://doi.org/10.1007/s40823-019-00041-9",
+      "doi": "10.1007/s40823-019-00041-9"
+    },
+    {
+      "authors": "Resasco, J.; Burt, M. A.; Orrock, J. L.; Haddad, N. M.; Shoemaker, D.; Levey, D. J.",
+      "year": 2014,
+      "title": "Landscape corridors can increase invasion by an exotic species and reduce diversity of native species",
+      "source": "Ecology",
+      "database": "wiley",
+      "url": "https://doi.org/10.1890/14-0169.1",
+      "doi": "10.1890/14-0169.1"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared composites for teaching, not field measurements.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared composite teaching values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived the audit framework, reviewed the cited literature, performed the illustrative calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft and check this article under the author direction; the author remains responsible for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
