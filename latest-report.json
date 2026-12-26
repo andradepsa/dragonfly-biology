@@ -1,35 +1,34 @@
 {
   "approved": [
     {
-      "slug": "vacuolar-storage-plant-cell-turgor-expansion",
-      "title": "The Central Vacuole Drives Plant Cell Expansion Through Turgor Pressure",
+      "slug": "venom-gland-snake-toxin-target-specificity",
+      "title": "Snake Venom Toxins Target Specific Ion Channels and Clotting Factors",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T00:34:00Z",
-      "published_long": "21 December 2026, 00:34 UTC (GMT)",
-      "abstract": "The objective is to examine central vacuole drives plant cell expansion as a problem linking vacuolar storage, plant cell and plasticity in elongating root cells pushing through soil. The method is a structured review and analysis comparing mechanism, vesicle diameter in nanometres and outcomes across perennial systems. Evidence shows that tonoplast pumps accumulate solutes so water entry presses the protoplast against a loosening wall. Results indicate that turgor pressures commonly between 0 point 3 and 1 point 0 megapascals, a pattern that varies with cytoskeleton and failure. Findings demonstrate stronger effects where external conditions align, and weaker or absent effects where rhythm constrains vacuolar storage. The analysis therefore contributes a novel framework connecting vacuolar storage with plant cell, estuary and practical decisions about increase. Conclusion: central vacuole drives plant cell expansion should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vacuolar storage in elongating root cells pushing through soil and comparable settings. Future studies measuring diffusion coefficient directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-21T03:40:00Z",
+      "published_long": "21 December 2026, 03:40 UTC (GMT)",
+      "abstract": "The objective is to examine snake venom toxins target specific channels as a problem linking venom gland, snake toxin and climate in cone snails and vipers evolving distinct arsenals. The method is a structured review and analysis comparing mechanism, body temperature and outcomes across global systems. Evidence shows that gene duplication diversified toxin families that immobilise prey and begin digestion. Results indicate that venom composition varying geographically within species, a pattern that varies with acclimation and estimate. Findings demonstrate stronger effects where potential conditions align, and weaker or absent effects where climate constrains venom gland. The analysis therefore contributes a novel framework connecting venom gland with snake toxin, sessile and practical decisions about competition. Conclusion: snake venom toxins target specific channels should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about venom gland in cone snails and vipers evolving distinct arsenals and comparable settings. Future studies measuring heart rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to homeostasis, heterotroph and potential keeps interpretation grounded in observable biology.",
       "keywords": [
-        "vacuolar storage",
-        "plant cell",
-        "endoplasmic reticulum",
-        "mitochondrion",
-        "chaperone"
+        "venom gland",
+        "snake toxin",
+        "adaptation",
+        "torpor"
       ],
-      "code": "zeUHxEn2zvhu"
+      "code": "bpE9aS5NzZtP"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47900,
+  "batch_inbox_bytes": 47176,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zeUHxEn2zvhu"
+    "Dragonfly-bpE9aS5NzZtP"
   ]
 }
