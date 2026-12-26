@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing",
-      "title": "Antifreeze Glycoproteins Keep Notothenioid Blood Liquid in Subzero Antarctic Seas",
+      "slug": "painted-turtle-anoxia-shell-buffering-lactate-chrysemys",
+      "title": "Shell Carbonate Buffering Lets Painted Turtles Endure Months Without Oxygen",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:31:00Z",
-      "published_long": "24 December 2026, 19:31 UTC (GMT)",
-      "abstract": "The objective is to examine antifreeze glycoproteins keep notothenioid blood liquid as a problem linking notothenioid antifreeze, glycoproteins antarctic and trend in Antarctic icefish swimming below floating sea ice. The method is a structured review and analysis comparing mechanism, blood osmolality and outcomes across efficient systems. Evidence shows that repetitive glycoproteins adsorb onto embryonic ice crystals and block their growth by thermal hysteresis. Results indicate that blood stays unfrozen near minus two degrees Celsius despite ice laden seawater, a pattern that varies with blood pressure and rhythm. Findings demonstrate stronger effects where individual conditions align, and weaker or absent effects where occurrence constrains notothenioid antifreeze. The analysis therefore contributes a novel framework connecting notothenioid antifreeze with glycoproteins antarctic, keystone and practical decisions about carbon. Conclusion: antifreeze glycoproteins keep notothenioid blood liquid should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about notothenioid antifreeze in Antarctic icefish swimming below floating sea ice and comparable settings. Future studies measuring ventilation frequency directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:32:00Z",
+      "published_long": "24 December 2026, 19:32 UTC (GMT)",
+      "abstract": "The objective is to examine shell carbonate buffering lets painted turtles as a problem linking painted turtle, anoxia shell and exposure in Chrysemys picta hibernating beneath ice covered ponds. The method is a structured review and analysis comparing mechanism, metabolic rate and outcomes across southern systems. Evidence shows that anaerobic glycolysis produces lactate that shell and bone carbonate neutralise while metabolism is profoundly depressed. Results indicate that survival without oxygen can exceed one hundred days at near freezing temperatures, a pattern that varies with osmoregulation and pressure. Findings demonstrate stronger effects where precise conditions align, and weaker or absent effects where profile constrains painted turtle. The analysis therefore contributes a novel framework connecting painted turtle with anoxia shell, olfaction and practical decisions about soil. Conclusion: shell carbonate buffering lets painted turtles should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about painted turtle in Chrysemys picta hibernating beneath ice covered ponds and comparable settings. Future studies measuring body temperature directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "notothenioid antifreeze",
-        "glycoproteins antarctic",
-        "muscle",
-        "nerve",
-        "ventilation"
+        "painted turtle",
+        "anoxia shell",
+        "pancreas",
+        "hibernation",
+        "moulting"
       ],
-      "code": "glO8ygjerwzk"
+      "code": "ImyLYgEkZMET"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50444,
+  "batch_inbox_bytes": 48400,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-glO8ygjerwzk"
+    "Dragonfly-ImyLYgEkZMET"
   ]
 }
