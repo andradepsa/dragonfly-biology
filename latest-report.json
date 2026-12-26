@@ -1,35 +1,34 @@
 {
   "approved": [
     {
-      "slug": "whale-fall-succession-deep-sea-community",
-      "title": "Whale Falls Sustain Succession of Scavengers and Chemosynthetic Communities",
+      "slug": "whale-song-communication-culture",
+      "title": "Whale Song Communication and Cultural Transmission",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T09:28:00Z",
-      "published_long": "21 December 2026, 09:28 UTC (GMT)",
-      "abstract": "The objective is to examine whale falls sustain succession scavengers chemosynthetic as a problem linking whale fall, succession deep and quantity in deep Pacific whale fall observatories. The method is a structured review and analysis comparing mechanism, catch per unit effort and outcomes across recent systems. Evidence shows that carcasses pass through mobile scavenger, enrichment opportunist and sulfophilic stages. Results indicate that single carcasses supporting communities for decades, a pattern that varies with salinity and turnover. Findings demonstrate stronger effects where lateral conditions align, and weaker or absent effects where lineage constrains whale fall. The analysis therefore contributes a novel framework connecting whale fall with succession deep, niche and practical decisions about transport. Conclusion: whale falls sustain succession scavengers chemosynthetic should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about whale fall in deep Pacific whale fall observatories and comparable settings. Future studies measuring fish biomass directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to seabird, macrophyte and prevalence keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines whale song communication and cultural transmission as a problem in evidence, mechanism, and interpretation rather than as a list of definitions. Humpback whale songs evolve culturally as males share changing themes across ocean basins during breeding seasons. The objective is to explain how song units combine into phrases and themes hierarchically and why all males in a population sing similar song versions. The approach reviews comparative evidence from humpback song cultural revolutions, orca dialect traditions, and sperm whale codas and clans, organised around measurable variables and explicit criteria. Results show that song revolutions replace themes within seasons, while low frequency calls travel hundreds of kilometres under conditions that simpler accounts overlook. Evidence also indicates that song sessions lasting hours and frequencies from tens of hertz to kilohertz constrain plausible explanations. The contribution is a novel synthesis linking whales, song, and communication to decisions in ocean noise policy. In conclusion, whales is best understood through mechanism, scale, tradeoff, and context, and therefore teaching and practice should change accordingly. Keywords such as culture recur because precision about process prevents misleading generalisation across systems.",
       "keywords": [
-        "whale fall",
-        "succession deep",
-        "dolphin",
-        "whale",
-        "pelagic"
+        "whales",
+        "song",
+        "communication",
+        "culture"
       ],
-      "code": "yb1XR0S1LWsG"
+      "code": "pGVr2FzZRxMe"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46315,
+  "batch_inbox_bytes": 48212,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-yb1XR0S1LWsG"
+    "Dragonfly-pGVr2FzZRxMe"
   ]
 }
