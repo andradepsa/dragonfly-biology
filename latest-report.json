@@ -1,20 +1,133 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia",
+      "title": "Armillaria fungal clone spreading through Oregon forest roots for millennia",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:40:00Z",
+      "published_long": "26 December 2026, 15:40 UTC (GMT)",
+      "abstract": "An Armillaria fungal clone spreading through Oregon forest roots for millennia challenges ordinary ideas about the size and age of an individual organism. The objective of this review is to explain how one genetic individual of Armillaria ostoyae can occupy a large forest area, kill or weaken trees, and persist through roots, stumps and rhizomorphs. The method is a structured comparison of clonal mapping studies, genome research on Armillaria species, and forest pathology work on root disease management. Results show that the Oregon clone covers roughly nine square kilometres, that its age is measured in thousands of years rather than decades, and that spread depends mainly on vegetative growth rather than repeated spore founding. Findings also indicate that somatic mutation, host resistance and site history shape disease centres without breaking the clone into separate individuals. The conclusion therefore treats the Oregon fungus as both a single long lived organism and a forest process. Such a framework contributes a novel synthesis linking clonal evolution with practical decisions about planting, thinning and sanitation in infected stands.",
+      "keywords": [
+        "Armillaria ostoyae",
+        "fungal clone",
+        "root disease",
+        "rhizomorphs",
+        "Oregon forest",
+        "clonal evolution"
+      ],
+      "code": "ljOC28jUI499"
+    },
+    {
+      "slug": "oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia",
+      "title": "Oil palm weevils pollinating plantation palms after introduction to Malaysia",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:41:00Z",
+      "published_long": "26 December 2026, 15:41 UTC (GMT)",
+      "abstract": "Oil palm weevils pollinating plantation palms after introduction to Malaysia show how a small insect can change the economics of a major crop. The objective of this review is to explain why African oil palms set fruit poorly in Southeast Asian plantations, how the weevil Elaeidobius kamerunicus was identified and introduced, and what benefits and risks followed. The method is a structured comparison of pollination studies from West Africa and Malaysia, crop physiology literature, and wider research on pollinator dependence and introduced species. Results show that hand pollination was labour intensive, that the weevil raised fruit set and bunch yield after establishment in 1981, and that floral scent, male inflorescences and weevil breeding sites sustain the interaction. Findings also indicate that pesticide use, poor male flower availability and seasonal weather can still limit pollination. The conclusion therefore treats the introduction as a successful but managed ecological partnership. Such a framework contributes a novel synthesis linking insect behaviour with plantation design, biosecurity and the long term resilience of oil palm production.",
+      "keywords": [
+        "oil palm",
+        "Elaeidobius kamerunicus",
+        "pollination",
+        "fruit set",
+        "Malaysia",
+        "biological introduction"
+      ],
+      "code": "th0YMQtmE7tQ"
+    },
+    {
+      "slug": "sudd-swamp-floodplain-jonglei-canal-pastoral-fisheries",
+      "title": "Sudd swamp floodplain ecology, pastoral fisheries and the Jonglei canal threat in South Sudan",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:21:45Z",
+      "published_long": "22 December 2026, 19:21 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how proposed Jonglei canal diversion and oil development affects White Nile flood spreading and evaporation in the vast riverine swamp floodplain of the Sudd of South Sudan. The method combines a structured literature review with monitoring records and experimental evidence. Selection criteria favoured replicated designs, long records and indicators such as Nile lechwe population trend. The result is that the swamp spreads Nile water over an enormous flat plain controls resilience more than total area alone. Findings reveal abrupt shifts in Nile lechwe population trend once pressure passes critical levels. Connectivity and refuges slow the loss, whereas fragmentation accelerates it. Warning signals include trends in water level at Mongalla gauge and growing variability between seasons. Therefore managers should prioritise community fisheries management agreements before thresholds are crossed. The contribution is a mechanism-based framework linking drivers, indicators and intervention triggers. The novel element is the explicit chain from mechanism to pre-agreed decision triggers. Implications extend to livelihoods, equity and climate adaptation planning in the Sudd of South Sudan. Uncertainty about rates remains, but the direction of change is consistent across studies. Priorities for research and monitoring are stated as testable propositions. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "Sudd",
+        "swamp",
+        "White Nile",
+        "floodplain",
+        "pastoralism"
+      ],
+      "code": "8c5e81iQdTrJ"
+    },
+    {
+      "slug": "tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit",
+      "title": "One Flood, a Thousand Tilapia: Auditing Cage Escape and Propagule Pressure in a Native Fish Lagoon",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:53:52Z",
+      "published_long": "26 December 2026, 15:53 UTC (GMT)",
+      "abstract": "One flood can turn a tilapia cage into a doorway. The objective of this theoretical article is to audit how cage escape and propagule pressure let tilapia establish in a lagoon of native fish. The approach combines invasion biology, freshwater ecology and a simple invented teaching model. The model follows escape events, surviving founders, mouthbrooding females and the lagoon refuges that shelter young native fish. The results show that a single large escape matters less than repeated small escapes. Repeated arrivals raise propagule pressure, replace failed founders and spread fish across seasons and habitats. Evidence also shows that tilapia nests, feeding and aggression can reshape shallow nursery areas. The conclusion is that lagoon protection needs escape accounting before invasion, not blame after establishment. Counting founders, flood days and refuge quality gives managers an early warning ledger. A cage that loses fish every flood is not a closed system. It is a slow release programme with a harvest at the end.",
+      "keywords": [
+        "tilapia",
+        "cage escape",
+        "propagule pressure",
+        "lagoon",
+        "native fish",
+        "biological invasion"
+      ],
+      "code": "RvuAHwWs5TZG"
+    }
+  ],
   "rejected": [
     {
-      "file": "suberites-domuncula-hermit-crab-sponge-symbiotic-shell.json",
+      "file": "oyster-shell-calcium-carbonate-bay-bottom-carbon-credit-audit.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'oyster-shell-calcium-bay-carbonate-budget-review' title 'Oyster shells accumulating calcium on a bay floor: carbonate budgets, reef loss and repair' (title word overlap 45%/29%, must be under 40%; shared words: ['bay', 'calcium', 'carbonate', 'oyster', 'shells']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: suberites-domuncula-hermit-crab-sponge-symbiotic-shell | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: oyster-shell-calcium-carbonate-bay-bottom-carbon-credit-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'oyster-shell-calcium-bay-carbonate-budget-review' title 'Oyster shells accumulating calcium on a bay floor: carbonate budgets, reef loss and repair' (title word overlap 45%/29%, must be under 40%; shared words: ['bay', 'calcium', 'carbonate', 'oyster', 'shells']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "subtropical-gyre-neuston-rafting-plastic-debris.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subtropical-gyre-neuston-rafting-plastic-debris | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "succinate-receptor-sucnr1-macrophage-inflammation-and-dendritic-cell-migration.json",
+      "reasons": [
+        "abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: succinate-receptor-sucnr1-macrophage-inflammation-and-dendritic-cell-migration | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "duplicate slug 'suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils' (already published or in this batch as 'Suillus luteus slippery jack partners pines on poor sandy soils'); use a different slug/topic or controlled republish with republish=true and the same code",
+        "theme already published or too similar to published 'suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils' title 'Suillus luteus slippery jack partners pines on poor sandy soils' (title word overlap 100%/100%, must be under 40%; shared words: ['jack', 'luteus', 'partners', 'pines', 'poor', 'sandy', 'slippery', 'soils', 'suillus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils' (already published or in this batch as 'Suillus luteus slippery jack partners pines on poor sandy soils'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils' title 'Suillus luteus slippery jack partners pines on poor sandy soils' (title word overlap 100%/100%, must be under 40%; shared words: ['jack', 'luteus', 'partners', 'pines', 'poor', 'sandy', 'slippery', 'soils', 'suillus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46709,
+  "batch_inbox_bytes": 381925,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ljOC28jUI499",
+    "Dragonfly-th0YMQtmE7tQ",
+    "Dragonfly-8c5e81iQdTrJ",
+    "Dragonfly-RvuAHwWs5TZG"
+  ]
 }
