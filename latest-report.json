@@ -1,34 +1,35 @@
 {
   "approved": [
     {
-      "slug": "whale-song-communication-culture",
-      "title": "Whale Song Communication and Cultural Transmission",
+      "slug": "wildlife-corridor-connectivity-fragmented-landscape-movement",
+      "title": "Hedgerow Linkages Let Dormice Travel Safely Between Woodland Fragments",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines whale song communication and cultural transmission as a problem in evidence, mechanism, and interpretation rather than as a list of definitions. Humpback whale songs evolve culturally as males share changing themes across ocean basins during breeding seasons. The objective is to explain how song units combine into phrases and themes hierarchically and why all males in a population sing similar song versions. The approach reviews comparative evidence from humpback song cultural revolutions, orca dialect traditions, and sperm whale codas and clans, organised around measurable variables and explicit criteria. Results show that song revolutions replace themes within seasons, while low frequency calls travel hundreds of kilometres under conditions that simpler accounts overlook. Evidence also indicates that song sessions lasting hours and frequencies from tens of hertz to kilohertz constrain plausible explanations. The contribution is a novel synthesis linking whales, song, and communication to decisions in ocean noise policy. In conclusion, whales is best understood through mechanism, scale, tradeoff, and context, and therefore teaching and practice should change accordingly. Keywords such as culture recur because precision about process prevents misleading generalisation across systems.",
+      "published_at": "2026-12-21T11:24:00Z",
+      "published_long": "21 December 2026, 11:24 UTC (GMT)",
+      "abstract": "The objective is to examine hedgerow linkages dormice travel safely woodland as a problem linking wildlife corridor, connectivity fragmented and movement in elephant corridors in East Africa. The method is a structured review and analysis comparing mechanism, habitat area and outcomes across reliable systems. Evidence shows that vegetated linkages let animals disperse between reserves maintaining gene flow. Results indicate that corridor use documented by camera traps and collars, a pattern that varies with red list and recovery. Findings demonstrate stronger effects where volatile conditions align, and weaker or absent effects where process constrains wildlife corridor. The analysis therefore contributes a novel framework connecting wildlife corridor with connectivity fragmented, gene flow and practical decisions about energy. Conclusion: hedgerow linkages dormice travel safely woodland should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about wildlife corridor in elephant corridors in East Africa and comparable settings. Future studies measuring occupancy rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to fragmentation, taxonomy and movement keeps interpretation grounded in observable biology.",
       "keywords": [
-        "whales",
-        "song",
-        "communication",
-        "culture"
+        "wildlife corridor",
+        "connectivity fragmented",
+        "forest management",
+        "umbrella species",
+        "restoration ecology"
       ],
-      "code": "pGVr2FzZRxMe"
+      "code": "j1IL8BlDZ26P"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48212,
+  "batch_inbox_bytes": 48580,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-pGVr2FzZRxMe"
+    "Dragonfly-j1IL8BlDZ26P"
   ]
 }
