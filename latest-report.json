@@ -1,36 +1,35 @@
 {
   "approved": [
     {
-      "slug": "flower-clocks-open-petals-at-dawn-even-inside-darkened-rooms",
-      "title": "Flower clocks open petals at dawn even inside darkened rooms",
+      "slug": "turritopsis-medusa-transdifferentiation-life-cycle-reversal",
+      "title": "Transdifferentiation Returns Turritopsis Medusae to Polyps and Reverses the Jellyfish Life Cycle",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:09:00Z",
-      "published_long": "26 December 2026, 03:09 UTC (GMT)",
-      "abstract": "Flower clocks open petals at dawn even inside darkened rooms because an internal circadian oscillator, entrained by previous days, keeps time in the petal tissue itself rather than merely answering the light of the moment. The objective of this review is to explain how circadian clocks gate flower opening and closing, how petal curvature executes the movement and why timing matters for pollinators, herbivores and reproduction. The method is a structured synthesis of classic flower clock observations, mutant studies in Arabidopsis, rhythmic flower movement research in wild tobacco and plant clock reviews, coding genes, tissues and movements against light regime and time of day. The result is a division of labour in which opening is redundantly promoted by clock and light pathways, while closing depends far more strictly on clock control. Evidence from the coded comparison shows that wild type flowers open early and close by afternoon, that clock mutants close slowly or never, and that excised petals keep rhythmic gene expression on their own. The conclusion is that flower clocks contribute a visible readout of plant timekeeping, where a petal becomes a clock hand that pollinators can read.",
+      "published_at": "2026-12-24T19:30:00Z",
+      "published_long": "24 December 2026, 19:30 UTC (GMT)",
+      "abstract": "The objective is to examine transdifferentiation returns turritopsis medusae polyps reverses as a problem linking turritopsis medusa, transdifferentiation life and dominance in immortal jellyfish colonies in temperate coastal waters. The method is a structured review and analysis comparing mechanism, morphogen concentration and outcomes across longitudinal systems. Evidence shows that medusa cells dedifferentiate and reorganise into a polyp colony when starvation, injury or ageing stresses the adult stage. Results indicate that reversal can repeat many times, making senescence avoidable under laboratory conditions, a pattern that varies with germ layer and proportion. Findings demonstrate stronger effects where ecological conditions align, and weaker or absent effects where pattern constrains turritopsis medusa. The analysis therefore contributes a novel framework connecting turritopsis medusa with transdifferentiation life, threatened species and practical decisions about membrane. Conclusion: transdifferentiation returns turritopsis medusae polyps reverses should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about turritopsis medusa in immortal jellyfish colonies in temperate coastal waters and comparable settings. Future studies measuring gene expression domain directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "flower clocks",
-        "petal opening",
-        "dawn",
-        "darkened rooms",
-        "circadian rhythms",
-        "pollinator timing"
+        "turritopsis medusa",
+        "transdifferentiation life",
+        "segmentation",
+        "organogenesis",
+        "angiogenesis"
       ],
-      "code": "fC0gHoa8N2hQ"
+      "code": "Xc029ggGyrBo"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47948,
+  "batch_inbox_bytes": 50487,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fC0gHoa8N2hQ"
+    "Dragonfly-Xc029ggGyrBo"
   ]
 }
