@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "basking-sharks-filter-plankton-while-swimming-with-mouths-wide-open",
-      "title": "Basking sharks filter plankton while swimming with mouths wide open",
-      "discipline": "Biology",
-      "bncc": "EM13CNT309",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:14:00Z",
-      "published_long": "26 December 2026, 00:14 UTC (GMT)",
-      "abstract": "The second largest fish in the ocean feeds on some of the smallest animals in it, swimming slowly with a cavernous mouth held wide open. The objective of this review is to examine how basking sharks filter plankton while swimming with mouths wide open, and how that feeding strategy shapes their movement, energy budget, social behaviour and conservation. The method reviews anatomical, tracking, sightings and feeding ecology evidence, coding claims by whether they rest on direct observation, satellite tags, plankton sampling or inference from related filter feeders. The results show that basking sharks are selective rather than passive sieves, tracking zooplankton fronts, diving deep between surface feeding bouts, crossing ocean basins and gathering in seasonal hotspots where courtship may occur. The conclusion is that protecting basking sharks means protecting the plankton landscapes they filter, because a mouth wide open is only profitable where currents concentrate food, and those same predictable hotspots expose the sharks to boats, nets and disturbance.",
-      "keywords": [
-        "basking shark",
-        "filter feeding",
-        "zooplankton fronts",
-        "Cetorhinus maximus",
-        "marine protected areas",
-        "plankton ecology"
-      ],
-      "code": "LSL63mu5UZSZ"
-    },
-    {
-      "slug": "tiktaalik-fins-bend-at-wristlike-joints-in-devonian-shallows",
-      "title": "Tiktaalik fins bend at wristlike joints in Devonian shallows",
-      "discipline": "Biology",
-      "bncc": "EM13CNT201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:22:00Z",
-      "published_long": "26 December 2026, 00:22 UTC (GMT)",
-      "abstract": "A fish with a crocodile like head, eyes on top of its skull and fins that bend at wristlike joints once hunted in Devonian shallows. The objective of this review is to examine how Tiktaalik fins bend at wristlike joints in Devonian shallows, and what that anatomy reveals about the origin of tetrapod limbs, necks and life at the water edge. The method reviews fossil, anatomical and comparative evidence, coding claims by whether they rest on preserved bones, joint mobility analysis, phylogenetic placement or inference about behaviour in shallow water. The results show that Tiktaalik combined fish traits such as fin rays and scales with tetrapod traits such as a mobile neck, robust ribs and a pectoral fin able to support the body, making it a mosaic rather than a half finished land animal. The conclusion is that wristlike joints evolved first for life in shallows, propping and manoeuvring in cluttered water, and were later inherited by tetrapods that walked on land.",
-      "keywords": [
-        "Tiktaalik roseae",
-        "fin to limb transition",
-        "Devonian tetrapod",
-        "wristlike joint",
-        "Ellesmere Island",
-        "vertebrate evolution"
-      ],
-      "code": "o8Uuzu1iKX7V"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94644,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-LSL63mu5UZSZ",
-    "Dragonfly-o8Uuzu1iKX7V"
-  ]
+  "code_check": []
 }
