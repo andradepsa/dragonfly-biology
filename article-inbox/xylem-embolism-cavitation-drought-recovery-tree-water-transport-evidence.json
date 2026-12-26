@@ -1,0 +1,288 @@
+{
+  "title": "Hanging by a Water Thread: Xylem Embolism, Cavitation and Tree Recovery Under Drought",
+  "slug": "xylem-embolism-cavitation-drought-recovery-tree-water-transport-evidence",
+  "discipline": "Biology",
+  "bncc": "EM13CNT202",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T13:09:26Z",
+  "article_type": "theoretical",
+  "abstract": "Xylem vessels carry water from roots to the highest leaf under tension. The objective of this theoretical article is to examine cavitation, embolism and recovery in trees during drought. It asks whether a fixed percentage of conductivity loss can predict tree death. The approach audits xylem structure, vulnerability curves, stomatal regulation, carbon starvation, imaging evidence and mortality syntheses. It also uses a clearly labelled illustrative model to separate arithmetic from field measurement. Evidence shows that air seeding through pit membranes can block conduits when tension rises [1,2]. Hydraulic traits help predict drought-induced mortality risk across species, without proving one universal lethal threshold [4]. Stomatal closure protects xylem from further tension, yet long closure restricts photosynthesis and drains reserves [6,3]. Branch sacrifice, root condition, insects and new xylem growth can change whole-tree outcomes after rain. Recovery of green canopy does not by itself prove that embolised conduits refilled. In conclusion, embolism is a measurable and serious failure mode, while its consequences remain conditional on organ, species, duration and carbon status. Therefore, teaching and management should use evidence-matched thresholds rather than a single dramatic percentage for every tree.",
+  "keywords": [
+    "xylem embolism",
+    "cavitation",
+    "drought",
+    "tree mortality",
+    "hydraulic failure",
+    "water transport"
+  ],
+  "classification": [
+    "Plant Physiology",
+    "Forest Ecology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tall tree moves water from roots to its highest leaf without a heart or a pump. The conducting tissue is xylem, a network of dead hollow cells joined into vessels and tracheids. Water evaporates from leaves, and that loss pulls a continuous column upward through the stem. The column is under tension, so its pressure can fall far below atmospheric pressure. This elegant mechanism is called cohesion and tension, and it explains long-distance transport in plants [1]. It also creates a specific danger during drought. If tension becomes too strong, air can enter a conduit and break the column. That event is cavitation, and the resulting air-filled conduit is an embolism [2].\n\nThe catalog image behind this article is simple and familiar. Xylem vessels carry water from the root to the highest leaf of a tree. The new angle examined here is what happens when that delivery system begins to fail. A blocked vessel no longer conducts, even though the leaf above it may still lose water. Other vessels may carry the flow, but total conductivity falls as embolism spreads. The tree can close its stomata and reduce water loss. Closure protects the xylem, yet it also stops carbon dioxide from entering for photosynthesis. Drought survival therefore depends on a balance between water safety and carbon gain [3].\n\nThat balance is not a minor detail of plant physiology. Forests store carbon, cool landscapes, protect soils and support most terrestrial biodiversity. When drought kills many trees, those functions weaken for years or decades. A global synthesis found that many forests operate with narrow hydraulic safety margins during drought [2]. A later synthesis linked hydraulic traits to drought-induced tree mortality across species [4]. Those results made xylem vulnerability a central topic in climate and forest research. They also raised a harder question for teaching and prediction. How much embolism can a tree tolerate, and how much can it repair?\n\nPopular accounts often present embolism as a simple percentage with a single lethal threshold. A tree is said to die when half, or perhaps most, of its conductivity is lost. Real evidence is less tidy than that slogan. Some species tolerate extensive embolism in branches while protecting the trunk. Others close stomata early and keep embolism low, but then risk carbon starvation. Roots, stems and leaves differ in vulnerability within the same individual. Recovery after rain may involve refilling, new xylem growth, or both. The objective of this theoretical article is to audit those claims with explicit evidence criteria.\n\nThree questions organise the audit. First, what physical process creates an embolism, and why does drought make it more likely? Second, what evidence connects embolism to tree death rather than merely to drought exposure? Third, when rain returns, can embolised conduits refill and conduct again? Each question needs a different kind of evidence. Physics explains tension and air seeding, but it cannot by itself predict mortality. Field studies connect traits with death, but correlation alone cannot prove mechanism. Imaging can show bubbles inside living stems, yet one species cannot represent all trees.\n\nThis article therefore separates mechanism, association and recovery. It reviews xylem structure, vulnerability curves, stomatal regulation and hydraulic failure. It also examines carbon starvation as a competing and interacting explanation. An illustrative numerical model then shows how conductivity loss changes flow under stated assumptions. The model uses invented teaching values, clearly labelled as such. Its purpose is arithmetic clarity, not a new measurement of any forest. That separation matters because precise percentages can create false authority when assumptions stay hidden.\n\nThe contribution offered here is a new framework, a classroom-ready audit framework for xylem failure claims. The framework asks which organ was measured, which tension occurred, and which endpoint defined death. It also asks whether recovery was observed directly or only inferred from greener leaves. Those questions turn a dramatic drought story into a testable physiological argument. They also protect students from two opposite errors. One error treats trees as passive pipes that either work or snap. The other treats every drought death as proof that embolism alone was responsible.\n\nA further reason for care is the speed of environmental change. Hotter droughts raise evaporative demand even when rainfall totals change little. Trees may face stronger tension at the same soil moisture than in earlier decades [5]. Management choices, such as thinning, species selection and urban watering, depend on realistic risk estimates. Overstating embolism can lead to fatalism about forests that might recover. Understating it can lead to planting species whose xylem fails in the first severe summer. Accurate language about cavitation, embolism and recovery is therefore both scientific and practical."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Xylem conduits are dead at maturity, and their walls are strengthened with lignin. Vessel elements join end to end, while tracheids are single elongated cells. Pits in conduit walls allow water to move sideways between neighbouring conduits. Those same pits are also the weak points where air can be pulled through [1]. A membrane across each pit pore resists air entry by surface tension. Smaller pores generally resist higher tension before air seeding occurs. The safety of a conduit thus depends on pit structure as much as on conduit diameter.\n\nWater transport follows a pressure gradient from soil to root, stem, leaf and air. Transpiration from leaf surfaces generates tension throughout the connected water column. Hydraulic conductance describes how easily water flows for a given pressure difference. When some conduits embolise, conductance falls and remaining conduits must carry more flow. Leaf water potential then falls further if transpiration continues unchanged. That feedback can spread embolism, because stronger tension seeds more air entry. Stomatal closure interrupts the feedback by reducing transpiration and tension [6].\n\nCavitation and embolism are related but not identical terms. Cavitation is the formation of a gas bubble in water under tension. Embolism is the blockage of a conduit by gas, whatever its immediate origin. In drought, the dominant explanation is air seeding through pit membranes. Air from an already embolised conduit can be pulled into a water-filled neighbour. The pressure difference needed depends on pore size and membrane properties. Freezing can also form bubbles, but this article focuses on drought and heat.\n\nVulnerability curves summarise how conductivity loss rises as xylem pressure becomes more negative. Researchers often report the pressure causing fifty percent loss of conductivity. That value is called P50, and more negative values usually indicate greater resistance [2]. P88, the pressure at eighty-eight percent loss, is also used for some species. Neither number is a universal death threshold by itself. A branch P50 cannot automatically describe roots, trunks or whole-tree survival. Method also matters, because cutting stems under tension can introduce artefacts in some measurements.\n\nGlobal evidence shows why safety margins attracted attention. Choat and colleagues compiled vulnerability data for many woody species across biomes [2]. They found that forests often experience water potentials close to levels causing substantial embolism. That convergence suggested limited room for hotter or drier conditions. The result did not mean every forest stood at immediate collapse. It meant drought extremes already pushed many species near hydraulic limits. Local soil depth, rooting access to groundwater and canopy exposure still modify individual risk.\n\nMortality studies add a second line of evidence. Anderegg and colleagues synthesised hydraulic traits and drought-induced tree mortality across species [4]. Species with more vulnerable xylem and weaker stomatal control tended to suffer higher mortality. That pattern supports a causal role for hydraulic failure, without proving it in every death. Adams and colleagues reviewed physiological mechanisms in drought-induced tree mortality across multiple species [7]. Their synthesis emphasised interacting water and carbon processes rather than one isolated cause. A tree can die with embolism, carbon depletion, insect attack and root damage combined.\n\nCarbon starvation is the main complementary hypothesis. McDowell and colleagues framed plant survival and mortality during drought through competing mechanisms [3]. If stomata stay closed for long, photosynthesis falls while respiration continues. Stored carbohydrates may then decline, weakening defence, repair and new growth. If stomata stay open, carbon gain continues but xylem tension rises. Species differ in where they sit along that risk spectrum. Isohydric species regulate leaf water potential tightly by closing stomata early. Anisohydric species allow leaf water potential to fall and keep gas exchange longer.\n\nWood structure links safety with mechanical strength and growth rate. Hacke and colleagues showed that wood density and structure relate to resistance against implosion [8]. Conduit walls must withstand negative pressure without collapsing inward. Dense wood often contains narrower conduits and thicker walls. Such wood can be safer, but it may conduct less water per stem area. Fast growth, tall stature and drought safety can therefore trade against one another. No single wood trait guarantees survival under every drought pattern.\n\nDirect imaging changed how embolism spread is understood. Brodersen and colleagues visualised drought-induced embolism spread in grapevine stems in vivo [9]. Their images showed embolism spreading through connected vessel networks over time. The work supported the idea that network connectivity shapes vulnerability. It also cautioned against treating a stem as a bundle of independent pipes. A blocked region can expand into neighbouring conduits through pit connections. Species with different vessel grouping may contain or spread embolism differently.\n\nRecovery remains the most contested part of the story. Some studies report refilling of embolised conduits after tension relaxes. Other researchers argue that apparent refilling can reflect new growth or measurement artefacts. Venturas and colleagues reviewed plant xylem hydraulics and listed major unresolved challenges [10]. Those challenges include measuring tension accurately inside intact tall trees. They also include separating reversible embolism from permanent loss of older xylem. New spring xylem can restore whole-tree conductance even if old conduits stay blocked.\n\nRecent drought research stresses thresholds and points of no return. Choat and colleagues reviewed triggers of tree mortality under drought in Nature [5]. They highlighted hydraulic failure, carbon dynamics and biotic agents as interacting triggers. Hammond and colleagues asked where the point of no return lies for hydraulic failure [11]. Their work treated extensive conductivity loss as dangerous, while recognising species and organ differences. Brodribb and colleagues similarly described plants hanging by a thread during drought [12]. Together, those sources support serious risk without endorsing one magic percentage for all trees.\n\nSeasonal timing adds another layer that simple thresholds ignore. A drought arriving after spring growth meets a full canopy and high transpiration demand. The same water shortage in late summer may meet leaves already ageing or partly shed. Stored carbohydrates also vary across the year, rising after favourable growth and falling during flushing. Roots may reach deeper moist layers in one season and lose contact in another. Prior drought can leave legacy embolism, reduced leaf area or depleted reserves. It can also induce smaller leaves, deeper roots or more conservative stomatal behaviour. History therefore changes vulnerability, even within the same genotype and site. A vulnerability curve measured once cannot capture that moving physiological state. Repeated measurements across seasons would show whether safety margins widen or narrow. Such repetition is expensive, yet it matches how real forests experience successive droughts.\n\nSpecies mixtures further change the meaning of individual vulnerability. Neighbours compete for the same soil water, but they can also shade soil and reduce wind. Deep-rooted trees may lift water hydraulically and release some near the surface at night. Shallow-rooted understorey plants may benefit from that redistribution or suffer stronger competition. Stand-level mortality can therefore differ from predictions based on isolated saplings. Pot experiments remain valuable for mechanism, because tension and soil drying can be controlled. Their results still need field translation before becoming forest forecasts. The audit framework keeps that translation step visible rather than assumed. It asks whether evidence came from seedlings, branches, mature trees or whole stands. Each scale answers a narrower question than headlines usually admit.\n\nThe theoretical position adopted here is therefore conditional. Embolism is a real physical failure of water transport under tension. Vulnerability traits help predict mortality risk across species and sites. Stomatal behaviour can delay failure, at a carbon cost that grows with drought length. Recovery is possible in some contexts, but its mechanism and extent must be demonstrated. A claim about a particular tree needs organ, tension, conductivity, carbon status and follow-up. Without those details, embolism language can sound precise while remaining evidentially vague."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical article, not a new experiment on living trees. Its method is a structured review and logical audit of published evidence. The first step defined the simple claim that drought embolism kills trees at a fixed threshold. The second step separated that claim into mechanism, prediction and recovery components. The third step compared each component with physiology, imaging and mortality syntheses. The fourth step built an illustrative model of conductivity loss and flow. The final step translated the audit into criteria for teaching and management claims.\n\nSource selection favoured primary studies, major syntheses and recognised journals [1,2]. Inclusion criteria required a direct link to xylem transport, cavitation, embolism or drought mortality. Exclusion criteria removed anecdotes about single trees without measurements. Each source was classified by the question it could answer. Physics and anatomy address how air seeding can occur. Vulnerability curves address relative resistance among species and organs. Mortality syntheses address whether traits predict death across many cases. Imaging studies address spread inside living stems, within their species limits.\n\nThe audit used five criteria for a strong embolism-death claim. Criterion one asks whether xylem tension was measured or credibly estimated during drought. Criterion two asks whether conductivity loss was measured in a relevant organ. Criterion three asks whether stomatal behaviour and carbon status were considered. Criterion four asks whether death was defined by whole-tree endpoints, not only leaf browning. Criterion five asks whether recovery, insects, pathogens and root damage were followed after rain. A claim meeting only the first two criteria remains plausible, not demonstrated.\n\nAn illustrative model clarifies the arithmetic of conductivity loss. Imagine a stem segment with one hundred units of initial hydraulic conductance. Drought embolism blocks conduits carrying forty units, leaving sixty units conducting. At the same pressure gradient, flow falls to sixty percent of its initial value. To restore original flow, the pressure gradient would need to rise by about sixty-seven percent. That stronger gradient means more negative xylem pressure, which may seed further embolism. These numbers are invented teaching values, not measurements from a named species.\n\nA second scenario adds stomatal closure to the same stem. Suppose transpiration demand falls by half when stomata close during midday heat. The remaining sixty conductance units may then supply leaves without extreme tension. Photosynthesis also falls, however, because carbon dioxide entry is restricted. A short closure can therefore protect xylem at modest carbon cost. A closure lasting many weeks can drain reserves and weaken defence. Duration transforms a protective response into a competing risk.\n\nA third scenario separates branch loss from whole-tree death. Suppose outer branches lose eighty percent of conductivity and shed their leaves. The trunk and roots may lose only twenty percent and remain functional. After rain, new leaves and new xylem can restore canopy function. Leaf browning alone would have overstated mortality in that case. Conversely, modest average loss can hide severe blockage in a critical root or trunk sector. Spatial pattern matters as much as the headline percentage.\n\nNumbers in the development section are used in three distinct ways. Published findings are cited to their sources in the reference list. Illustrative values are labelled as invented teaching values in text and tables. Simple derived percentages are calculated from those stated values in the equations. No new tree measurements are claimed, and no unpublished dataset is implied. This transparency prevents arithmetic from masquerading as field evidence. Precision about an assumption is useful only when readers remember the assumption itself.\n\nAlternative explanations were compared by their predictions. Hydraulic failure predicts rising embolism, falling conductance and tissue desiccation before death. Carbon starvation predicts depleted reserves, weak defence and delayed decline after long stomatal closure. Biotic attack predicts insect or pathogen signs concentrated in weakened trees. Root failure predicts poor water uptake even when stem conductance looks adequate. Real drought deaths can satisfy several predictions at once. The audit therefore asks about relative contribution, not about a single winner.\n\nLimitations are explicit and consequential. Literature coverage is selective rather than a systematic meta-analysis with new statistics. Vulnerability methods differ among laboratories, species and organs. Tall-tree tension is difficult to measure directly at the top of the canopy. Recovery studies remain technically contested, especially for refilling in intact trees. The illustrative model treats conductance as one number, although real networks are spatial. Those limits affect confidence, but they do not prevent a useful audit of strong claims.\n\nThe final step is a teaching translation with the same discipline. Students first trace water from root to highest leaf and name each pressure change. They then calculate flow after stated conductivity losses in the illustrative model. Next they propose measurements that could separate embolism from carbon starvation. Finally they rewrite a dramatic headline in evidence-matched language. That sequence teaches plant anatomy, physics and scientific caution together. It also shows why a familiar xylem diagram deserves a second, harder look."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The physical mechanism is secure enough to teach with confidence. Evaporation from leaves places xylem water under tension, and pits connect neighbouring conduits [1]. Air seeding through pit membranes explains how embolism can spread during drought. Stronger tension raises the chance that a pore will pass air into a conducting conduit. Once blocked, that conduit no longer contributes to water flow. The remaining network must carry transpiration demand or stomata must close. That fork, more tension or less gas exchange, is the heart of drought physiology.\n\nSafety margins show why the mechanism matters beyond one stem segment. Choat and colleagues found narrow margins between operating water potentials and embolism thresholds [2]. Many species already approached substantial conductivity loss during severe drought. Hotter air increases vapour pressure deficit and can pull tension lower. A rainfall total that was survivable in a cooler decade may become dangerous. Climate risk therefore depends on heat and atmospheric demand, not rainfall alone. Forest forecasts that ignore hydraulic traits miss a central failure mode.\n\nMortality syntheses strengthen the link from trait to outcome. Anderegg and colleagues found hydraulic traits explained patterns of drought-induced mortality [4]. That cross-species pattern is stronger evidence than a single dramatic die-off photograph. It still does not prove that embolism caused every individual death. Species with vulnerable xylem may also root shallowly or grow in exposed sites. Statistical synthesis can reduce confounding, but it cannot erase ecological complexity. The honest claim is that hydraulic vulnerability raises mortality risk.\n\nOrgan differences complicate every simple threshold. Leaves and small branches often embolise before trunks, acting as hydraulic fuses. Sacrificing distal parts can protect the main stem and root system. A tree may look scorched yet retain living cambium and buds. Conversely, root embolism can starve the whole canopy of water. Trunk sectoriality can leave one crown region supplied and another desiccated. Whole-tree prognosis needs the map of loss, not only its average.\n\nThe illustrative model shows why moderate loss can become unstable. With sixty of one hundred conductance units remaining, flow at the same gradient falls by forty percent. Restoring flow needs a gradient about one point six seven times larger. That extra tension can seed more air entry through pit membranes. If loss reaches eighty units, only twenty units remain conducting. Restoring original flow would then need five times the original gradient. Such tension is unlikely to be safe, so stomatal closure or leaf loss must intervene.\n\nStomatal closure is protection with a price. Sperry and colleagues linked water deficits to hydraulic limits on leaf water supply [6]. Closing stomata caps tension and slows embolism spread. It also restricts carbon dioxide uptake and therefore photosynthesis. McDowell and colleagues showed how that trade-off creates competing mortality pathways [3]. A short drought favours the protective side of closure. A long drought makes reserve depletion, defence failure and root starvation more likely. Timing decides whether the same response saves or weakens the tree.\n\nCarbon status also affects repair after rain. New xylem, new leaves and renewed roots all require stored or newly fixed carbon. A tree that protected its xylem but exhausted reserves may recover slowly. A tree that kept photosynthesising may retain reserves but suffer extensive embolism. Adams and colleagues emphasised such interacting mechanisms across species [7]. That interaction explains why single-trait rankings sometimes fail in particular droughts. Risk assessment should pair vulnerability curves with stomatal behaviour and reserve status.\n\nImaging evidence adds spatial realism to vulnerability curves. Brodersen and colleagues watched embolism spread through grapevine vessel networks in vivo [9]. Spread followed connectivity, rather than appearing randomly in isolated conduits. Network structure can therefore amplify or contain local air entry. Species with grouped vessels may redistribute flow around blocked conduits. Species with long, highly connected vessels may spread embolism rapidly. Anatomy must be read as a network, not as a list of tube diameters.\n\nWood density provides another partial predictor, not a guarantee. Hacke and colleagues connected wood structure with resistance to implosion under negative pressure [8]. Dense, thick-walled wood can withstand tension and often resists embolism. It may also grow slowly and conduct less water per unit area. Plantation or urban choices based only on density could sacrifice growth and cooling. Fast-growing species may perform well where irrigation or groundwater is reliable. The right trait depends on site water, heat exposure and management goals.\n\nRecovery claims need the strictest wording of all. Green leaves after rain prove that some living tissue resumed function. They do not prove that previously embolised conduits refilled. New xylem formed by cambium can replace lost conductance over weeks or seasons. Stored water and surviving branches can also support a visible flush. Venturas and colleagues listed refilling among unresolved challenges in xylem hydraulics [10]. Direct imaging, repeated conductance measures and anatomical dating are needed to separate mechanisms.\n\nThat caution should not become denial of recovery. Many trees survive severe drought, shed leaves and rebuild canopies. Some species refill conduits under positive root pressure in spring. Others rely on new earlywood vessels before leaves expand. The audit question is not whether recovery happens. The question is which structure recovered, how fast, and at what carbon cost. Those details decide whether the next drought finds the tree restored or weakened.\n\nPoints of no return are real but conditional. Choat and colleagues reviewed interacting triggers of tree mortality under drought [5]. Hammond and colleagues examined how extensive hydraulic failure can pass recovery limits [11]. Beyond very high conductivity loss, leaves and cambium desiccate beyond repair. The exact boundary varies with species, organ, drought speed and temperature. A universal percentage would ignore those differences and mislead management. Conditional thresholds, stated with species and organ, are scientifically stronger.\n\nBiotic agents often deliver the final blow to hydraulically weakened trees. Bark beetles, borers and pathogens exploit low resin flow and depleted reserves. A dead tree full of beetles may therefore have a drought history. Treating insects as the sole cause can hide the water stress that invited them. Treating embolism as the sole cause can hide the organisms that finished the tree. Forest health diagnosis should record sequence, not only the most visible agent. Sequence matters for prevention, because thinning or watering acts earlier than pest control.\n\nManagement implications follow from the audit criteria. Species selection for dry sites should use vulnerability and stomatal traits, not only growth rate. Thinning can reduce competition for soil water in some stands, while increasing exposure in others. Urban trees need soil volume and watering plans matched to canopy demand. Monitoring should track soil moisture, vapour pressure deficit and crown condition together. After drought, managers should wait for budbreak before declaring every scorched tree dead. Premature removal can destroy trees that would have recovered through new xylem.\n\nResearch priorities are equally clear. Tall-tree measurements need better in situ tension and embolism sensing. Vulnerability methods need standardisation so species comparisons are trustworthy. Recovery studies need direct evidence separating refilling from new growth. Mortality studies need carbon, root and biotic data beside hydraulic traits. Models need spatial networks and organ differences, not one average stem value. Those advances would turn conditional thresholds into sharper forecasts.\n\nTeaching can use the same progression without exaggeration. Students begin with the root-to-leaf xylem pathway and cohesion under tension. They then meet air seeding, vulnerability curves and stomatal trade-offs. The illustrative model lets them calculate why conductivity loss can accelerate. Finally they audit a headline claiming a fixed lethal embolism percentage. That exercise joins anatomy to climate, evidence and decision-making. It also respects trees as integrated organisms, not plumbing diagrams.\n\nUrban trees illustrate the same principles at a human scale. Street trees often grow in small soil pits surrounded by pavement and reflected heat. Their roots cannot explore deep moist layers when summer drought intensifies. Crown pruning may reduce transpiration, but it also reduces shade and carbon gain. Watering during heat waves can prevent tension from crossing dangerous thresholds. Watering only after leaves scorch may arrive after extensive branch embolism. Municipal records of watering, soil volume and crown recovery would test these predictions. Such records rarely include vulnerability curves, yet they contain valuable outcome data. Combining trait data with management records could improve planting lists for dry cities. The goal is not a single approved species, but matched traits for each site.\n\nSeedlings and saplings deserve separate attention in regeneration after drought. Young trees have shallow roots and small carbohydrate reserves compared with adults. They may die from hydraulic failure during a drought that adults survive. A forest can therefore keep its canopy while losing its next generation. Conversely, adult death can open light and water for seedlings that establish later. Demographic recovery depends on seed supply, browsing pressure and subsequent rainfall. Embolism in adults is only one chapter in that longer forest story. Monitoring should include regeneration plots beside crown-condition surveys. Otherwise managers may declare recovery while the stand quietly ages without replacement. Long-term resilience needs both surviving adults and successful recruitment.\n\nThe evidence therefore supports a layered conclusion. Xylem embolism is a genuine failure mode of water transport under drought tension [1,2]. Hydraulic traits help predict which species and forests face higher mortality risk [4,7]. Stomatal closure delays failure while creating carbon costs over time [6,3]. Recovery can occur, but refilling must be distinguished from new xylem growth [10]. What remains unjustified is a single lethal percentage applied to every tree and organ."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The xylem pathway from root to highest leaf remains a beautiful piece of biology. Its beauty lies in tension, cohesion and a network of dead conduits carrying living canopies. Drought exposes the price of that design. Air seeding can block conduits, conductivity can fall, and feedback can spread failure. Stomata can protect the network by closing, but long closure starves carbon gain. Those linked processes explain why embolism matters for forests in a hotter climate.\n\nThis article set out to audit simple claims about cavitation, embolism and tree death. Its approach separated physical mechanism, mortality prediction and recovery evidence. Published syntheses show narrow safety margins and trait-linked mortality risk. Imaging shows embolism spreading through connected vessel networks. Carbon research shows why protection by stomatal closure cannot continue indefinitely. The illustrative model showed how moderate conductivity loss demands much stronger tension.\n\nThe responsible conclusion is conditional rather than dramatic. Embolism raises drought mortality risk, especially when loss is extensive in critical organs. It does not kill every tree at one universal percentage. Branch sacrifice, stomatal regulation, reserves, roots and new xylem can change the outcome. Insects and pathogens may complete a decline that water stress began. Recovery after rain is possible, while conduit refilling needs direct proof.\n\nFor teaching, the audit questions are the lasting tool. Which organ was measured, and what tension did it experience? How much conductivity was lost, and how was death defined? What happened to stomata, reserves, roots and biotic agents? Did old conduits refill, or did new xylem replace them? Those questions convert a headline into physiology.\n\nFuture research could sharpen every answer. Better sensors, standard vulnerability methods and direct recovery imaging are within reach. Until then, conditional language is not evasion, but accuracy. A tree hanging by a thread may still hold, recover or fall. Science should say which evidence would distinguish those futures. That discipline protects both forests and the students learning to understand them.\n\nA final caution concerns language used outside specialist journals. Words such as cavitation and embolism sound decisive, and decisive words travel well. They can turn a risk estimate into a prophecy of inevitable forest collapse. They can also make a recoverable crown look like a certified death. Precise terms deserve precise qualifiers about organ, species, tension and follow-up. That habit is not pedantry, because planting, thinning and removal decisions cost money. It also shapes public trust when predicted deaths do or do not occur. Scientists and teachers share responsibility for keeping uncertainty visible. Uncertainty about thresholds does not weaken the established physics of tension and air seeding. It marks the boundary between mechanism and forecast, where better data are needed.\n\nThe highest leaf still depends on water pulled through xylem from the root. Naming the failure modes of that journey makes the wonder more, not less, impressive. Careful claims about embolism help choose species, manage stands and water urban trees. They also keep drought mortality from becoming a slogan. In conclusion, xylem safety is a balance of tension, structure, carbon and time. Therefore, teaching should present embolism as a measurable risk with conditional thresholds, not as an automatic death sentence."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Evidence needed for strong claims about xylem embolism and tree death.",
+      "source": "Audit criteria defined in this article from xylem theory [1], vulnerability synthesis [2] and mortality synthesis [4].",
+      "rows": [
+        [
+          "Claim part",
+          "Required observation",
+          "Common confounder"
+        ],
+        [
+          "Mechanism",
+          "Tension and air seeding in relevant organ",
+          "Cutting artefacts and organ differences"
+        ],
+        [
+          "Conductivity",
+          "Measured loss in trunk, branch or root",
+          "Branch loss mistaken for whole tree"
+        ],
+        [
+          "Carbon",
+          "Stomatal duration and reserve status",
+          "Long closure without reserve data"
+        ],
+        [
+          "Death",
+          "Whole-tree endpoint after follow-up",
+          "Leaf browning without bud check"
+        ],
+        [
+          "Recovery",
+          "Refilling separated from new xylem",
+          "Green flush assumed to prove refilling"
+        ]
+      ]
+    },
+    {
+      "caption": "Illustrative conductivity model with invented teaching numbers, not field measurements.",
+      "source": "Invented values stated in this article: one hundred initial conductance units and stated losses of forty and eighty units.",
+      "rows": [
+        [
+          "Scenario",
+          "Conductance remaining",
+          "Flow at same gradient",
+          "Gradient to restore flow"
+        ],
+        [
+          "No embolism",
+          "100 units",
+          "100 percent",
+          "1.00 times"
+        ],
+        [
+          "Moderate loss",
+          "60 units",
+          "60 percent",
+          "1.67 times"
+        ],
+        [
+          "Severe loss",
+          "20 units",
+          "20 percent",
+          "5.00 times"
+        ],
+        [
+          "Stomata half closed",
+          "60 units",
+          "50 percent demand",
+          "No extra gradient needed"
+        ]
+      ]
+    },
+    {
+      "caption": "Competing and interacting pathways in drought-induced tree mortality.",
+      "source": "Synthesis of cited literature in this article: hydraulic failure [2,4], carbon starvation [3] and interacting triggers [5].",
+      "rows": [
+        [
+          "Pathway",
+          "Main prediction",
+          "Evidence status"
+        ],
+        [
+          "Hydraulic failure",
+          "Embolism and desiccation before death",
+          "Supported as risk mechanism"
+        ],
+        [
+          "Carbon starvation",
+          "Reserve depletion after long closure",
+          "Supported as interacting pathway"
+        ],
+        [
+          "Biotic attack",
+          "Insects or pathogens in weakened trees",
+          "Often final contributing agent"
+        ],
+        [
+          "Root failure",
+          "Poor uptake despite stem conductance",
+          "Important local modifier"
+        ],
+        [
+          "Recovery by new xylem",
+          "Conductance returns with new growth",
+          "Plausible and often overlooked"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Initial conductance: 100 units",
+    "Moderate embolism loss: 100 - 40 = 60 units remaining",
+    "Flow at same gradient after moderate loss: 60 / 100 = 60 percent",
+    "Gradient multiplier after moderate loss: 100 / 60 = 1.67 times",
+    "Severe embolism loss: 100 - 80 = 20 units remaining",
+    "Flow at same gradient after severe loss: 20 / 100 = 20 percent",
+    "Gradient multiplier after severe loss: 100 / 20 = 5.00 times",
+    "Flow reduction after moderate loss: 100 percent - 60 percent = 40 percent",
+    "Demand after half stomatal closure: 100 percent x 0.50 = 50 percent",
+    "Safety comparison: 60 units remaining is 3 times 20 units remaining"
+  ],
+  "references": [
+    {
+      "authors": "Tyree, M. T.; Zimmermann, M. H.",
+      "year": 2002,
+      "title": "Xylem Structure and the Ascent of Sap",
+      "source": "Springer",
+      "url": "https://link.springer.com/",
+      "database": "springer nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Choat, B.; Jansen, S.; Brodribb, T. J.; Cochard, H.; Delzon, S.; Bhaskar, R.; Bucci, S. J.; Feild, T. S.; Gleason, S. M.; Hacke, U. G.; Jacobsen, A. L.; Lens, F.; Maherali, H.; Martinez-Vilalta, J.; Mayr, S.; Mencuccini, M.; Mitchell, P. J.; Nardini, A.; Pittermann, J.; Pratt, R. B.; Sack, L.; Scoffoni, C.; Sperry, J.; Westoby, M.; Wright, I. J.; Zanne, A. E.",
+      "year": 2012,
+      "title": "Global Convergence in the Vulnerability of Forests to Drought",
+      "source": "Nature",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "McDowell, N.; Pockman, W. T.; Allen, C. D.; Breshears, D. D.; Cobb, N.; Kolb, T.; Plaut, J.; Sperry, J.; West, A.; Williams, D. G.; Yepez, E. A.",
+      "year": 2008,
+      "title": "Mechanisms of Plant Survival and Mortality During Drought: Why Do Some Plants Survive While Others Succumb to Drought?",
+      "source": "New Phytologist",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Anderegg, W. R. L.; Klein, T.; Bartlett, M.; Sack, L.; Pellegrini, A. F. A.; Choat, B.; Jansen, S.",
+      "year": 2016,
+      "title": "Meta-analysis Reveals That Hydraulic Traits Explain Cross-species Patterns of Drought-induced Tree Mortality",
+      "source": "Proceedings of the National Academy of Sciences",
+      "url": "https://www.pnas.org/",
+      "database": "pnas",
+      "source_site": "https://www.pnas.org/"
+    },
+    {
+      "authors": "Choat, B.; Brodribb, T. J.; Brodersen, C. R.; Duursma, R. A.; Lopez, R.; Medlyn, B. E.",
+      "year": 2018,
+      "title": "Triggers of Tree Mortality Under Drought",
+      "source": "Nature",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Sperry, J. S.; Hacke, U. G.; Oren, R.; Comstock, J. P.",
+      "year": 2002,
+      "title": "Water Deficits and Hydraulic Limits to Leaf Water Supply",
+      "source": "Plant, Cell and Environment",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Adams, H. D.; Zeppel, M. J. B.; Anderegg, W. R. L.; Hartmann, H.; Landhausser, S. M.; Tissue, D. T.; Huxman, T. E.; Hudson, P. J.; Franz, T. E.; Allen, C. D.; Anderegg, L. D. L.; McDowell, N. G.",
+      "year": 2017,
+      "title": "A Multi-species Synthesis of Physiological Mechanisms in Drought-induced Tree Mortality",
+      "source": "Nature Ecology and Evolution",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Hacke, U. G.; Sperry, J. S.; Pockman, W. T.; Davis, S. D.; McCulloh, K. A.",
+      "year": 2001,
+      "title": "Trends in Wood Density and Structure Are Linked to Prevention of Xylem Implosion by Negative Pressure",
+      "source": "Oecologia",
+      "url": "https://link.springer.com/",
+      "database": "springer nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Brodersen, C. R.; McElrone, A. J.; Choat, B.; Lee, E. F.; Shackel, K. A.; Matthews, M. A.",
+      "year": 2010,
+      "title": "In Vivo Visualizations of Drought-induced Embolism Spread in Vitis vinifera",
+      "source": "Plant Physiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Venturas, M. D.; Sperry, J. S.; Hacke, U. G.",
+      "year": 2017,
+      "title": "Plant Xylem Hydraulics: What We Understand, Current Research, and Future Challenges",
+      "source": "Journal of Integrative Plant Biology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Hammond, W. M.; Yu, K.; Wilson, L. A.; Will, R. E.; Anderegg, W. R. L.; Adams, H. D.",
+      "year": 2019,
+      "title": "Dead or Dying? Quantifying the Point of No Return from Hydraulic Failure in Drought-induced Tree Death",
+      "source": "New Phytologist",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Brodribb, T. J.; Powers, J.; Cochard, H.; Choat, B.",
+      "year": 2020,
+      "title": "Hanging by a Thread? Forests and Drought",
+      "source": "Science",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and the numerical conductivity model uses invented teaching values declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the illustrative model values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
