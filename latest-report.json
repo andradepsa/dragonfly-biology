@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "platypus-electroreception-bill-prey-detection-ornithorhynchus",
-      "title": "Electroreceptors in the Platypus Bill Locate Buried Prey in Turbid Rivers",
+      "slug": "hagfish-slime-thread-skeins-predator-defence-myxine",
+      "title": "Unravelling Thread Skeins Turn Hagfish Mucus into Instant Defensive Slime",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:33:00Z",
-      "published_long": "24 December 2026, 19:33 UTC (GMT)",
-      "abstract": "The objective is to examine electroreceptors platypus bill locate buried prey as a problem linking platypus electroreception, bill prey and memory in Ornithorhynchus anatinus foraging along muddy Australian riverbeds. The method is a structured review and analysis comparing mechanism, heart rate and outcomes across limited systems. Evidence shows that mechanoreceptors and electroreceptors in bill skin detect tiny fields from prey muscle contractions during sweeping dives. Results indicate that eyes, ears and nostrils close underwater while the bill still maps prey position, a pattern that varies with kidney and evolution. Findings demonstrate stronger effects where independent conditions align, and weaker or absent effects where criterion constrains platypus electroreception. The analysis therefore contributes a novel framework connecting platypus electroreception with bill prey, pigment and practical decisions about sensitivity. Conclusion: electroreceptors platypus bill locate buried prey should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about platypus electroreception in Ornithorhynchus anatinus foraging along muddy Australian riverbeds and comparable settings. Future studies measuring heart rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:34:00Z",
+      "published_long": "24 December 2026, 19:34 UTC (GMT)",
+      "abstract": "The objective is to examine unravelling thread skeins turn hagfish mucus as a problem linking hagfish slime, thread skeins and chemistry in Myxine hagfish escaping sharks and seals on deep seabeds. The method is a structured review and analysis comparing mechanism, body temperature and outcomes across specific systems. Evidence shows that stored skeins of intermediate filament threads deploy with mucin vesicles and entangle litres of seawater within seconds. Results indicate that a fraction of a gram of exudate can expand into several litres of slime, a pattern that varies with oxygen affinity and composition. Findings demonstrate stronger effects where natural conditions align, and weaker or absent effects where yield constrains hagfish slime. The analysis therefore contributes a novel framework connecting hagfish slime with thread skeins, longevity and practical decisions about transfer. Conclusion: unravelling thread skeins turn hagfish mucus should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about hagfish slime in Myxine hagfish escaping sharks and seals on deep seabeds and comparable settings. Future studies measuring body temperature directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "platypus electroreception",
-        "bill prey",
+        "hagfish slime",
+        "thread skeins",
         "nerve",
-        "osmoregulation",
-        "hibernation"
+        "acclimation",
+        "gill"
       ],
-      "code": "EIekQhcnHEYJ"
+      "code": "YrgQINtPGXk2"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50592,
+  "batch_inbox_bytes": 48306,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-EIekQhcnHEYJ"
+    "Dragonfly-YrgQINtPGXk2"
   ]
 }
