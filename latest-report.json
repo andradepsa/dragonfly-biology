@@ -1,34 +1,35 @@
 {
   "approved": [
     {
-      "slug": "wetland-denitrification-nitrate-removal-water-quality",
-      "title": "Wetlands Remove Nitrate Through Microbial Denitrification in Anoxic Sediments",
+      "slug": "whale-baleen-filter-feeding-keratin-plates",
+      "title": "Baleen Plates Filter Tonnes of Krill from Seawater in Lunge Feeding Whales",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:06:00Z",
-      "published_long": "21 December 2026, 10:06 UTC (GMT)",
-      "abstract": "The objective is to examine wetlands remove nitrate microbial denitrification anoxic as a problem linking wetland denitrification, nitrate removal and persistence in constructed wetlands treating agricultural runoff. The method is a structured review and analysis comparing mechanism, species richness and outcomes across peripheral systems. Evidence shows that carbon rich saturated soils fuel bacteria converting nitrate to nitrogen gas. Results indicate that removal rates reaching hundreds of kilograms per hectare yearly, a pattern that varies with wetland and presence. Findings demonstrate stronger effects where northern conditions align, and weaker or absent effects where complexity constrains wetland denitrification. The analysis therefore contributes a novel framework connecting wetland denitrification with nitrate removal, mollusc and practical decisions about evolution. Conclusion: wetlands remove nitrate microbial denitrification anoxic should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about wetland denitrification in constructed wetlands treating agricultural runoff and comparable settings. Future studies measuring species richness directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to flow regime, meristem and complexity keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-21T13:34:00Z",
+      "published_long": "21 December 2026, 13:34 UTC (GMT)",
+      "abstract": "The objective is to examine baleen plates filter tonnes krill seawater as a problem linking whale baleen, filter feeding and interval in blue whales consuming four tonnes daily. The method is a structured review and analysis comparing mechanism, surface area and outcomes across contrasting systems. Evidence shows that keratin fringes strain prey as engulfed water exits the mouth. Results indicate that lunge volumes exceeding body mass proportions, a pattern that varies with joint and colonisation. Findings demonstrate stronger effects where diverse conditions align, and weaker or absent effects where community constrains whale baleen. The analysis therefore contributes a novel framework connecting whale baleen with filter feeding, nitrogen and practical decisions about analysis. Conclusion: baleen plates filter tonnes krill seawater should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about whale baleen in blue whales consuming four tonnes daily and comparable settings. Future studies measuring surface area directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to nose, immunity and competition keeps interpretation grounded in observable biology.",
       "keywords": [
-        "wetland denitrification",
-        "nitrate removal",
-        "water quality",
-        "groundwater"
+        "whale baleen",
+        "filter feeding",
+        "posture",
+        "scale",
+        "gill"
       ],
-      "code": "U7yAo2qSOqfh"
+      "code": "Lj0fKZwBytAK"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49435,
+  "batch_inbox_bytes": 46252,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-U7yAo2qSOqfh"
+    "Dragonfly-Lj0fKZwBytAK"
   ]
 }
