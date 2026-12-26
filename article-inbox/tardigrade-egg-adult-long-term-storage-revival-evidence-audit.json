@@ -1,0 +1,246 @@
+{
+  "title": "Tardigrade Eggs and Adults in Long-Term Storage: A Revival Evidence Audit",
+  "slug": "tardigrade-egg-adult-long-term-storage-revival-evidence-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT101",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T15:05:19Z",
+  "article_type": "theoretical",
+  "abstract": "A microscopic tardigrade can dry, freeze, remain still for years, and then move after water returns. The objective of this theoretical article is to audit long-term storage and revival evidence separately for tardigrade eggs and adults. The approach reviews cryptobiosis mechanisms, museum moss samples, controlled drying studies, freezing experiments and reported recovery endpoints. It also applies a clearly labelled illustrative survival model with invented teaching numbers. Evidence shows that tun formation, disordered proteins and DNA protection help explain tolerance, but they do not prove unlimited storage [1,2]. Museum material kept dry for 9 to 138 years produced living tardigrades only from a nine-year sample, and those animals hatched from eggs [3]. Later reports describe revival after 12 and 15 years, with feeding and reproduction documented in one case but not the other [9]. Movement alone therefore marks a weaker endpoint than feeding, growth, egg laying and viable offspring. Storage temperature, oxygen, humidity, species, life stage and contamination control change what any duration claim can mean. In conclusion, tardigrade egg and adult long-term storage revival is real, conditional and unevenly documented. Therefore, this new framework grades every claim by stage, storage history, endpoint strength and independent confirmation.",
+  "keywords": [
+    "tardigrades",
+    "cryptobiosis",
+    "anhydrobiosis",
+    "egg survival",
+    "long-term storage",
+    "revival evidence"
+  ],
+  "classification": [
+    "Animal Physiology",
+    "Stress Biology",
+    "Evidence Audit"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dried moss cushion looks lifeless until water returns. Under a microscope, tiny eight-legged animals may unfold, move their legs and begin feeding again. Such revival invites a dramatic question. How long can a tardigrade remain stored without ordinary metabolism and still recover as a living animal? The problem is not whether cryptobiosis exists. The problem is which duration claims are supported, for which life stage, and by which endpoint.\n\nPopular accounts often compress several different findings into one slogan about indestructibility. A frozen adult, a desiccated adult, a dormant egg and an animal recovered from old moss are treated as interchangeable. They are not interchangeable. Each case begins in a different physiological state. Each case also faces different risks during storage and different tests after rehydration. Mixing them creates an inflated record that no single experiment actually demonstrated.\n\nTardigrades are microscopic bilaterian animals found in marine, freshwater and terrestrial habitats [1]. Many limno-terrestrial species enter cryptobiosis when their moss, lichen or leaf-litter microhabitat dries. Metabolism falls to a reversible standstill, and the animal contracts into a barrel-shaped tun [1,2]. That state can protect against desiccation, freezing, osmotic stress and some radiation exposure. Protection, however, is a matter of probability rather than magic.\n\nThe distinction between eggs and adults matters from the first day of storage. An egg already contains developmental instructions, membranes and reserves arranged for a pause before hatching. An adult must preserve a complete feeding body, including gut, muscles, nerves, gonads and cuticle. Revival of an egg means that development can resume. Revival of an adult means that an already built organism can restart coordinated behaviour. Those achievements overlap, but their failure modes differ.\n\nEndpoint strength matters just as much as elapsed time. A slight leg movement after wetting shows that some tissues remain responsive. Coordinated walking shows stronger neuromuscular recovery. Feeding shows that sensory, muscular and digestive functions work together. Egg laying shows reproductive recovery, while hatching offspring show that the recovered lineage remains viable. A claim based only on movement should never be reported as complete recovery.\n\nStorage history is the third source of confusion. Nine years in a museum packet at room temperature is not equivalent to nine years frozen in Antarctic moss. Dry storage under atmospheric oxygen allows slow oxidation to continue. Cold storage slows many chemical reactions, although ice formation introduces separate hazards. Humidity fluctuations may partly rehydrate tissues without permitting feeding or repair. Chemical fumigation of museum collections adds another possible injury [3].\n\nContamination creates a fourth problem for very old samples. Fresh moss dust can fall into an old packet during handling. Living animals or eggs may then appear to be ancient survivors. Guidetti and Jonsson explicitly warned about contamination and chemical treatment when evaluating old moss and lichen collections [3]. Their caution remains central to any honest audit. Without provenance controls, an extraordinary duration may record recent arrival rather than long survival.\n\nThis article therefore asks three linked questions. First, what mechanisms make long storage biologically plausible for tardigrade eggs and adults? Second, what do the strongest duration reports actually show once stage and endpoint are separated? Third, what evidence would justify upgrading a revival report from intriguing observation to reliable record? The objective is an evidence audit, not a new storage experiment.\n\nThe contribution is a new framework for grading tardigrade storage claims. It separates life stage, entry route, storage environment, recovery endpoint and contamination control. That separation is novel in emphasis even though the underlying studies are established. It also provides an original way to teach cryptobiosis without repeating indestructibility myths. Students can see why a shorter, well-controlled result may outweigh a longer anecdote.\n\nThe argument proceeds from mechanism to record, then from record to judgement. Theoretical background explains anhydrobiosis, cryobiosis, disordered proteins, membrane protection and DNA defence. The approach defines inclusion criteria, source selection and an illustrative decay model. Development and discussion compares museum samples, decade-scale reports, freezing studies and space exposure. The conclusion states practical rules for reporting future revival claims.\n\nA central caution runs through every section. Survival of some individuals does not mean survival of a population. A single revived animal can prove possibility under one set of conditions. It cannot by itself estimate a survival rate, a half-life or a safe storage period. Denominators matter because one survivor from ten animals differs from one survivor from ten thousand. Where denominators are missing, the audit says so plainly.\n\nThe same caution applies to species identity. Tardigrades form a diverse phylum, not a single uniform organism. Species from dry habitats often tolerate desiccation and freezing better than strictly aquatic relatives [2,4]. A result in Ramazzottius or Milnesium should not be transferred automatically to every tardigrade. Habitat history and evolutionary adaptation shape the starting probability of recovery.\n\nTime itself also needs careful handling. Calendar duration is easy to report and easy to misunderstand. Ten quiet years in cold darkness may impose less molecular damage than one warm year with oxygen and humidity cycles. Conversely, freezing can injure membranes even while slowing chemistry. Duration must therefore travel with temperature, water state and atmosphere. A bare number of years is an incomplete scientific claim.\n\nA further distinction separates survival from suspended animation in science fiction. Cryptobiosis does not stop molecular decay completely, nor does it guarantee a youthful restart [1,2]. It slows or reorganises processes enough that repair after rehydration can sometimes succeed. The animal that emerges may carry hidden injuries and a shortened remaining life. Honest language should therefore speak of conditional revival, not suspended immortality. That wording protects both scientific accuracy and public trust."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cryptobiosis is a family of reversible states rather than one uniform condition. Anhydrobiosis follows desiccation, cryobiosis follows freezing, and osmobiosis follows high external solute concentration [1,2]. Anoxybiosis and chemobiosis have also been discussed for oxygen lack and toxic exposure. The trigger determines how the animal enters the state. It also determines which structures must be protected and which injuries accumulate.\n\nIn anhydrobiosis, many tardigrades contract longitudinally and withdraw their legs. The resulting tun reduces exposed surface and slows further water loss [1]. Body volume can fall dramatically as free and bound water leave the tissues. Cells shrink, organs rearrange and metabolism becomes undetectable by ordinary measures. Rehydration reverses the geometry only if membranes and proteins have survived storage.\n\nTun formation is an active process, not simple shrivelling. Muscles contract, the cuticle folds and internal compartments are reorganised before water disappears completely. Rapid drying can therefore be more dangerous than slow drying. An animal given time to prepare may synthesise protectants and complete contraction. An animal dried abruptly may be trapped with vulnerable structures exposed. Entry speed belongs in every storage protocol.\n\nRecent work on chemobiosis suggests that reactive oxygen species help trigger tun formation. Smythers and colleagues showed that reversible cysteine oxidation is required across several cryptobiotic routes [5]. That finding changes the picture of entry as passive collapse. Redox signalling appears to coordinate the transition into protected stasis. It also raises a storage question, because oxidation can signal protection at entry yet damage molecules over years.\n\nTardigrade-specific intrinsically disordered proteins are central protectants during desiccation. Boothby and colleagues showed that these proteins are required for desiccation tolerance in tardigrades [6]. Expressing them in yeast and bacteria increased tolerance in those heterologous systems [6]. When dried, the proteins form non-crystalline amorphous solids, a process called vitrification. A glass-like matrix restricts molecular movement and helps prevent damaging aggregation.\n\nVitrification should not be imagined as turning the animal into literal glass. The relevant change occurs at molecular scale inside cells and tissues. Water removal raises viscosity until diffusion and unfolding become extremely slow. Proteins are held apart, membranes are stabilised and chemical reactions lose mobility. Warming or partial rehydration can soften that protection before full recovery begins. Storage conditions can therefore weaken the glass without waking the animal.\n\nDifferent disordered protein families occupy different cellular locations. Cytoplasmic abundant heat-soluble proteins act inside cells, while secreted and mitochondrial families protect other compartments [1,6]. Their division of labour matters for eggs and adults alike. An egg must protect embryonic cells and stored maternal materials. An adult must also protect differentiated tissues that cannot simply be rebuilt from one cell.\n\nLate embryogenesis abundant proteins add another protective layer. Li and colleagues characterised a tardigrade group-3 LEA protein that interacts dynamically with negatively charged membranes [7]. The protein is disordered in solution and gains helical structure at membrane surfaces. Such behaviour can modulate membrane properties during water loss. Membrane integrity is decisive because a cell that leaks on rehydration cannot restore its internal chemistry.\n\nTrehalose, famous in many desiccation-tolerant organisms, is not the whole tardigrade story. Several tardigrade species contain only modest trehalose amounts, and protective emphasis has shifted toward disordered proteins [1,6]. Sugars and other small molecules may still contribute in particular species or stages. The audit therefore avoids a single-molecule explanation. Protection is a network involving proteins, membranes, antioxidants, repair systems and body geometry.\n\nDNA protection forms a separate line of defence. Hashimoto and colleagues identified Dsup, a tardigrade-unique protein that associates with nuclear DNA [8]. In cultured human cells, Dsup suppressed X-ray-induced DNA damage by about 40 percent and improved radiotolerance [8]. That result does not prove that Dsup evolved for space travel. It does show a molecular shield relevant to radiation and oxidative injury during storage.\n\nDNA damage matters differently in eggs and adults. An adult somatic cell with damaged DNA may still move and feed for a time. An egg must transmit a workable genome to the developing animal. Reproductive recovery after storage is therefore a stricter test than brief adult movement. Offspring hatching provides indirect evidence that germline damage remained tolerable. It still does not prove that mutation rates were unchanged.\n\nCryobiosis adds ice physics to the same protective network. Freezing can concentrate solutes, deform membranes and puncture structures with ice crystals. Guidetti and colleagues froze hydrated tardigrades from terrestrial and freshwater habitats at different cooling rates [4]. Survival ranged from excellent to none across seven species. Species from dry habitats withstood freezing better, while true limnic species showed no cryobiotic ability [4].\n\nThat habitat pattern links freezing tolerance with desiccation tolerance. Both stresses remove liquid water from cells, one by evaporation and one by ice formation. An animal adapted to drying moss already possesses tools for managing cellular water loss. A permanently aquatic species may lack those tools. Cryobiosis is thus not a free gift of small size. It reflects ecological history written into physiology.\n\nOxygen creates a slow storage hazard even when metabolism stops. Reactive oxygen species can oxidise proteins, lipids and DNA over long periods. Antioxidant systems cannot actively repair damage while the animal remains ametabolic. Damage may therefore accumulate silently and reveal itself only during rehydration. Guidetti and Jonsson framed their museum results around survival under atmospheric oxygen conditions [3]. That qualifier deserves more attention than it usually receives.\n\nTemperature changes both chemistry and physics. Cold slows oxidation and hydrolysis, extending the plausible storage window. Deep cold can also stabilise a vitrified matrix. Yet freeze-thaw cycles repeatedly stress membranes and redistribute solutes. A stable frozen sample and a sample thawed every spring face different risks. Reporting only the minimum temperature hides the cycle history that may decide survival.\n\nEggs possess structural advantages that adults lack. Shell layers can slow water exchange and shield the embryo from some environmental insults. Developmental arrest is a normal part of many life cycles, so pause machinery already exists. Reserves are packaged for later use rather than spent on movement and feeding. These features make longer egg survival biologically plausible. Plausibility, however, is not a measured duration record.\n\nAdults possess a different advantage: behavioural and physiological preparation. A living adult can sense drying, contract into a tun and upregulate protectants before stasis. An egg cannot crawl to a better microhabitat or actively remodel its surroundings. Adult entry control may improve initial survival even if egg structure improves long storage. The comparison therefore depends on which phase dominates failure. Entry, storage and recovery must be scored separately.\n\nRecovery itself is an active and vulnerable phase. Water returns, membranes reseal, mitochondria restart and damaged proteins must be refolded or removed. An animal may move briefly and then die from injuries that movement did not reveal. Feeding and reproduction over days or weeks provide stronger evidence. Recovery observation time is consequently part of the endpoint definition.\n\nMicrohabitat buffering adds one more protective layer outside the body. Moss cushions shade animals from ultraviolet light and slow temperature swings. Lichen crusts and soil pores moderate humidity changes during drought. A tardigrade stored inside its natural substrate experiences a gentler history than an isolated animal on glass [2,3]. Museum moss therefore tests animal plus microhabitat together. Laboratory storage on clean media tests a different, often harsher system."
+    },
+    {
+      "title": "Approach",
+      "text": "This article is a theoretical evidence audit based on published studies. The approach combines mechanism review, duration-record comparison and explicit grading criteria. No new animals were collected, dried, frozen or revived. No unpublished laboratory data are introduced. Every empirical claim is tied to a cited source or labelled as illustrative reasoning.\n\nSource selection began with the catalogue variant of a microscopic animal surviving freezing and moving again. That theme sits within interpretations of the dynamics of life. Sources were then chosen to cover four evidence layers. Reviews supplied the cryptobiosis framework [1,2]. Primary studies supplied protein, DNA, freezing, space and duration evidence [3,9,6,8,4,10,5,7].\n\nInclusion criteria favoured peer-reviewed work with identifiable species, stage and endpoint. Studies of museum collections were included because they directly test decade-scale storage [3]. Reports of 12-year and 15-year anhydrobiosis were included for the same reason [9]. Mechanistic studies were included when they explained entry, protection or recovery. Popular summaries without primary data were excluded from the evidence base.\n\nEach duration claim was coded by five attributes. The first attribute is life stage: egg, juvenile, adult or unstated. The second is entry route: desiccation, freezing, combined stress or unknown. The third is storage history: duration, temperature, oxygen, humidity and chemical treatment. The fourth is endpoint: movement, walking, feeding, reproduction or hatching offspring. The fifth is contamination control: provenance, handling and denominator reporting.\n\nGrading follows a simple rule. A claim earns strength when stage, storage history and endpoint are all explicit. It loses strength when any attribute is missing or inferred after the fact. A long duration with weak controls cannot outrank a shorter duration with complete documentation. This rule prevents calendar time from dominating the audit. It also makes disagreements traceable to specific missing evidence.\n\nThe illustrative model uses invented teaching numbers, not measured survival rates. Imagine 1000 stored units at the start of an audit exercise. Suppose 700 survive entry into stasis, 500 survive storage and 350 complete recovery. The overall recovery is 350 from 1000, or 35 percent. Those numbers demonstrate multiplication across phases only. They must not be quoted as tardigrade data.\n\nA second invented comparison separates eggs from adults. Suppose 100 eggs and 100 adults enter storage under identical conditions. Suppose 60 eggs hatch after storage, while 25 adults feed and reproduce. The egg endpoint rate is 60 percent and the adult endpoint rate is 25 percent. The contrast shows why stage-specific denominators matter. It does not claim that real eggs always outperform real adults.\n\nA third invented exercise shows endpoint erosion. Suppose 80 animals move after rehydration, 55 walk in coordination, 40 feed and 18 reproduce. Reporting only movement gives an 80 percent success story. Reporting reproduction gives an 18 percent success story from the same cohort. Both numbers can be honest, but they answer different questions. The audit therefore requires endpoint labels beside every percentage.\n\nComparison across studies is qualitative because protocols differ widely. Species, drying speed, storage temperature and recovery media are rarely matched. Formal meta-analysis would create false precision from incompatible denominators. Instead, the audit asks whether independent lines of evidence converge. Mechanism, museum records and controlled experiments are weighed together without pretending they are identical trials.\n\nUncertainty is treated as information rather than embarrassment. Missing denominators limit rate estimates but do not erase existence proofs. A single well-documented survivor still shows that recovery after a stated interval is possible. Conversely, absence of survivors in old samples does not prove impossibility. It shows that survival was not detected under those collection and treatment conditions.\n\nThe analysis also distinguishes tolerance from adaptation. Surviving space vacuum in an experiment does not mean tardigrades evolved for space [10]. Surviving a museum packet does not mean selection favoured museum storage. Traits evolved for drying moss can incidentally protect against novel stresses. That distinction keeps evolutionary explanation honest. It also prevents laboratory extremes from becoming ecological claims.\n\nFinally, the audit checks internal consistency of numbers. Percentages are recomputed from stated counts where counts exist. Durations are kept with their original qualifiers, such as dry storage or frozen storage. Approximate values are reported as approximate. Invented model values are segregated in tables and equations. This separation protects readers from mistaking teaching arithmetic for field evidence.\n\nSensitivity checks were applied to the grading rule. If fumigation is assumed harmless, the museum negative results become stronger evidence against very long adult storage [3]. If fumigation is assumed severely damaging, those negatives weaken, but the nine-year egg positive remains. If movement alone is accepted as full recovery, decade-scale adult claims look stronger [9]. If reproduction is required, only the Milnesium case retains the highest grade. Reporting both readings shows exactly where judgement enters the audit.\n\nOne more coding decision deserves explicit statement. Reports were credited only for endpoints actually observed, never for endpoints assumed from survival alone [3,9]. A moving animal was not coded as feeding, and a feeding animal was not coded as fertile. Hatching offspring were coded separately from egg laying, because laid eggs may fail. This strict coding lowers some grades, but it keeps the audit reproducible. Another researcher applying the same rules should reach the same classification from the same sources."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The museum study remains the clearest test of very long dry storage. Guidetti and Jonsson examined 63 moss and lichen samples kept dry for 9 to 138 years [3]. Living rotifers and a tardigrade hatched from eggs came from one nine-year-old sample. No living tardigrades were recovered from the older material in that systematic search. The result supports decade-scale egg survival while challenging century-scale adult claims.\n\nThat nine-year finding is stronger than its modest duration suggests. The sample age was documented through collections rather than memory. The tardigrade stage was identified as eggs that hatched after rehydration [3]. Juveniles survived for a period after hatching, showing more than momentary movement. Contamination and fumigation were discussed as possible confounders. Few longer claims provide the same combination of provenance and caution.\n\nThe negative results for older samples also carry information. If adult tardigrades routinely survived many decades dry at room temperature, some older packets might have yielded animals. They did not in that collection survey. Chemical fumigation may have injured long-stored animals, so the negative result is not decisive [3]. Still, it shifts the burden of proof. Extraordinary adult durations need extraordinary provenance.\n\nLater reports extended the documented window. Roszkowska and colleagues described eutardigrades from dried moss collected 15 and 12 years earlier [9]. One Macrobiotus specimen revived but did not begin foraging, leaving its functional recovery uncertain. One Milnesium argentinum specimen fed on rotifers and nematodes after revival. It produced five eggs, from which three hatchlings emerged [9].\n\nThose two cases show why endpoint grading matters. The Macrobiotus case proves revival in a limited sense, because movement returned after long desiccation. It does not prove full ecological recovery, because feeding was not observed. The Milnesium case proves much more, because feeding, egg production and hatching all occurred. Both durations deserve reporting, but they should not receive the same evidence grade.\n\nThe Milnesium result also complicates a simple eggs-always-win story. An adult-stage animal apparently survived long dry storage and reproduced afterwards. That outcome shows that adult tissues can remain viable for well over a decade under some conditions. It does not show that most adults survive, because the original denominator is unknown. Possibility and frequency remain separate conclusions.\n\nMechanistic evidence explains why such outcomes are plausible. Disordered proteins vitrify during drying and protect cells and enzymes [6]. LEA proteins interact with membranes and may stabilise them through water loss [7]. Dsup shields DNA from radiation-induced damage in experimental cells [8]. Together, these systems reduce several independent failure routes. Long storage becomes a race between protection and slow molecular decay.\n\nRedox-triggered tun formation adds an entry-phase mechanism to that picture. Smythers and colleagues linked chemobiosis, osmobiosis and cryobiosis to reversible cysteine oxidation [5]. A coordinated entry switch could improve the fraction of animals reaching protected stasis. It could also create a vulnerability if oxidation becomes irreversible during storage. Future duration studies should measure redox state before and after storage. That measurement would connect mechanism with record keeping.\n\nFreezing evidence warns against treating cold as automatically safe. Hydrated tardigrades from dry habitats survived freezing far better than aquatic relatives [4]. Cooling rate and habitat origin shaped outcomes across seven species. A frozen moss sample therefore contains a filtered community, not a representative one. Species that entered storage with desiccation tools were more likely to emerge alive. Storage records partly reflect prior adaptation.\n\nSpace exposure provides an extreme combined-stress test. Jonsson and colleagues exposed desiccated tardigrades to space vacuum and solar radiation in low Earth orbit [10]. Vacuum alone caused little loss of survival compared with controls. Combined vacuum and full solar ultraviolet radiation reduced survival sharply, although some Milnesium tardigradum recovered. The limiting factor was radiation quality, not simply absence of air or water.\n\nThat space result is often misread as proof of near-immortality. In fact, it shows graded vulnerability under precisely defined exposures [10]. Shielding, wavelength range and species changed the outcome. Eggs and adults also responded differently across treatments. The experiment strengthens the audit framework because every stress component was separated. It weakens slogans that merge all extremes into one heroic label.\n\nRadiation protection by Dsup fits the same graded picture. Suppressing DNA damage by about 40 percent in cultured cells is substantial, not absolute [8]. Remaining damage must still be repaired or tolerated. Over long storage, unrepaired lesions can accumulate from background radiation and oxidation. An egg that hatches may carry damage that only later development reveals. Multi-generation follow-up would strengthen future claims.\n\nThe illustrative phase model clarifies where losses can hide. Entry losses occur before storage begins, when drying or freezing is too abrupt. Storage losses accumulate through oxidation, humidity cycles and temperature excursions. Recovery losses appear after rehydration, when damaged systems restart unevenly. A final survivor count compresses all three phases into one number. Without phase counts, researchers cannot know which intervention would improve survival.\n\nEgg and adult comparisons should therefore be designed, not assumed. A strong experiment would store matched eggs and adults from the same species and population. Temperature, humidity, oxygen and light would be logged continuously. Denominators would be counted before storage and at every recovery endpoint. Contamination controls would include sealed containers and blank substrate checks. Offspring would be followed beyond hatching.\n\nSuch a design would answer questions that anecdotes cannot. It would estimate survival curves rather than single longest durations. It would reveal whether eggs truly outlast adults or merely hatch more visibly. It would show whether feeding adults produce normal offspring after storage. It would also identify storage conditions that preserve function, not just movement. Those answers matter for ecology, evolution and biotechnology alike.\n\nEcological meaning extends beyond record breaking. Moss and lichen habitats dry and rewet on daily to seasonal scales. Cryptobiosis lets tardigrades persist through drought, frost and dispersal by wind or animals [1,2]. Decade-scale survival may help recolonise habitats after long disturbance. Even rare survivors can found new populations if they reproduce. The Milnesium feeding and egg-laying case shows why reproductive endpoints matter ecologically [9].\n\nBiotechnological interest follows from the same mechanisms. Disordered proteins that protect yeast, bacteria and enzymes during drying could stabilise biological materials [6]. Membrane-interacting LEA proteins may inspire formulations for dry storage [7]. Dsup suggests new routes to DNA protection, although human applications require extensive safety testing [8]. None of these prospects requires exaggerating whole-animal records. Molecular evidence is strong enough on its own.\n\nTeaching value may be the most immediate benefit. Students can compare a nine-year museum egg record with a fifteen-year adult revival report [3,9]. They can ask which claim is stronger and defend the answer with criteria. They can separate movement from feeding and reproduction. They can see how contamination controls change confidence. Cryptobiosis then becomes a lesson in evidence, not only a marvel of nature.\n\nSeveral gaps remain open. Long-term studies rarely report oxygen concentration inside storage containers. Humidity history is often unknown for museum material. Species identification after revival can be difficult when few specimens survive. Genetic damage and mutation accumulation are seldom measured. Recovery observation periods vary from hours to weeks. Each gap limits comparison across the small number of decade-scale reports.\n\nFuture reports should publish negative results with the same care as survivors. A sample that yields no revival still bounds survival under its conditions. Denominators, storage logs and endpoint definitions make negative results usable. Without them, the literature accumulates heroic numerators and invisible failures. That bias inflates public expectations and distorts research priorities.\n\nThe audit verdict is therefore balanced. Tardigrade eggs have credible decade-scale dry-storage evidence from documented collections [3]. Adult revival after 12 to 15 years is credible in specific reports, with reproductive recovery documented in one case [9]. Century-scale adult survival under ordinary oxygen remains unsupported by the systematic museum search. Frozen storage may extend durations, but species and protocol decide the outcome [4].\n\nComparison with other cryptobiotic animals sharpens the tardigrade picture. Rotifers and nematodes share moss habitats and anhydrobiotic abilities, yet their records and mechanisms differ [2,3]. The nine-year museum sample yielded living rotifers as well as a hatched tardigrade. That shared recovery suggests the sample history was unusually benign or well preserved. Cross-taxon agreement can therefore validate storage provenance. Disagreement can flag species-specific limits rather than sample failure.\n\nDispersal ecology gives long storage a second function beyond waiting in place. Dry tuns and eggs can travel on wind, water, feathers or feet to new moss patches [1,2]. A propagule that survives transport plus a dry season gains access to unoccupied habitat. Selection may thus favour storage tolerance even if decade-long waits are rare. Rare long survival can be a by-product of traits built for ordinary drought. That evolutionary reading avoids inventing a purpose for museum packets.\n\nA final comparison concerns what storage preserves: information or function. An egg mainly preserves developmental information plus reserves, while an adult must preserve working tissues [3,9]. Information can survive in a dormant package with little ongoing organisation. Function requires membranes, gradients and coordinated cells to remain recoverable. That difference predicts eggs should tolerate longer storage on average. The adult Milnesium reproduction case shows the prediction is probabilistic, not absolute [9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit long-term storage and revival evidence separately for tardigrade eggs and adults. The approach reviewed cryptobiosis mechanisms, museum samples, controlled studies and recovery endpoints. Evidence shows that tun formation, disordered proteins, membrane protection and DNA defence make long storage plausible [1,6,8,7]. Plausibility alone, however, does not establish any particular duration record.\n\nMuseum evidence supports living tardigrades hatching from eggs after nine years of dry storage [3]. Older samples in the same systematic search did not yield living tardigrades. Later reports support adult revival after 12 and 15 years, with feeding and reproduction in one case [9]. Movement without feeding remains a weaker endpoint than coordinated walking, feeding, egg laying and hatching offspring.\n\nStorage history decides what a duration means. Temperature, oxygen, humidity, fumigation, species, life stage and contamination control all change interpretation. Freezing helps some species and harms others, depending on habitat adaptation and cooling conditions [4]. Space vacuum was survivable for desiccated animals, while unfiltered solar ultraviolet radiation sharply reduced recovery [10].\n\nIn conclusion, revival after long storage is genuine for both stages, yet its documentation remains uneven and strongly conditional. Therefore, every future claim should state stage, entry route, storage history, denominator and endpoint strength. This new framework contributes a disciplined alternative to indestructibility slogans. It preserves the wonder of revival while protecting the record from exaggeration.\n\nPractical reporting rules follow directly from the audit. State whether the survivor was an egg, juvenile or adult before storage began. Record drying or freezing speed, storage temperature, humidity, oxygen exposure and chemical treatments. Count the starting denominator and every recovery endpoint, from first movement to hatching offspring. Preserve voucher specimens and photographs so species identity can be checked later. Publish failures beside successes, because silent negatives distort the apparent record.\n\nFor teachers, the tardigrade story now offers two lessons at once. The first lesson is biological: disordered proteins, membrane protection, DNA defence and tun geometry cooperate to pause life [6,8,7]. The second lesson is methodological: duration without stage, endpoint and provenance is only half a claim. Students who learn both lessons can admire cryptobiosis without surrendering judgement. Wonder and rigour strengthen each other when evidence is graded openly.\n\nFor researchers, the priority is a matched egg-versus-adult storage experiment with continuous environmental logging. Survival curves, reproductive output and offspring viability should replace single longest-duration headlines. Redox state, membrane integrity and DNA damage should be measured across entry, storage and recovery [8,5,7]. Such data would turn scattered revival reports into predictive storage science. Until then, the strongest statement remains conditional, stage-specific and endpoint-specific.\n\nThe record should therefore be quoted with its qualifiers attached. Nine years for eggs in documented museum moss is a strong, bounded claim [3]. Twelve to fifteen years for revived adults is credible, with reproductive proof in one case [9]. Longer claims require sealed provenance, logged storage conditions and endpoints beyond movement. Quoting the qualifiers does not diminish the achievement. It shows exactly how remarkable, and how conditional, tardigrade revival truly is.\n\nFuture storage science can build directly on this graded foundation. Matched cohorts, continuous logging and multi-generation follow-up would convert anecdotes into survival curves. Molecular assays of proteins, membranes and DNA would explain why some individuals cross the recovery threshold [6,8,7]. Conservation, biotechnology and classroom teaching would all gain from that clarity. The microscopic animal that moves after years of stillness deserves evidence as durable as its own tun."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Evidence grading for tardigrade long-term storage and revival claims.",
+      "source": "Audit criteria defined in this article from museum records [3], decade-scale reports [9] and cryptobiosis reviews [1,2].",
+      "rows": [
+        [
+          "Attribute",
+          "Strong report",
+          "Weak report"
+        ],
+        [
+          "Life stage",
+          "Egg or adult stated",
+          "Stage unstated or mixed"
+        ],
+        [
+          "Storage history",
+          "Duration, temperature, oxygen and humidity logged",
+          "Years reported alone"
+        ],
+        [
+          "Endpoint",
+          "Feeding, reproduction and hatching offspring",
+          "Brief movement only"
+        ],
+        [
+          "Denominator",
+          "Animals counted before and after storage",
+          "Survivors reported without total"
+        ],
+        [
+          "Contamination control",
+          "Sealed provenance and blank checks",
+          "Old sample handled without controls"
+        ]
+      ]
+    },
+    {
+      "caption": "Illustrative storage model with invented teaching numbers, not measured tardigrade data.",
+      "source": "Invented values defined in the Approach section to demonstrate phase multiplication and endpoint erosion.",
+      "rows": [
+        [
+          "Phase or endpoint",
+          "Invented count",
+          "Invented share"
+        ],
+        [
+          "Stored units at start",
+          "1000",
+          "100 percent"
+        ],
+        [
+          "Survive entry into stasis",
+          "700",
+          "70 percent"
+        ],
+        [
+          "Survive storage period",
+          "500",
+          "50 percent"
+        ],
+        [
+          "Complete recovery",
+          "350",
+          "35 percent"
+        ],
+        [
+          "Move after rehydration",
+          "80 of 100",
+          "80 percent"
+        ],
+        [
+          "Reproduce after rehydration",
+          "18 of 100",
+          "18 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Invented entry survival: 700 / 1000 = 70 percent",
+    "Invented storage survival: 500 / 1000 = 50 percent",
+    "Invented complete recovery: 350 / 1000 = 35 percent",
+    "Invented egg endpoint rate: 60 / 100 = 60 percent",
+    "Invented adult endpoint rate: 25 / 100 = 25 percent",
+    "Endpoint contrast: 80 percent movement versus 18 percent reproduction"
+  ],
+  "references": [
+    {
+      "authors": "Møbjerg, Nadja; Neves, Ricardo",
+      "year": 2021,
+      "title": "New insights into survival strategies of tardigrades",
+      "source": "Comparative Biochemistry and Physiology Part A",
+      "database": "elsevier",
+      "url": "https://doi.org/10.1016/j.cbpa.2020.110890",
+      "source_site": "https://doi.org/10.1016/j.cbpa.2020.110890",
+      "doi": "10.1016/j.cbpa.2020.110890"
+    },
+    {
+      "authors": "Rebecchi, Lorena; Boschetti, Chiara; Nelson, Diane R.",
+      "year": 2020,
+      "title": "Extreme-tolerance mechanisms in meiofaunal organisms: a case study with tardigrades, rotifers and nematodes",
+      "source": "Hydrobiologia",
+      "database": "springer",
+      "url": "https://doi.org/10.1007/s10750-019-04144-6",
+      "source_site": "https://doi.org/10.1007/s10750-019-04144-6",
+      "doi": "10.1007/s10750-019-04144-6"
+    },
+    {
+      "authors": "Guidetti, Roberto; Jönsson, K. Ingemar",
+      "year": 2002,
+      "title": "Long-term anhydrobiotic survival in semi-terrestrial micrometazoans",
+      "source": "Journal of Zoology",
+      "database": "cambridge university press",
+      "url": "https://doi.org/10.1017/S095283690200078X",
+      "source_site": "https://doi.org/10.1017/S095283690200078X",
+      "doi": "10.1017/S095283690200078X"
+    },
+    {
+      "authors": "Guidetti, Roberto; Altiero, Tiziana; Bertolani, Roberto; Grazioso, Pasqualina; Rebecchi, Lorena",
+      "year": 2011,
+      "title": "Survival of freezing by hydrated tardigrades inhabiting terrestrial and freshwater habitats",
+      "source": "Zoology",
+      "database": "elsevier",
+      "url": "https://doi.org/10.1016/j.zool.2010.11.005",
+      "source_site": "https://doi.org/10.1016/j.zool.2010.11.005",
+      "doi": "10.1016/j.zool.2010.11.005"
+    },
+    {
+      "authors": "Smythers, Allison L.; Joseph, K. M.; O'Dell, H. M.; Clark, T. A.; Crislip, J. R.; Flinn, B. B.; et al.",
+      "year": 2024,
+      "title": "Chemobiosis reveals tardigrade tun formation is dependent on reversible cysteine oxidation",
+      "source": "PLOS ONE",
+      "database": "plos one",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295062",
+      "source_site": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295062",
+      "doi": "10.1371/journal.pone.0295062"
+    },
+    {
+      "authors": "Boothby, Thomas C.; Tapia, Hugo; Brozena, Alexandra H.; Piszkiewicz, Samantha; Smith, Ariel E.; Giovannini, Ilaria; Rebecchi, Lorena; Pielak, Gary J.; Koshland, Doug; Goldstein, Bob",
+      "year": 2017,
+      "title": "Tardigrades Use Intrinsically Disordered Proteins to Survive Desiccation",
+      "source": "Molecular Cell",
+      "database": "cell press",
+      "url": "https://doi.org/10.1016/j.molcel.2017.02.018",
+      "source_site": "https://doi.org/10.1016/j.molcel.2017.02.018",
+      "doi": "10.1016/j.molcel.2017.02.018"
+    },
+    {
+      "authors": "Li, Xiao Han; Yu, Conny W. H.; Gomez-Navarro, Natalia; Stancheva, Vesela; Zhu, Hu; Murthy, Aishwarya; Wozny, Max; Malhotra, Kunal; Johnson, Christopher M.; Blackledge, Martin; Santhanam, Balaji; Liu, Wei; Huang, Jun; Freund, Stefan M. V.; Miller, Eric A.; Babu, M. Madan",
+      "year": 2024,
+      "title": "Dynamic conformational changes of a tardigrade group-3 late embryogenesis abundant protein modulate membrane biophysical properties",
+      "source": "PNAS Nexus",
+      "database": "oxford academic",
+      "url": "https://doi.org/10.1093/pnasnexus/pgae006",
+      "source_site": "https://doi.org/10.1093/pnasnexus/pgae006",
+      "doi": "10.1093/pnasnexus/pgae006"
+    },
+    {
+      "authors": "Hashimoto, Takuma; Horikawa, Daiki D.; Saito, Yuki; Kuwahara, Hirokazu; Kozuka-Hata, Hiroko; Shin-I, Tadasu; Minakuchi, Yohei; Ohishi, Kazuko; Motoyama, Ayuko; Aizu, Tomoyuki; Enomoto, Atsushi; Kondo, Koyuki; Tanaka, Sae; Hara, Yuichiro; Koshikawa, Shigeyuki; Sagara, Hiroshi; Miura, Toru; Yokobori, Shin-ichi; Miyagawa, Kiyoshi; Suzuki, Yutaka; Kubo, Takeo; Oyama, Masaaki; Kohara, Yuji; Fujiyama, Asao; Arakawa, Kazuharu; Katayama, Toshiaki; Toyoda, Atsushi; Kunieda, Takekazu",
+      "year": 2016,
+      "title": "Extremotolerant tardigrade genome and improved radiotolerance of human cultured cells by tardigrade-unique protein",
+      "source": "Nature Communications",
+      "database": "nature",
+      "url": "https://doi.org/10.1038/ncomms12808",
+      "source_site": "https://doi.org/10.1038/ncomms12808",
+      "doi": "10.1038/ncomms12808"
+    },
+    {
+      "authors": "Roszkowska, Milena; Kmita, Hanna; Kaczmarek, Łukasz",
+      "year": 2020,
+      "title": "Long-term anhydrobiosis in two taxa of moss dwelling Eutardigrada (Tardigrada) desiccated for 12 and 15 years, respectively",
+      "source": "The European Zoological Journal",
+      "database": "taylor francis",
+      "url": "https://doi.org/10.1080/24750263.2020.1829110",
+      "source_site": "https://doi.org/10.1080/24750263.2020.1829110",
+      "doi": "10.1080/24750263.2020.1829110"
+    },
+    {
+      "authors": "Jönsson, K. Ingemar; Rabbow, Elke; Schill, Ralph O.; Harms-Ringdahl, Mats; Rettberg, Petra",
+      "year": 2008,
+      "title": "Tardigrades survive exposure to space in low Earth orbit",
+      "source": "Current Biology",
+      "database": "cell press",
+      "url": "https://doi.org/10.1016/j.cub.2008.06.048",
+      "source_site": "https://doi.org/10.1016/j.cub.2008.06.048",
+      "doi": "10.1016/j.cub.2008.06.048"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and the numerical storage model uses invented teaching values declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the illustrative model values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
