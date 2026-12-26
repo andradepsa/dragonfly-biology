@@ -1,88 +1,35 @@
 {
   "approved": [
     {
-      "slug": "coral-symbiont-shuffling-after-bleaching-in-warming-reef-water",
-      "title": "Coral symbiont shuffling after bleaching in warming reef water",
+      "slug": "viral-vector-gene-therapy-aav-delivery",
+      "title": "Adeno Associated Virus Vectors Deliver Therapeutic Genes to Retinal Cells",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:22:00Z",
-      "published_long": "26 December 2026, 01:22 UTC (GMT)",
-      "abstract": "When reef water warms, corals expel the algal symbionts that feed them and turn white, yet some colonies recover with a different symbiont community. The objective of this review is to examine coral symbiont shuffling after bleaching in warming reef water, and whether reshuffled partnerships buy real thermal tolerance or only brief survival. The method reviews bleaching, symbiont specificity, thermal performance and recovery evidence, coding claims by host species, symbiont identity, heat dose and time since disturbance. The results show that shuffling toward heat tolerant symbionts can raise bleaching thresholds in some corals, while costs in growth, reproduction and nutrient exchange limit that rescue. This contribution offers a novel synthesis that extends bleaching accounts toward partnership tradeoffs across repeated heatwaves. In conclusion, coral symbiont shuffling after bleaching is a meaningful acclimatisation pathway within limits, because warming reef water that returns too often overwhelms even flexible partnerships and the reef framework they sustain.",
+      "published_at": "2026-12-21T06:36:00Z",
+      "published_long": "21 December 2026, 06:36 UTC (GMT)",
+      "abstract": "The objective is to examine adeno associated virus vectors deliver therapeutic as a problem linking viral vector, gene therapy and architecture in patients regaining light sensitivity after treatment. The method is a structured review and analysis comparing mechanism, shedding duration and outcomes across resilient systems. Evidence shows that engineered capsids target photoreceptors carrying functional RPE65 copies for inherited blindness. Results indicate that episomal genomes persisting in nondividing cells, a pattern that varies with trophozoite and continuity. Findings demonstrate stronger effects where underlying conditions align, and weaker or absent effects where species constrains viral vector. The analysis therefore contributes a novel framework connecting viral vector with gene therapy, habitat patch and practical decisions about recovery. Conclusion: adeno associated virus vectors deliver therapeutic should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about viral vector in patients regaining light sensitivity after treatment and comparable settings. Future studies measuring basic reproduction number directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to reactivation, speciation and storage keeps interpretation grounded in observable biology.",
       "keywords": [
-        "coral symbiont shuffling",
-        "coral bleaching",
-        "warming reef water",
-        "Symbiodiniaceae",
-        "thermal tolerance",
-        "reef resilience"
+        "viral vector",
+        "gene therapy",
+        "schistosome",
+        "definitive host",
+        "spillover"
       ],
-      "code": "msOee8lqdPeO"
-    },
-    {
-      "slug": "grass-buffer-strips-trap-phosphorus-before-it-reaches-a-lake",
-      "title": "Grass buffer strips trap phosphorus before it reaches a lake",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:30:00Z",
-      "published_long": "26 December 2026, 01:30 UTC (GMT)",
-      "abstract": "Rain washing fertiliser and soil from fields can turn a clear lake green, and a grass buffer strip promises to intercept that flow at the field edge. The objective of this review is to examine how grass buffer strips trap phosphorus before it reaches a lake, and when that trapping fails. The method reviews buffer width, vegetation, soil saturation, flow concentration and legacy phosphorus evidence, coding claims by particulate and dissolved phosphorus pathways. The results show that buffers trap sediment bound phosphorus well under sheet flow, while dissolved phosphorus, saturated soils, ditches and frozen ground can bypass or even release stored nutrient. This contribution offers a novel synthesis that extends buffer guidance toward maintenance, harvesting and source control. In conclusion, grass buffer strips trap phosphorus before it reaches a lake only as living, managed filters within a whole catchment plan, because a neglected strip at the bottom of an overloaded field cannot absorb unlimited runoff.",
-      "keywords": [
-        "grass buffer strips",
-        "phosphorus runoff",
-        "lake eutrophication",
-        "riparian buffer",
-        "sediment trapping",
-        "water quality"
-      ],
-      "code": "JE8YMp9InXZY"
-    },
-    {
-      "slug": "turtle-excluder-grids-release-sea-turtles-from-shrimp-trawl-nets",
-      "title": "Turtle excluder grids release sea turtles from shrimp trawl nets",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:38:00Z",
-      "published_long": "26 December 2026, 01:38 UTC (GMT)",
-      "abstract": "A sea turtle trapped in a shrimp trawl net can drown before the net surfaces, unless an angled grid guides it to an escape opening. The objective of this review is to examine how turtle excluder grids release sea turtles from shrimp trawl nets, and why proven devices still fail when installed, maintained or enforced poorly. The method reviews bycatch estimates, device trials and implementation evidence, coding claims by turtle size, grid angle, escape flap, shrimp loss and compliance. The results show that correctly fitted grids release most large turtles with modest shrimp loss, while blocked openings, wrong angles and weak inspection quietly erase that benefit. This contribution offers a novel synthesis that extends device engineering toward fleet behaviour and verification. In conclusion, turtle excluder grids release sea turtles from shrimp trawl nets only as a maintained and enforced system, because a grid sewn shut or never inspected is conservation theatre rather than bycatch reduction.",
-      "keywords": [
-        "turtle excluder grid",
-        "sea turtle bycatch",
-        "shrimp trawl nets",
-        "bycatch reduction",
-        "fisheries mitigation",
-        "marine conservation"
-      ],
-      "code": "h68UnALx10Ck"
+      "code": "mvU0QIqQDeP3"
     }
   ],
-  "rejected": [
-    {
-      "file": "fish-ladders-help-migratory-fish-climb-past-a-new-river-dam.json",
-      "reasons": [
-        "title too similar to published 'new-dam-fish-upstream-spawning-migration-biology-review' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'dam', 'fish', 'new', 'river']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fish-ladders-help-migratory-fish-climb-past-a-new-river-dam | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'new-dam-fish-upstream-spawning-migration-biology-review' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'dam', 'fish', 'new', 'river']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 198176,
+  "batch_inbox_bytes": 47468,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-msOee8lqdPeO",
-    "Dragonfly-JE8YMp9InXZY",
-    "Dragonfly-h68UnALx10Ck"
+    "Dragonfly-mvU0QIqQDeP3"
   ]
 }
