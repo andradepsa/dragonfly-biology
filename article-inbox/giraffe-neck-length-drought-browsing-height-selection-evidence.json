@@ -1,0 +1,322 @@
+{
+  "title": "Long Necks in a Dry Season: Giraffe Browsing Height, Drought Survival and the Limits of a Simple Selection Story",
+  "slug": "giraffe-neck-length-drought-browsing-height-selection-evidence",
+  "discipline": "Biology",
+  "bncc": "EM13CNT201",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T13:02:20Z",
+  "article_type": "theoretical",
+  "abstract": "Long necks in a dry season make a memorable giraffe story. The objective of this theoretical article is to examine browsing height, drought survival and selection in giraffes. It asks whether short-necked giraffes were simply eliminated when drought placed leaves beyond their reach. The approach reviews feeding competition, sexual selection, fossil evidence, genome evidence and general selection theory. It also uses a clearly labelled illustrative model to separate arithmetic from field evidence. Evidence shows that tall giraffes can reach foliage that shorter browsers use less often [1]. Evidence also shows that contests, body size, sex, age and condition complicate any single-cause account [2,3]. Drought can intensify food shortage, but drought alone does not prove that neck length caused survival differences. Selection requires heritable variation, differential reproduction and change across generations, not only deaths in one season. The illustrative model shows how a survival gap could shift mean neck length under stated assumptions. It also shows how confounding by age or condition could create the same pattern without direct selection on necks. In conclusion, browsing height remains a plausible part of giraffe evolution, while the simple drought story exceeds the evidence. Therefore, teaching should present long necks as a tested, incomplete explanation rather than a settled single cause.",
+  "keywords": [
+    "giraffe neck evolution",
+    "browsing height",
+    "drought survival",
+    "natural selection",
+    "sexual selection",
+    "feeding competition"
+  ],
+  "classification": [
+    "Evolutionary Biology",
+    "Animal Ecology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A giraffe feeding from a tall acacia is an image almost every student already knows. The long neck rises above other browsers, and the tongue pulls leaves from branches that smaller animals cannot reach. During a dry season, that advantage looks especially obvious. Grass is scarce, many shrubs lose leaves, and green foliage may remain mainly in higher tree crowns. The familiar explanation then becomes very short. Short-necked giraffes could not reach high leaves during drought, so they died, while longer-necked giraffes survived and reproduced. Repeated over generations, the population evolved longer necks.\n\nThat story contains a real biological mechanism, but it also hides several separate claims. The problem is not whether height can help a giraffe obtain food. Field research supports height-related feeding advantages in some settings [1]. The harder question is whether drought mortality, specifically caused by neck length, explains the origin and elongation of the giraffe neck. A second question follows from the first. How much of the trait reflects feeding competition, and how much reflects mating contests, body size, vigilance, heat loss or other pressures [2,3]? This article treats those questions as distinct, because combining them produces a confident story with weak logical joints.\n\nThe distinction matters for how evolution is taught. Natural selection is often introduced through one trait, one environmental change and one survival difference. That simplification can help beginners, yet it can also teach three errors. First, it can suggest that need creates variation, as if reaching for leaves stretches necks during a lifetime. Second, it can suggest that every death in a harsh season is selection on the most visible trait. Third, it can suggest that a plausible advantage today proves the historical reason a trait first evolved. Giraffes are useful precisely because the evidence is rich enough to expose all three errors without discarding selection itself.\n\nThe objective here is therefore not to replace feeding competition with a rival slogan. Sexual selection through male necking contests is another serious hypothesis [2]. It also faces counterarguments, especially because females have long necks too [3]. Fossils show that neck elongation occurred in stages within a wider giraffoid history [4]. Genomes identify candidate pathways linked to skeletal growth and cardiovascular function [5]. None of those lines alone settles the relative contribution of each pressure. A contribution of this article is a clear audit framework that separates present function, past origin, drought survival and reproductive success.\n\nThe central claim examined can be stated in a strong form. In a drought, giraffes with shorter necks were eliminated because they could not reach high leaves. That sentence makes at least five assertions. Neck length varied among comparable adults. High leaves were available and nutritionally important. Shorter animals actually ate less because of height. Lower intake caused their deaths or reproductive failure. Survivors passed longer-neck variants to offspring often enough to shift later generations. Each assertion needs different evidence. Observing a tall giraffe feeding high establishes only part of the second and third assertions.\n\nA weaker claim is much easier to defend. Greater height can broaden the feeding niche, reduce overlap with shorter browsers and help during some periods of scarcity [1]. That claim does not require every drought to kill mainly short-necked adults. It also allows selection to act through lifetime reproduction, calf survival, body condition and access to mates. It allows several pressures to act together or at different times. The weaker claim is less dramatic, but it is scientifically stronger because its scope matches the evidence.\n\nThis article proceeds in four steps. The theoretical background summarises competing explanations and the basic conditions for selection. The approach defines evidence criteria and an illustrative numerical model with invented teaching numbers. The development section applies those criteria to feeding height, drought, sex differences, fossils, genomes and confounding variables. The conclusion returns to the classroom story and states what may responsibly be taught. Throughout, illustrative arithmetic is never presented as a field measurement. That separation is essential, because numbers can make a hypothetical mechanism look measured when it is only internally consistent.\n\nA further reason to audit this example is its place in textbooks and examinations. Giraffe necks often carry the whole burden of explaining adaptation in a single image. When that image is overstated, students may learn that evolutionary biology accepts stories without demographic proof. When it is examined carefully, the same image teaches hypothesis testing, confounding and the difference between function and origin. This article therefore offers a new framework for classroom use, built around five explicit evidence criteria. The framework is original in its teaching arrangement, although every biological component comes from published research. It lets students keep a memorable animal while practising the scepticism that good science requires."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Giraffe anatomy sets the scale of the problem. Adults stand several metres tall, and males are generally taller and heavier than females. The neck contains seven cervical vertebrae, the usual mammalian number, but each vertebra is greatly elongated. A long neck therefore evolved mainly through changed growth of existing structures, not through adding many new neck bones. Ossicones, a large heart, tight skin on the lower legs and specialised blood-pressure regulation form part of the wider body plan. A modern synthesis of giraffe biology and conservation places feeding within that integrated anatomy [6].\n\nFeeding competition is the oldest familiar explanation in textbooks. Giraffes are browsers that select leaves, shoots, flowers and pods from woody plants. Their height lets them use strata above most competing herbivores. Cameron and du Toit tested whether tall giraffes avoid competing with shorter browsers [1]. Their work supports the idea that height expands access to a less contested food layer. It does not, by itself, demonstrate that drought deaths of short-necked giraffes drove neck evolution. Present ecological advantage and historical evolutionary cause are related questions, but they are not identical.\n\nFeeding behaviour also resists a simple highest-leaf rule. Giraffes do not always feed at maximum height. They may feed lower when leaves there are richer, safer or easier to harvest. Females may balance feeding with vigilance for calves and predators. Males and females can differ in feeding height and diet selection [7]. Leaf quality varies with plant species, season, thorn defence, water content and chemical compounds. A high leaf is not automatically a better leaf. Height widens choice, and choice may matter more than exclusive access to the topmost branch.\n\nSexual selection offers a different mechanism. Male giraffes swing their necks and heads against rivals in contests often called necking. Simmons and Scheepers argued that longer, heavier necks improve success in those contests [2]. Winners may gain access to receptive females, so reproductive success could favour neck elongation in males. Female neck length could then reflect shared genes and correlated growth between the sexes. This hypothesis explains why neck mass and head structures matter, not only vertical reach. It also predicts sex differences in growth and contest-related investment.\n\nCritics answer that sexual selection alone is insufficient. Mitchell and colleagues argued that it is not the origin of long necks in giraffes [3]. Females also possess very long necks, and both sexes use height while feeding and watching for danger. Male contests may maintain or exaggerate a trait that first evolved for other reasons. Origin, exaggeration and current maintenance can have different causes. A trait can begin under feeding selection, later become useful in contests, and then be shaped by both pressures. Asking for one winner between feeding and mating may therefore be the wrong question.\n\nFossil evidence adds a time dimension. Giraffoids were once more diverse than the living giraffe and okapi. Some extinct relatives had shorter necks, different skulls or robust headgear. Danowitz and colleagues described fossil evidence for stages of neck elongation [4]. A staged pattern warns against imagining one drought transforming a short-necked ancestor into a modern giraffe. Environmental change, competition, predation and mating systems could have shifted repeatedly. The fossil record is incomplete, however, and soft tissues, behaviour and exact diets rarely fossilise.\n\nA striking fossil relative sharpened the contest hypothesis. Wang and colleagues reported Discokeryx xiezhi, an early giraffoid with a reinforced skull suited to head-butting [8]. Their interpretation links intense male combat to giraffoid evolution before the modern long neck appeared. That finding does not prove that contests elongated the giraffe neck directly. It does show that head and neck structures were already under strong social selection in the wider lineage. Historical explanations must therefore include behaviour, not only tree height and rainfall.\n\nGenome evidence identifies possible developmental routes. Agaba and colleagues sequenced the giraffe genome and highlighted genes connected with skeletal growth and cardiovascular adaptation [5]. Candidate genes can explain how elongation and blood-pressure control became physiologically possible. They cannot tell us, without ecological and fossil context, why selection favoured those variants. A gene associated with bone growth is not evidence that drought was the selective agent. Molecular plausibility supports a mechanism of change, while field and fossil evidence address causes and timing.\n\nTaxonomy further complicates general statements about giraffes. Fennessy and colleagues found evidence for four giraffe species rather than one [9]. Populations live in different habitats, face different predators and experience different rainfall regimes. A result from one savanna population may not describe every lineage. Drought frequency, tree composition and competitor communities vary across Africa. Evolutionary explanations should specify population, period and environment whenever possible. The singular phrase the giraffe can hide meaningful biological diversity.\n\nGeneral selection theory supplies the logical test. Selection on neck length requires variation among individuals, a relationship between that variation and reproductive success, and inheritance of the relevant differences. Standard evolutionary theory distinguishes survival selection from fertility, mating and fecundity components [10]. Death during drought is only one possible component. An animal that survives but never reproduces contributes no genes to the next generation. An animal that dies after producing several calves may contribute more than a long-lived nonbreeder. Fitness is therefore a lifetime reproductive measure, not a simple alive-or-dead label after one season.\n\nClassic field studies show how strong episodic selection can be. Boag and Grant documented intense natural selection in Darwin finches during drought [11]. Beak traits affected survival when seed availability changed, and the population shifted. Grant and Grant later showed character displacement and continued evolutionary responses in finches [12]. Those studies are powerful because researchers measured marked individuals before and after selection. They also knew parentage, traits and survival across years. The giraffe drought story usually lacks that individual-level chain of evidence.\n\nThe finch comparison is instructive rather than dismissive. It proves that drought can generate measurable selection in wild vertebrates [11]. It also shows what convincing evidence looks like. Researchers need pre-drought measurements, known ages and sexes, survival records, reproductive outcomes and offspring measurements. For giraffes, long lifespans, mobility, protected-area boundaries and small local samples make that design difficult. Difficulty does not make the hypothesis false. It does mean confidence should be lower than in a directly measured system.\n\nOther functions may also contribute. Height improves vigilance over shrubs and may help detect predators earlier. A long neck increases surface area and could assist heat exchange, although that hypothesis needs careful physiological testing. Reaching, swinging, watching and cooling are not mutually exclusive functions. Multifunctionality is common in evolution, because selection acts on whole organisms. A trait with several benefits can evolve even when each benefit alone looks modest. Conversely, costs such as blood-pressure demands, visibility to predators and difficulty drinking constrain elongation.\n\nThe theoretical position adopted here is plural but not vague. Feeding height is a credible advantage, contests are a credible reproductive pressure, and drought is a credible amplifier of food competition. The unsupported step is the claim that short-necked adults were simply eliminated by unreachable leaves. That step needs direct demographic and heritability evidence. Until such evidence is produced, the strong story should be labelled a hypothesis with partial support. The weaker plural explanation better fits anatomy, behaviour, fossils and selection theory."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical article, not a new field study. Its method is a structured review and logical audit of published evidence. The first step was to define the strong drought claim in testable parts. The second step was to compare those parts with feeding ecology, contest behaviour, fossils, genomes and selection theory. The third step was to build an illustrative model showing what a survival difference would imply if stated assumptions held. The fourth step was to test how confounding variables could imitate the same result. This procedure follows the evidence criteria summarised in the tables.\n\nSource selection favoured primary studies and recognised syntheses over textbook repetition. Inclusion criteria required a clear link to giraffe feeding, neck evolution, drought selection or general evolutionary method. Exclusion criteria removed anecdotes without measurements and claims that merely repeated the familiar story. Each source was classified by the question it could answer. Feeding studies address present function, fossils address timing, genomes address developmental possibility and demographic studies address fitness. That classification prevents a source from being used as proof of a claim it never tested.\n\nThe analysis used five criteria for the strong drought claim. Criterion one asks whether comparable adults varied in neck length before drought. Criterion two asks whether high foliage remained available and valuable. Criterion three asks whether shorter animals obtained less food because of reach. Criterion four asks whether intake differences caused survival or reproductive differences. Criterion five asks whether offspring inherited the relevant variation and shifted the population mean. A claim that passes only the first two criteria remains plausible, not demonstrated.\n\nAn illustrative model clarifies the arithmetic of selection. Imagine one hundred adult giraffes divided into fifty shorter-necked and fifty longer-necked animals. Their mean neck lengths are set at one point eight and two point two metres for teaching purposes. Drought survival is set at fifty-five percent for the shorter group and seventy-five percent for the longer group. These numbers are invented and are not field data. They simply show how differential survival changes the mean among survivors before reproduction and inheritance are considered.\n\nA second illustrative scenario introduces confounding by age. Suppose younger animals have shorter necks and lower drought survival because they have smaller reserves. Older animals have longer necks and higher survival because they know water routes and feeding areas. The survivor mean would rise even if neck length itself gave no feeding advantage. Age, sex, body mass, prior condition, disease, pregnancy, predation and distance to water can all produce similar patterns. Any credible field test must therefore compare animals of similar age, sex and condition, or statistically control those variables.\n\nThe model also separates survival from evolutionary response. Survivors must reproduce, and offspring must resemble parents in neck length for genetic change to follow. Heritability is not the same as resemblance caused by shared nutrition. Well-fed mothers may produce larger calves without transmitting longer-neck genes. Conversely, genetic differences may be hidden when drought stunts growth in all calves. A one-season survivor shift is phenotypic sorting, while evolution requires change in inherited composition across generations [10].\n\nNumbers in the development section are used in three distinct ways. Published findings are cited to their sources. Illustrative values are labelled as invented teaching values. Simple derived percentages are calculated from those stated values and shown in equations. No new animal measurements are claimed, and no unpublished dataset is implied. This transparency matters because a precise percentage can create false authority. Precision about an assumption is useful only when readers remember that the assumption itself remains untested.\n\nThe review also compares alternative explanations by their predictions. Feeding competition predicts height-related diet differences, especially when low browse is depleted. Sexual selection predicts male contest success and reproductive skew linked to neck size. Vigilance predicts scanning benefits and predator detection advantages. Thermoregulation predicts measurable heat-loss effects under controlled conditions. Drought elimination predicts pre-drought neck length to forecast survival after confounders are controlled. These predictions can overlap, but they are not identical, so future evidence can separate their contributions.\n\nLimitations are explicit. Literature coverage is selective rather than a systematic meta-analysis. Giraffe populations differ, and older studies used taxonomy that may not match current species divisions [9]. Fossil behaviour is inferred from anatomy, not observed directly. Genome candidates require functional validation. The illustrative model uses two groups, although real neck length is continuous and correlated with total body size. Those limits affect confidence, but they do not prevent a useful audit of the strong claim.\n\nThe final step is a teaching translation. A responsible classroom version should keep the drama of drought while naming uncertainty. Students can calculate survivor means, identify confounders and ask what evidence would change their minds. That exercise teaches selection as an evidence-based process rather than a moral tale about trying harder. It also avoids Lamarckian language in which giraffes stretch their necks because they need leaves. Variation arises through inherited developmental differences, and environments sort those variants through reproduction."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The feeding-height advantage is real enough to deserve respect. Giraffes can harvest leaves from layers that impalas, kudus and other shorter browsers use less. Cameron and du Toit showed that tall giraffes avoid competing with shorter browsers [1]. During dry periods, that vertical separation may become more valuable. Trees can retain leaves after grasses cure and many shrubs drop foliage. A giraffe that reaches those leaves may maintain condition while competitors travel farther or eat poorer material. This evidence supports the weaker claim that height broadens feeding opportunity.\n\nYet feeding height is not a fixed ladder with giraffes always at the top. Young and Isbell found sex differences in giraffe feeding ecology [7]. Ginnett and Demment also reported sex differences in foraging behaviour at different spatial scales [13]. Females may feed lower or in different habitats from males, balancing nutrition, calf safety and predation risk. If high leaves were always decisive, such flexible behaviour would be harder to explain. Height gives options, and animals choose among options according to costs and benefits. Drought may narrow those options without making maximum reach the only variable.\n\nLeaf quality further weakens the simple unreachable-leaf image. High foliage can be mature, fibrous or defended by thorns and tannins. Lower regrowth after browsing or rain can be protein-rich and easier to digest. Giraffes use lips and tongue to select particular leaves and shoots, not merely to occupy a height band. Plant species identity may matter as much as centimetres of reach. A shorter giraffe feeding efficiently on nutritious low browse could outperform a taller animal eating poor high leaves. Intake rate, digestibility and toxin load must therefore be measured, not inferred from height alone.\n\nBody size creates another complication. Longer necks usually belong to larger animals, especially adult males. Larger animals need more total food, even though they may process fibrous forage effectively and carry greater reserves. They also face different predation risks and reproductive opportunities. Comparing a young female with an old bull and attributing survival to neck length would be misleading. Neck length, shoulder height, mass, age and sex travel together. A convincing study must separate reach from the whole body that carries it.\n\nThe illustrative model shows why differential survival would matter if it occurred. Fifty shorter-necked adults with fifty-five percent survival leave twenty-seven point five survivors on average. Fifty longer-necked adults with seventy-five percent survival leave thirty-seven point five survivors. The combined survivor group contains sixty-five animals. Longer-necked animals rise from fifty percent before drought to about fifty-seven point seven percent after drought. The mean neck length among survivors rises from two metres to about two point zero three metres. That is a modest shift, even with a twenty-percentage-point survival gap.\n\nThe same arithmetic also exposes exaggeration in the word eliminated. In the model, many shorter-necked giraffes survive, and some longer-necked giraffes die. Selection usually changes frequencies; it rarely removes every member of a broad trait class in one event. If survival were fifty-five percent against seventy-five percent, the shorter group would be disadvantaged, not erased. Repeated droughts could accumulate change, but wet years, migration and reproduction would also intervene. A single dramatic season is therefore a poor unit for explaining a trait built over evolutionary time.\n\nReproduction can strengthen or erase a survival pattern. Suppose longer-necked survivors are mostly old males with few future mating opportunities. Their survival may contribute little to the next generation. Suppose shorter-necked survivors are prime-age females that calve successfully after rain returns. Their genes may increase despite higher drought mortality. Fitness depends on the full life history, including age at first reproduction, calf survival and mating access [10]. Counting carcasses after drought is not enough to measure selection.\n\nHeritability adds a further filter. If neck-length differences mainly reflect childhood nutrition, survivor sorting may not change offspring neck length. If genetic differences contribute substantially, a response becomes more likely. Genome work identifies pathways that could underlie inherited growth differences [5]. It does not provide a field estimate of heritability for neck length in a wild drought population. Without parent-offspring data, the evolutionary response remains an assumption. That assumption may be reasonable, but it should be named.\n\nConfounding can imitate selection with uncomfortable ease. Imagine that shorter-necked animals in a sample are younger and enter drought with smaller fat reserves. Imagine also that longer-necked animals know distant waterholes from previous dry years. Survival would correlate with neck length even if reach contributed nothing. Disease could strike one social group using a contaminated water source. Lions could hunt more successfully in one habitat where younger giraffes feed. Each pathway creates a trait-survival correlation without direct selection on neck length.\n\nThe finch studies show how researchers reduce that ambiguity. Boag and Grant measured individuals and documented intense selection during drought [11]. Their design linked trait, survival and later population change in the same system. Giraffe research faces longer generations and wider movements, but the logical standard remains. Pre-drought measurements, known identity, age, sex, condition, survival, reproduction and offspring traits are needed. Remote sensing and individual recognition from coat patterns could help build such datasets. Until then, drought elimination remains less directly supported than feeding advantage.\n\nSexual selection changes the drought story in an important way. Male necking contests can make neck size a reproductive trait, not only a feeding tool [2]. A longer or heavier neck may help a male win contests and mate, even in years without severe drought. That mechanism can operate every breeding season. It also explains investment in neck mass and skull reinforcement. The fossil Discokeryx suggests that head-butting social competition was important early in giraffoid history [8]. Feeding height alone does not predict that anatomy as directly.\n\nNevertheless, contest selection has its own evidential gaps. Mitchell and colleagues argued that sexual selection is not the origin of long necks [3]. Females have long necks although they do not fight in the same way as males. Correlated inheritance could explain part of female length, but females also gain feeding and vigilance benefits. Male contest success may depend on total mass, experience and motivation as well as neck length. A plural model again fits better than a single-cause contest story. Different pressures may dominate origin, exaggeration and maintenance.\n\nFossils support gradual and staged change rather than one-season transformation. Danowitz and colleagues found evidence for stages of elongation in the giraffe lineage [4]. Solounias described the remarkable anatomy of the giraffe neck and its evolutionary implications [14]. Badlangana and colleagues examined the cervical vertebral column as an example of evolutionary process [15]. Together, those studies show a structure assembled through changes in vertebral growth and body proportions. They do not identify one drought as the cause. Deep-time anatomy needs deep-time explanations.\n\nModern conservation adds urgency but not automatic proof. Giraffes face habitat loss, fragmentation, poaching and changing rainfall in several regions. The IUCN assessment summarised threats across the formerly single species complex [16]. Drought today can kill giraffes, especially where fences block movement to water and forage. That modern vulnerability should not be read backward as proof of ancient selection. Human barriers can turn a manageable dry season into a trap. Evolutionary history occurred in landscapes with different connectivity and competitor communities.\n\nA better research design is possible. Researchers could identify individuals from coat patterns and estimate height and neck proportions from calibrated photographs. They could record age class, sex, body condition, habitat, group membership and distance to water before drought. Survival, calving and calf survival would be followed through drought and recovery. Vegetation plots would measure leaf biomass and quality by height layer. Genetic samples from dung could support parentage and relatedness estimates. Such a study would test the five criteria directly instead of relying on plausibility.\n\nPredictions from that design are clear. If drought selection on reach is strong, shorter adults should lose condition faster when low browse is depleted. The effect should remain after age, sex, mass and prior condition are controlled. Survivors with longer necks should also produce more surviving calves over subsequent years. Offspring of longer-necked parents should be longer-necked at comparable ages and nutrition. If those patterns fail, feeding height may still matter, but drought elimination would lose support. Good hypotheses specify observations that could embarrass them.\n\nAlternative results would also be informative. If females feed lower yet survive drought as well as males, vigilance and habitat choice may offset reach. If contest winners sire most calves regardless of drought, sexual selection gains weight. If high leaves are abundant but poor in protein, plant quality may limit the height advantage. If migration explains survival better than morphology, landscape connectivity becomes central. Each result would refine the plural model. None would make evolution itself doubtful, because selection theory does not depend on one giraffe anecdote.\n\nTeaching can use the same audit without reducing wonder. Students first state the strong claim and list its five hidden assertions. They then calculate the illustrative survivor shift and notice that disadvantaged does not mean eliminated. Next they propose confounders and design measurements to control them. Finally they rewrite the story in weaker, evidence-matched language. That sequence teaches arithmetic, ecology and evolutionary reasoning together. It also models intellectual honesty, because changing a claim after evidence is presented as success.\n\nThe evidence therefore supports a layered conclusion. Height helps giraffes access a distinctive feeding layer [1]. Contests plausibly reward neck size in males [2]. Fossils and genomes show staged anatomical and developmental change [5,4]. Drought can intensify competition and may amplify selection, as drought does in other systems [11]. What remains unproven is the specific claim that short-necked giraffes were eliminated because high leaves were unreachable. That distinction is the main result of this audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The dry-season giraffe should remain in biology teaching, but its lesson needs rewriting. Long necks, browsing height and drought survival belong in the same discussion, yet they do not form a proved chain by themselves. This article set out to test a familiar selection story against feeding ecology, mating contests, fossils, genomes and evolutionary theory. Its approach combined a literature audit with an illustrative numerical model whose invented values were declared openly. That separation between arithmetic and field evidence is central to the result.\n\nTall animals clearly gain access to foliage layers that shorter browsers exploit less often. Such access can matter when rain fails, grasses cure and many shrubs shed their leaves. Still, access alone does not demonstrate that shorter adults starved because branches sat beyond reach. Sex, age, mass, prior condition, disease, predators, habitat choice and distance to water can all shape who survives. Male contests may also reward neck size through mating success in ordinary years, not only during scarcity. Fossil stages and genome pathways show how elongation became possible, without naming drought as its sole cause.\n\nA harsh season can sharpen competition for food without proving that neck length decided survival. Evolutionary change needs inherited differences linked to reproductive success across generations. Deaths during one drought are only one component of lifetime fitness. The numerical illustration showed a modest survivor-mean shift under a large assumed survival gap. It also showed that most shorter-necked animals survived in that scenario, so elimination was the wrong word. Age or condition differences could generate a similar survivor pattern even if reach itself contributed nothing.\n\nFor teaching, the responsible version is therefore narrower and more interesting. Browsing height is a credible advantage and a plausible part of giraffe evolution. The stronger claim, that drought simply removed short-necked giraffes through unreachable leaves, exceeds current evidence. Students should ask who varied before the drought, who actually ate less, who reproduced afterwards and whose calves inherited longer necks. Those four questions convert a memorised anecdote into an investigation.\n\nFuture fieldwork could strengthen or weaken the drought hypothesis. Individual recognition, calibrated photographs, vegetation sampling by height layer and parentage analysis would test each link directly. Until such evidence arrives, plural explanations deserve preference over single-cause certainty. Feeding, vigilance, contests and staged anatomical change can operate together across different periods. That plural account is not evasive, because each component makes distinct predictions that observations can challenge.\n\nThe giraffe thus remains an excellent example for evolution education. Its neck rewards attention to evidence, uncertainty and mechanism rather than repetition of a tidy tale. A simple story may be memorable, but a tested story is more truthful. Keeping both drama and discipline is the contribution this audit seeks to make.\n\nThat balance also protects students from the opposite mistake of dismissing adaptation altogether. Questioning one drought anecdote does not weaken natural selection as an explanation for trait change. Well-measured systems show that harsh seasons can sort inherited variation with real evolutionary consequences. The giraffe case simply needs the same standard of individual-level evidence before its strongest version is asserted. Holding that standard is a sign of confidence in evolutionary biology, not doubt about it. Careful language about browsing height, survival and reproduction keeps the science honest while preserving curiosity about an extraordinary animal."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Competing explanations for giraffe neck elongation and their distinctive predictions.",
+      "source": "Synthesis of cited literature in this article: feeding competition [1], sexual selection [2,3], fossils [4,8] and genome evidence [5].",
+      "rows": [
+        [
+          "Explanation",
+          "Main prediction",
+          "Evidence status"
+        ],
+        [
+          "Feeding competition",
+          "Taller giraffes use less contested high foliage",
+          "Supported for present feeding advantage"
+        ],
+        [
+          "Sexual selection",
+          "Neck size predicts male contest and mating success",
+          "Plausible, origin disputed"
+        ],
+        [
+          "Drought elimination",
+          "Shorter adults die mainly because leaves are unreachable",
+          "Not directly demonstrated"
+        ],
+        [
+          "Vigilance and other functions",
+          "Height improves predator detection or heat exchange",
+          "Possible contributing benefits"
+        ],
+        [
+          "Plural staged model",
+          "Different pressures act across time and sex",
+          "Best fit to combined evidence"
+        ]
+      ]
+    },
+    {
+      "caption": "Illustrative drought-survival model with invented teaching numbers, not field measurements.",
+      "source": "Invented values stated in this article: fifty shorter-necked and fifty longer-necked adults, mean neck lengths of 1.8 and 2.2 metres, survival of 55 percent and 75 percent.",
+      "rows": [
+        [
+          "Group",
+          "Adults before drought",
+          "Survival",
+          "Survivors",
+          "Mean neck length"
+        ],
+        [
+          "Shorter-necked",
+          "50",
+          "55 percent",
+          "27.5",
+          "1.8 metres"
+        ],
+        [
+          "Longer-necked",
+          "50",
+          "75 percent",
+          "37.5",
+          "2.2 metres"
+        ],
+        [
+          "Combined",
+          "100",
+          "65 percent",
+          "65",
+          "2.03 metres among survivors"
+        ]
+      ]
+    },
+    {
+      "caption": "Five criteria required to demonstrate drought selection on giraffe neck length.",
+      "source": "Audit criteria defined in the Approach section of this article, based on selection theory [10] and measured drought selection in finches [11].",
+      "rows": [
+        [
+          "Criterion",
+          "Required observation",
+          "Common confounder"
+        ],
+        [
+          "Variation",
+          "Neck length measured before drought in comparable adults",
+          "Age and sex differences"
+        ],
+        [
+          "Resource",
+          "High foliage available and nutritionally valuable",
+          "Leaf quality and thorn defence"
+        ],
+        [
+          "Intake",
+          "Shorter animals eat less because of reach",
+          "Habitat choice and vigilance"
+        ],
+        [
+          "Fitness",
+          "Intake differences change survival or reproduction",
+          "Condition, disease and predation"
+        ],
+        [
+          "Inheritance",
+          "Offspring resemble parents and population mean shifts",
+          "Shared nutrition and migration"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Shorter-necked survivors: 50 x 0.55 = 27.5 animals",
+    "Longer-necked survivors: 50 x 0.75 = 37.5 animals",
+    "Total survivors: 27.5 + 37.5 = 65 animals",
+    "Overall survival: 65 / 100 = 65 percent",
+    "Longer-necked share after drought: 37.5 / 65 = 57.7 percent",
+    "Mean neck length before drought: (50 x 1.8 + 50 x 2.2) / 100 = 2.00 metres",
+    "Mean neck length among survivors: (27.5 x 1.8 + 37.5 x 2.2) / 65 = 2.03 metres",
+    "Survivor mean shift: 2.03 - 2.00 = 0.03 metres",
+    "Survival gap: 75 percent - 55 percent = 20 percentage points",
+    "Shorter-necked deaths in model: 50 - 27.5 = 22.5 animals"
+  ],
+  "references": [
+    {
+      "authors": "Cameron, E. Z.; du Toit, J. T.",
+      "year": 2007,
+      "title": "Winning by a Neck: Tall Giraffes Avoid Competing with Shorter Browsers",
+      "source": "The American Naturalist",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Simmons, R. E.; Scheepers, L.",
+      "year": 1996,
+      "title": "Winning by a Neck: Sexual Selection in the Evolution of Giraffe",
+      "source": "The American Naturalist",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Mitchell, G.; van Sittert, S. J.; Skinner, J. D.",
+      "year": 2009,
+      "title": "Sexual Selection Is Not the Origin of Long Necks in Giraffe",
+      "source": "Journal of Zoology",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Danowitz, M.; Domalski, R.; Solounias, N.",
+      "year": 2015,
+      "title": "Fossil Evidence and Stages of Elongation of the Giraffa camelopardalis Neck",
+      "source": "Royal Society Open Science",
+      "url": "https://www.crossref.org/",
+      "database": "crossref",
+      "source_site": "https://www.crossref.org/"
+    },
+    {
+      "authors": "Agaba, M.; Ishengoma, E.; Miller, W. C.; McGrath, B. C.; Hudson, C. N.; Bedoya Reina, O. C.; Ratan, A.; Burhans, R.; Chikhi, R.; Medvedev, P.; Praul, C. A.; O'Brien, S. J.; Wu, J.; Robertson, H. M.; Zhang, G.; Cavener, D. R.; Lynn, D. J.",
+      "year": 2016,
+      "title": "Giraffe Genome Sequence Reveals Clues to Its Unique Morphology and Physiology",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/",
+      "database": "nature communications",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Dagg, A. I.",
+      "year": 2014,
+      "title": "Giraffe: Biology, Behaviour and Conservation",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Young, T. P.; Isbell, L. A.",
+      "year": 1991,
+      "title": "Sex Differences in Giraffe Feeding Ecology: Energetic and Social Constraints",
+      "source": "Ethology",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Wang, S.-Q.; Ye, J.; Meng, J.; Li, C.; Costeur, L.; Mennecart, B.; Zhang, C.; Zhang, J.; Aiglstorfer, M.; Chen, Y.; Wu, W.; Jin, L.; Deng, T.",
+      "year": 2022,
+      "title": "Sexual Selection Promotes Giraffe Neck Elongation and Its Evolutionary Adaptation",
+      "source": "Science",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Fennessy, J.; Bidon, T.; Reuss, F.; Kumar, V.; Elkan, P.; Nilsson, M. A.; Vamberger, M.; Fritz, U.; Janke, A.",
+      "year": 2016,
+      "title": "Multi-locus Analyses Reveal Four Giraffe Species Instead of One",
+      "source": "Current Biology",
+      "url": "https://www.cell.com/",
+      "database": "current biology",
+      "source_site": "https://www.cell.com/"
+    },
+    {
+      "authors": "Futuyma, D. J.; Kirkpatrick, M.",
+      "year": 2017,
+      "title": "Evolution",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Boag, P. T.; Grant, P. R.",
+      "year": 1981,
+      "title": "Intense Natural Selection in a Population of Darwin's Finches (Geospizinae) in the Galapagos",
+      "source": "Science",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Grant, P. R.; Grant, B. R.",
+      "year": 2006,
+      "title": "Evolution of Character Displacement in Darwin's Finches",
+      "source": "Science",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Ginnett, T. F.; Demment, M. W.",
+      "year": 1997,
+      "title": "Sex Differences in Giraffe Foraging Behaviour at Two Spatial Scales",
+      "source": "Animal Behaviour",
+      "url": "https://www.elsevier.com/",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/"
+    },
+    {
+      "authors": "Solounias, N.",
+      "year": 1999,
+      "title": "The Remarkable Anatomy of the Giraffe's Neck",
+      "source": "Journal of Zoology",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Badlangana, N. L.; Adams, J. W.; Manger, P. R.",
+      "year": 2009,
+      "title": "The Giraffe (Giraffa camelopardalis) Cervical Vertebral Column: A Heuristic Example in Understanding Evolutionary Processes",
+      "source": "Zoological Journal of the Linnean Society",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Muller, Z.; Bercovitch, F.; Brand, R.; Brown, D.; Brown, M.; Bolger, D.; Carter, K.; Deacon, F.; Doherty, J. B.; Fennessy, J.; Fennessy, S.; Ferguson, S.; Froy, H.; Hussein, A.; Lee, D.; Marais, A.; Muneza, A.; O'Connor, D.; Ogutu, J. O.; Strauss, M.; Tutchings, A.; van der Westhuizen, H.; Wube, T.; Zachos, F.",
+      "year": 2018,
+      "title": "Giraffa camelopardalis",
+      "source": "The IUCN Red List of Threatened Species",
+      "url": "https://www.gbif.org/",
+      "database": "gbif",
+      "source_site": "https://www.gbif.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and the numerical drought model uses invented teaching values declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the illustrative model values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
