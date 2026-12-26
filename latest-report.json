@@ -1,100 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "posidonia-seagrass-clones-spread-for-millennia-under-mediterranean-waves",
-      "title": "Posidonia seagrass clones spread for millennia under Mediterranean waves",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:54:00Z",
-      "published_long": "26 December 2026, 00:54 UTC (GMT)",
-      "abstract": "A meadow of seagrass in the Mediterranean may be a single clone thousands of years old and kilometres wide. The objective of this review is to examine how Posidonia seagrass clones spread for millennia under Mediterranean waves, and what that longevity means for carbon storage, coastal protection and conservation. The method reviews genetic, ecological and palaeoenvironmental evidence, coding claims by whether they rest on clone mapping, growth measurements, carbon stock surveys or long term meadow monitoring. The results show that Posidonia oceanica spreads mainly by slow rhizome growth, forms immense long lived clones, builds carbon rich matte sediments and shelters diverse marine life, while sexual reproduction and recruitment remain comparatively rare. Evidence also shows vulnerability, because warming, anchoring, trawling and coastal development destroy in years what clones built over millennia. The conclusion is that Posidonia seagrass clones spread for millennia through clonal growth that stores carbon and stabilises coasts, provided meadows are protected from physical destruction. Such a system offers an original model for teaching clonality, longevity and blue carbon in marine ecosystems.",
-      "keywords": [
-        "Posidonia oceanica",
-        "seagrass clone longevity",
-        "blue carbon",
-        "Mediterranean meadow",
-        "rhizome growth",
-        "coastal protection"
-      ],
-      "code": "d7UoF8nUo89t"
-    },
-    {
-      "slug": "vernalisation-flc-silencing-winter-memory",
-      "title": "Vernalisation Silences Flowering Repressor FLC Through Epigenetic Memory",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T02:18:00Z",
-      "published_long": "21 December 2026, 02:18 UTC (GMT)",
-      "abstract": "The objective is to examine vernalisation silences flowering repressor epigenetic memory as a problem linking vernalisation flc, silencing winter and association in winter wheat flowering after cold exposure. The method is a structured review and analysis comparing mechanism, photosynthetic rate and outcomes across conditional systems. Evidence shows that prolonged cold deposits repressive histone marks that mitotically persist until spring warmth. Results indicate that weeks of cold required for full silencing, a pattern that varies with lignin and decline. Findings demonstrate stronger effects where predictable conditions align, and weaker or absent effects where dependence constrains vernalisation flc. The analysis therefore contributes a novel framework connecting vernalisation flc with silencing winter, carrying capacity and practical decisions about geography. Conclusion: vernalisation silences flowering repressor epigenetic memory should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vernalisation flc in winter wheat flowering after cold exposure and comparable settings. Future studies measuring photosynthetic rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to thylakoid, diapause and mortality keeps interpretation grounded in observable biology.",
-      "keywords": [
-        "vernalisation flc",
-        "silencing winter",
-        "photosynthesis",
-        "cryptochrome",
-        "cambium"
-      ],
-      "code": "55eAfBZcQbQs"
-    },
-    {
-      "slug": "vestibular-semicircular-canal-rotation-sensing",
-      "title": "Semicircular Canals Sense Head Rotation Through Endolymph Inertia",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T04:34:00Z",
-      "published_long": "21 December 2026, 04:34 UTC (GMT)",
-      "abstract": "The objective is to examine semicircular canals sense head rotation endolymph as a problem linking vestibular semicircular, canal rotation and importance in gymnasts orienting during flips. The method is a structured review and analysis comparing mechanism, firing rate and outcomes across predictable systems. Evidence shows that fluid lag deflects cupulae in three orthogonal canals signalling angular acceleration. Results indicate that canals detecting rotations below one degree per second, a pattern that varies with plasticity and soil. Findings demonstrate stronger effects where direct conditions align, and weaker or absent effects where benefit constrains vestibular semicircular. The analysis therefore contributes a novel framework connecting vestibular semicircular with canal rotation, cellulose and practical decisions about competition. Conclusion: semicircular canals sense head rotation endolymph should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vestibular semicircular in gymnasts orienting during flips and comparable settings. Future studies measuring memory retention directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to taste, anaerobic and restoration keeps interpretation grounded in observable biology.",
-      "keywords": [
-        "vestibular semicircular",
-        "canal rotation",
-        "attention",
-        "spinal cord",
-        "cortex"
-      ],
-      "code": "lFQkLLZOF5uV"
-    },
-    {
-      "slug": "wax-moth-larvae-chew-plastic-film-and-break-polyethylene-chains",
-      "title": "Wax moth larvae chew plastic film and break polyethylene chains",
-      "discipline": "Biology",
-      "bncc": "EM13CNT309",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:51:00Z",
-      "published_long": "26 December 2026, 00:51 UTC (GMT)",
-      "abstract": "A caterpillar that eats beeswax in hives can also chew holes in plastic film and break polyethylene chains. The objective of this review is to examine how wax moth larvae chew plastic film and break polyethylene chains, and what that ability means for plastic degradation science. The method reviews biochemical, microbiological and materials evidence, coding claims by whether they rest on feeding trials, chemical analysis of polymer breakdown, gut microbiome studies or enzyme identification in saliva. The results show that Galleria mellonella larvae rapidly perforate polyethylene film, that oxidation and chain scission occur during digestion, and that salivary enzymes can initiate polyethylene breakdown at room temperature. Evidence also shows limits, because rates remain far below industrial needs and complete mineralisation is harder to prove than chewing. The conclusion is that wax moth larvae break polyethylene chains through a combination of mechanical chewing, gut conditions and salivary enzymes evolved for beeswax digestion. Such a system offers an original model for teaching polymer chemistry, symbiosis and the careful evaluation of plastic eating claims.",
-      "keywords": [
-        "Galleria mellonella",
-        "wax moth larvae",
-        "polyethylene degradation",
-        "salivary enzymes",
-        "plastic biodegradation",
-        "beeswax digestion"
-      ],
-      "code": "EMnGMKmIlxXL"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 202616,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-d7UoF8nUo89t",
-    "Dragonfly-55eAfBZcQbQs",
-    "Dragonfly-lFQkLLZOF5uV",
-    "Dragonfly-EMnGMKmIlxXL"
-  ]
+  "code_check": []
 }
