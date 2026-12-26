@@ -1,21 +1,94 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169",
+      "title": "Genetics and Selection in Tutoring Programmes: Creativity And Problem Solving",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T03:00:00Z",
+      "published_long": "25 December 2026, 03:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine genetics and selection in tutoring programmes through the lens of creativity and problem solving. The method reviews established literature in living systems, compares contrasting cases, and analyses how concepts, evidence and practice interact in tutoring programmes. The result shows that genetics and selection are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in tutoring programmes should plan genetics and selection together, sequence activities deliberately, assess understanding formatively, and revisit creativity and problem solving when designing future work. The article contributes a structured synthesis involving give, offer, served and scope, practical implications and questions for further study of immediate, frequency, ports and your in living systems. Attention to genetics also supports equity and sustained participation in tutoring programmes.",
+      "keywords": [
+        "genetics",
+        "selection",
+        "creativity",
+        "biology"
+      ],
+      "code": "MWBMpiIJqLH1"
+    },
+    {
+      "slug": "emiliania-coccolithophore-calcite-plates-ocean-carbon",
+      "title": "Emiliania Coccolithophores Armour Cells in Calcite Plates That Sink Carbon",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T19:52:00Z",
+      "published_long": "24 December 2026, 19:52 UTC (GMT)",
+      "abstract": "The objective is to examine emiliania coccolithophores armour cells calcite plates as a problem linking emiliania coccolithophore, calcite plates and reproduction in Emiliania huxleyi blooms in temperate North Atlantic waters. The method is a structured review and analysis comparing mechanism, sea surface temperature and outcomes across juvenile systems. Evidence shows that coccolith production ballasts organic matter while blooms brighten vast ocean regions from space. Results indicate that calcification releases carbon dioxide even as sinking plates export carbon downward, a pattern that varies with connectivity and impact. Findings demonstrate stronger effects where variable conditions align, and weaker or absent effects where expansion constrains emiliania coccolithophore. The analysis therefore contributes a novel framework connecting emiliania coccolithophore with calcite plates, reproduction and practical decisions about characteristic. Conclusion: emiliania coccolithophores armour cells calcite plates should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about emiliania coccolithophore in Emiliania huxleyi blooms in temperate North Atlantic waters and comparable settings. Future studies measuring pH directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "keywords": [
+        "emiliania coccolithophore",
+        "calcite plates",
+        "symbiosis",
+        "whale",
+        "kelp forest"
+      ],
+      "code": "yx5LuLYZAMrq"
+    },
+    {
+      "slug": "vaquita-porpoise-gillnet-mortality-totoaba-fishery",
+      "title": "Gillnets Set for Totoaba Drive the Vaquita Porpoise Toward Extinction",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T19:53:00Z",
+      "published_long": "24 December 2026, 19:53 UTC (GMT)",
+      "abstract": "The objective is to examine gillnets totoaba drive vaquita porpoise toward as a problem linking vaquita porpoise, gillnet mortality and improvement in Phocoena sinus in shallow turbid waters off Baja California. The method is a structured review and analysis comparing mechanism, occupancy rate and outcomes across local systems. Evidence shows that illegal nets in the northern Gulf of California entangle the worlds smallest porpoise as bycatch. Results indicate that fewer than twenty individuals were estimated in recent surveys, a pattern that varies with genetic rescue and surface. Findings demonstrate stronger effects where relative conditions align, and weaker or absent effects where continuity constrains vaquita porpoise. The analysis therefore contributes a novel framework connecting vaquita porpoise with gillnet mortality, groundwater and practical decisions about latitude. Conclusion: gillnets totoaba drive vaquita porpoise toward should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vaquita porpoise in Phocoena sinus in shallow turbid waters off Baja California and comparable settings. Future studies measuring genetic diversity directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "keywords": [
+        "vaquita porpoise",
+        "gillnet mortality",
+        "captive breeding",
+        "human wildlife conflict",
+        "fisheries management"
+      ],
+      "code": "cAPoSvMCDYFn"
+    }
+  ],
   "rejected": [
     {
-      "file": "biology-anatomy-mutation-blended-courses-collaboration-and-dialogue-166.json",
+      "file": "biology-cells-selection-adult-education-collaboration-and-dialogue-168.json",
+      "reasons": [
+        "title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['adult', 'and', 'education', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'collaboration', 'dialogue', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-cells-selection-adult-education-collaboration-and-dialogue-168 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-rna-neuroscience-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['adult', 'and', 'education', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'collaboration', 'dialogue', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "biology-homeostasis-mutation-online-courses-collaboration-and-dialogue-167.json",
       "reasons": [
         "title too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'collaboration', 'dialogue', 'in', 'mutation']); choose a genuinely different topic/title, do not rename a repeated paper",
         "abstract too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-anatomy-mutation-blended-courses-collaboration-and-dialogue-166 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'collaboration', 'dialogue', 'in', 'mutation']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-homeostasis-mutation-online-courses-collaboration-and-dialogue-167 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'collaboration', 'dialogue', 'in', 'mutation']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47297,
+  "batch_inbox_bytes": 243674,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-MWBMpiIJqLH1",
+    "Dragonfly-yx5LuLYZAMrq",
+    "Dragonfly-cAPoSvMCDYFn"
+  ]
 }
