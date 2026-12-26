@@ -1,58 +1,55 @@
 {
   "approved": [
     {
-      "slug": "formaldehyde-from-new-bedroom-furniture-fades-as-windows-open-each-morning",
-      "title": "Formaldehyde from new bedroom furniture fades as windows open each morning",
+      "slug": "virus-lytic-lysogenic-replication-cycles",
+      "title": "Viral Lytic and Lysogenic Replication Cycles",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:29:00Z",
-      "published_long": "26 December 2026, 02:29 UTC (GMT)",
-      "abstract": "Formaldehyde from new bedroom furniture fades as windows open each morning, yet the first weeks beside a fresh wardrobe, laminate desk or glued headboard can expose a sleeper for eight uninterrupted hours. The objective of this review is to trace formaldehyde from urea formaldehyde resins in pressed wood to indoor air, nasal and eye irritation, airway responsiveness and the long debate over cancer risk at residential concentrations. The method reviews emission chamber studies, indoor air guidelines, toxicology and ventilation research, separating source strength, temperature, humidity, room volume and air exchange from the symptoms people attribute to a new smell. The result is a decay curve with behaviour attached, because emissions fall fastest early, rise again in hot humid weather and drop sharply when windows, exhaust fans or low emission materials interrupt accumulation beside the bed. Evidence supports source selection and ventilation as primary controls, while houseplants and fragranced sprays contribute little at realistic room scale. The conclusion is that a healthy bedroom begins before purchase, with certified low emission boards, airing new furniture outside sleeping space and morning ventilation treated as a biological dose decision rather than housekeeping taste.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines viral lytic and lysogenic replication cycles as a problem in evidence, mechanism, and interpretation rather than as a list of definitions. Bacteriophages either replicate and lyse hosts or integrate as prophages, decisions governed by molecular switches sensing host state. The objective is to explain how temperate phages integrate genomes into bacterial chromosomes and why induction triggers prophage excision under DNA damage. The approach reviews comparative evidence from lambda phage genetic switch, T4 phage infection cycle, and prophage toxin genes in pathogens, organised around measurable variables and explicit criteria. Results show that lifecycles differ in burst size and latency, while virulent phages always proceed to lysis under conditions that simpler accounts overlook. Evidence also indicates that burst sizes of tens to hundreds of virions and latent periods under an hour for many phages constrain plausible explanations. The contribution is a novel synthesis linking viruses, bacteriophages, and lysogeny to decisions in phage therapy development. In conclusion, viruses is best understood through mechanism, scale, tradeoff, and context, and therefore teaching and practice should change accordingly. Keywords such as replication recur because precision about process prevents misleading generalisation across systems.",
       "keywords": [
-        "formaldehyde",
-        "bedroom furniture",
-        "indoor air",
-        "ventilation",
-        "respiratory irritation",
-        "emission decay"
+        "viruses",
+        "bacteriophages",
+        "lysogeny",
+        "replication"
       ],
-      "code": "8mTsMOlURd5S"
+      "code": "Shb6DCcS6MDU"
     },
     {
-      "slug": "peeling-lead-paint-dust-settles-on-classroom-floors-where-toddlers-crawl",
-      "title": "Peeling lead paint dust settles on classroom floors where toddlers crawl",
+      "slug": "vitamin-d-activation-calcium-homeostasis-pathway",
+      "title": "Sequential Hydroxylation Activates Vitamin D for Calcium Homeostasis",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:31:00Z",
-      "published_long": "26 December 2026, 02:31 UTC (GMT)",
-      "abstract": "Peeling lead paint dust settles on classroom floors where toddlers crawl, turning window friction, chipped skirting boards and ordinary hand to mouth behaviour into a daily dose of a cumulative neurotoxicant. The objective of this review is to explain how lead leaves old paint, concentrates in settled dust, enters a small child through fingers, toys and food, and interferes with synapse formation, haem synthesis and attention during sensitive developmental windows. The method reviews cohort epidemiology, toxicokinetics, classroom exposure studies and hazard control guidance, comparing blood lead levels, dust loading measures, nutritional modifiers and remediation methods. The result is a prevention hierarchy with no safe threshold for neurodevelopmental effects, because even low blood lead concentrations associate with measurable losses in cognition and behaviour at population scale, while dry scraping and careless renovation can raise dust lead far above the peeling paint that prompted repair. Evidence favours wet cleaning, paint stabilisation, window replacement, soil cover and blood lead surveillance joined to source removal rather than advice alone. The conclusion is that protecting toddlers means treating classroom dust as a biological exposure route, auditing old paint before it flakes and funding remediation that does not scatter the hazard it removes.",
+      "published_at": "2026-12-21T01:48:00Z",
+      "published_long": "21 December 2026, 01:48 UTC (GMT)",
+      "abstract": "The objective is to examine sequential hydroxylation activates vitamin calcium homeostasis as a problem linking vitamin activation, calcium homeostasis and sensitivity in bone mineralisation during childhood growth. The method is a structured review and analysis comparing mechanism, metabolite concentration and outcomes across conditional systems. Evidence shows that liver and kidney enzymes convert cholecalciferol into calcitriol that increases intestinal calcium absorption. Results indicate that parathyroid hormone stimulating renal activation when calcium falls, a pattern that varies with Michaelis constant and contribution. Findings demonstrate stronger effects where selective conditions align, and weaker or absent effects where ancestry constrains vitamin activation. The analysis therefore contributes a novel framework connecting vitamin activation with calcium homeostasis, sessile and practical decisions about ecology. Conclusion: sequential hydroxylation activates vitamin calcium homeostasis should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vitamin activation in bone mineralisation during childhood growth and comparable settings. Future studies measuring ATP yield per glucose directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "lead paint",
-        "classroom dust",
-        "toddler exposure",
-        "neurodevelopment",
-        "blood lead",
-        "paint remediation"
+        "vitamin activation",
+        "calcium homeostasis",
+        "NADH",
+        "cofactor",
+        "oxidative phosphorylation"
       ],
-      "code": "EhYhV5jHEhKF"
+      "code": "3AEodO62b4Yj"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100101,
+  "batch_inbox_bytes": 99509,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8mTsMOlURd5S",
-    "Dragonfly-EhYhV5jHEhKF"
+    "Dragonfly-Shb6DCcS6MDU",
+    "Dragonfly-3AEodO62b4Yj"
   ]
 }
