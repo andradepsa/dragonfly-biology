@@ -1,90 +1,5 @@
 {
-  "approved": [
-    {
-      "slug": "cicada-wings-pierce-bacteria-with-nanoscale-pillars",
-      "title": "Cicada wings pierce bacteria with nanoscale pillars",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:45:00Z",
-      "published_long": "26 December 2026, 02:45 UTC (GMT)",
-      "abstract": "Cicada wings pierce bacteria with nanoscale pillars because a transparent flight surface that must stay clean in humid forests carries a forest of tiny spikes able to stretch and rupture microbial membranes. The objective of this review is to explain how pillar height, spacing and sharpness kill bacteria without antibiotics, why Gram negative and Gram positive cells respond differently, and how engineers copy the surface in silicon, polymers and titanium. The method is a structured review of surface science, microbiology and biomaterials, comparing killing rates, pillar geometry, bacterial envelope mechanics, fouling and durability across natural and synthetic surfaces. The result is a physical weapon with limits, since pillars work only on contact, dead cells can shield living ones, and some species bend rather than break. Evidence shows that black silicon and cicada inspired patterns kill a wide range of bacteria and even fungal spores, while raising little classical resistance. The conclusion is that the wing contributes a model of passive defence, joining antiwetting flight surfaces to contact killing, and a design brief for hospital, water and food surfaces that must stay clean without chemicals.",
-      "keywords": [
-        "cicada wings",
-        "nanoscale pillars",
-        "bacteria",
-        "mechano-bactericidal",
-        "nanostructure",
-        "bioinspired surfaces"
-      ],
-      "code": "kLWpBtcjb1wb"
-    },
-    {
-      "slug": "electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek",
-      "title": "Electric eel discharges stun fish in a muddy Amazon creek",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:41:00Z",
-      "published_long": "26 December 2026, 02:41 UTC (GMT)",
-      "abstract": "Electric eel discharges stun fish in a muddy Amazon creek where eyes are nearly useless, because thousands of electrocytes stacked in series can turn a long body into a living battery. The objective of this review is to explain how weak pulses probe the surroundings, how strong volleys remotely activate prey nerves and muscles, and how curling the body concentrates the field on struggling fish. The method is a structured review of electrogenesis, sensory physiology, taxonomy and predatory behaviour, comparing discharge voltage, pulse timing, prey size, water conductivity and eel posture across experimental and field accounts. The result is a weapon that works at a distance yet depends on geometry, since distance, orientation and creek conductivity decide whether a volley merely startles prey or locks its muscles in tetanus. Evidence shows that doublets and triplets can reveal hidden fish by forcing a twitch, while high frequency volleys fatigue prey before capture. The conclusion is that the eel contributes a model of remote control in evolution, joining battery anatomy, neural timing and body posture into one predatory instrument tuned to turbid water.",
-      "keywords": [
-        "electric eel",
-        "electric organ",
-        "discharge",
-        "Amazon creek",
-        "predation",
-        "electrocytes"
-      ],
-      "code": "JmlUbulW7Ow1"
-    },
-    {
-      "slug": "frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf",
-      "title": "Frog skin peptides kill bacteria on a damp rainforest leaf",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:43:00Z",
-      "published_long": "26 December 2026, 02:43 UTC (GMT)",
-      "abstract": "Frog skin peptides kill bacteria on a damp rainforest leaf because permeable skin that breathes and drinks is also an open door to microbes in warm wet litter. The objective of this review is to explain how granular glands store peptide cocktails, how discharge coats the skin after stress or infection, and how membrane disruption, immune signalling and friendly skin bacteria combine against pathogens. The method is a structured review of peptide biochemistry, amphibian immunology and disease ecology, comparing peptide families, minimum inhibitory concentrations, resistance patterns, chytrid outcomes and costs to the frog. The result is a chemical shield with trade offs, since potent peptides protect against fungi and bacteria yet production is energetically expensive and resistance can evolve when exposure is constant. Evidence shows that species with stronger peptide defences often resist chytridiomycosis better, while skin bacteria add a second living layer of protection. The conclusion is that frog skin contributes a model of layered innate defence, joining glands, peptides, mucus and microbiota, and a warning that drying, pollution and habitat loss can strip a shield evolution built for wet leaves.",
-      "keywords": [
-        "frog skin",
-        "antimicrobial peptides",
-        "bacteria",
-        "rainforest leaf",
-        "innate immunity",
-        "chytrid fungus"
-      ],
-      "code": "AatoxBYZQxIq"
-    },
-    {
-      "slug": "honeyguide-birds-lead-people-toward-wild-bee-nests-in-woodland",
-      "title": "Honeyguide birds lead people toward wild bee nests in woodland",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:47:00Z",
-      "published_long": "26 December 2026, 02:47 UTC (GMT)",
-      "abstract": "Honeyguide birds lead people toward wild bee nests in woodland because a small brown bird knows where bees hide in tree cavities, while people carry axes, fire and smoke that can open a nest the bird cannot reach alone. The objective of this review is to explain the reciprocal signalling between greater honeyguides and honey hunters, the local calls that start and sustain guiding, and the wax reward that keeps the partnership honest across generations. The method is a structured review of behavioural ecology, anthropology and mutualism theory, comparing guiding flights, chattering calls, human recruitment signals, nest opening, reward sharing and cultural variation between communities. The result is cooperation without domestication, since neither partner controls the other, yet each reads the other intentions well enough to travel together through dangerous woodland. Evidence shows that hunters using a traditional recruitment call find nests faster and more often, while birds adjust guiding to human responses. The conclusion is that the honeyguide contributes a rare model of wild interspecies communication, joining evolved predisposition to cultural learning, and a reminder that mutualism can be negotiated anew on every walk.",
-      "keywords": [
-        "honeyguide birds",
-        "wild bee nests",
-        "woodland",
-        "mutualism",
-        "interspecies communication",
-        "honey hunting"
-      ],
-      "code": "psE8u2nrUW0H"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
       "file": "vitamin-d-deficiency-bone-immune-consequences.json",
@@ -97,14 +12,9 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 247629,
+  "batch_inbox_bytes": 47286,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-kLWpBtcjb1wb",
-    "Dragonfly-JmlUbulW7Ow1",
-    "Dragonfly-AatoxBYZQxIq",
-    "Dragonfly-psE8u2nrUW0H"
-  ]
+  "code_check": []
 }
