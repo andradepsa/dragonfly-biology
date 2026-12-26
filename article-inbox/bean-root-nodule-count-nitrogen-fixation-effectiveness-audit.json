@@ -1,0 +1,239 @@
+{
+  "title": "Counting Bean Nodules Is Not Counting Nitrogen: An Effectiveness Audit",
+  "slug": "bean-root-nodule-count-nitrogen-fixation-effectiveness-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT105",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T17:08:08Z",
+  "article_type": "theoretical",
+  "abstract": "Counting the small round nodules on a bean root feels like counting money in a purse. The objective of this theoretical article is to audit why that count, by itself, cannot state how much nitrogen a legume fixed. The approach separates four filters that a headline number usually hides. Those filters are nodule activity, bacterial occupancy, nodule mass and the duration of fixation. Invented classroom scenarios then compare many weak nodules with fewer effective ones. A plant carrying sixty nodules can fix less than a plant carrying twenty five. The difference appears once pink active tissue, effective strains and time enter the multiplication. Soil nitrogen, drought, acidity and late infection can each shrink the result further. Carbon cost also matters, because the plant pays sugars for every unit of nitrogen received. This new framework therefore asks for effective nodule equivalents, a time window and a whole plant nitrogen balance. It also asks who occupied the nodules and whether the benefit reached the seed. The conclusion is that nodule number is a useful first clue, never a receipt. A credible fixation claim must multiply the filters, state its denominator and show the nitrogen that finally arrived.",
+  "keywords": [
+    "biological nitrogen fixation",
+    "root nodules",
+    "rhizobia",
+    "legume symbiosis",
+    "inoculant effectiveness",
+    "science education"
+  ],
+  "classification": [
+    "Plant Biology",
+    "Biogeochemical Cycles"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Dig up a healthy bean plant and wash the roots gently. Small round swellings cling to the roots like beads on a string. Cut one open and the inside may glow pink. That pink tissue is the visible sign of a famous partnership. Bacteria living inside the nodule can convert nitrogen gas from air. The plant cannot use that gas directly, despite breathing it all day. It needs nitrogen already combined into reactive compounds. The bacteria supply those compounds in exchange for plant sugars. Few classroom images explain a biogeochemical cycle so neatly. Few images also invite such a confident counting mistake.\n\nThe catalogue theme behind this article begins with that root. A bean root carries little balls of bacteria that fix nitrogen from air. The sentence is true, memorable and incomplete. It does not say how many nodules were active. It does not say which bacterial strains occupied them. It does not say how long fixation continued before harvest. It does not say how much nitrogen reached leaves, pods or seeds. Yet a reader can easily turn the image into a quantity. Sixty nodules sound twice as good as thirty nodules. Biology rarely honours that simple proportion.\n\nBiological nitrogen fixation is a major input to farming systems worldwide [1]. Legumes can therefore reduce dependence on manufactured nitrogen fertiliser [1]. That promise explains the interest in inoculants and nodule scoring. A farmer wants to know whether seed treatment worked. A student wants to know whether the symbiosis helped the plant. A researcher wants a measurement that predicts yield or soil benefit. Counting nodules is cheap, fast and visible to the naked eye. Those virtues make the count attractive as a headline. They do not make it a measurement of nitrogen fixed.\n\nA nodule is a house, not a guarantee of work inside. Some nodules contain bacteria that fix nitrogen very poorly. Some contain no effective bacteria at all. Some were active early and then aged before flowering. Some are large, pink and busy for many weeks. Others are tiny, white or green and nearly idle. Adding these unlike objects into one total erases the difference. The total treats a workshop and an empty shed as equal. It also treats one week of work as equal to six weeks.\n\nColour gives a first correction to the raw count. Active nodules often appear pink because they contain leghaemoglobin. That protein helps manage oxygen around the nitrogen fixing enzyme. Nitrogenase needs energy and reducing power, yet oxygen damages it. The nodule must therefore deliver oxygen without flooding the bacteria. Leghaemoglobin helps solve that delicate contradiction. A white nodule may be young, ineffective or not yet active. A green or brown nodule may be ageing or decaying. Colour is informative, but colour alone still is not a rate.\n\nOccupancy gives a second correction, and it is harder to see. Soil already contains many rhizobia before any inoculant arrives. Those residents compete for infection sites on young roots. An added strain may be excellent in a laboratory flask. It may still lose the race to occupy field nodules. Conversely, a resident strain may occupy many nodules and fix poorly. The plant then carries impressive numbers with disappointing performance. Counting houses says nothing about which tenants moved in. Fixation depends on the tenants, not only on the buildings.\n\nMass gives a third correction that counters often miss. Sixty pinhead nodules may weigh less than twenty large ones. Fixation happens in living tissue, not in a tally mark. A larger active mass can support more bacterial cells. It can also receive more sugar from the leaves. Number and mass can move in opposite directions. A stressed plant may initiate many small nodules. A vigorous plant may maintain fewer, larger and longer lived ones. Ranking those plants by count alone reverses their real order.\n\nTime gives the fourth correction, and it multiplies all the others. Nitrogen fixed is a flow accumulated over days and weeks. A snapshot at flowering cannot reveal the whole season. Early nodules may support leaf growth when demand is rising. Late nodules may arrive after pod filling has already suffered. Drought can pause activity even while nodules remain attached. Recovery after rain may be partial, delayed or absent. The honest unit is therefore closer to active mass multiplied by days. A single afternoon count cannot carry that information.\n\nSoil nitrogen complicates the story in a counterintuitive way. When mineral nitrogen is already abundant, nodulation often declines. The plant can take nitrogen from soil with less carbon cost. Paying bacteria then becomes an expensive luxury. Few nodules in a fertile plot may signal sensible regulation. Many nodules in a poor plot may signal hunger, not abundance. The same count can therefore mean opposite things. Context decides whether nodulation is success, compensation or waste. Any audit must ask what nitrogen the soil already offered.\n\nThis article audits the count with invented but transparent scenarios. No bean plant was dug up for the calculations that follow. No field trial is claimed and no new measurement is reported. Published research supplies the mechanisms and the warning signs [1][2]. The scenarios then test what a fixation claim must state. Four questions organise the audit from start to finish. How many nodules were active? Who occupied them? How much active tissue was present? For how long did fixation actually continue? A claim answering all four can be compared across fields. A claim answering none should not guide fertiliser decisions.\n\nThe original contribution of this article is a translation device. It converts a visible count into an auditable chain of fractions. That new framework does not replace field measurement or laboratory analysis. It shows exactly which measurements a convincing claim still needs. Teachers can use it with invented numbers in one lesson. Farmers can use it to interrogate an inoculant brochure. Researchers can use it as a reporting checklist before submission. Each audience starts from the same pink bead on the root. Each audience leaves with better questions than the count alone provides."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The legume and rhizobium partnership begins with chemical conversation. Roots release signals that attract compatible bacteria in soil. Bacteria answer with signals that roots can recognise. Root hairs curl and infection threads guide bacteria inward. Plant cells then build the nodule around the invading microbes. Inside, bacteria change form and begin fixing nitrogen. This sequence is regulated at several checkpoints, not left to chance. Recognition, infection and nodule development each have genetic controls [2]. A failure at any checkpoint can leave numbers without function.\n\nSpecificity matters because not every rhizobium suits every legume. Some pairings nodulate readily and fix nitrogen very well. Other pairings nodulate but deliver little benefit to the host. Still others fail to nodulate at all. The recipes for establishing symbiosis vary across hosts and bacteria [3]. That variety warns against universal claims from one bean variety. It also warns against assuming an inoculant strain will dominate. Compatibility in a sterile pouch is only the first test. Competition in living soil is a different and harder test.\n\nNitrogenase sits at the centre of the exchange. The enzyme reduces inert nitrogen gas into ammonia compounds. That reaction demands a large supply of energy. The plant pays with sugars produced by photosynthesis. Bacteria return nitrogen that the plant can build into proteins. Oxygen must be kept low around nitrogenase, yet respiration needs oxygen. Leghaemoglobin buffers that tension inside active nodules [2]. Pink colour therefore signals a working oxygen management system. It does not measure how fast nitrogenase is turning over.\n\nEffectiveness is a property of a pairing in an environment. The same bacterial strain can perform differently across hosts. Soil acidity, phosphorus shortage and drought can all limit fixation. Temperature and salinity can also change the outcome. Reviews of rhizobial effectiveness stress this context dependence [4]. A strain labelled effective has earned that label somewhere specific. Moving the label to another soil requires fresh evidence. The audit therefore treats effectiveness as a measured fraction. It never treats a product name as a guarantee.\n\nPlants are not passive landlords in this partnership. They can favour nodules that return more nitrogen. They can reduce resources to nodules that fix poorly. Experiments in Nature showed sanctions against non fixing rhizobia [5]. That control helps stabilise cooperation between plant and bacteria. Sanctions are imperfect, however, and cheating can persist. A nodule may still consume plant carbon while returning little. Host control reduces the problem without abolishing it. Counting nodules cannot reveal whether sanctions succeeded.\n\nEvolutionary theory explains why ineffective occupants remain possible. A bacterium benefits from plant housing and sugar. Fixing nitrogen costs the bacterium energy it could keep. Selection can therefore favour strains that take more than they give. Host sanctions and partner choice push in the opposite direction. Models of mutualism stability examine that tug of war [6]. The balance differs among species, soils and farming practices. A field population of rhizobia is not a uniform workforce. It is a mixed community with competing interests.\n\nThe geography of nodulation adds another layer of caution. Nodulated legumes and their symbionts have complex distributions [7]. Some regions hold abundant compatible bacteria in soil. Other regions hold few, or hold strains of low effectiveness. Introduced legumes may arrive without their best partners. Native legumes may meet novel bacteria after land use changes. A nodule count from one region travels poorly to another. Local soil history is part of the measurement, whether stated or not. Audits should therefore name place, soil and previous crops.\n\nInoculant research shows why field evidence must be separated by context. A meta analysis of soybean inoculants found variable trait responses [8]. Benefits depended on conditions rather than appearing everywhere automatically. That variability is exactly what a simple nodule count hides. More nodules after inoculation do not prove more nitrogen fixed. Higher yield after inoculation does not prove the mechanism either. Both claims need the connecting measurements in between. Occupancy, activity and plant nitrogen uptake form that bridge. Without the bridge, correlation is dressed as explanation.\n\nRhizobia also live lives beyond the nodule. They survive in soil, colonise roots and face many stresses. Their transition from soil organism to endosymbiont is demanding [9]. A strain must persist between crops and compete at planting. It must infect quickly when root hairs are receptive. It must then fix nitrogen inside a changing nodule. Excellence at one stage does not guarantee excellence at another. Inoculant quality therefore has several independent failure points. Nodule number at harvest compresses all of them into one figure.\n\nPlants also regulate how many nodules they will support. Signals between root and shoot limit further nodulation. This autoregulation prevents the plant from over investing in symbiosis. Molecular work describes that control system in detail [10]. Abundant soil nitrogen can also suppress new nodule formation. The plant thus balances carbon cost against nitrogen need. A lower count may reflect regulation, not failure. A higher count may reflect hunger, not superior fixation. Regulation turns the count into a signal needing interpretation.\n\nEvidence for these mechanisms is synthesised across recognised sources. Nature Portfolio journals report signalling and sanction experiments [2][5]. Wiley Online Library journals review effectiveness and biogeography [4][7]. ScienceDirect journals examine symbiosis establishment and inoculant outcomes [3][8]. PubMed Central records preserve open access mutualism studies [6]. Those sources agree on the central audit point. Nodulation, occupancy, activity and benefit are different variables. Each variable needs its own evidence before claims are combined. The approach section now turns that principle into arithmetic.\n\nLegume species differ in nodule shape, lifespan and internal organisation. Some nodules grow continuously from a persistent tip meristem. Others form as determinate spheres that mature together. Beans typically carry determinate nodules with a limited working life. That lifespan makes sampling date especially important in this crop. A count taken too early misses nodules not yet formed. A count taken too late includes tissue already senescing. Host development and bacterial activity therefore run on linked clocks. The audit treats those clocks as part of the evidence."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses invented scenarios with round, checkable numbers. Each scenario describes one bean plant at a stated moment. The starting point is the familiar raw nodule count. That count is then multiplied by three correcting fractions. The first fraction is the share of nodules that look active. The second is the share occupied by effective bacteria. The third is a relative mass factor for active tissue. The product is called effective nodule equivalents in this article. The unit is invented for teaching, and it is defined openly.\n\nEffective equivalents are still not nitrogen fixed. A rate and a duration must be applied next. The scenarios assume one equivalent fixes a stated amount daily. That assumed rate is held constant only to expose arithmetic. Real rates vary with temperature, water, light and plant stage. Holding the rate constant isolates the counting error. If the ranking reverses under equal rates, counting is the problem. No appeal to hidden physiology can rescue the raw total. The reversal comes from filters that counters chose to ignore.\n\nScenario A describes sixty nodules on a hungry plant. Only half of them are pink and apparently active. Only forty percent carry effective bacterial occupants. Their active mass factor is nought point eight. Multiplying sixty by those three corrections gives nine point six. The plant therefore has sixty houses but under ten equivalents. Scenario B describes only twenty five nodules. Ninety percent are active and ninety percent are effective. Their mass factor is one point two, giving twenty four equivalents. Fewer nodules produce about two and a half times the capacity.\n\nScenario C adds abundant soil nitrogen to the picture. Eighty small nodules form, but only thirty percent stay active. Seventy percent of those carry effective occupants. Their mass factor is nought point six. The product is barely ten effective equivalents. The largest count in the set performs near the bottom. Scenario D describes a balanced plant with forty nodules. Eighty percent are active, eighty percent are effective, and mass is average. That plant reaches twenty five point six equivalents. It slightly beats scenario B despite a less dramatic story.\n\nDuration then converts capacity into accumulated nitrogen. The scenarios assume nought point three five milligrams daily per equivalent. Forty days of activity gives fourteen milligrams per equivalent. Scenario A accumulates about one hundred and thirty four milligrams. Scenario B accumulates about three hundred and forty milligrams. At two hundred thousand plants per hectare, those values scale up. Scenario A gives roughly twenty seven kilograms of nitrogen per hectare. Scenario B gives roughly sixty eight kilograms per hectare. The field difference is large enough to matter for fertiliser planning.\n\nA drought variant shows why timing must be stated. Take scenario B and halve activity for the final twenty days. The first twenty days contribute at the full assumed rate. The final twenty days contribute at half that rate. Total fixation falls from three hundred and forty milligrams. It lands near two hundred and fifty five milligrams per plant. The nodule count at harvest might barely change. A counter visiting after rain could still record twenty five nodules. The lost nitrogen would remain invisible in that final tally.\n\nCarbon cost completes the approach before discussion begins. The scenarios charge six grams of carbon per gram of nitrogen. That charge is an assumption for comparison, not a universal constant. Scenario B fixes about nought point three four grams of nitrogen. Its illustrative carbon bill is about two grams. Scenario A fixes far less nitrogen for a smaller bill. Efficiency therefore needs both sides of the exchange. A plant can fix more nitrogen and still pay too much. Yield, not fixation alone, decides whether the bargain helped.\n\nThree rules govern every calculation in this audit. First, invented values are labelled as invented wherever they appear. Second, every multiplication can be checked with a pocket calculator. Third, no scenario is presented as a field recommendation. Published mechanisms justify the filters, not the exact fractions [4][8]. Fractions in a real field must be measured, not borrowed from here. The scenarios prove a logical point about counting. They do not estimate fixation for any real bean crop.\n\nThe method followed a fixed protocol with explicit selection criteria. Each scenario had to state count, activity, occupancy and mass. Scenarios lacking any filter were excluded from the comparison. The analysis then applied the same rate and duration to all. That step isolates the counting error from physiological variation. Source values for mechanisms came from the cited review literature [4][8]. Invented fractions were never mixed with measured field data. Readers can compare scenarios because every assumption stays visible. The procedure is deliberately simple enough to audit by hand."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first lesson is that ranking by count can reverse reality. Scenario C has eighty nodules and scenario B has twenty five. A classroom chart would crown scenario C without hesitation. The audit gives scenario C about ten effective equivalents. It gives scenario B more than twenty four equivalents. The plant with fewer than one third as many nodules wins. That reversal needs no exotic assumption to occur. It needs only inactive nodules, weak occupants and small mass. All three conditions are ordinary in real soils [4].\n\nInactive nodules are the easiest filter to check. Cutting nodules open reveals pink, white or green interiors. Pink tissue suggests leghaemoglobin and recent activity [2]. White tissue may be young or ineffective. Green tissue often signals ageing and declining function. A rapid colour score already improves on a raw count. It still cannot measure the fixation rate precisely. Two pink nodules may fix at very different speeds. Colour should therefore open the audit, not close it.\n\nOccupancy is the filter most often skipped in casual claims. Identifying occupants requires laboratory methods beyond visual scoring. Strain markers, genetic fingerprints or isolation may be needed. That cost explains why occupancy data are often missing. Missing data, however, do not make occupancy equal to one hundred percent. Assuming every nodule holds the inoculant is wishful arithmetic. Resident soil bacteria are skilled competitors for infection sites [9]. An honest claim states occupancy or admits it was not measured.\n\nIneffective occupants are not a rare theoretical curiosity. Host sanctions exist precisely because cheating is possible [5]. Evolutionary models show why non fixing strains can persist [6]. A plant may house many bacteria that return little nitrogen. Those nodules still consume sugars and root resources. They may even block better strains from infection sites. Early infection by a weak strain can lock in disappointment. Timing of arrival can matter as much as eventual abundance. The count records the lock in without naming the tenant.\n\nMass corrects another quiet distortion in nodule scoring. Weighing nodules is almost as easy as counting them. Dry mass per plant gives a better sense of tissue invested. Mass still mixes active and inactive tissue together. Combining mass with colour score improves the estimate further. A large pink mass is a stronger signal than either alone. Researchers can also express nodule mass per unit root mass. That ratio helps compare plants of different sizes. Denominators matter here just as they do elsewhere.\n\nDuration is where snapshot scoring fails most completely. Fixation accumulates across the whole growing season. Nodules form, mature, age and sometimes recover after stress. A single sampling date freezes that moving process. Sampling at flowering may miss early or late contributions. Sampling after drought may understate earlier fixation. Sampling before senescence may overstate the final total. Repeated sampling costs more effort than one visit. It is also the only way to see the flow. Audits should demand dates, growth stages and weather context.\n\nSoil nitrogen changes the meaning of every nodule observed. A fertile soil lets the plant feed without paying bacteria. Nodulation then falls through plant regulation [10]. Low counts in that setting may accompany excellent growth. A poor soil forces the plant to invest in symbiosis. High counts there may accompany hunger and small leaves. Comparing counts across fertility levels is therefore misleading. The comparison confuses need with achievement. Soil mineral nitrogen belongs in every serious nodulation report.\n\nPhosphorus and acidity can quietly cap the whole partnership. Nodules are hungry for phosphorus because fixation needs energy. Acid soils can harm rhizobia and root growth alike. A plant may nodulate bravely and still fix little. Correcting those limits may matter more than adding inoculant. Meta analytic evidence shows inoculant benefits vary with conditions [8]. That variability points back to limiting factors in each field. Counting nodules cannot identify which limit is binding. Soil testing can, and it should precede product claims.\n\nWater stress attacks fixation through several routes at once. Drought reduces photosynthesis and therefore sugar supply. It also alters oxygen movement inside the nodule. Nitrogenase activity can fall before leaves show severe wilting. Recovery after watering may lag behind leaf recovery. The drought variant in the approach captured that loss simply. Halving late activity removed a quarter of total fixation. The final nodule count hid the entire episode. Weather records are therefore part of fixation evidence, not decoration.\n\nCarbon cost decides whether fixation was worth buying. The plant pays sugars that could have built leaves or seeds. Under bright light and low soil nitrogen, the bargain is good. Under shade, drought or abundant soil nitrogen, it may not be. Autoregulation exists to prevent over investment in nodules [10]. A maximal nodule count is therefore not the breeding goal. The goal is enough fixation at an acceptable carbon price. Yield and seed protein reveal whether the price was repaid. Fixation without yield response is an incomplete success story.\n\nSeed nitrogen is the destination that farmers ultimately sell. Fixed nitrogen may remain in leaves and stems at harvest. Some nitrogen returns to soil in residues after harvest. Some leaves the field inside harvested grain. Those pathways have different values for the next crop. A claim about soil benefit must track residue nitrogen. A claim about food value must track seed protein. A claim about fertiliser saving must track yield response. One nodule count cannot answer three different questions.\n\nInoculant marketing deserves the same audit as classroom counting. A product may raise nodule number in demonstration plots. That result is visible, photographable and easy to advertise. It does not prove occupancy by the product strain. It does not prove extra nitrogen in the harvested seed. It does not prove profit after product and application costs. Field meta analysis counsels caution about universal benefits [8]. Buyers should ask for occupancy, nitrogen uptake and yield together. Sellers confident in their product should welcome those questions.\n\nBreeding programmes face a subtler version of the same trap. Selecting plants with many nodules may select hungry plants. It may select plants that sanction cheaters poorly. It may select small nodules that photograph well in trays. Better selection targets include fixation per unit carbon. They include performance with resident soil bacteria, not only sterile media. They include stability under drought and low phosphorus. Biogeography reminds breeders that partner communities differ by place [7]. A variety that excels in one soil may disappoint in another.\n\nClassroom teaching can keep the wonder and drop the mistake. Students can count nodules, then cut them open for colour. They can weigh nodules and compare mass with number. They can discuss why occupants cannot be seen by eye. They can multiply the four filters in invented scenarios. That exercise teaches cycles, symbiosis and measurement together. It also teaches a transferable habit of scientific suspicion. Whenever a total is offered, ask what the total hides. The bean root becomes a lesson in evidence, not only botany.\n\nMeasurement methods exist for those who need real numbers. Isotope methods can estimate the share of plant nitrogen from air. Acetylene reduction assays estimate nitrogenase activity at a moment. Ureide or total nitrogen analyses track accumulation over time. Each method has assumptions, costs and blind spots. Choosing among them depends on the question being asked. None of them is replaced by counting nodules at harvest. Global fixation estimates rest on such measurements, carefully scaled [1]. Scaling careless counts would only scale the carelessness.\n\nThe audit also protects good inoculants from unfair dismissal. A product may produce fewer but larger, longer lived nodules. Raw counting would mark that product as a failure. Effective equivalents could reveal its real advantage. Occupancy data could show it beat resident competitors. Yield data could confirm the benefit reached the seed. Fair evaluation needs the full chain of evidence. Shortcuts can flatter weak products and punish strong ones. Accuracy serves honest sellers and sceptical buyers alike.\n\nA minimum reporting standard follows from the whole discussion. Report nodule number and nodule dry mass together. Report the pink active fraction and sampling growth stage. Report occupancy when an inoculant claim is being made. Report soil mineral nitrogen, phosphorus and acidity. Report rainfall or irrigation during the fixation window. Report plant nitrogen uptake and seed yield at harvest. State clearly which values were measured and which were assumed. That standard is demanding, but each item prevents a known illusion.\n\nNone of this diminishes the elegance of the symbiosis itself. A plant feeding bacteria that pull nitrogen from air is remarkable. The partnership helped shape agriculture long before fertiliser factories. It still offers a route to lower input farming [1]. Respect for that system means measuring it honestly. Inflated counts eventually produce disappointed farmers and students. Honest audits produce better inoculants, varieties and teaching. The pink bead on the root deserves both wonder and arithmetic.\n\nIntercropping adds a further reason to distrust isolated counts. Beans grown beside maize share light, water and soil nitrogen. Shade from the cereal can reduce sugar supply to nodules. Competition can also push the bean toward greater fixation. The net effect depends on spacing, season and soil fertility. A nodule count from a sole crop trial may mislead intercrop farmers. Context travels with the number or the number misleads. Reporting the cropping system is therefore part of honest evidence.\n\nSeed treatment quality is another hidden variable in field claims. Inoculant bacteria must survive storage, transport and planting conditions. Heat, sunlight and incompatible seed chemicals can kill them. A farmer may apply the correct product in the correct dose. Dead bacteria, however, cannot occupy a single nodule. Nodules that form may then house only resident strains. Counting those nodules would credit the product unfairly. Viability testing protects both buyer and honest manufacturer.\n\nClimate change will stress every filter in this audit. Hotter soils can shorten nodule lifespan and bacterial survival. Erratic rainfall can interrupt fixation at critical growth stages. Elevated carbon dioxide may increase photosynthesis and sugar supply. That extra carbon could support more fixation where nutrients allow. Phosphorus shortage may still cap the benefit in poor soils. Adaptation claims therefore need the full chain measured under stress. A count from a mild season cannot promise resilience."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A bean root covered in nodules is a hopeful sight. Hope, however, is not a unit of nitrogen. The count says how many houses the plant built. It does not say who lived inside them. It does not say how many rooms were working. It does not say how long the work continued. Each missing answer can shrink the real fixation sharply. Multiplied together, the filters can reverse any ranking. Sixty weak nodules can lose to twenty five effective ones.\n\nThe audit framework is deliberately simple enough for a classroom. Multiply count by active fraction, effective occupancy and mass. Apply a stated rate over a stated duration. Charge the plant a carbon cost for the nitrogen received. Then follow the nitrogen into seed, residue or soil. Every step can be challenged, measured or replaced with data. That openness is the difference between a model and a slogan. Slogans hide their assumptions inside a single impressive number.\n\nFor farmers, the practical message is to demand the full chain. Ask whether the inoculant occupied the nodules it claims. Ask whether plant nitrogen and yield rose together. Ask what the soil already supplied before treatment. For teachers, the message is to keep the pink nodule. Then ask students what the count cannot tell them. For researchers, the message is to report the filters routinely. Number, mass, colour, occupancy, duration and destination belong together.\n\nBiological nitrogen fixation remains a cornerstone of sustainable agriculture [1]. Its future depends on strains, varieties and soils working together [4][7]. Counting nodules will always be the first, easiest observation. It should never be the last word in the argument. The receipt for fixed nitrogen is written in plant tissue. It is written over weeks, under weather, at a carbon price. Read that receipt, and the little beads on the root finally tell their true story.\n\nThe four filters also suggest a fairer way to praise success. A plant with fewer, larger, pinker and longer lived nodules deserves credit. A strain that wins occupancy against residents deserves credit. A variety that fixes steadily through drought deserves credit. None of those achievements appears in a raw total. Each becomes visible once the audit questions are asked. Good measurement thus rewards the biology that actually feeds people. It also exposes claims built only on photogenic roots.\n\nStudents who learn this audit gain more than one fact about beans. They learn that totals can hide composition, quality and time. They learn that a denominator changes the meaning of a percentage. They learn that cooperation between species still contains conflict. They learn that evidence has a chain, not a single link. Those lessons transfer to medicine, economics and environmental policy. The bean root is small, but the reasoning it teaches is large.\n\nThe next time a root is lifted from the soil, count the beads. Then cut a few open and look for the pink interior. Ask who lives inside, how much tissue works, and for how long. Ask what the soil offered and what the plant paid. Only then estimate the nitrogen that reached the seed. That sequence honours both the wonder and the arithmetic. It turns a familiar classroom image into a durable scientific habit. A careful reader should also record the date and growth stage of every observation. Without that record, later comparisons quietly mix young, mature and senescing nodules together. Dates turn a photograph into evidence that other growers can genuinely reuse."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented bean scenarios audited by multiplying nodule filters.",
+      "source": "Invented classroom scenarios defined in this article; effectiveness context from [4] and inoculant variability from [8].",
+      "rows": [
+        [
+          "Scenario",
+          "Raw nodules",
+          "Active x effective x mass",
+          "Effective equivalents",
+          "Audit reading"
+        ],
+        [
+          "A",
+          "60",
+          "0.50 x 0.40 x 0.8",
+          "9.6",
+          "Many houses, few workers"
+        ],
+        [
+          "B",
+          "25",
+          "0.90 x 0.90 x 1.2",
+          "24.3",
+          "Fewer nodules, more capacity"
+        ],
+        [
+          "C",
+          "80",
+          "0.30 x 0.70 x 0.6",
+          "10.1",
+          "Largest count, near bottom"
+        ],
+        [
+          "D",
+          "40",
+          "0.80 x 0.80 x 1.0",
+          "25.6",
+          "Balanced plant leads narrowly"
+        ]
+      ]
+    },
+    {
+      "caption": "Four question audit for any nodule count claim.",
+      "source": "Audit criteria defined in this article from symbiosis signalling [2], sanctions [5] and effectiveness reviews [4].",
+      "rows": [
+        [
+          "Question",
+          "What must be stated",
+          "Failure mode"
+        ],
+        [
+          "Activity",
+          "Pink active fraction and growth stage",
+          "Empty houses counted as workers"
+        ],
+        [
+          "Occupancy",
+          "Share held by effective strains",
+          "Inoculant assumed, residents ignored"
+        ],
+        [
+          "Mass",
+          "Nodule dry mass per plant",
+          "Pinheads equal to large nodules"
+        ],
+        [
+          "Duration",
+          "Days of activity and weather",
+          "Snapshot sold as season total"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Effective equivalents = nodule count x active fraction x effective occupancy x mass factor",
+    "Scenario A equivalents = 60 x 0.50 x 0.40 x 0.8 = 9.6",
+    "Scenario B equivalents = 25 x 0.90 x 0.90 x 1.2 = 24.3",
+    "Scenario B nitrogen = 24.3 x 0.35 mg per day x 40 days = 340 mg per plant",
+    "Scenario B field scale = 340 mg x 200000 plants = 68 kg nitrogen per hectare"
+  ],
+  "references": [
+    {
+      "authors": "Herridge, D. F.; Peoples, M. B.; Boddey, R. M.",
+      "year": 2008,
+      "title": "Global inputs of biological nitrogen fixation in agricultural systems",
+      "source": "Plant and Soil",
+      "database": "springer",
+      "url": "https://doi.org/10.1007/s11104-008-9668-3",
+      "source_site": "https://link.springer.com/article/10.1007/s11104-008-9668-3",
+      "doi": "10.1007/s11104-008-9668-3"
+    },
+    {
+      "authors": "Oldroyd, G. E. D.",
+      "year": 2013,
+      "title": "Speak, friend, and enter: signalling systems that promote beneficial symbiotic associations in plants",
+      "source": "Nature Reviews Microbiology",
+      "database": "nature",
+      "url": "https://doi.org/10.1038/nrmicro2990",
+      "source_site": "https://www.nature.com/articles/nrmicro2990",
+      "doi": "10.1038/nrmicro2990"
+    },
+    {
+      "authors": "Masson-Boivin, C.; Giraud, E.; Perret, X.; Batut, J.",
+      "year": 2009,
+      "title": "Establishing nitrogen-fixing symbiosis with legumes: how many rhizobium recipes?",
+      "source": "Trends in Plant Science",
+      "database": "elsevier",
+      "url": "https://doi.org/10.1016/j.tplants.2009.05.004",
+      "source_site": "https://www.sciencedirect.com/science/article/pii/S1360138509001278",
+      "doi": "10.1016/j.tplants.2009.05.004"
+    },
+    {
+      "authors": "Lindström, K.; Mousavi, S. A.",
+      "year": 2020,
+      "title": "Effectiveness of nitrogen fixation in rhizobia",
+      "source": "Microbial Biotechnology",
+      "database": "wiley",
+      "url": "https://doi.org/10.1111/1751-7915.13517",
+      "source_site": "https://onlinelibrary.wiley.com/doi/10.1111/1751-7915.13517",
+      "doi": "10.1111/1751-7915.13517"
+    },
+    {
+      "authors": "Kiers, E. T.; Rousseau, R. A.; West, S. A.; Denison, R. F.",
+      "year": 2003,
+      "title": "Host sanctions and the legume-rhizobium mutualism",
+      "source": "Nature",
+      "database": "nature",
+      "url": "https://doi.org/10.1038/nature01931",
+      "source_site": "https://www.nature.com/articles/nature01931",
+      "doi": "10.1038/nature01931"
+    },
+    {
+      "authors": "West, S. A.; Kiers, E. T.; Pen, I.; Denison, R. F.",
+      "year": 2002,
+      "title": "Sanctions and mutualism stability: why do rhizobia fix nitrogen?",
+      "source": "Proceedings of the Royal Society B",
+      "database": "pubmed central",
+      "url": "https://doi.org/10.1098/rspb.2001.1878",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690964/",
+      "doi": "10.1098/rspb.2001.1878"
+    },
+    {
+      "authors": "Sprent, J. I.; Ardley, J.; James, E. K.",
+      "year": 2017,
+      "title": "Biogeography of nodulated legumes and their nitrogen-fixing symbionts",
+      "source": "New Phytologist",
+      "database": "wiley",
+      "url": "https://doi.org/10.1111/nph.14474",
+      "source_site": "https://onlinelibrary.wiley.com/doi/10.1111/nph.14474",
+      "doi": "10.1111/nph.14474"
+    },
+    {
+      "authors": "Thilakarathna, M. S.; Raizada, M. N.",
+      "year": 2017,
+      "title": "A meta-analysis of the effectiveness of diverse rhizobia inoculants on soybean traits under field conditions",
+      "source": "Soil Biology and Biochemistry",
+      "database": "elsevier",
+      "url": "https://doi.org/10.1016/j.soilbio.2016.11.022",
+      "source_site": "https://www.sciencedirect.com/science/article/pii/S0038071716303416",
+      "doi": "10.1016/j.soilbio.2016.11.022"
+    },
+    {
+      "authors": "Poole, P.; Ramachandran, V.; Terpolilli, J.",
+      "year": 2018,
+      "title": "Rhizobia: from saprophytes to endosymbionts",
+      "source": "Nature Reviews Microbiology",
+      "database": "nature",
+      "url": "https://doi.org/10.1038/nrmicro.2017.171",
+      "source_site": "https://www.nature.com/articles/nrmicro.2017.171",
+      "doi": "10.1038/nrmicro.2017.171"
+    },
+    {
+      "authors": "Ferguson, B. J.; Indrasumunar, A.; Hayashi, S.; Lin, M.-H.; Lin, Y.-H.; Reid, D. E.; Gresshoff, P. M.",
+      "year": 2010,
+      "title": "Molecular analysis of legume nodule development and autoregulation",
+      "source": "Journal of Integrative Plant Biology",
+      "database": "wiley",
+      "url": "https://doi.org/10.1111/j.1744-7909.2009.00904.x",
+      "source_site": "https://onlinelibrary.wiley.com/doi/10.1111/j.1744-7909.2009.00904.x",
+      "doi": "10.1111/j.1744-7909.2009.00904.x"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and the bean scenarios are invented for teaching.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented teaching values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived the audit framework, reviewed the cited literature, performed the illustrative calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft and check this article under the author direction; the author remains responsible for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
