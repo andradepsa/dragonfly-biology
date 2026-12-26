@@ -1,28 +1,29 @@
 {
   "approved": [
     {
-      "slug": "heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity",
-      "title": "Stacked prevention in Heterocephalus glaber: high-molecular-mass hyaluronan, contact inhibition, proteostasis and longevity",
+      "slug": "azolla-filiculoides-nostoc-azollae-vertical-transmission-genome-erosion-leaf-cavity",
+      "title": "A Fern That Inherits Its Fertilizer: Vertical Transmission and Genome Erosion in the Azolla-Nostoc Symbiosis",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:43:00Z",
-      "published_long": "26 December 2026, 16:43 UTC (GMT)",
-      "abstract": "Objective: this review examines how the naked mole-rat Heterocephalus glaber combines exceptional longevity, cancer resistance, and hypoxia tolerance in one small subterranean rodent. Method: the analysis compares demographic records, cell culture experiments, genome sequencing, extracellular matrix chemistry, and transgenic mouse tests of hyaluronan synthesis. Result: the evidence shows layered protection rather than a single longevity gene. High-molecular-mass hyaluronan, early contact inhibition through p16Ink4a and p27Kip1, accurate protein synthesis, and fructose-driven glycolysis each remove a different route to failure. Finding: transferring naked mole-rat Has2 into mice raised hyaluronan, lowered cancer incidence, and improved healthspan, which proves that part of the mechanism is portable. Conclusion: therefore longevity in this species is best read as coordinated damage prevention across matrix, cell cycle, proteome, and metabolism. This framework contributes testable targets for ageing biology without promising a simple human therapy. Comparative evidence from other subterranean mammals, blind mole-rat cancer resistance, ribosome specialisation, and protein turnover strengthens the interpretation while also marking its limits. The review therefore ranks mechanisms by removal, transfer, and convergence evidence rather than by novelty or headline appeal alone.",
+      "published_at": "2026-12-26T17:05:00Z",
+      "published_long": "26 December 2026, 17:05 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the floating fern Azolla filiculoides keeps a nitrogen-fixing cyanobacterium, Nostoc azollae, inside specialized leaf cavities and transmits it to the next plant generation. The method is a comparative analysis of genomic, physiological, and ecological evidence on vertical transmission, heterocyst differentiation, genome erosion, and diurnal nitrogen fixation. The evidence shows a symbiosis unlike most plant-microbe partnerships. The cyanobiont is not recruited anew from soil or water each generation. Instead, motile hormogonia move through the fern life cycle and colonize developing leaves. Its genome carries many pseudogenes and transposable elements, while genes for nitrogen fixation remain functional. The fern, in turn, builds a vascularized leaf pocket and adjusts its metabolism to a nitrogen supply that peaks in daylight. Results from production studies indicate very high biomass and fixed nitrogen yields without synthetic fertilizer. Therefore, the conclusion is that Azolla offers a living model of an early transition from free-living bacterium to inherited plant organelle-like partner. This contribution connects genome reduction, nutrient exchange, and sustainable agriculture in one coherent biological system.",
       "keywords": [
-        "Heterocephalus glaber",
-        "high-molecular-mass hyaluronan",
-        "contact inhibition",
-        "cancer resistance",
-        "longevity"
+        "Azolla filiculoides",
+        "Nostoc azollae",
+        "vertical transmission",
+        "genome erosion",
+        "nitrogen fixation",
+        "cyanobacterial symbiosis"
       ],
-      "code": "D0DNXdidkcAk"
+      "code": "8WyPL0eVbfQN"
     },
     {
-      "slug": "hydnora-africana-holoparasite-brood-site-mimicry-beetle-imprisonment-euphorbia",
-      "title": "A flower that smells of carrion and jails its pollinators: Hydnora africana, holoparasitism and brood-site mimicry in the Karoo",
+      "slug": "octopus-bimaculoides-ada-rna-editing-cold-recoding-kinesin-synaptotagmin",
+      "title": "Rewriting proteins without rewriting DNA: temperature-dependent A-to-I RNA editing in the octopus nervous system",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -30,78 +31,77 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T13:59:00Z",
       "published_long": "26 December 2026, 13:59 UTC (GMT)",
-      "abstract": "Objective: this review examines Hydnora africana, a leafless holoparasitic plant of southern African drylands that lives underground on Euphorbia roots and emerges only to flower. Method: the analysis integrates field pollination studies in Namibia, floral thermogenesis measurements, volatile chemistry, host relations and the evolutionary context of parasitic plant genome reduction. Results: the fleshy, trimerous flower is protogynous for about three days, emits carrion-like odour from osmophores, attracts hide beetles such as Dermestes maculatus, imprisons them in a smooth-walled chamber during the female phase, dusts them with pollen in the male phase and releases them to visit another flower. Thermogenesis is exceptionally low, so heat serves scent production rather than pollinator reward. Conclusion: H. africana shows how a plant that has abandoned photosynthesis still solves pollination, dispersal and host exploitation with precise chemical and mechanical timing. The review distinguishes measured pollination mechanics from unresolved questions of volatile identity, seed dispersal, selfing rate and host specificity, and identifies modern chemical ecology, population genetics and host-stand protection as priorities for understanding and conserving this desert endemic and its beetle pollinators.",
+      "abstract": "Objective: this review examines how Octopus bimaculoides uses adenosine-to-inosine RNA editing to recode neural proteins when water temperature falls, without changing its genome. Method: the analysis integrates the octopus genome, transcriptome-wide editing maps, cold-acclimation experiments at 13 and 22 degrees Celsius, and functional studies of kinesin-1 and synaptotagmin. Results: cold increases editing at more than 20,000 sites, affecting over 13,000 codons in proteins for axonal transport, synaptic release, ion channels and cytoskeletal dynamics, with changes beginning within hours and stabilising over days. Edited kinesin moves at altered velocity and edited synaptotagmin binds calcium differently, showing that single-letter RNA changes tune physiology. Conclusion: extensive recoding trades genomic evolvability for rapid proteome plasticity, a strategy that helps a poikilothermic, behaviourally complex animal keep its nervous system calibrated across seasons. The review distinguishes established molecular mechanism from the still untested claim that blocking cold editing would reduce behavioural performance or survival in natural thermal fluctuations, and identifies tissue-wide editing maps, editing-aware proteomics and in vivo ADAR manipulation as decisive next experiments for cephalopod acclimation biology.",
       "keywords": [
-        "Hydnora africana",
-        "holoparasitic plant",
-        "brood-site mimicry",
-        "Dermestes maculatus",
-        "Euphorbia host"
+        "Octopus bimaculoides",
+        "A-to-I RNA editing",
+        "ADAR",
+        "kinesin-1",
+        "synaptotagmin"
       ],
-      "code": "t0bUOYlHdIdS"
-    },
-    {
-      "slug": "mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution",
-      "title": "A nervous system without separate net neurons: the syncytial nerve net of Mnemiopsis leidyi",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:53:00Z",
-      "published_long": "26 December 2026, 16:53 UTC (GMT)",
-      "abstract": "Objective: this review examines the syncytial nerve net of the ctenophore Mnemiopsis leidyi and asks what a nervous system without separate neurons in its subepithelial network implies for the origin of animal nervous systems. Method: the analysis compares the Mnemiopsis genome, ctenophore phylogeny from gene linkages, neuropeptide and single-cell atlases, volume electron microscopy of the cydippid nerve net, and evidence from comb rows, feeding, and gut organisation. Result: the evidence shows a mosaic nervous system, because subepithelial neurites fuse into a continuous syncytium without synapses between them, while sensory cells and mesogleal neurons still use chemical synapses, and the genome lacks several canonical bilaterian neural components. The cydippid stage is decisive because the fused net already operates before lobate adult feeding begins, separating basic coordination from later ecological specialisation. Conclusion: Mnemiopsis supports either independent elaboration of ctenophore neural control or radical divergence from an early shared system, and its decisive test is functional mapping of signal spread through the syncytium in living animals.",
-      "keywords": [
-        "Mnemiopsis leidyi",
-        "syncytial nerve net",
-        "ctenophore",
-        "neuron doctrine",
-        "nervous system evolution"
-      ],
-      "code": "D3QWGmB0v9Wc"
-    },
-    {
-      "slug": "turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting",
-      "title": "Reversing development in Turritopsis dohrnii: transdifferentiation, epigenetic resetting and repeated rejuvenation",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:53:00Z",
-      "published_long": "26 December 2026, 16:53 UTC (GMT)",
-      "abstract": "Objective: this review examines life cycle reversal in Turritopsis dohrnii, the hydrozoan medusa that can return to a polyp stage after sexual maturity, and asks how transdifferentiation, genome protection, and epigenetic resetting combine to permit repeated rejuvenation. Method: the analysis compares the original reversal experiments, induction studies in related hydrozoans, invasion and life-history evidence, mitochondrial and nuclear genome comparisons with the mortal relative Turritopsis rubra, and stage-specific transcriptomes of reversal. Result: the evidence shows a controlled developmental programme rather than simple decay, because stressed medusae resorb tentacles, form a cyst-like stage, produce stolons, and rebuild feeding polyps, while candidate expansions in DNA repair, redox defence, telomere maintenance, and pluripotency regulation distinguish the immortal lineage. The cyst stage is therefore the decisive bottleneck, where survival, identity loss, and pattern rebuilding must coincide in a short window. Conclusion: Turritopsis rejuvenation is best explained as layered protection plus reversible cell identity, not as absence of ageing, and its strongest testable prediction is that blocking cyst-stage epigenetic resetting should abolish reversal without merely killing medusa cells.",
-      "keywords": [
-        "Turritopsis dohrnii",
-        "life cycle reversal",
-        "transdifferentiation",
-        "epigenetic resetting",
-        "rejuvenation"
-      ],
-      "code": "Y90g6ZL6hpOF"
+      "code": "bK8IWlM6Bsz1"
     }
   ],
   "rejected": [
     {
-      "file": "ambystoma-mexicanum-limb-regeneration-blastema-positional-memory-lineage.json",
+      "file": "clonal-growth-common-toad-pollinator-decline.json",
       "reasons": [
-        "theme already published or too similar to published 'regeneration-axolotl-limb-blastema-formation' title 'Axolotl Limb Regeneration Rebuilds Patterned Structures from a Blastema' (title word overlap 43%/19%, must be under 40%; shared words: ['blastema', 'limb', 'regeneration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms' title 'Axolotl limb regeneration and blastema pattern memory in amputated arms' (title word overlap 50%/25%, must be under 40%; shared words: ['blastema', 'limb', 'memory', 'regeneration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ambystoma-mexicanum-limb-regeneration-blastema-positional-memory-lineage | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'regeneration-axolotl-limb-blastema-formation' title 'Axolotl Limb Regeneration Rebuilds Patterned Structures from a Blastema' (title word overlap 43%/19%, must be under 40%; shared words: ['blastema', 'limb', 'regeneration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms' title 'Axolotl limb regeneration and blastema pattern memory in amputated arms' (title word overlap 50%/25%, must be under 40%; shared words: ['blastema', 'limb', 'memory', 'regeneration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clonal-growth-common-toad-pollinator-decline | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "clonal-growth-pineapple-salinity-dosing.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clonal-growth-pineapple-salinity-dosing | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "clonal-growth-taro-cryopreservation.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: clonal-growth-taro-cryopreservation | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cold-acclimation-arabidopsis-thaliana-flooding-events.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cold-acclimation-arabidopsis-thaliana-flooding-events | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cold-acclimation-blue-mussel-fragmented-corridors.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cold-acclimation-blue-mussel-fragmented-corridors | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cold-acclimation-dodder-regenerative-grazing.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cold-acclimation-dodder-regenerative-grazing | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "myxococcus-xanthus-traa-outer-membrane-exchange-kin-recognition-fruiting-body.json",
+      "reasons": [
+        "theme already published or too similar to published 'myxococcus-xanthus-social-predation-fruiting-bodies' title 'Myxococcus xanthus, social predation and fruiting body formation' (title word overlap 43%/17%, must be under 40%; shared words: ['fruiting', 'myxococcus', 'xanthus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: myxococcus-xanthus-traa-outer-membrane-exchange-kin-recognition-fruiting-body | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'myxococcus-xanthus-social-predation-fruiting-bodies' title 'Myxococcus xanthus, social predation and fruiting body formation' (title word overlap 43%/17%, must be under 40%; shared words: ['fruiting', 'myxococcus', 'xanthus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 232353,
+  "batch_inbox_bytes": 437944,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-D0DNXdidkcAk",
-    "Dragonfly-t0bUOYlHdIdS",
-    "Dragonfly-D3QWGmB0v9Wc",
-    "Dragonfly-Y90g6ZL6hpOF"
+    "Dragonfly-8WyPL0eVbfQN",
+    "Dragonfly-bK8IWlM6Bsz1"
   ]
 }
