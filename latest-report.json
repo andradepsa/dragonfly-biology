@@ -1,66 +1,36 @@
 {
   "approved": [
     {
-      "slug": "giant-isopods-endure-years-without-food-on-the-deep-sea-floor",
-      "title": "Giant isopods endure years without food on the deep sea floor",
+      "slug": "flower-clocks-open-petals-at-dawn-even-inside-darkened-rooms",
+      "title": "Flower clocks open petals at dawn even inside darkened rooms",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:03:00Z",
-      "published_long": "26 December 2026, 03:03 UTC (GMT)",
-      "abstract": "Giant isopods endure years without food on the deep sea floor because an enormous stomach, lipid rich tissues and a profoundly depressed metabolism stretch one rare carrion meal across seasons of darkness. The objective of this review is to explain how Bathynomus species combine gorging, storage and metabolic thrift in a habitat where food arrives as unpredictable falls from sunlit waters far above. The method is a structured synthesis of deep sea ecology, isopod anatomy, aquarium fasting records and recent genomic and physiological comparisons between deeper and shallower species. The result is a two sided budget in which revenue is raised by an expandable stomach that can occupy much of the body cavity, while expenditure is cut by cold, stillness and finely regulated mitochondrial activity. Evidence from the coded comparison shows that deeper species store more, burn less and tolerate fasting longer than shallow relatives, and that a borrowed microbial gene helps tune energy use at low temperature. The conclusion is that giant isopod endurance contributes a general model of feast and famine life, where survival depends less on finding food often than on spending almost nothing between banquets.",
+      "published_at": "2026-12-26T03:09:00Z",
+      "published_long": "26 December 2026, 03:09 UTC (GMT)",
+      "abstract": "Flower clocks open petals at dawn even inside darkened rooms because an internal circadian oscillator, entrained by previous days, keeps time in the petal tissue itself rather than merely answering the light of the moment. The objective of this review is to explain how circadian clocks gate flower opening and closing, how petal curvature executes the movement and why timing matters for pollinators, herbivores and reproduction. The method is a structured synthesis of classic flower clock observations, mutant studies in Arabidopsis, rhythmic flower movement research in wild tobacco and plant clock reviews, coding genes, tissues and movements against light regime and time of day. The result is a division of labour in which opening is redundantly promoted by clock and light pathways, while closing depends far more strictly on clock control. Evidence from the coded comparison shows that wild type flowers open early and close by afternoon, that clock mutants close slowly or never, and that excised petals keep rhythmic gene expression on their own. The conclusion is that flower clocks contribute a visible readout of plant timekeeping, where a petal becomes a clock hand that pollinators can read.",
       "keywords": [
-        "giant isopods",
-        "deep sea floor",
-        "starvation tolerance",
-        "metabolic depression",
-        "food falls",
-        "bathynomus"
+        "flower clocks",
+        "petal opening",
+        "dawn",
+        "darkened rooms",
+        "circadian rhythms",
+        "pollinator timing"
       ],
-      "code": "Vaj7cnp34SFX"
-    },
-    {
-      "slug": "meerkat-sentinels-scan-the-sky-while-pups-forage-nearby",
-      "title": "Meerkat sentinels scan the sky while pups forage nearby",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:05:00Z",
-      "published_long": "26 December 2026, 03:05 UTC (GMT)",
-      "abstract": "Meerkat sentinels scan the sky while pups forage nearby because one raised animal trading feeding time for a clear view lets the whole group dig with heads down in dangerous open ground. The objective of this review is to explain how sentinel duty, graded alarm calls and pup presence organise vigilance in Kalahari meerkat groups without a roster, a leader or any promise of repayment. The method is a structured synthesis of long term field studies, playback experiments, drought comparisons and captive observations, coding who guards, who calls, who responds and what each role costs. The result is a flexible insurance system in which well fed individuals guard more, sentinels call continuously to declare the watch, and distinct call types report how urgent the danger is. Evidence from the coded comparison shows that helpers raise vigilance when pups are present, that severe drought cuts cooperative guarding, and that captive groups keep the same guarding pattern as wild ones. The conclusion is that meerkat sentinels contribute a model of cooperation built from state and information, where watching is selfish, social and economical at once.",
-      "keywords": [
-        "meerkat sentinels",
-        "sky scanning",
-        "foraging pups",
-        "cooperative vigilance",
-        "alarm calls",
-        "kalahari"
-      ],
-      "code": "kbOprFB1aOBE"
+      "code": "fC0gHoa8N2hQ"
     }
   ],
-  "rejected": [
-    {
-      "file": "prairie-dog-alarm-calls-name-hawks-coyotes-and-approaching-humans.json",
-      "reasons": [
-        "title too similar to published 'black-tailed-prairie-dog-towns-alarm-calls-grassland' (title word overlap 50%/33%, must be under 50%; shared words: ['alarm', 'and', 'calls', 'dog', 'prairie']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: prairie-dog-alarm-calls-name-hawks-coyotes-and-approaching-humans | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'black-tailed-prairie-dog-towns-alarm-calls-grassland' (title word overlap 50%/33%, must be under 50%; shared words: ['alarm', 'and', 'calls', 'dog', 'prairie']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139725,
+  "batch_inbox_bytes": 47948,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Vaj7cnp34SFX",
-    "Dragonfly-kbOprFB1aOBE"
+    "Dragonfly-fC0gHoa8N2hQ"
   ]
 }
