@@ -1,12 +1,58 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "lionfish-hunt-reef-fish-at-dusk-in-invaded-caribbean-waters",
+      "title": "Lionfish hunt reef fish at dusk in invaded Caribbean waters",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:38:00Z",
+      "published_long": "26 December 2026, 00:38 UTC (GMT)",
+      "abstract": "Striped, venomous and slow swimming, invasive lionfish hover over Caribbean reefs at dusk and swallow native reef fish that evolved without such a predator. The objective of this review is to examine how lionfish hunt reef fish at dusk in invaded Caribbean waters, and what that predation means for reef communities, fisheries and control efforts. The method reviews experimental, survey, diet and removal evidence, coding claims by whether they rest on controlled reef experiments, long term monitoring, stomach contents or management trials. The results show that lionfish reduce recruitment and abundance of native reef fishes, exploit prey naivety and sheltered reef structure, reproduce rapidly and resist control except where sustained removals protect priority reefs. The conclusion is that lionfish invasion cannot be reversed across the Caribbean, yet targeted removal, native predator protection and prevention of further releases can defend reef fish communities where effort is concentrated and maintained. That balance between irreversible spread and local defence defines responsible lionfish policy across the region today.",
+      "keywords": [
+        "invasive lionfish",
+        "Pterois volitans",
+        "Caribbean coral reef",
+        "prey naivety",
+        "lionfish removal",
+        "marine invasion"
+      ],
+      "code": "aRFtgTdxJb4L"
+    },
+    {
+      "slug": "silene-plants-regrow-from-ice-age-tissue-buried-in-siberian-permafrost",
+      "title": "Silene plants regrow from ice age tissue buried in Siberian permafrost",
+      "discipline": "Biology",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:30:00Z",
+      "published_long": "26 December 2026, 00:30 UTC (GMT)",
+      "abstract": "Fruit tissue buried by an ice age ground squirrel in Siberian permafrost grew again after more than thirty thousand years in frozen ground. The objective of this review is to examine how Silene plants regrow from ice age tissue buried in Siberian permafrost, and what that regeneration reveals about plant cell survival, seed longevity and natural cryopreservation. The method reviews fossil, tissue culture, genetic and comparative evidence, coding claims by whether they rest on radiocarbon dating, sterile culture, whole plant regeneration or analogy with other ancient seeds and organisms. The results show that placental tissue from immature fruits, rather than mature seeds, retained viable cells that regenerated fertile Silene stenophylla plants, extending known plant tissue survival far beyond previous seed records. The conclusion is that permafrost can act as a natural gene bank, preserving ice age plant tissue in a state from which whole plants regrow, while also warning that thawing frozen ground may release ancient organisms into modern ecosystems.",
+      "keywords": [
+        "Silene stenophylla",
+        "permafrost regeneration",
+        "ancient plant tissue",
+        "seed longevity",
+        "cryopreservation",
+        "ice age plants"
+      ],
+      "code": "c85BYejJx8Qn"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 99696,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-aRFtgTdxJb4L",
+    "Dragonfly-c85BYejJx8Qn"
+  ]
 }
