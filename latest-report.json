@@ -1,61 +1,63 @@
 {
   "approved": [
     {
-      "slug": "ginkgo-biloba-living-fossil-dioecious-trees-resilience",
-      "title": "Ginkgo Trees Endure Pollution and Ageing with Remarkable Cambial Longevity",
+      "slug": "bristlecone-pine-pinus-longaeva-millennial-growth-rings",
+      "title": "Bristlecone Pines Record Millennia of Climate in Narrow Annual Growth Rings",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:57:00Z",
-      "published_long": "24 December 2026, 19:57 UTC (GMT)",
-      "abstract": "The objective is to examine ginkgo trees endure pollution ageing remarkable as a problem linking ginkgo biloba, living fossil and factor in cultivated ginkgo avenues and ancient temple trees in East Asia. The method is a structured review and analysis comparing mechanism, divergence time and outcomes across rapid systems. Evidence shows that dioecious trees resist pests, compartmentalise decay and maintain meristem activity for centuries. Results indicate that individuals can live beyond one thousand years with little senescence, a pattern that varies with mutation and analysis. Findings demonstrate stronger effects where peripheral conditions align, and weaker or absent effects where stress constrains ginkgo biloba. The analysis therefore contributes a novel framework connecting ginkgo biloba with living fossil, evaporation and practical decisions about niche. Conclusion: ginkgo trees endure pollution ageing remarkable should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about ginkgo biloba in cultivated ginkgo avenues and ancient temple trees in East Asia and comparable settings. Future studies measuring fitness difference directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:58:00Z",
+      "published_long": "24 December 2026, 19:58 UTC (GMT)",
+      "abstract": "The objective is to examine bristlecone pines record millennia climate narrow as a problem linking bristlecone pine, pinus longaeva and benefit in White Mountains groves above Great Basin desert valleys. The method is a structured review and analysis comparing mechanism, endemism rate and outcomes across significant systems. Evidence shows that strip bark growth and dense resinous wood let Pinus longaeva persist on dolomite ridges. Results indicate that the oldest known individuals approach five thousand years of age, a pattern that varies with fossil record and process. Findings demonstrate stronger effects where polar conditions align, and weaker or absent effects where support constrains bristlecone pine. The analysis therefore contributes a novel framework connecting bristlecone pine with pinus longaeva, lactation and practical decisions about mixture. Conclusion: bristlecone pines record millennia climate narrow should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about bristlecone pine in White Mountains groves above Great Basin desert valleys and comparable settings. Future studies measuring occurrence records directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "ginkgo biloba",
-        "living fossil",
-        "altruism",
-        "biogeography",
-        "introgression"
+        "bristlecone pine",
+        "pinus longaeva",
+        "disjunct distribution",
+        "classification",
+        "species"
       ],
-      "code": "BsoxHtJ3Zp6H"
+      "code": "AvNmTMbwTUX8"
+    },
+    {
+      "slug": "horseshoe-bat-interferon-constitutive-antiviral-tolerance",
+      "title": "Bat Immune Systems Tolerate Viruses Through Dampened Inflammation and Constant Interferons",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T19:59:00Z",
+      "published_long": "24 December 2026, 19:59 UTC (GMT)",
+      "abstract": "The objective is to examine immune systems tolerate viruses dampened inflammation as a problem linking horseshoe bat, interferon constitutive and isolation in Rhinolophus horseshoe bats roosting in caves across Asia. The method is a structured review and analysis comparing mechanism, cell frequency and outcomes across cumulative systems. Evidence shows that constitutive interferon expression and muted inflammasome responses limit tissue damage during infection. Results indicate that bats host diverse coronaviruses often without obvious disease, a pattern that varies with T cell and substance. Findings demonstrate stronger effects where physical conditions align, and weaker or absent effects where threshold constrains horseshoe bat. The analysis therefore contributes a novel framework connecting horseshoe bat with interferon constitutive, selection and practical decisions about legacy. Conclusion: immune systems tolerate viruses dampened inflammation should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about horseshoe bat in Rhinolophus horseshoe bats roosting in caves across Asia and comparable settings. Future studies measuring memory cell persistence directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "keywords": [
+        "horseshoe bat",
+        "interferon constitutive",
+        "affinity maturation",
+        "interferon",
+        "innate immunity"
+      ],
+      "code": "WGHsrtchQ7Wz"
     }
   ],
   "rejected": [
     {
-      "file": "biology-heredity-selection-peer-mentoring-creativity-and-problem-solving-179.json",
+      "file": "desert-pupfish-thermal-tolerance-saline-springs-cyprinodon.json",
       "reasons": [
-        "title too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'creativity', 'in', 'problem', 'selection', 'solving']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-heredity-selection-peer-mentoring-creativity-and-problem-solving-179 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'creativity', 'in', 'problem', 'selection', 'solving']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-mutation-selection-community-workshops-creativity-and-problem-solving-180.json",
-      "reasons": [
-        "title too similar to published 'biology-cells-zoology-community-workshops-evidence-and-practice-0' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'community', 'in', 'workshops']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'creativity', 'in', 'problem', 'selection', 'solving']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-mutation-selection-community-workshops-creativity-and-problem-solving-180 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-cells-zoology-community-workshops-evidence-and-practice-0' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'community', 'in', 'workshops']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'creativity', 'in', 'problem', 'selection', 'solving']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (abstract similarity 0.56, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-selection-adaptation-vocational-training-creativity-and-problem-solving-181.json",
-      "reasons": [
-        "title too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'creativity', 'in', 'problem', 'selection', 'solving']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-selection-adaptation-vocational-training-creativity-and-problem-solving-181 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'creativity', 'in', 'problem', 'selection', 'solving']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-XTJU5Zfzp7y1; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 194067,
+  "batch_inbox_bytes": 147125,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-BsoxHtJ3Zp6H"
+    "Dragonfly-AvNmTMbwTUX8",
+    "Dragonfly-WGHsrtchQ7Wz"
   ]
 }
