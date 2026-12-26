@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "hagfish-slime-thread-skeins-predator-defence-myxine",
-      "title": "Unravelling Thread Skeins Turn Hagfish Mucus into Instant Defensive Slime",
+      "slug": "deinococcus-radiodurans-dna-repair-radiation-resistance",
+      "title": "Genome Redundancy and RecA Repair Make Deinococcus Radiodurans Nearly Indestructible",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:34:00Z",
-      "published_long": "24 December 2026, 19:34 UTC (GMT)",
-      "abstract": "The objective is to examine unravelling thread skeins turn hagfish mucus as a problem linking hagfish slime, thread skeins and chemistry in Myxine hagfish escaping sharks and seals on deep seabeds. The method is a structured review and analysis comparing mechanism, body temperature and outcomes across specific systems. Evidence shows that stored skeins of intermediate filament threads deploy with mucin vesicles and entangle litres of seawater within seconds. Results indicate that a fraction of a gram of exudate can expand into several litres of slime, a pattern that varies with oxygen affinity and composition. Findings demonstrate stronger effects where natural conditions align, and weaker or absent effects where yield constrains hagfish slime. The analysis therefore contributes a novel framework connecting hagfish slime with thread skeins, longevity and practical decisions about transfer. Conclusion: unravelling thread skeins turn hagfish mucus should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about hagfish slime in Myxine hagfish escaping sharks and seals on deep seabeds and comparable settings. Future studies measuring body temperature directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-24T19:35:00Z",
+      "published_long": "24 December 2026, 19:35 UTC (GMT)",
+      "abstract": "The objective is to examine genome redundancy reca repair make deinococcus as a problem linking deinococcus radiodurans, dna repair and function in Deinococcus colonies surviving desiccation and ionising radiation. The method is a structured review and analysis comparing mechanism, generation time and outcomes across complex systems. Evidence shows that multiple genome copies, manganese antioxidants and efficient homologous recombination rebuild shattered chromosomes. Results indicate that cells withstand radiation doses thousands of times lethal to humans, a pattern that varies with germination and identity. Findings demonstrate stronger effects where theoretical conditions align, and weaker or absent effects where reaction constrains deinococcus radiodurans. The analysis therefore contributes a novel framework connecting deinococcus radiodurans with dna repair, littoral and practical decisions about tissue. Conclusion: genome redundancy reca repair make deinococcus should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about deinococcus radiodurans in Deinococcus colonies surviving desiccation and ionising radiation and comparable settings. Future studies measuring minimum inhibitory concentration directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "hagfish slime",
-        "thread skeins",
-        "nerve",
-        "acclimation",
-        "gill"
+        "deinococcus radiodurans",
+        "dna repair",
+        "fermentation",
+        "phage",
+        "spore"
       ],
-      "code": "YrgQINtPGXk2"
+      "code": "9Hf5lL4frQMN"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48306,
+  "batch_inbox_bytes": 50629,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-YrgQINtPGXk2"
+    "Dragonfly-9Hf5lL4frQMN"
   ]
 }
