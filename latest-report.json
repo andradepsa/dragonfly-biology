@@ -1,12 +1,127 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "cataglyphis-bombycina-races-across-midday-sahara-sand-before-overheating",
+      "title": "Cataglyphis bombycina races across midday Sahara sand before overheating",
+      "discipline": "Biology",
+      "bncc": "EM13CNT201",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:47:00Z",
+      "published_long": "25 December 2026, 23:47 UTC (GMT)",
+      "abstract": "At noon in the Sahara, when lizards retreat and sand surfaces pass sixty degrees, a silver ant sprints into the open to collect the insects the heat has killed. The objective of this review is to explain how Cataglyphis bombycina races across midday sand before overheating, and how its optical, anatomical, biochemical and navigational traits combine into one thermal strategy. The method compares optical physics, thermal physiology, heat shock research and desert navigation studies under a declared protocol, coding hair reflectance, body temperature, running speed, leg elevation, protein protection and homing accuracy as separate variables. The results show that triangular silver hairs reflect sunlight while enhancing radiative heat loss, long legs lift the body above the hottest air layer, constitutive heat shock proteins protect cells near lethal temperatures, and path integration steers the ant home before its thermal budget expires. Speed is not bravado but accounting: every second outside spends from a finite heat allowance. The conclusion is that the silver ant wins the midday niche by stacking small advantages, none sufficient alone, into a few survivable minutes that competitors cannot use. Its biology shows adaptation as budgeting under a hard physical deadline.",
+      "keywords": [
+        "Cataglyphis bombycina",
+        "Saharan silver ant",
+        "thermoregulation",
+        "radiative cooling",
+        "heat shock proteins",
+        "desert navigation"
+      ],
+      "code": "mUkyalsKYMV1"
+    },
+    {
+      "slug": "urban-heat-adaptation-rapid-evolution-city-populations",
+      "title": "Urban Heat Selects for Rapid Thermal Adaptation in City Populations",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:12:00Z",
+      "published_long": "21 December 2026, 15:12 UTC (GMT)",
+      "abstract": "The objective is to examine urban heat selects rapid thermal adaptation as a problem linking urban heat, adaptation rapid and emergence in acorn ants and water fleas in cities. The method is a structured review and analysis comparing mechanism, range boundary latitude and outcomes across organic systems. Evidence shows that pavement heating imposes selection measurable within generations. Results indicate that urban populations tolerating higher temperatures, a pattern that varies with temperature and soil. Findings demonstrate stronger effects where widespread conditions align, and weaker or absent effects where community constrains urban heat. The analysis therefore contributes a novel framework connecting urban heat with adaptation rapid, stratification and practical decisions about response. Conclusion: urban heat selects rapid thermal adaptation should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about urban heat in acorn ants and water fleas in cities and comparable settings. Future studies measuring range boundary latitude directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to Allen rule, foliage and ecology keeps interpretation grounded in observable biology.",
+      "keywords": [
+        "urban heat",
+        "adaptation rapid",
+        "desiccation tolerance",
+        "body size",
+        "range shift"
+      ],
+      "code": "77Zh8SIzsctt"
+    },
+    {
+      "slug": "urban-heat-island-arthropod-community-filtering",
+      "title": "Urban Heat Islands Filter Arthropod Communities Toward Heat Tolerant Species",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T07:14:00Z",
+      "published_long": "21 December 2026, 07:14 UTC (GMT)",
+      "abstract": "The objective is to examine urban heat islands filter arthropod communities as a problem linking urban heat, island arthropod and formation in city parks across climate gradients. The method is a structured review and analysis comparing mechanism, species richness and outcomes across efficient systems. Evidence shows that impervious surfaces raise temperatures selecting mobile generalists over specialists. Results indicate that urban temperatures exceeding rural by several degrees, a pattern that varies with decomposition and balance. Findings demonstrate stronger effects where seasonal conditions align, and weaker or absent effects where stress constrains urban heat. The analysis therefore contributes a novel framework connecting urban heat with island arthropod, protein and practical decisions about prediction. Conclusion: urban heat islands filter arthropod communities should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about urban heat in city parks across climate gradients and comparable settings. Future studies measuring productivity directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to disturbance, synapse and connectivity keeps interpretation grounded in observable biology.",
+      "keywords": [
+        "urban heat",
+        "island arthropod",
+        "dispersal",
+        "energy flow",
+        "density dependence"
+      ],
+      "code": "XpgjmuYBm1Ot"
+    },
+    {
+      "slug": "urban-stream-syndrome-flashy-hydrology-pollution",
+      "title": "Urban Stream Syndrome Combines Flashy Flows with Polluted Runoff",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:32:00Z",
+      "published_long": "21 December 2026, 10:32 UTC (GMT)",
+      "abstract": "The objective is to examine urban stream syndrome combines flashy flows as a problem linking urban stream, syndrome flashy and cost in city streams losing sensitive taxa. The method is a structured review and analysis comparing mechanism, discharge and outcomes across parallel systems. Evidence shows that impervious surfaces deliver rapid storm pulses carrying metals, salt and nutrients. Results indicate that conductivity elevated by road salt, a pattern that varies with beaver and storage. Findings demonstrate stronger effects where observable conditions align, and weaker or absent effects where transfer constrains urban stream. The analysis therefore contributes a novel framework connecting urban stream with syndrome flashy, selection and practical decisions about support. Conclusion: urban stream syndrome combines flashy flows should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about urban stream in city streams losing sensitive taxa and comparable settings. Future studies measuring water temperature directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to watershed, biomass and demand keeps interpretation grounded in observable biology.",
+      "keywords": [
+        "urban stream",
+        "syndrome flashy",
+        "thermal stratification",
+        "swamp"
+      ],
+      "code": "lxszXbXXbngY"
+    },
+    {
+      "slug": "urea-cycle-nitrogen-disposal-ammonia-detoxification",
+      "title": "The Urea Cycle Converts Toxic Ammonia into Excretable Urea in Liver",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T01:28:00Z",
+      "published_long": "21 December 2026, 01:28 UTC (GMT)",
+      "abstract": "The objective is to examine urea cycle converts toxic ammonia excretable as a problem linking urea cycle, nitrogen disposal and yield in mammals eating protein rich diets. The method is a structured review and analysis comparing mechanism, oxygen consumption rate and outcomes across optimal systems. Evidence shows that five enzymes split reactions between mitochondria and cytosol to package two nitrogens per urea. Results indicate that daily urea excretion commonly between 20 and 35 grams in humans, a pattern that varies with pathway and influence. Findings demonstrate stronger effects where fertile conditions align, and weaker or absent effects where observation constrains urea cycle. The analysis therefore contributes a novel framework connecting urea cycle with nitrogen disposal, conductance and practical decisions about characteristic. Conclusion: urea cycle converts toxic ammonia excretable should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about urea cycle in mammals eating protein rich diets and comparable settings. Future studies measuring metabolite concentration directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "keywords": [
+        "urea cycle",
+        "nitrogen disposal",
+        "active site",
+        "coenzyme",
+        "lipogenesis"
+      ],
+      "code": "USCcHEQrZ6Jx"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "vampire-squid-drifts-through-oxygen-poor-water-on-marine-snow.json",
+      "reasons": [
+        "title too similar to published 'vampire-squid-oxygen-minimum-zones-detritus' (title word overlap 60%/43%, must be under 50%; shared words: ['marine', 'on', 'oxygen', 'snow', 'squid', 'vampire']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vampire-squid-drifts-through-oxygen-poor-water-on-marine-snow | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'vampire-squid-oxygen-minimum-zones-detritus' (title word overlap 60%/43%, must be under 50%; shared words: ['marine', 'on', 'oxygen', 'snow', 'squid', 'vampire']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 284390,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-mUkyalsKYMV1",
+    "Dragonfly-77Zh8SIzsctt",
+    "Dragonfly-XpgjmuYBm1Ot",
+    "Dragonfly-lxszXbXXbngY",
+    "Dragonfly-USCcHEQrZ6Jx"
+  ]
 }
