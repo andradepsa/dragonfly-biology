@@ -1,12 +1,58 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "formaldehyde-from-new-bedroom-furniture-fades-as-windows-open-each-morning",
+      "title": "Formaldehyde from new bedroom furniture fades as windows open each morning",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:29:00Z",
+      "published_long": "26 December 2026, 02:29 UTC (GMT)",
+      "abstract": "Formaldehyde from new bedroom furniture fades as windows open each morning, yet the first weeks beside a fresh wardrobe, laminate desk or glued headboard can expose a sleeper for eight uninterrupted hours. The objective of this review is to trace formaldehyde from urea formaldehyde resins in pressed wood to indoor air, nasal and eye irritation, airway responsiveness and the long debate over cancer risk at residential concentrations. The method reviews emission chamber studies, indoor air guidelines, toxicology and ventilation research, separating source strength, temperature, humidity, room volume and air exchange from the symptoms people attribute to a new smell. The result is a decay curve with behaviour attached, because emissions fall fastest early, rise again in hot humid weather and drop sharply when windows, exhaust fans or low emission materials interrupt accumulation beside the bed. Evidence supports source selection and ventilation as primary controls, while houseplants and fragranced sprays contribute little at realistic room scale. The conclusion is that a healthy bedroom begins before purchase, with certified low emission boards, airing new furniture outside sleeping space and morning ventilation treated as a biological dose decision rather than housekeeping taste.",
+      "keywords": [
+        "formaldehyde",
+        "bedroom furniture",
+        "indoor air",
+        "ventilation",
+        "respiratory irritation",
+        "emission decay"
+      ],
+      "code": "8mTsMOlURd5S"
+    },
+    {
+      "slug": "peeling-lead-paint-dust-settles-on-classroom-floors-where-toddlers-crawl",
+      "title": "Peeling lead paint dust settles on classroom floors where toddlers crawl",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:31:00Z",
+      "published_long": "26 December 2026, 02:31 UTC (GMT)",
+      "abstract": "Peeling lead paint dust settles on classroom floors where toddlers crawl, turning window friction, chipped skirting boards and ordinary hand to mouth behaviour into a daily dose of a cumulative neurotoxicant. The objective of this review is to explain how lead leaves old paint, concentrates in settled dust, enters a small child through fingers, toys and food, and interferes with synapse formation, haem synthesis and attention during sensitive developmental windows. The method reviews cohort epidemiology, toxicokinetics, classroom exposure studies and hazard control guidance, comparing blood lead levels, dust loading measures, nutritional modifiers and remediation methods. The result is a prevention hierarchy with no safe threshold for neurodevelopmental effects, because even low blood lead concentrations associate with measurable losses in cognition and behaviour at population scale, while dry scraping and careless renovation can raise dust lead far above the peeling paint that prompted repair. Evidence favours wet cleaning, paint stabilisation, window replacement, soil cover and blood lead surveillance joined to source removal rather than advice alone. The conclusion is that protecting toddlers means treating classroom dust as a biological exposure route, auditing old paint before it flakes and funding remediation that does not scatter the hazard it removes.",
+      "keywords": [
+        "lead paint",
+        "classroom dust",
+        "toddler exposure",
+        "neurodevelopment",
+        "blood lead",
+        "paint remediation"
+      ],
+      "code": "EhYhV5jHEhKF"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 100101,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-8mTsMOlURd5S",
+    "Dragonfly-EhYhV5jHEhKF"
+  ]
 }
