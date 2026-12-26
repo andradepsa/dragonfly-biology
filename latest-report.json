@@ -1,58 +1,35 @@
 {
   "approved": [
     {
-      "slug": "frogfish-lure-prey-with-a-living-fishing-rod-above-a-camouflaged-mouth",
-      "title": "Frogfish lure prey with a living fishing rod above a camouflaged mouth",
+      "slug": "vaccine-adjuvant-toll-like-receptor-activation",
+      "title": "Adjuvants Activate Pattern Recognition Receptors to Strengthen Vaccine Memory",
       "discipline": "Biology",
-      "bncc": "EM13CNT201",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:58:00Z",
-      "published_long": "25 December 2026, 23:58 UTC (GMT)",
-      "abstract": "Frogfish lure prey with a living fishing rod above a camouflaged mouth, turning a sedentary reef body into an ambush trap. The objective of this review is to explain how camouflage, illicium and esca lure, visual tracking and ultrafast suction feeding evolved as one deception system. The method compares feeding kinematics, molecular phylogeny, camouflage observations, genome resources and species descriptions, coding lure form, strike speed, colour change, locomotion and reproduction. The results show a first dorsal spine transformed into a rod, species specific bait, a strike as fast as six milliseconds, and colour change that can match even bleached coral. Evidence indicates phylogeny links geography and reproductive life history across frogfish clades. The conclusion is that frogfish deception succeeds by controlling prey attention, not by chasing prey. Sedentary life, habitat dependence and collection pressure are the costs of that specialisation in changing reef habitats where sponge, rubble and prey traffic must remain intact.",
+      "published_at": "2026-12-21T05:02:00Z",
+      "published_long": "21 December 2026, 05:02 UTC (GMT)",
+      "abstract": "The objective is to examine adjuvants activate pattern recognition receptors strengthen as a problem linking vaccine adjuvant, toll like and element in modern subunit vaccines needing help. The method is a structured review and analysis comparing mechanism, neutralisation potency and outcomes across nutrient systems. Evidence shows that microbial mimics mature dendritic cells improving antigen presentation and germinal centre output. Results indicate that adjuvants reducing required antigen dose several fold, a pattern that varies with major histocompatibility complex and advantage. Findings demonstrate stronger effects where urban conditions align, and weaker or absent effects where development constrains vaccine adjuvant. The analysis therefore contributes a novel framework connecting vaccine adjuvant with toll like, tissue and practical decisions about relationship. Conclusion: adjuvants activate pattern recognition receptors strengthen should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about vaccine adjuvant in modern subunit vaccines needing help and comparable settings. Future studies measuring cytokine concentration directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to cytokine, conjugation and ecology keeps interpretation grounded in observable biology.",
       "keywords": [
-        "frogfish",
-        "illicium and esca",
-        "aggressive mimicry",
-        "camouflage",
-        "suction feeding",
-        "Antennariidae"
+        "vaccine adjuvant",
+        "toll like",
+        "T cell",
+        "B cell",
+        "allergy"
       ],
-      "code": "c1CYxmx3Gl0d"
-    },
-    {
-      "slug": "pyrosome-colonies-drift-as-glowing-tubes-through-open-ocean-water",
-      "title": "Pyrosome colonies drift as glowing tubes through open ocean water",
-      "discipline": "Biology",
-      "bncc": "EM13CNT105",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:56:00Z",
-      "published_long": "25 December 2026, 23:56 UTC (GMT)",
-      "abstract": "Pyrosome colonies drift as glowing tubes through open ocean water, filtering plankton and moving carbon between surface and deep sea. The objective of this review is to explain how colonial organisation, vertical migration, fecal pellets and carcass falls make pyrosomes significant in biogeochemical cycles. The method compares global synthesis, northeast Pacific bloom studies, Cabo Verde carbon pump research and benthic consumption evidence, coding feeding, migration, reproduction, predation and export. The results show colonies of thousands of zooids that bloom rapidly, migrate vertically each day, transport fecal carbon below the mixed layer and deposit carcasses eaten by benthic animals. Evidence indicates strong but episodic export, with bloom causes and food web effects still uncertain. The conclusion is that pyrosomes are neither jellyfish curiosities nor simple carbon saviours. They are pulsed biological pumps whose importance depends on productivity, temperature and timing in each ocean region and season, which makes gelatinous aware monitoring essential for fisheries and carbon budgets alike.",
-      "keywords": [
-        "pyrosome colonies",
-        "Pyrosoma atlanticum",
-        "biological carbon pump",
-        "vertical migration",
-        "fecal pellets",
-        "jelly falls"
-      ],
-      "code": "692u6jZ4cZIo"
+      "code": "00xmffv3K8Ce"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98989,
+  "batch_inbox_bytes": 47432,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-c1CYxmx3Gl0d",
-    "Dragonfly-692u6jZ4cZIo"
+    "Dragonfly-00xmffv3K8Ce"
   ]
 }
