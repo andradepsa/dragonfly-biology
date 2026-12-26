@@ -1,36 +1,43 @@
 {
   "approved": [
     {
-      "slug": "bettongs-dig-for-truffles-and-spread-fungal-spores-through-forest-soil",
-      "title": "Bettongs dig for truffles and spread fungal spores through forest soil",
+      "slug": "thiomargarita-giant-bacterium-nitrate-vacuole-storage",
+      "title": "Giant Thiomargarita Cells Store Nitrate in Vacuoles to Oxidise Sulphide",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T07:00:00Z",
-      "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "Bettongs dig for truffles and spread fungal spores through forest soil because underground fungi trade food for animal transport to new tree roots. The objective of this review is to explain bettong digging and spore dispersal as an integrated ecosystem service linking smell, consumption, gut passage, soil pits and seedling benefit. The method is a structured synthesis of mycophagy research, fungal ecology, Australian mammal decline history and soil engineering studies, coding evidence by detection, consumption, dispersal, soil turnover and plant benefit. The result is a small marsupial whose nightly foraging moves viable spores, traps litter and water in pits and helps seedlings gain mycorrhizal partners. Evidence from reintroduction and comparative digging mammal studies shows function returning when animals survive, while predators, fire and fragmentation threaten the courier. The conclusion is that restoring bettongs can restart below ground connections that tree planting alone cannot, provided shelter, food and predator management align.",
+      "published_at": "2026-12-24T19:38:00Z",
+      "published_long": "24 December 2026, 19:38 UTC (GMT)",
+      "abstract": "The objective is to examine giant thiomargarita cells store nitrate vacuoles as a problem linking thiomargarita giant, bacterium nitrate and category in Thiomargarita namibiensis pearls in Namibian shelf sediments. The method is a structured review and analysis comparing mechanism, biofilm biomass and outcomes across curious systems. Evidence shows that a huge central vacuole holds nitrate while cytoplasm oxidises sulphide at the sediment interface. Results indicate that cells visible to the naked eye reach several hundred micrometres across, a pattern that varies with virulence and community. Findings demonstrate stronger effects where visible conditions align, and weaker or absent effects where population constrains thiomargarita giant. The analysis therefore contributes a novel framework connecting thiomargarita giant with bacterium nitrate, grazing and practical decisions about susceptibility. Conclusion: giant thiomargarita cells store nitrate vacuoles should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about thiomargarita giant in Thiomargarita namibiensis pearls in Namibian shelf sediments and comparable settings. Future studies measuring generation time directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
       "keywords": [
-        "bettongs",
-        "truffles",
-        "fungal spores",
-        "forest soil",
-        "mycophagy",
-        "soil engineering"
+        "thiomargarita giant",
+        "bacterium nitrate",
+        "yeast",
+        "growth rate"
       ],
-      "code": "itLaVhB1zPCh"
+      "code": "jnk4FcSp8fO8"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "biology-mutation-reproduction-study-groups-theory-and-application-96.json",
+      "reasons": [
+        "title too similar to published 'biology-immunology-reproduction-examination-preparation-theory-and-application-92' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'application', 'in', 'reproduction', 'theory']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'biology-immunology-reproduction-examination-preparation-theory-and-application-92' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-mutation-reproduction-study-groups-theory-and-application-96 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biology-immunology-reproduction-examination-preparation-theory-and-application-92' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'application', 'in', 'reproduction', 'theory']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'biology-immunology-reproduction-examination-preparation-theory-and-application-92' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49377,
+  "batch_inbox_bytes": 98080,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-itLaVhB1zPCh"
+    "Dragonfly-jnk4FcSp8fO8"
   ]
 }
