@@ -1,34 +1,36 @@
 {
   "approved": [
     {
-      "slug": "venom-gland-snake-toxin-target-specificity",
-      "title": "Snake Venom Toxins Target Specific Ion Channels and Clotting Factors",
+      "slug": "hammer-orchids-trick-male-wasps-into-pollinating-with-a-false-female-flower",
+      "title": "Hammer orchids trick male wasps into pollinating with a false female flower",
       "discipline": "Biology",
-      "bncc": "",
-      "article_type": "theoretical",
+      "bncc": "EM13CNT201",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T03:40:00Z",
-      "published_long": "21 December 2026, 03:40 UTC (GMT)",
-      "abstract": "The objective is to examine snake venom toxins target specific channels as a problem linking venom gland, snake toxin and climate in cone snails and vipers evolving distinct arsenals. The method is a structured review and analysis comparing mechanism, body temperature and outcomes across global systems. Evidence shows that gene duplication diversified toxin families that immobilise prey and begin digestion. Results indicate that venom composition varying geographically within species, a pattern that varies with acclimation and estimate. Findings demonstrate stronger effects where potential conditions align, and weaker or absent effects where climate constrains venom gland. The analysis therefore contributes a novel framework connecting venom gland with snake toxin, sessile and practical decisions about competition. Conclusion: snake venom toxins target specific channels should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about venom gland in cone snails and vipers evolving distinct arsenals and comparable settings. Future studies measuring heart rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to homeostasis, heterotroph and potential keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-26T00:43:00Z",
+      "published_long": "26 December 2026, 00:43 UTC (GMT)",
+      "abstract": "A male wasp that tries to mate with a flower and leaves carrying pollen has been deceived with unusual precision. The objective of this review is to examine how hammer orchids trick male wasps into pollinating with a false female flower, and what that deception reveals about coevolution between orchids and thynnine wasps in Australia. The method reviews chemical, behavioural and evolutionary evidence, coding claims by whether they rest on field observation, scent analysis, pollinator experiments or comparative inference across sexually deceptive orchids. The results show that Drakaea orchids combine a hinged labellum, female like scent compounds and precise mechanical positioning, so a grasping male wasp is swung against the column and receives or deposits pollinia. Evidence also shows costs, because deception works only while real females remain the more reliable signal and wasp learning stays limited. The conclusion is that hammer orchids pollinate by exploiting male mating behaviour rather than offering rewards, and protecting their wasp pollinators and fire prone habitats protects the whole interaction. Such a system offers an original model for teaching sexual deception, specificity and coevolution.",
       "keywords": [
-        "venom gland",
-        "snake toxin",
-        "adaptation",
-        "torpor"
+        "Drakaea hammer orchid",
+        "sexual deception",
+        "thynnine wasp pollinator",
+        "pollinia transfer",
+        "coevolution",
+        "orchid conservation"
       ],
-      "code": "bpE9aS5NzZtP"
+      "code": "3YDHIwkNJhnL"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47176,
+  "batch_inbox_bytes": 50041,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bpE9aS5NzZtP"
+    "Dragonfly-3YDHIwkNJhnL"
   ]
 }
