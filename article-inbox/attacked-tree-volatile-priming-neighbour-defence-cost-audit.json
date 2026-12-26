@@ -1,0 +1,284 @@
+{
+  "title": "A Warning on the Wind: Auditing Volatile Priming, Neighbour Defence and Its Cost in Attacked Trees",
+  "slug": "attacked-tree-volatile-priming-neighbour-defence-cost-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT101",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T23:37:12Z",
+  "article_type": "theoretical",
+  "abstract": "When insects attack a tree, airborne chemicals can prepare undamaged neighbours before herbivores arrive. The objective of this article is to audit volatile priming, neighbour defence and its cost in attacked trees. It asks when listening to a damaged neighbour pays, and when the warning is only an expensive false alarm. The method reviews landmark experiments and meta-analytic evidence on herbivore-induced plant volatiles. It then runs a declared teaching budget through attack probability, standby cost, distance and timing scenarios. Results show that priming is cheapest only inside a window of risk. In the model, priming beats doing nothing once attack probability passes about 17 percent. Full permanent defence wins only when attack is frequent and standby costs are high. Distance, wind, receiver identity and eavesdropping herbivores can erase the benefit entirely. The conclusion is that neighbour warning is real but conditional. Plants gain most by treating volatiles as a cue about risk, not as a command to defend at any price.",
+  "keywords": [
+    "plant volatiles",
+    "priming",
+    "neighbour defence",
+    "herbivory",
+    "cost-benefit audit"
+  ],
+  "classification": [
+    "Plant Ecology",
+    "Chemical Ecology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A caterpillar chewing one tree changes the air around its neighbours. Damaged leaves release volatile organic compounds, small molecules that evaporate and drift downwind [1,2]. An undamaged neighbour exposed to that plume may later resist herbivores better than an unexposed plant [3,4]. Popular accounts call this a warning, as if trees deliberately alert one another. That story is attractive, but it hides the harder biological problem. Defence is not free, warnings can be wrong, and the sender may gain nothing from helping a competitor.\n\nThe question of this article is therefore economic as much as chemical. When does volatile priming pay for the receiving tree? Priming means a plant prepares its defence machinery without fully switching it on [5,6]. Upon a later attack, the primed plant responds faster or more strongly. The preparation itself still costs resources, however small. If no herbivore follows, that investment is wasted. If attack is certain, waiting may be worse than defending immediately.\n\nThis trade-off explains why the literature long remained controversial. Early reports of communication between damaged and undamaged trees were criticised for weak replication [1,7]. Later, better replicated studies and a meta-analysis of 48 studies found overall support for increased resistance after exposure to damaged neighbours [7]. Yet effects were stronger in laboratory and crop settings than in field studies of undomesticated plants [7]. That pattern is exactly what a cost audit predicts. Controlled settings raise signal reliability and remove many competing costs.\n\nThree distinctions keep the discussion honest. First, a cue is information a receiver uses, whatever the emitter intended. A signal, in the strict evolutionary sense, evolved because it changes receiver behaviour to the emitter benefit [8,9]. Most plant volatile evidence proves cue use by receivers. It does not by itself prove that emitters evolved to warn neighbours. Second, induced resistance is not the same as fitness. A leaf that loses less tissue may still grow slower or set fewer seeds. Third, priming is not full induction. Confusing the standby state with the full response exaggerates both benefit and cost [6,10].\n\nThe contribution here is a new framework that joins those distinctions to simple arithmetic. The article reviews what experiments establish about emission, perception and resistance [2,3,4,5]. It then audits the receiver decision with a declared teaching budget. Attack probability, standby cost, signal distance and response timing are varied one at a time. The numbers are invented for teaching and are labelled as such throughout. Their role is to reveal thresholds, not to measure any real forest.\n\nThat modesty matters because real trees differ enormously. Sagebrush, lima bean, maize, tobacco and poplar all appear in the classic experiments [2,4,5]. Their volatiles, herbivores, growing seasons and neighbours are not interchangeable. A threshold estimated for a crop seedling cannot be pasted onto a mature forest tree. What can travel between systems is the structure of the decision. Every receiver must balance expected loss against preparation cost under uncertainty.\n\nThe article also asks who else is listening. Herbivores can use plant volatiles to find food, and predators and parasitoids use them to find herbivores [3,9]. A plume that prepares a neighbour may therefore attract enemies of the attacker, which helps both plants. It may also reveal a stressed plant to further attackers. Eavesdropping turns a private warning into a public broadcast. Any audit that counts only the neighbour benefit will overstate the case for emission.\n\nFor school biology, the topic connects levels of organisation that are often taught apart. Molecules leave a leaf, cross the air, enter another leaf and alter gene expression [2,11]. Those cellular changes alter herbivore growth, which can alter plant competition in a community. The same event is chemistry, physiology, ecology and evolution at once. Keeping the cost ledger visible prevents the story from shrinking into a slogan about talking trees.\n\nA concrete scene shows why thresholds matter more than slogans. Imagine two neighbouring trees at the edge of a clearing in early spring. One is attacked by a first wave of caterpillars, and its plume drifts to the second tree for two days. If the caterpillars then move across, priming may save a large share of the second canopy. If birds remove the caterpillars instead, the second tree paid for readiness against an enemy that never arrived. Both outcomes are compatible with the same chemistry. Only their frequencies decide whether sensitivity is favoured [8,7].\n\nSeasonality sharpens that gamble. Young leaves are valuable, poorly defended and rich in nitrogen, so early attack is especially costly. Later in the season, tougher leaves and stored reserves change both loss and preparation cost. A warning in spring therefore carries a different value from the same warning in late summer. Herbivore generations also arrive in pulses rather than as a steady rain. A receiver tuned to average risk may still be caught unprepared by the one pulse that matters. The audit uses a seasonal probability for clarity, but the underlying risk is lumpy in time [10,9]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Herbivore-induced plant volatiles are a diverse chemical mixture. Green leaf volatiles appear within minutes of tissue damage, from membrane lipids broken during chewing [12]. Terpenes, benzenoids and other compounds follow over hours, often after jasmonate signalling inside the damaged plant [6,9]. The blend therefore carries timing information. A sudden burst says that damage is happening now. A sustained terpene plume says that feeding has continued and the plant has mounted a response. Receivers that distinguish blends can infer more than the mere presence of damage [9,11].\n\nThe modern field began with a striking claim and a sceptical response. Baldwin and Schultz reported rapid chemical changes in undamaged poplar and maple seedlings near damaged neighbours [1]. Critics noted small samples and possible alternative explanations, such as shared air handling artefacts. That dispute set standards that later work had to meet. Replicated designs, clean-air controls and direct herbivore assays became the price of belief [7]. The controversy was productive, because it forced the field to separate chemistry from wishful interpretation.\n\nMechanistic evidence strengthened the case considerably. Arimura and colleagues showed that volatiles from herbivore-infested lima bean leaves activated defence genes in undamaged leaves [2]. The receiver was not merely smelling damage in a vague sense. Specific genes in defence pathways changed their expression after exposure. Engelberth and colleagues then showed that airborne signals from damaged maize primed neighbouring plants against later herbivore attack [4]. Primed plants produced more defence-related volatiles when subsequently challenged. The sequence, exposure first and stronger response later, is the operational signature of priming [5,10].\n\nTon and colleagues extended that logic to direct and indirect resistance in maize [5]. Airborne signals from herbivore-damaged plants boosted both the receiver own defences and its attraction of parasitoid wasps. That dual effect matters for the cost ledger. A receiver may gain protection partly by paying for its own chemistry. It may also gain by recruiting enemies that remove the herbivore. The second route can protect tissue without the receiver producing every defensive compound itself [3,5].\n\nKessler and Baldwin demonstrated the ecological reality of indirect defence in wild tobacco [3]. Volatiles released after herbivore feeding attracted predators that reduced herbivore damage in nature. Their study concerned the emitter benefit, not neighbour warning. Still, it shows why emission can evolve without any altruism toward neighbours. If the plume summons bodyguards for the emitter, neighbour eavesdropping is a side effect. Heil and Karban developed exactly this evolutionary caution [8]. They argued that airborne communication claims must identify who benefits and why emission is maintained.\n\nPriming theory explains why a standby state can be favoured over permanent defence. Frost and colleagues described priming as getting ready for a different battle, with modest costs before attack and amplified responses after it [10]. Heil and Ton likewise emphasised long-distance signalling within and between plants [6]. A primed plant may accumulate inactive signalling proteins or keep defence genes poised. The expensive final products, such as toxins and proteinase inhibitors, are produced mainly when attack confirms the warning. That architecture limits false-alarm losses while shortening response time [6,10].\n\nMeta-analysis gives the broadest empirical summary. Karban, Yang and Edwards collected 48 well-replicated studies of volatile communication and herbivory [7]. Resistance generally increased in plants exposed to volatiles from damaged neighbours. Early unreplicated studies were more variable and showed weaker evidence. Laboratory, greenhouse and crop studies showed stronger effects than field studies on undomesticated species [7]. That gradient warns against quoting a single average effect for all forests. It also suggests that background variation, distance and competing stresses dilute the phenomenon outdoors.\n\nRecent reviews refine the vocabulary of cues and signals. Ninkovic, Markovic and Rensing stress that receiver responses depend on volatile identity, dose, timing and plant state [9]. A compound that primes one species may alter growth or competition in another. Meents and Mithofer ask whether volatile damage-associated molecular patterns act as a general alarm language [11]. Their caution is that shared chemistry does not guarantee shared meaning. Ameye and colleagues, reviewing green leaf volatiles, likewise found context-dependent production and effects [12]. The receiver interprets a plume through its own physiology and history.\n\nCosts enter this theory at several points. Producing volatiles costs carbon and energy for the emitter, though amounts are often small beside photosynthesis. Receiving and priming cost the neighbour protein synthesis and regulatory attention. Full induction diverts resources from growth and reproduction, a classic defence trade-off [10,8]. There is also an information cost. Responding to every distant or irrelevant plume means paying standby costs repeatedly. Selection should therefore tune sensitivity to the reliability of the cue and the local probability of attack [8,9].\n\nRelatedness and identity can change the calculation further. A neighbour that is a clone or close relative shares genes with the emitter. Warning such a neighbour could raise inclusive fitness even without direct repayment. A neighbour that is a strong competitor is a different audience. Helping it resist herbivores may intensify shading and root competition later. Experiments on sagebrush show that receiver responses can depend on neighbour identity and familiarity. The general lesson is that a plume has no single value. Its value depends on who receives it, who else hears it, and what happens next [8,9].\n\nWithin-plant signalling provides an important alternative explanation for emission. A large tree is not a single well-mixed unit, and vascular signals between distant branches can be slow. Volatiles travelling through air may coordinate defence between branches of the same crown faster than internal transport [6]. In that case, the intended receiver is another part of the emitter itself. Neighbours that respond are intercepting a message addressed elsewhere. This explanation requires no altruism and no warning function. It also predicts that emission should occur even when no neighbour is present, which is testable [6,8].\n\nJasmonate signalling links the airborne and internal stories. Chewing activates jasmonate pathways in damaged tissue, which regulate many defence genes and volatile production [6,10]. A primed receiver may keep components of that pathway poised for faster activation. The standby cost is then the cost of maintaining poised machinery. The benefit is a shorter lag before toxins, digestibility reducers or volatile recruitment reach effective levels. Measuring that lag directly is crucial, because final defence levels alone can hide the priming advantage. Two plants may reach the same peak defence, yet the faster one loses far less tissue [4,5,10].\n\nBlend specificity adds another layer of information. Green leaf volatiles signal fresh mechanical damage from many causes, including wind and hail [12]. Herbivore-specific blends, shaped by oral secretions and feeding pattern, carry narrower meaning. A receiver that responds to every green leaf volatile burst pays for many false alarms. A receiver that waits for a specific herbivore blend risks responding late. Meents and Mithofer discuss whether shared damage molecules could form a common alarm vocabulary [11]. The trade-off between speed and specificity is familiar from animal alarm calls, and plants face the same statistical problem [9,11]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit in three steps, combining review, model and sensitivity analysis. First, the article selects landmark sources by explicit criteria. Inclusion required a primary experiment, a meta-analysis or a peer-reviewed synthesis on herbivore-induced volatiles. Exclusion removed popular accounts, unreplicated claims without later support and studies of belowground signalling alone. The source set spans the first tree experiments, gene-expression evidence, priming demonstrations and recent reviews [1,2,4,5,7,9]. This selection is purposive rather than exhaustive, and that limit is declared.\n\nSecond, the receiver decision is reduced to a transparent teaching budget. A leaf canopy is assigned 100 resource units for a season. Full defence costs 12 units, priming standby costs 2 units, and completing induction after attack costs a further 8 units. An unprepared plant loses 30 units of tissue value if attacked. A fully defended or successfully primed plant loses 10 units instead. These are declared invented values, chosen for round arithmetic and plausible ordering. They are not measurements from any species in the cited literature [6,10,7].\n\nThree strategies are compared under the same attack probability. The first strategy never prepares and pays only the expected tissue loss. The second strategy primes after a neighbour warning and completes induction only if attacked. The third strategy maintains full defence all season regardless of warnings. Expected cost is defence spending plus probability-weighted loss, the standard accounting for decisions under risk. Comparing expected costs identifies which strategy is cheapest at each attack probability. Break-even points are solved algebraically and reported with their assumptions.\n\nThird, the analysis varies one assumption at a time. Standby cost rises from 2 to 6 units to represent expensive preparation or repeated false alarms. Signal strength is diluted with distance by a declared halving rule. Response timing is examined through the loss avoided when priming shortens induction lag. Eavesdropping and competitor effects are treated qualitatively, because credible universal numbers do not exist. Each sensitivity test asks the same question. Does the ranking of strategies survive a plausible change, or was it an artefact of the first numbers?\n\nSeveral checks guard against overclaiming. Every empirical statement is tied to a cited source, and invented values are labelled in text, tables and equations. No fitness claim is made from resistance data alone, following the caution in the evolutionary literature [8,7]. Cue and signal language is kept distinct throughout the analysis [9]. Where the literature disagrees or effects shrink in the field, that shrinkage is reported rather than averaged away [7]. The model is therefore an audit tool, not a substitute for field measurement.\n\nThe protocol also states what would falsify its conclusions. If priming standby costs were routinely near zero, priming would dominate at almost any attack probability. If primed responses were no faster than unprimed ones, the benefit term would collapse. If field receivers rarely changed resistance after realistic plumes, the meta-analytic average would not support the framework [7]. If herbivores consistently used primed neighbours as easier targets, eavesdropping would reverse the sign. Naming these failure modes keeps the argument testable.\n\nData for the review step come only from the cited published sources. No new plants, animals or human participants were studied. Calculations were performed directly from the declared values and can be checked by hand. Tables report the scenario inputs beside the outputs, so a reader can recompute every line. That reproducibility is the point of the exercise. A student who distrusts an assumption can substitute a better local value and rerun the comparison in minutes.\n\nA worked example fixes the arithmetic before any interpretation. At 25 percent attack probability, never preparing costs 7.5 units in expectation. Priming costs 2 units plus one quarter of 18 units, giving 6.5 units. Full defence costs 12 units plus one quarter of 10 units, giving 14.5 units. Priming is therefore cheapest, but only by one unit against doing nothing. At 10 percent attack probability, the ranking flips and doing nothing costs 3.0 units against 3.8 for priming. Small changes in risk near the threshold thus change the recommended strategy, which is why local risk estimation matters [10,7].\n\nThe distance scenario uses the same discipline of declared simplicity. Halving at each doubling of distance is not a physical law for turbulent plumes. Real plumes meander, break into filaments and depend on canopy structure and thermal currents. The scenario exists to show how a threshold converts gradual dilution into a sharp effective range. Above the threshold, the receiver responds; below it, the warning is functionally absent. Field studies should therefore measure exposure at the receiver leaf, not merely distance from the emitter. Wind records during exposure are part of the data, not a meteorological extra [6,9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a window, not a universal endorsement of listening. With standby cost at 2 units, priming beats doing nothing once attack probability exceeds about 17 percent. Below that risk, expected tissue loss is smaller than the certain cost of preparation. A tree in a quiet season should ignore most distant warnings. Above that threshold, the same warning becomes valuable insurance. The threshold itself is the finding, because it converts a vague claim about communication into a testable condition [10,7].\n\nPermanent full defence performs surprisingly poorly in the baseline budget. It costs 12 units before any herbivore arrives, then still loses 10 units when attacked. Priming pays 2 units upfront and completes induction only in the attack branch. Under the baseline numbers, priming remains cheaper than permanent defence at every attack probability. That result matches the theoretical appeal of priming described by Frost and colleagues [10]. Paying for readiness is cheaper than paying for the full arsenal all season. The result depends, however, on primed plants responding as effectively as permanently defended ones.\n\nRaising standby cost changes the ranking in an instructive way. If priming costs 6 units instead of 2, it beats doing nothing only above 50 percent attack probability. Permanent defence then wins once attack probability passes 75 percent. Expensive preparation therefore shrinks the priming window from both ends. Repeated false alarms have the same effect as a high standby cost. A receiver exposed to warnings every week, with attack following rarely, is paying the 6-unit version of the budget. Sensitivity to neighbours should evolve downward in such a regime [8,9].\n\nThese thresholds help interpret the meta-analytic pattern. Laboratory studies often expose receivers to strong plumes and then guarantee a herbivore challenge [7]. In budget language, they set attack probability near 100 percent after the warning. Priming then looks unambiguously beneficial, because the insurance always pays out. Field studies include receivers that are warned but never attacked, and attackers that arrive without warning. The same physiology yields a smaller average benefit once false alarms and missed warnings enter the ledger. The laboratory-field gap is therefore not necessarily a contradiction. It may be the cost structure showing through [7].\n\nDistance imposes a second filter before economics even begins. In the declared dilution scenario, signal index falls from 100 at 1 metre to 50 at 2 metres, 25 at 4 metres and about 13 at 8 metres. If the receiver threshold is 20 units, effective warning reaches roughly 6 metres. Wind direction makes that radius a plume rather than a circle. A downwind neighbour at 5 metres may receive more signal than an upwind neighbour at 2 metres. Studies that report only neighbour distance, without wind, may misclassify exposure [6,9].\n\nTiming is the third filter, and it can dominate the other two. Priming helps only if the amplified response arrives before the herbivore consumes the tissue at stake. Engelberth and colleagues showed primed maize responding more strongly after challenge, which is the required sequence [4]. If induction still takes days while a caterpillar strips a leaf in hours, readiness arrives too late. Conversely, a response shortened from days to hours protects most of the leaf. The value of priming is thus proportional to damage prevented during the lag it removes. A small speed gain on a slow herbivore may matter less than the same gain against a fast one [5,10].\n\nReceiver identity further complicates any universal threshold. Lima bean, maize, tobacco and sagebrush differ in volatile blends, defence chemistry and herbivore communities [2,3,4,5]. A receiver may respond strongly to its own species plume and weakly to a heterospecific one. Prior damage, nutrient status and age also change responsiveness. Ninkovic and colleagues emphasise that the same volatile can be a defence cue, a competition cue or background noise depending on context [9]. The audit framework accommodates that variation through its parameters. It does not pretend that one parameter set describes all receivers.\n\nEavesdropping can reverse the sign of the whole interaction. Kessler and Baldwin showed volatiles recruiting predators that protected the emitter [3]. Ton and colleagues found primed receivers also attracting parasitoids more strongly [5]. Those effects add a benefit term that the baseline budget omits. But herbivores themselves use plant volatiles to locate hosts, and a stressed neighbour may advertise vulnerability. If the plume mainly guides more herbivores to the receiver, priming must overcome a higher attack probability, not merely prepare for the original one. Public broadcasts have audiences with opposing interests [8,9].\n\nThe emitter side of the ledger remains the weakest part of warning stories. Emission certainly can benefit the emitter through indirect defence and within-plant signalling [3,6]. A volatile that coordinates defence across a large tree canopy may leak to neighbours as an unavoidable by-product. In that case, neighbour priming is eavesdropping on a private conversation. Heil and Karban argue that such explanations must be excluded before airborne warning is called an evolved signal [8]. The present audit is deliberately receiver-centred for that reason. It shows when listening pays, without claiming that speaking evolved for the listener.\n\nKinship and competition offer two routes by which emitter benefit could still arise. Warning a clone or close relative protects shared genes, so inclusive fitness can favour emission. Warning an unrelated competitor protects a rival for light and water, which selection should not favour directly. Forest structure therefore predicts patchiness in any true signalling. Clonal stands and family clusters are the places to look for emitter-selected warning. Mixed stands of unrelated competitors are where eavesdropping explanations should be the default [8]. That prediction is sharper than a blanket claim that trees talk.\n\nFor applied agriculture, the audit suggests caution and opportunity in equal measure. Priming crops with synthetic volatiles or companion plants could reduce pesticide need if attack reliably follows [5,7]. The same treatment wastes money and yield when pest pressure is low or warnings are mistimed. A grower should therefore ask for the local attack probability after the cue, not only for proof that priming exists. Green leaf volatile research shows how strongly dose and context govern outcomes [12]. Field trials that report yield, not only herbivore damage, are the evidence that matters [7,9].\n\nSeveral limitations bound these conclusions. The teaching budget compresses a season of physiology into a few round numbers. Real defence costs vary with tissue age, resource supply and the specific compounds produced. Attack probability is treated as a single seasonal value, although herbivore risk arrives in pulses. Fitness is approximated by tissue value, ignoring seed production and long-term competition. The literature base is purposive, favouring landmark systems over the full diversity of plants. Each simplification is declared so that better local data can replace it.\n\nEven with those limits, the framework yields concrete research questions. What standby cost do primed receivers actually pay in growth or seed terms? How reliable is a neighbour plume as a predictor of attack within the response window? At what distance and wind regime does receiver response fall below threshold? Do herbivores use primed neighbours differently from unprimed ones? Does emitter fitness rise when the receiver is kin rather than a competitor? Those questions follow directly from the thresholds and filters identified here [8,7,9].\n\nThe evidence, taken together, supports a conditional rather than a romantic conclusion. Volatile priming of neighbours is experimentally real across several systems [2,4,5,7]. Its value is governed by attack probability, standby cost, distance, timing and audience. Where warnings reliably precede attack, listening is cheap insurance. Where warnings are frequent, distant or false, ignoring them is the adaptive response. The tree that survives is not the one that believes every message on the wind. It is the one whose sensitivity matches the statistics of danger in its neighbourhood.\n\nFalse alarms deserve separate attention because they are easy to hide in published averages. A study that challenges every receiver after exposure cannot estimate the cost of warnings that lead nowhere. Yet in a forest, many plumes will come from attacks that end before spreading. Predators, weather, host quality and herbivore dispersal all interrupt the chain from neighbour damage to receiver attack. Each interruption lowers the reliability of the cue. Reliability, defined as the probability of attack after a warning, is the quantity selection actually sees. Reporting that conditional probability should become standard in field studies of volatile communication [8,7].\n\nMissed warnings impose the opposite error. A receiver may be attacked without any prior plume, because the herbivore arrived from far away or fed without triggering strong emission. Priming cannot help in that branch of the season. If most attacks arrive unannounced, even a cheap standby state protects against only a minority of losses. The effective benefit is the product of three terms. The warning must arrive, the receiver must respond, and the faster response must prevent damage. Weakness in any term multiplies through the whole product [4,7,9].\n\nCompetition after the herbivore episode can quietly tax the receiver gain. Suppose priming saves leaf area, but the warned neighbour then shades the emitter more heavily. From the receiver perspective, that is still a gain. From the emitter perspective, helping a competitor may cost more than the herbivore would have. This asymmetry is why receiver benefit cannot settle the evolutionary question. Heil and Karban insist on identifying the fitness route for emission itself [8]. Indirect defence, within-crown coordination and kin protection remain the candidate routes. Neighbour benefit alone is evidence of eavesdropping until one of those routes is shown [3,6,8].\n\nClimate change may move the thresholds rather than abolish the phenomenon. Warmer air increases volatility and can change blend composition and travel distance. Drought-stressed receivers may have fewer resources for standby preparation, raising its effective cost. Longer growing seasons can add herbivore generations, raising attack probability after a warning. Those forces push in different directions, so no simple prediction follows. The audit framework at least names the quantities that must be measured under new conditions. A claim that warming will strengthen or weaken plant communication, without those quantities, is premature [12,9].\n\nTeaching the topic through the budget also corrects a common classroom misconception. Students often ask whether plants are intelligent enough to warn each other. The better question is which strategy leaves more descendants under stated conditions. That reframing needs no claims about intention or awareness. It uses the same selection logic applied to animal alarm calls and immune priming. Chemistry supplies the mechanism, statistics supply the decision rule, and evolution supplies the explanation. Keeping those three roles separate is the main conceptual contribution of this audit [8,9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit volatile priming, neighbour defence and its cost in attacked trees. The method combined landmark experiments and meta-analytic evidence with a declared teaching budget. Attack probability, standby cost, distance and timing were varied to find where listening pays. The main result is a window of risk in which priming is the cheapest strategy. Below that window, doing nothing wins; with expensive standby and frequent attack, permanent defence wins instead.\n\nNeighbour warning therefore emerges as genuine, yet strongly conditional. Experiments show receivers changing gene expression, resistance and enemy attraction after exposure to damaged neighbours. Meta-analysis supports the effect while warning that field benefits are smaller than laboratory ones. The budget explains that gap through false alarms, missed warnings and preparation costs. Plume travel, air movement, receiver identity and listening herbivores may each cancel the gain.\n\nPlants therefore gain most by treating volatiles as a cue about risk, not as a command. Sensitivity should match the local statistics of danger, and emitter warning should not be assumed without evidence of emitter benefit. For research and agriculture alike, the decisive quantities are reliability, cost and timing. A warning on the wind is worth hearing only when the price of readiness is lower than the loss it prevents.\n\nThree practical recommendations follow for future studies. First, report the probability of attack after a warning, alongside resistance effects. Second, measure receiver costs in growth or reproduction, not only damage avoided. Third, record wind, distance and exposure at the receiver leaf, so that absent responses can be distinguished from absent signals. Those measurements would convert the thresholds in this teaching model into field estimates. They would also show where the priming window is wide, where it is narrow, and where it closes.\n\nFor growers, the same ledger counsels targeted rather than routine use of volatile priming. Treatment makes sense where pest arrival after the cue is predictable and damage prevented exceeds treatment and yield costs. It makes little sense as insurance bought blindly every week. For forest ecology, the ledger predicts patchiness. Clonal stands, reliable herbivore spread and valuable young tissue should favour sensitive receivers. Mixed stands, unreliable cues and expensive preparation should favour indifference.\n\nNone of this diminishes the wonder of the underlying chemistry. A molecule leaving a chewed leaf can alter gene expression in another tree before any herbivore touches it. That fact is remarkable without embellishment. The audit simply adds the discipline that wonder requires. Signals are judged by their consequences, cues by their reliability, and strategies by the descendants they leave behind. On that accounting, listening to a damaged neighbour is sometimes wisdom and sometimes waste, and the difference is measurable.\n\nA final caution concerns the language used to report such findings. Words like warning, talking and listening are vivid, but they smuggle in intentions that experiments rarely test. The safer vocabulary is emission, exposure, priming and response, each tied to a measurement. Vivid language can return once the mechanism and the fitness route are established. Until then, precision protects both the science and the reader. It also keeps the door open to the most interesting possibility of all. Some plant interactions may yet prove to be genuine signalling, maintained because emitters benefit from prepared neighbours. Demonstrating that case, with kinship, reliability and fitness measured together, would be a landmark result. The audit offered here is a map for recognising such a case when it appears, and for not mistaking every plume for a message. That discipline, applied consistently, turns a charming story into a research programme with measurable thresholds and clear failure modes."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared teaching budget: expected seasonal cost by strategy and attack probability.",
+      "source": "Declared invented teaching values computed in this article; priming concept after [7].",
+      "rows": [
+        [
+          "Attack probability",
+          "Never prepare",
+          "Primed (standby 2)",
+          "Full defence"
+        ],
+        [
+          "0.10",
+          "3.0",
+          "3.8",
+          "13.0"
+        ],
+        [
+          "0.25",
+          "7.5",
+          "6.5",
+          "14.5"
+        ],
+        [
+          "0.50",
+          "15.0",
+          "11.0",
+          "17.0"
+        ],
+        [
+          "0.75",
+          "22.5",
+          "15.5",
+          "19.5"
+        ],
+        [
+          "1.00",
+          "30.0",
+          "20.0",
+          "22.0"
+        ]
+      ]
+    },
+    {
+      "caption": "Effect of standby cost on the priming window in the declared model.",
+      "source": "Declared invented teaching values computed in this article.",
+      "rows": [
+        [
+          "Standby cost",
+          "Priming beats nothing above",
+          "Full defence beats priming above",
+          "Priming window"
+        ],
+        [
+          "2 units",
+          "17 percent attack risk",
+          "never in range",
+          "17 to 100 percent"
+        ],
+        [
+          "6 units",
+          "50 percent attack risk",
+          "75 percent attack risk",
+          "50 to 75 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Declared signal dilution with distance and a receiver threshold of 20 units.",
+      "source": "Declared invented teaching values computed in this article; context after [11].",
+      "rows": [
+        [
+          "Distance",
+          "Signal index",
+          "Above threshold"
+        ],
+        [
+          "1 metre",
+          "100",
+          "yes"
+        ],
+        [
+          "2 metres",
+          "50",
+          "yes"
+        ],
+        [
+          "4 metres",
+          "25",
+          "yes"
+        ],
+        [
+          "8 metres",
+          "13",
+          "no"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Expected cost of never preparing = 30p, where p is attack probability",
+    "Expected cost of priming = 2 + p x (8 + 10) = 2 + 18p",
+    "Expected cost of full defence = 12 + 10p",
+    "Priming break-even against doing nothing: 2 + 18p = 30p, so p = 0.167",
+    "Expensive standby break-even: 6 + 18p = 30p, so p = 0.50",
+    "Full defence against expensive priming: 12 + 10p = 6 + 18p, so p = 0.75"
+  ],
+  "references": [
+    {
+      "authors": "Baldwin, I. T.; Schultz, J. C.",
+      "year": 1983,
+      "title": "Rapid changes in tree leaf chemistry induced by damage: evidence for communication between plants",
+      "source": "Science",
+      "database": "Science (AAAS)",
+      "source_site": "science.org",
+      "url": "https://doi.org/10.1126/science.221.4607.277",
+      "doi": "10.1126/science.221.4607.277"
+    },
+    {
+      "authors": "Arimura, G.; Ozawa, R.; Shimoda, T.; Nishioka, T.; Boland, W.; Takabayashi, J.",
+      "year": 2000,
+      "title": "Herbivory-induced volatiles elicit defence genes in lima bean leaves",
+      "source": "Nature",
+      "database": "Nature Portfolio",
+      "source_site": "nature.com",
+      "url": "https://doi.org/10.1038/35020072",
+      "doi": "10.1038/35020072"
+    },
+    {
+      "authors": "Kessler, A.; Baldwin, I. T.",
+      "year": 2001,
+      "title": "Defensive function of herbivore-induced plant volatile emissions in nature",
+      "source": "Science",
+      "database": "Science (AAAS)",
+      "source_site": "science.org",
+      "url": "https://doi.org/10.1126/science.291.5511.2141",
+      "doi": "10.1126/science.291.5511.2141"
+    },
+    {
+      "authors": "Engelberth, J.; Alborn, H. T.; Schmelz, E. A.; Tumlinson, J. H.",
+      "year": 2004,
+      "title": "Airborne signals prime plants against insect herbivore attack",
+      "source": "Proceedings of the National Academy of Sciences",
+      "database": "PNAS",
+      "source_site": "pnas.org",
+      "url": "https://doi.org/10.1073/pnas.0308037100",
+      "doi": "10.1073/pnas.0308037100"
+    },
+    {
+      "authors": "Ton, J.; D'Alessandro, M.; Jourdie, V.; Jakab, G.; Karlen, D.; Held, M.; Mauch-Mani, B.; Turlings, T. C. J.",
+      "year": 2007,
+      "title": "Priming by airborne signals boosts direct and indirect resistance in maize",
+      "source": "The Plant Journal",
+      "database": "Wiley Online Library",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1111/j.1365-313X.2006.02935.x",
+      "doi": "10.1111/j.1365-313X.2006.02935.x"
+    },
+    {
+      "authors": "Heil, M.; Ton, J.",
+      "year": 2008,
+      "title": "Long-distance signalling in plant defence",
+      "source": "Trends in Plant Science",
+      "database": "Elsevier / ScienceDirect",
+      "source_site": "sciencedirect.com",
+      "url": "https://doi.org/10.1016/j.tplants.2008.04.001",
+      "doi": "10.1016/j.tplants.2008.04.001"
+    },
+    {
+      "authors": "Karban, R.; Yang, L. H.; Edwards, K. F.",
+      "year": 2014,
+      "title": "Volatile communication between plants that affects herbivory: a meta-analysis",
+      "source": "Ecology Letters",
+      "database": "Wiley Online Library",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1111/ele.12205",
+      "doi": "10.1111/ele.12205"
+    },
+    {
+      "authors": "Heil, M.; Karban, R.",
+      "year": 2010,
+      "title": "Explaining evolution of plant communication by airborne signals",
+      "source": "Trends in Ecology and Evolution",
+      "database": "Elsevier / ScienceDirect",
+      "source_site": "sciencedirect.com",
+      "url": "https://doi.org/10.1016/j.tree.2009.09.010",
+      "doi": "10.1016/j.tree.2009.09.010"
+    },
+    {
+      "authors": "Ninkovic, V.; Markovic, D.; Rensing, M.",
+      "year": 2021,
+      "title": "Plant volatiles as cues and signals in plant communication",
+      "source": "Plant, Cell and Environment",
+      "database": "Wiley Online Library",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1111/pce.13910",
+      "doi": "10.1111/pce.13910"
+    },
+    {
+      "authors": "Frost, C. J.; Mescher, M. C.; Carlson, J. E.; De Moraes, C. M.",
+      "year": 2008,
+      "title": "Plant defense priming against herbivores: getting ready for a different battle",
+      "source": "Plant Physiology",
+      "database": "Oxford Academic",
+      "source_site": "academic.oup.com",
+      "url": "https://doi.org/10.1104/pp.107.113027",
+      "doi": "10.1104/pp.107.113027"
+    },
+    {
+      "authors": "Meents, A. K.; Mithofer, A.",
+      "year": 2020,
+      "title": "Plant-plant communication: is there a role for volatile damage-associated molecular patterns?",
+      "source": "Frontiers in Plant Science",
+      "database": "Frontiers",
+      "source_site": "frontiersin.org",
+      "url": "https://doi.org/10.3389/fpls.2020.583315",
+      "doi": "10.3389/fpls.2020.583315"
+    },
+    {
+      "authors": "Ameye, M.; Allmann, S.; Verwaeren, J.; Smagghe, G.; Haesaert, G.; Schuurink, R. C.; Audenaert, K.",
+      "year": 2018,
+      "title": "Green leaf volatile production by plants: a meta-analysis",
+      "source": "New Phytologist",
+      "database": "Wiley Online Library",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1111/nph.14671",
+      "doi": "10.1111/nph.14671"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not plant measurements.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented teaching values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived the audit framework, reviewed the cited literature, performed the illustrative calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft and check this article under the author direction; the author remains responsible for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
