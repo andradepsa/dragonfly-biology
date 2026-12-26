@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "prochlorococcus-oceanic-photosynthesis-genome-streamlining",
-      "title": "Streamlined Genomes Let Prochlorococcus Dominate Sunlit Oligotrophic Oceans",
+      "slug": "bettongs-dig-for-truffles-and-spread-fungal-spores-through-forest-soil",
+      "title": "Bettongs dig for truffles and spread fungal spores through forest soil",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T19:37:00Z",
-      "published_long": "24 December 2026, 19:37 UTC (GMT)",
-      "abstract": "The objective is to examine streamlined genomes prochlorococcus dominate sunlit oligotrophic as a problem linking prochlorococcus oceanic, photosynthesis genome and chemistry in Prochlorococcus populations across tropical and subtropical gyres. The method is a structured review and analysis comparing mechanism, colony forming units and outcomes across heritable systems. Evidence shows that genome reduction discards dispensable genes while diverse ecotypes partition light and nutrient niches by depth. Results indicate that this single genus contributes a large share of oceanic primary production, a pattern that varies with chemotaxis and timing. Findings demonstrate stronger effects where regulatory conditions align, and weaker or absent effects where size constrains prochlorococcus oceanic. The analysis therefore contributes a novel framework connecting prochlorococcus oceanic with photosynthesis genome, juvenile and practical decisions about tissue. Conclusion: streamlined genomes prochlorococcus dominate sunlit oligotrophic should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about prochlorococcus oceanic in Prochlorococcus populations across tropical and subtropical gyres and comparable settings. Future studies measuring minimum inhibitory concentration directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "Bettongs dig for truffles and spread fungal spores through forest soil because underground fungi trade food for animal transport to new tree roots. The objective of this review is to explain bettong digging and spore dispersal as an integrated ecosystem service linking smell, consumption, gut passage, soil pits and seedling benefit. The method is a structured synthesis of mycophagy research, fungal ecology, Australian mammal decline history and soil engineering studies, coding evidence by detection, consumption, dispersal, soil turnover and plant benefit. The result is a small marsupial whose nightly foraging moves viable spores, traps litter and water in pits and helps seedlings gain mycorrhizal partners. Evidence from reintroduction and comparative digging mammal studies shows function returning when animals survive, while predators, fire and fragmentation threaten the courier. The conclusion is that restoring bettongs can restart below ground connections that tree planting alone cannot, provided shelter, food and predator management align.",
       "keywords": [
-        "prochlorococcus oceanic",
-        "photosynthesis genome",
-        "archaeon",
-        "chemotaxis",
-        "quorum sensing"
+        "bettongs",
+        "truffles",
+        "fungal spores",
+        "forest soil",
+        "mycophagy",
+        "soil engineering"
       ],
-      "code": "UMB3LZYizL0n"
+      "code": "itLaVhB1zPCh"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 51190,
+  "batch_inbox_bytes": 49377,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UMB3LZYizL0n"
+    "Dragonfly-itLaVhB1zPCh"
   ]
 }
