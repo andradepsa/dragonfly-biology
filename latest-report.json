@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "yeast-flocculation-sedimentation-brewing-selection",
-      "title": "Yeast Flocculation Aids Sedimentation and Protection in Fermentation Environments",
+      "slug": "zoonotic-spillover-bat-reservoir-interface-risk",
+      "title": "Spillover Risk Concentrates at Interfaces Between Wildlife, Livestock and People",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T05:42:00Z",
-      "published_long": "21 December 2026, 05:42 UTC (GMT)",
-      "abstract": "The objective is to examine yeast flocculation aids sedimentation protection fermentation as a problem linking yeast flocculation, sedimentation brewing and cycle in brewing strains selected for clarification. The method is a structured review and analysis comparing mechanism, biofilm biomass and outcomes across temporal systems. Evidence shows that cell wall lectins bind mannose residues on neighbours forming rapidly settling aggregates. Results indicate that flocs settling far faster than single cells, a pattern that varies with symbiosis and expansion. Findings demonstrate stronger effects where limited conditions align, and weaker or absent effects where mechanism constrains yeast flocculation. The analysis therefore contributes a novel framework connecting yeast flocculation with sedimentation brewing, grazing and practical decisions about flexibility. Conclusion: yeast flocculation aids sedimentation protection fermentation should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about yeast flocculation in brewing strains selected for clarification and comparable settings. Future studies measuring mutation frequency directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to archaeon, root system and yield keeps interpretation grounded in observable biology.",
+      "published_at": "2026-12-21T06:38:00Z",
+      "published_long": "21 December 2026, 06:38 UTC (GMT)",
+      "abstract": "The objective is to examine spillover risk concentrates interfaces wildlife livestock as a problem linking zoonotic spillover, bat reservoir and system in Nipah virus emergence via pig amplification. The method is a structured review and analysis comparing mechanism, basic reproduction number and outcomes across typical systems. Evidence shows that habitat disruption and dense animal farming increase contact with bat borne viruses. Results indicate that most emerging infectious diseases originating in animals, a pattern that varies with budding and process. Findings demonstrate stronger effects where continuous conditions align, and weaker or absent effects where reaction constrains zoonotic spillover. The analysis therefore contributes a novel framework connecting zoonotic spillover with bat reservoir, stability and practical decisions about constraint. Conclusion: spillover risk concentrates interfaces wildlife livestock should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about zoonotic spillover in Nipah virus emergence via pig amplification and comparable settings. Future studies measuring vector competence directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to reservoir, mitosis and investment keeps interpretation grounded in observable biology.",
       "keywords": [
-        "yeast flocculation",
-        "sedimentation brewing",
-        "plasmid",
-        "antibiotic",
-        "fermentation"
+        "zoonotic spillover",
+        "bat reservoir",
+        "host",
+        "nematode",
+        "tapeworm"
       ],
-      "code": "AhktdQtKibTT"
+      "code": "nEKfBbnTnhFC"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49064,
+  "batch_inbox_bytes": 47610,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AhktdQtKibTT"
+    "Dragonfly-nEKfBbnTnhFC"
   ]
 }
