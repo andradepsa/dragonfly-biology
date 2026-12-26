@@ -1,34 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "wildlife-trade-cites-regulation-illegal-market-dynamics",
-      "title": "CITES Regulation Constrains Legal Wildlife Trade While Illegal Markets Adapt",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:50:00Z",
-      "published_long": "21 December 2026, 11:50 UTC (GMT)",
-      "abstract": "The objective is to examine cites regulation constrains legal wildlife trade as a problem linking wildlife trade, cites regulation and modification in pangolin and ivory trade enforcement. The method is a structured review and analysis comparing mechanism, harvest rate and outcomes across natural systems. Evidence shows that listing species restricts commerce but demand shifts to substitutes and smuggling routes. Results indicate that seizures revealing organised trafficking networks, a pattern that varies with reintroduction and demand. Findings demonstrate stronger effects where annual conditions align, and weaker or absent effects where conservation constrains wildlife trade. The analysis therefore contributes a novel framework connecting wildlife trade with cites regulation, tectonic and practical decisions about linkage. Conclusion: cites regulation constrains legal wildlife trade should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about wildlife trade in pangolin and ivory trade enforcement and comparable settings. Future studies measuring harvest rate directly will refine thresholds, resolve remaining uncertainty and extend this contribution. Attention to human wildlife conflict, generation time and size keeps interpretation grounded in observable biology.",
-      "keywords": [
-        "wildlife trade",
-        "cites regulation",
-        "corridor",
-        "endangered species"
+      "file": "wolbachia-reproductive-manipulation-insect-hosts.json",
+      "reasons": [
+        "title too similar to published 'wolbachia-cytoplasmic-incompatibility-insect-reproduction' (title word overlap 50%/31%, must be under 50%; shared words: ['insect', 'reproduction', 'through', 'wolbachia']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "p6zOzum1zAe6"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wolbachia-reproductive-manipulation-insect-hosts | discipline: Biology | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'wolbachia-cytoplasmic-incompatibility-insect-reproduction' (title word overlap 50%/31%, must be under 50%; shared words: ['insect', 'reproduction', 'through', 'wolbachia']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47517,
+  "batch_inbox_bytes": 49526,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-p6zOzum1zAe6"
-  ]
+  "code_check": []
 }
