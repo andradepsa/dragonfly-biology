@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "hammer-orchids-trick-male-wasps-into-pollinating-with-a-false-female-flower",
-      "title": "Hammer orchids trick male wasps into pollinating with a false female flower",
+      "slug": "azolla-ferns-host-nitrogen-fixing-cyanobacteria-inside-floating-leaf-cavities",
+      "title": "Azolla ferns host nitrogen fixing cyanobacteria inside floating leaf cavities",
       "discipline": "Biology",
-      "bncc": "EM13CNT201",
+      "bncc": "EM13CNT105",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:43:00Z",
-      "published_long": "26 December 2026, 00:43 UTC (GMT)",
-      "abstract": "A male wasp that tries to mate with a flower and leaves carrying pollen has been deceived with unusual precision. The objective of this review is to examine how hammer orchids trick male wasps into pollinating with a false female flower, and what that deception reveals about coevolution between orchids and thynnine wasps in Australia. The method reviews chemical, behavioural and evolutionary evidence, coding claims by whether they rest on field observation, scent analysis, pollinator experiments or comparative inference across sexually deceptive orchids. The results show that Drakaea orchids combine a hinged labellum, female like scent compounds and precise mechanical positioning, so a grasping male wasp is swung against the column and receives or deposits pollinia. Evidence also shows costs, because deception works only while real females remain the more reliable signal and wasp learning stays limited. The conclusion is that hammer orchids pollinate by exploiting male mating behaviour rather than offering rewards, and protecting their wasp pollinators and fire prone habitats protects the whole interaction. Such a system offers an original model for teaching sexual deception, specificity and coevolution.",
+      "published_at": "2026-12-26T00:47:00Z",
+      "published_long": "26 December 2026, 00:47 UTC (GMT)",
+      "abstract": "A tiny floating fern can fertilise a rice field because it carries a nitrogen fixing partner inside its leaves. The objective of this review is to examine how Azolla ferns host nitrogen fixing cyanobacteria inside floating leaf cavities, and what that symbiosis means for agriculture, evolution and Earth history. The method reviews physiological, genomic and palaeoenvironmental evidence, coding claims by whether they rest on culture experiments, genome analysis, field trials in rice systems or sediment records of ancient Azolla blooms. The results show that the cyanobacterium Nostoc azollae lives in a specialised leaf cavity, fixes atmospheric nitrogen and is transmitted vertically through fern reproduction, while the fern supplies carbon, protection and a controlled microenvironment. Evidence also shows limits, because phosphorus, temperature and water management govern whether the symbiosis delivers fertiliser value or becomes a weed problem. The conclusion is that Azolla ferns host cyanobacteria in a durable partnership that links leaf anatomy to the global nitrogen cycle. Such a system offers an original model for teaching symbiosis, biogeochemical cycles and sustainable agriculture.",
       "keywords": [
-        "Drakaea hammer orchid",
-        "sexual deception",
-        "thynnine wasp pollinator",
-        "pollinia transfer",
-        "coevolution",
-        "orchid conservation"
+        "Azolla fern",
+        "Nostoc azollae",
+        "nitrogen fixation",
+        "leaf cavity symbiosis",
+        "rice green manure",
+        "Arctic Azolla event"
       ],
-      "code": "3YDHIwkNJhnL"
+      "code": "fYNomqXJ2Y9Y"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50041,
+  "batch_inbox_bytes": 52445,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3YDHIwkNJhnL"
+    "Dragonfly-fYNomqXJ2Y9Y"
   ]
 }
