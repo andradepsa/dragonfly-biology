@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment",
-      "title": "Living wires in mud: centimetre-scale electron conduction by cable bacteria",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:31:56Z",
-      "published_long": "26 December 2026, 13:31 UTC (GMT)",
-      "abstract": "Objective: this review examines how cable bacteria transport electrons over centimetre distances through marine and freshwater sediments. Method: the analysis compares geochemical microprofiles, filament identification, single-filament experiments, electrode measurements, genomics and chemical imaging of conductive fibres. Results: evidence shows that multicellular Desulfobulbaceae filaments couple sulphide oxidation in deep anoxic sediment to oxygen or nitrate reduction near the surface. Periplasmic fibres conduct nanoampere currents over millimetres, contain a sulphur-ligated nickel cofactor, and lose conductivity when nickel is oxidised or removed. Genomes suggest reversed sulphate reduction, carbon fixation by the Wood-Ljungdahl pathway and many conserved genes of unknown function. Conclusion: cable bacteria are living electrical circuits whose metabolism is divided across thousands of cells. Their activity reshapes pH, mineral dissolution, iron and phosphorus cycling, and the meaning of a bacterial individual. The review contributes a novel framework linking fibre structure, cell cooperation and sediment biogeochemistry in marine and freshwater habitats under changing oxygen, sulphide and nutrient conditions worldwide today.",
-      "keywords": [
-        "cable bacteria",
-        "Electrothrix",
-        "Electronema",
-        "electrogenic sulphur oxidation",
-        "nickel protein fibres",
-        "sediment biogeochemistry"
-      ],
-      "code": "yyikA8u8GmjQ"
-    },
-    {
-      "slug": "degree-heating-weeks-coral-bleaching-threshold-forecast-audit",
-      "title": "Degree Heating Weeks and Coral Bleaching: A Threshold Forecast Audit",
-      "discipline": "Biology",
-      "bncc": "EM13CNT101",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:52:44Z",
-      "published_long": "26 December 2026, 16:52 UTC (GMT)",
-      "abstract": "Coral colonies turn white when hot water persists for weeks. The objective of this theoretical article is to audit the degree heating week threshold used to forecast that bleaching. The approach reviews how satellite heat accumulation is defined, accumulated and converted into alert levels. It then tests the familiar four and eight degree heating week cut points against invented classroom reef scenarios. Each scenario states its weekly temperature anomaly, its accumulated heat and its observed bleaching outcome. The analysis shows that the same accumulated value can hide very different heat histories. A short extreme spike and a long moderate warming can reach equal totals. Evidence from global bleaching records supports thresholds as warnings rather than guarantees. Local depth, cloud cover, water flow and prior exposure shift the real response. The result is a four part audit separating definition, accumulation, threshold and local modifiers. Findings also show why a forecast below the alert line can still precede visible bleaching. Conversely, some reefs cross the line and bleach only mildly. The conclusion is that degree heating weeks work best as a transparent screening index. Teachers and reef managers should report the heat history, the baseline and the local context beside every threshold claim.",
-      "keywords": [
-        "degree heating weeks",
-        "coral bleaching",
-        "thermal stress",
-        "forecast threshold",
-        "reef monitoring",
-        "science education"
-      ],
-      "code": "UzizJWtI090l"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92465,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-yyikA8u8GmjQ",
-    "Dragonfly-UzizJWtI090l"
-  ]
+  "code_check": []
 }
