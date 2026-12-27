@@ -1,29 +1,50 @@
 {
   "approved": [
     {
-      "slug": "aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit",
-      "title": "Old Water, Young Springs: Auditing Aquifer Age, Capture and the Recovery Debt After Pumping Stops",
+      "slug": "centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit",
+      "title": "Saving Withdrawals, Losing the River: Centre-Pivot Efficiency, Consumptive Use and Return Flows in a Dry Season",
       "discipline": "Biology",
-      "bncc": "EM13CNT105",
+      "bncc": "EM13CNT309",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T02:53:22Z",
-      "published_long": "27 December 2026, 02:53 UTC (GMT)",
-      "abstract": "A water table that takes decades to refill is often described as a savings account. That image hides a harder problem. The water leaving a spring today may be young, while the water drawn by a deep well nearby may have entered the ground before the well existed. The objective of this article is to audit how aquifer age, pumping capture and recovery time can disagree inside one groundwater system. The method is a theoretical analysis that joins published evidence on groundwater discharge, fossil water and well failure to a declared invented composite aquifer with fully stated values. The analysis shows that pumping below mean recharge can still capture most natural discharge, that a small young fraction can carry most contamination risk, and that storage recovery after pumping stops can lag for decades. The conclusion is that recharge alone is an unsafe licence to pump. A defensible limit must reserve discharge for springs and wetlands, report age as a distribution rather than one mean, and book the recovery debt before the first well is drilled. This contribution extends the usual recharge balance into a three ledger audit of flow, age and time.",
+      "published_at": "2026-12-27T03:01:19Z",
+      "published_long": "27 December 2026, 03:01 UTC (GMT)",
+      "abstract": "The objective of this article is to test whether a more efficient centre-pivot necessarily leaves more water in a neighbouring river during a dry season. The method is a theoretical audit of a declared invented composite basin, comparing withdrawal, consumptive use, recoverable return flow, nonrecoverable loss and river depletion before and after a nozzle upgrade. The results show a sharp separation between field efficiency and basin saving. Withdrawal falls by one quarter, from 10.0 to 7.5 million cubic metres, yet depletion falls by only 0.2 million, because crop consumption rises and return flow shrinks. When the apparent saving finances a twenty percent expansion of irrigated area, depletion rises above the original level and downstream flow falls. A binding depletion cap, by contrast, protects the river even when application efficiency is only moderate. The conclusion is therefore conditional. Centre-pivot efficiency helps a dry-season river only when consumptive use is capped, return flows are counted at the right place and time, expansion is restrained, and an environmental flow is reserved before new demand is approved. Efficiency without those basin rules can save withdrawals while losing the river.",
       "keywords": [
-        "groundwater recharge",
-        "pumping capture",
-        "groundwater age",
-        "young water fraction",
-        "spring discharge",
-        "aquifer recovery"
+        "centre-pivot irrigation",
+        "irrigation efficiency",
+        "consumptive use",
+        "return flow",
+        "river depletion",
+        "dry season"
       ],
-      "code": "TmJPfLrCRAvD"
+      "code": "9hwgJIKHxQhn"
     },
     {
-      "slug": "cephalotus-follicularis-heterophylly-convergent-digestive-enzymes-constitutive-pitcher",
-      "title": "Cephalotus follicularis heterophylly and convergent digestive enzymes in a constitutive pitcher",
+      "slug": "danio-rerio-heart-regeneration-cardiomyocyte-dedifferentiation-epicardial-signalling",
+      "title": "Danio rerio heart regeneration through cardiomyocyte dedifferentiation and epicardial signalling",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:10:00Z",
+      "published_long": "27 December 2026, 00:10 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how Danio rerio heart regeneration restores contractile muscle after ventricular injury. The method is a structured analysis of resection, cryoinjury and genetic ablation experiments. It compares lineage tracing, epicardial activation, scar dynamics and metabolic reprogramming evidence. The results show that pre-existing cardiomyocytes dedifferentiate, disassemble sarcomeres and proliferate near the wound. Evidence also shows that epicardial signalling, endocardial cues and transient fibrosis coordinate this response. Regeneration therefore depends on coordinated dedifferentiation, proliferation, vascular support and scar resolution. No single stem cell population explains the rebuilt myocardium. The conclusion is that Danio rerio heart regeneration is a distributed tissue programme. Cardiomyocyte dedifferentiation supplies new muscle, while epicardial signalling supplies timing, trophic support and spatial guidance. Therefore, mammalian translation should target cell-cycle re-entry together with epicardial, vascular, immune and matrix control. This contribution reframes regeneration as coordinated tissue reactivation rather than simple stem cell replacement.",
+      "keywords": [
+        "Danio rerio",
+        "heart regeneration",
+        "cardiomyocyte dedifferentiation",
+        "epicardial signalling",
+        "zebrafish",
+        "scar resolution"
+      ],
+      "code": "upJCUmrPHjW5"
+    },
+    {
+      "slug": "gunnera-nostoc-intracellular-cyanobacterial-symbiosis-stem-gland-hormogonia",
+      "title": "Gunnera and Nostoc: intracellular cyanobacterial symbiosis through stem glands and hormogonia",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "research",
@@ -31,80 +52,111 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-27T00:04:00Z",
       "published_long": "27 December 2026, 00:04 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how Cephalotus follicularis separates photosynthesis from prey capture through heterophylly. The method is a structured analysis of genomic, transcriptomic, proteomic and physiological evidence on its pitcher and flat leaves. The results show that digestive enzymes were repeatedly co-opted from stress-responsive protein families. Convergent amino acid substitutions also link its chitinases, phosphatases and ribonucleases to other pitcher plants. Evidence further indicates largely constitutive enzyme activity rather than strong prey-induced jasmonate signalling. Flat leaves therefore subsidise an expensive trap whose glands remain ready before prey arrives. This division changes the usual cost-benefit account of botanical carnivory. The conclusion is that heterophylly buffers the carbon cost of carnivory. It also permits a permanently armed digestive surface in nutrient-poor wetlands. This contribution extends convergence theory from trap shape to regulatory strategy. It therefore predicts different responses to prey pulses among independently evolved pitcher lineages. Seasonal switching between leaf types aligns investment with temperature and prey availability. Gland placement, hood protection and retained fluid further increase the return on readiness. Microbial activity and phylogenetic constraint remain alternative contributors that require direct tests.",
+      "abstract": "The objective of this study is to explain how Gunnera hosts Nostoc cyanobacteria inside its own cells. The method is a structured analysis of gland development, sugar signalling, hormogonia behaviour and symbiont genomics. The results show that nitrogen deprivation initiates stem glands at predetermined positions. Mucilage and soluble sugars then guide motile hormogonia toward entry. Inside host cells, Nostoc differentiates abundant heterocysts and fixes nitrogen. The host supplies carbon and a protected intracellular environment. Evidence from a newly sequenced Gunnera symbiont genome shows a large, plasmid-bearing Nostoc lineage. The conclusion is that Gunnera evolved a controlled intracellular farming system unlike other plant-cyanobacterial symbioses. This contribution extends symbiosis theory from extracellular housing to intracellular management. It therefore predicts that engineering nitrogen fixation must solve entry, housing and exchange together. Partner specificity is moderate, because soil inoculum and hormogonia formation both filter which Nostoc strain succeeds. Invasion by large Gunnera species abroad shows that nitrogen independence can become an ecological risk. Agricultural translation therefore requires containment as well as yield.",
       "keywords": [
-        "Cephalotus follicularis",
-        "heterophylly",
-        "convergent evolution",
-        "digestive enzymes",
-        "carnivorous plants",
-        "jasmonate signalling"
+        "Gunnera",
+        "Nostoc",
+        "cyanobacterial symbiosis",
+        "stem glands",
+        "hormogonia",
+        "nitrogen fixation"
       ],
-      "code": "PKLpYi807nQK"
+      "code": "XVEq7HhCcPoS"
     },
     {
-      "slug": "lobaria-pulmonaria-tripartite-lichen-cephalodia-holobiont-forest-continuity",
-      "title": "Lobaria pulmonaria as a tripartite holobiont: cephalodia, microbiome and forest continuity",
+      "slug": "tpc2-endolysosomal-naadp-calcium-sodium-channel",
+      "title": "TPC2 endolysosomal channels in NAADP calcium signalling",
       "discipline": "Biology",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:04:00Z",
-      "published_long": "27 December 2026, 00:04 UTC (GMT)",
-      "abstract": "The objective of this study is to explain Lobaria pulmonaria as a tripartite holobiont rather than a single organism. The method is a structured analysis of metaproteomic, microbiome, physiological and forest-ecology evidence. The results show a clear division of labour among partners. The fungal mycobiont builds and protects the thallus. The green alga Dictyochloropsis reticulata supplies most photosynthetic carbon. Nostoc cyanobacteria inside cephalodia fix nitrogen for the partnership. Associated bacteria add vitamin, hormone and stress-related functions. Evidence also shows that moisture, light, logging and climate reshape growth and microbiome composition. The conclusion is that forest continuity protects an entire symbiotic system, not merely a fungal species. This contribution extends lichen biology from dual symbiosis to managed multi-partner ecology. It therefore predicts that conservation must maintain bark, humidity, light and dispersal together. Melanisation screens ultraviolet radiation but cannot replace water. Dispersal limitation and bark chemistry further filter where new thalli establish. Nutrient addition does not always stimulate growth, so local limitation must be diagnosed rather than assumed. Together, these findings link cellular cooperation to landscape history.",
+      "published_at": "2026-12-22T23:30:02Z",
+      "published_long": "22 December 2026, 23:30 UTC (GMT)",
+      "abstract": "Our objective is to synthesise current evidence on TPC2 endolysosomal channels in NAADP calcium signalling, separating established mechanism from plausible extrapolation. It examines how the endolysosomal membrane of immune cells, melanocytes and pancreatic beta cells converts nicotinic acid adenine dinucleotide phosphate or phosphatidylinositol 3,5-bisphosphate binding into local calcium and sodium release from acidic stores. The method is a structured analysis of genetic, biochemical, cellular and clinical evidence, with explicit necessity and sufficiency criteria. Six components are compared in turn, including TPC2 pore and NAADP binding proteins, with partners, feedback and failure modes. The results show a chain of saturable, compartmentalised control points in which location and partner exchange matter as much as catalytic activity. When buffering is exhausted, decline becomes abrupt, since dysregulation alters lysosomal pH, trafficking, pigmentation and viral entry. Quantitative reasoning, summarised in one table and one equation, identifies where flux measurements such as endolysosomal patch clamp, NAADP uncaging and genetically encoded calcium sensors are most informative. That integration is the novel contribution, with direct relevance to Ebola and coronavirus entry routes, lysosomal storage disease and beta-cell secretion. Therefore, future studies should measure flux in situ, map human variants onto interfaces, and test peripheral entry points for safer modulation. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "Lobaria pulmonaria",
-        "tripartite lichen",
-        "cephalodia",
-        "holobiont",
-        "nitrogen fixation",
-        "forest continuity"
+        "TPC2",
+        "two-pore channel",
+        "NAADP",
+        "endolysosomal calcium",
+        "PI(3,5)P2"
       ],
-      "code": "JZl6wuDiDBuc"
-    },
-    {
-      "slug": "plasmodium-falciparum-pfemp1-var-gene-switching-cytoadherence-sequestration-severe-malaria",
-      "title": "PfEMP1, var Gene Switching, Cytoadherence and Sequestration in Plasmodium falciparum Severe Malaria",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:54:25Z",
-      "published_long": "26 December 2026, 23:54 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how PfEMP1, var gene switching, cytoadherence and sequestration jointly produce persistence and severe malaria in Plasmodium falciparum. The method is an integrative analysis of var repertoire organisation, mutually exclusive expression, endothelial receptor binding, domain-cassette associations, recombination and acquired immunity evidence. The result is a linked model in which each parasite expresses one PfEMP1 variant from roughly sixty var genes, infected erythrocytes adhere to microvascular endothelium, and switching changes both antigenic identity and tissue-binding phenotype. Evidence shows that EPCR-binding and VAR2CSA variants connect molecular adhesion to cerebral and pregnancy-associated disease, while CD36 binding and rosetting illustrate broader sequestration strategies. The conclusion is that virulence emerges from coupling immune evasion to vascular address selection, not from antigenic variation alone. This synthesis contributes a novel framework connecting epigenetic switching, PfEMP1 domain architecture, endothelial biology, splenic avoidance and vaccine design. Tissue context and immune history are evaluated explicitly throughout this synthesis. Intervention timing and measurable endpoints are distinguished in every major claim.",
-      "keywords": [
-        "Plasmodium falciparum",
-        "PfEMP1",
-        "var gene switching",
-        "cytoadherence",
-        "sequestration",
-        "severe malaria"
-      ],
-      "code": "z493rz59OLKw"
+      "code": "teZAZXWXQdrW"
     }
   ],
   "rejected": [
     {
-      "file": "coastal-shoal-catch-surplus-production-replenishment-debt-audit.json",
+      "file": "defence-investment-soybean-edna-monitoring.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coastal-shoal-catch-surplus-production-replenishment-debt-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: defence-investment-soybean-edna-monitoring | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "defence-investment-strangler-fig-drought-flood.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: defence-investment-strangler-fig-drought-flood | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "defence-investment-tea-plant-salinity-dosing.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: defence-investment-tea-plant-salinity-dosing | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "shelterin-telomere-protection-trf2-pot1-tloop-dna-damage-suppression.json",
+      "reasons": [
+        "theme already published or too similar to published 'shelterin-telomere-protection-trf2-dna-damage' title 'Shelterin telomere protection, TRF2 function and suppression of DNA damage responses at chromosome ends' (title word overlap 55%/35%, must be under 40%; shared words: ['damage', 'dna', 'protection', 'shelterin', 'telomere', 'trf2']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: shelterin-telomere-protection-trf2-pot1-tloop-dna-damage-suppression | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'shelterin-telomere-protection-trf2-dna-damage' title 'Shelterin telomere protection, TRF2 function and suppression of DNA damage responses at chromosome ends' (title word overlap 55%/35%, must be under 40%; shared words: ['damage', 'dna', 'protection', 'shelterin', 'telomere', 'trf2']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "toxorhynchites-elephant-mosquitoes.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'urban-pond-dragonfly-larvae-mosquito-control-biology-review' title 'Dragonfly larvae in urban ponds and mosquito control biology' (title word overlap 43%/21%, must be under 40%; shared words: ['control', 'larvae', 'mosquito']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: toxorhynchites-elephant-mosquitoes | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'urban-pond-dragonfly-larvae-mosquito-control-biology-review' title 'Dragonfly larvae in urban ponds and mosquito control biology' (title word overlap 43%/21%, must be under 40%; shared words: ['control', 'larvae', 'mosquito']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "trametes-versicolor-turkey-tail-lignin-decay-deadwood.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "duplicate slug 'trametes-versicolor-turkey-tail-lignin-decay-deadwood' (already published or in this batch as 'Trametes versicolor turkey tail dismantles lignin in deadwood across temperate forests'); use a different slug/topic or controlled republish with republish=true and the same code",
+        "theme already published or too similar to published 'trametes-versicolor-turkey-tail-lignin-decay-deadwood' title 'Trametes versicolor turkey tail dismantles lignin in deadwood across temperate forests' (title word overlap 100%/100%, must be under 40%; shared words: ['across', 'deadwood', 'dismantles', 'forests', 'lignin', 'tail', 'temperate', 'trametes', 'turkey', 'versicolor']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'trametes-versicolor-turkey-tail-lignin-decay-deadwood' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: trametes-versicolor-turkey-tail-lignin-decay-deadwood | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'trametes-versicolor-turkey-tail-lignin-decay-deadwood' (already published or in this batch as 'Trametes versicolor turkey tail dismantles lignin in deadwood across temperate forests'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'trametes-versicolor-turkey-tail-lignin-decay-deadwood' title 'Trametes versicolor turkey tail dismantles lignin in deadwood across temperate forests' (title word overlap 100%/100%, must be under 40%; shared words: ['across', 'deadwood', 'dismantles', 'forests', 'lignin', 'tail', 'temperate', 'trametes', 'turkey', 'versicolor']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'trametes-versicolor-turkey-tail-lignin-decay-deadwood' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "transcriptional-bursting-enhancer-promoter-kinetics.json",
+      "reasons": [
+        "abstract too similar to published 'replication-fork-reversal-smarcal1-brca-protection' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transcriptional-bursting-enhancer-promoter-kinetics | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'replication-fork-reversal-smarcal1-brca-protection' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "transferrin-receptor-iron-uptake-endocytosis.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transferrin-receptor-iron-uptake-endocytosis | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 234734,
+  "batch_inbox_bytes": 603758,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TmJPfLrCRAvD",
-    "Dragonfly-PKLpYi807nQK",
-    "Dragonfly-JZl6wuDiDBuc",
-    "Dragonfly-z493rz59OLKw"
+    "Dragonfly-9hwgJIKHxQhn",
+    "Dragonfly-upJCUmrPHjW5",
+    "Dragonfly-XVEq7HhCcPoS",
+    "Dragonfly-teZAZXWXQdrW"
   ]
 }
