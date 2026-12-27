@@ -1,12 +1,67 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion",
+      "title": "Nepenthes Pitcher Plant Carnivory: Aquaplaning Peristome, Viscoelastic Fluid and Digestive Mutualism",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:17:00Z",
+      "published_long": "26 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this study is to explain Nepenthes pitcher plant carnivory as an integrated capture and digestion system. A modified leaf attracts arthropods to a nectar-bearing rim. The aquaplaning peristome then removes footing from visiting insects. Waxy walls, downward structures and viscoelastic fluid reduce escape after a fall. Digestive enzymes, microbes and inquiline animals convert prey bodies into absorbable nutrients. The method combines a structured review of biomechanics, fluid rheology, microbiology and genomics. It also adds a simple multiplicative capture-probability model. Results show that no single trap surface explains performance across species or weather conditions. Peristome slipperiness depends strongly on wetting. Fluid elasticity can retain prey even after substantial dilution by rain. Pitcher age changes nectar secretion, odour, wettability and digestive chemistry. Genomic evidence indicates that defence-related genes were duplicated and recruited into digestive roles. Inquilines can accelerate nutrient release while also consuming part of the prey resource. The conclusion is that Nepenthes carnivory is a dynamic ecological reactor rather than a passive pitfall. Its efficiency emerges from timed interactions among surface physics, fluid mechanics, enzymes and resident organisms. This new framework contributes testable predictions for rainfall, pitcher age and prey type.",
+      "keywords": [
+        "Nepenthes",
+        "pitcher plant carnivory",
+        "aquaplaning peristome",
+        "viscoelastic fluid",
+        "digestive enzymes",
+        "inquilines"
+      ],
+      "code": "ZhdfEWEisgvK"
+    },
+    {
+      "slug": "ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution",
+      "title": "Platypus Electroreception, Venom and Genome Evolution: A Monotreme Synthesis of Mosaic Adaptation",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:06:00Z",
+      "published_long": "26 December 2026, 21:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain platypus electroreception, venom and genome evolution as mosaic adaptation. Ornithorhynchus anatinus combines egg laying, lactation, a bill with electric sensors and male venom spurs. These traits are often presented as curiosities. The method combines a structured review with quantitative sensory and evolutionary analysis. Genomic, neurophysiological, reproductive and conservation evidence is compared across monotremes and other mammals. Results show that platypus traits are not primitive leftovers. Electroreception is a derived specialization for underwater foraging with eyes, ears and nostrils closed. Venom proteins were co-opted independently from widespread gene families. Sex chromosomes form a chain of ten elements with bird-like and mammal-like affinities. Lactation genes remain conserved despite retention of egg laying. A simple detection model shows why receptor density and head sweeping matter in turbid water. Evidence therefore favours mosaic evolution rather than a living-fossil interpretation. The conclusion is that each platypus system evolved under distinct selection pressures. This new framework contributes testable predictions for sensory ecology, venom function and freshwater conservation.",
+      "keywords": [
+        "platypus",
+        "Ornithorhynchus anatinus",
+        "electroreception",
+        "venom",
+        "monotreme genome",
+        "mosaic evolution"
+      ],
+      "code": "Tv05I04w1zAe"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "anguilla-anguilla-european-eel-catadromous-migration-silvering-sargasso-spawning.json",
+      "reasons": [
+        "theme already published or too similar to published 'european-eel-sargasso-migration-glass-eels-and-river-barriers' title 'European eel Sargasso migration, glass eels and river barriers' (title word overlap 50%/29%, must be under 40%; shared words: ['eel', 'european', 'migration', 'sargasso']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'european-eel-sargasso-migration-leptocephalus-larvae' title 'European eels crossing the Atlantic to spawn in the Sargasso Sea' (title word overlap 43%/21%, must be under 40%; shared words: ['european', 'sargasso', 'sea']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: anguilla-anguilla-european-eel-catadromous-migration-silvering-sargasso-spawning | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'european-eel-sargasso-migration-glass-eels-and-river-barriers' title 'European eel Sargasso migration, glass eels and river barriers' (title word overlap 50%/29%, must be under 40%; shared words: ['eel', 'european', 'migration', 'sargasso']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'european-eel-sargasso-migration-leptocephalus-larvae' title 'European eels crossing the Atlantic to spawn in the Sargasso Sea' (title word overlap 43%/21%, must be under 40%; shared words: ['european', 'sargasso', 'sea']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 135158,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ZhdfEWEisgvK",
+    "Dragonfly-Tv05I04w1zAe"
+  ]
 }
