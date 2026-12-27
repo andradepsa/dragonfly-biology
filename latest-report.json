@@ -1,34 +1,88 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "amborella-trichopoda-basal-angiosperm-genome-mitochondrial-capture-flower",
+      "title": "Amborella Trichopoda Links a Conserved Basal Angiosperm Genome to Mitochondrial Genome Capture",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:06:44Z",
+      "published_long": "27 December 2026, 01:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how Amborella trichopoda illuminates flowering plant origins through a conserved nuclear genome and an extraordinary mitochondrial genome. This New Caledonian shrub is sister to all other living angiosperms, yet it is not a living ancestor. The method is a structured analysis of phylogenomics, whole-genome duplication, synteny, floral development, organelle evolution, and horizontal gene transfer evidence. Results show that an ancient genome duplication preceded angiosperm diversification, while Amborella avoided later lineage-specific duplications. Evidence also shows that its 3.9 megabase mitochondrial genome captured foreign genomes from algae, mosses, and other flowering plants. Therefore the conclusion is that Amborella is both reference and outlier. Its nuclear genome helps reconstruct the ancestral angiosperm, while its mitochondrion records ecological intimacy and genomic capture. This contribution advances a testable framework separating inherited floral innovation from lineage-specific organelle expansion. It also treats island endemism, epiphyte contact, and slow mitochondrial DNA loss as ecological conditions that made foreign genome capture and retention possible.",
+      "keywords": [
+        "Amborella trichopoda",
+        "basal angiosperm",
+        "whole-genome duplication",
+        "mitochondrial genome",
+        "horizontal gene transfer",
+        "flower evolution"
+      ],
+      "code": "vOnCWSioyUg1"
+    },
+    {
+      "slug": "lungfish-giant-genomes-transposable-expansion-tetrapod-transition-synteny",
+      "title": "Giant Lungfish Genomes Link Transposable Expansion to the Tetrapod Transition and Conserved Synteny",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:06:44Z",
+      "published_long": "27 December 2026, 01:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how giant lungfish genomes illuminate the tetrapod transition without equating genome size with evolutionary advancement. Lungfishes are the closest living relatives of tetrapods, yet their genomes reach roughly 40 to 91 gigabases. The method is a structured analysis of fossil, phylogenetic, genomic, syntenic, and transposable element evidence across Australian, African, and South American lineages. Results show that expansion reflects active retrotransposons, huge introns, and vast intergenic regions, while chromosome-scale gene order remains strikingly conserved. Evidence also shows that tetrapod-like regulatory and developmental features coexist with lineage-specific losses and innovations. Therefore the conclusion is that lungfish genomes are both archives and experiments. They preserve ancient vertebrate chromosome organization inside an exceptionally expanded repetitive landscape. This contribution advances a testable framework linking repeat control, piRNA defence, cell size, and the origin of limbs, lungs, and terrestrial senses. It also separates inherited sarcopterygian machinery from later specialisation in rivers, swamps, drought, and dormancy, giving conservation genetics a clearer evolutionary baseline.",
+      "keywords": [
+        "lungfish genome",
+        "tetrapod transition",
+        "transposable elements",
+        "synteny",
+        "piRNA defence",
+        "genome expansion"
+      ],
+      "code": "h11SlDtLf1kS"
+    },
+    {
+      "slug": "scincus-scincus-sandfish-granular-swimming-resistive-force-neuromechanics",
+      "title": "Sandfish Lizard Granular Swimming Links Resistive Forces to Neuromechanical Phase and Body Shape",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:06:44Z",
+      "published_long": "27 December 2026, 01:06 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how the sandfish lizard Scincus scincus swims through dry sand without paddling its limbs. The animal dives beneath desert dunes, folds its legs against its body, and propagates a travelling wave from head to tail. The method is a structured analysis of X-ray kinematics, granular resistive force theory, muscle activation, scale tribology, and comparative sand-swimming evidence. Results show that sand behaves as a frictional fluid whose resistance depends mainly on depth, orientation, and packing, rather than speed. Evidence also shows that the lizard targets kinematics that maximise speed and minimise mechanical cost for its body shape. Therefore the conclusion is that sand-swimming is neither burrowing by excavation nor swimming in a liquid. It is undulatory locomotion in a yielding granular medium. This contribution advances a testable framework linking body curvature, neuromechanical phase, skin friction, and robot design in sand. It also distinguishes microscopic scale friction from whole-body granular drag, preventing a single surface property from explaining a coupled neuromechanical system.",
+      "keywords": [
+        "Scincus scincus",
+        "sand-swimming",
+        "granular resistive force theory",
+        "neuromechanics",
+        "undulatory locomotion",
+        "scale tribology"
+      ],
+      "code": "F3Fup3Q19Aen"
+    }
+  ],
   "rejected": [
     {
-      "file": "echolocation-european-robin-artificial-reefs.json",
+      "file": "biology-homeostasis-rna-family-learning-ethics-and-responsibility-447.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: echolocation-european-robin-artificial-reefs | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "echolocation-kiwi-road-expansion.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: echolocation-kiwi-road-expansion | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "echolocation-starfish-river-renaturalisation.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: echolocation-starfish-river-renaturalisation | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-homeostasis-rna-family-learning-ethics-and-responsibility-447 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 154237,
+  "batch_inbox_bytes": 194521,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-vOnCWSioyUg1",
+    "Dragonfly-h11SlDtLf1kS",
+    "Dragonfly-F3Fup3Q19Aen"
+  ]
 }
