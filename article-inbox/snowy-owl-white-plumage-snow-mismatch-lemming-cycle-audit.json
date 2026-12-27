@@ -1,0 +1,298 @@
+{
+  "title": "White but Not Simple: Auditing Snowy Owl Plumage, Snow Mismatch and Lemming Cycles",
+  "slug": "snowy-owl-white-plumage-snow-mismatch-lemming-cycle-audit",
+  "discipline": "Biology",
+  "bncc": "EM13CNT201",
+  "journal": "Dragonfly Journal of Biology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T00:13:40Z",
+  "article_type": "theoretical",
+  "abstract": "White plumage makes the snowy owl an emblem of the Arctic winter. The objective of this article is to audit that simple image. It asks when whiteness helps hunting, when it merely signals age and sex, and when shrinking snow turns it into a liability. The method is a theoretical literature review combined with a declared invented composite model. The model compares plumage classes against snow, patchy and bare backgrounds. It also links snow duration and lemming abundance to illustrative breeding output. The results show that camouflage alone cannot explain the trait. Adult males become almost pure white, while females keep brown barring. Juveniles are darker still, so one species carries several backgrounds at once. In the composite model, the whitest bird wins only on continuous snow. Barred and juvenile plumages win on patchy or bare tundra. Breeding output, meanwhile, tracks lemming pulses far more than plumage contrast. The conclusion is that whiteness is a conditional advantage, not a universal one. Its value depends on snow cover, season, sex, age and prey cycles. Climate change therefore threatens the owl through two distinct routes. Shorter snow raises visual mismatch, and unstable lemming cycles cut reproduction.",
+  "keywords": [
+    "snowy owl",
+    "white plumage",
+    "camouflage mismatch",
+    "lemming cycles",
+    "sexual dimorphism"
+  ],
+  "classification": [
+    "Evolutionary Biology",
+    "Animal Colouration"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A white owl crossing white ground looks like a perfect match. Few textbook images of adaptation seem more obvious than that one. The snowy owl breeds on Arctic tundra around the pole. It hunts lemmings and voles over open, treeless ground [1]. Its plumage is white based in every age class. Yet the details refuse to stay simple. Adult males become almost pure white with age. Adult females retain conspicuous brown bars and spots. Young birds are darker and more heavily marked than adults [1,2]. If whiteness were only camouflage, those differences would be puzzling. The darkest birds would look like failed copies of the whitest. The literature suggests a richer explanation instead.\n\nThis article starts from a concrete problem. The problem is that one trait is asked to explain too much. Whiteness is invoked for hiding from prey. It is also invoked for hiding from predators. It may further signal age, status and quality to other owls [1]. Those functions do not always point in the same direction. A signal must be noticed by its intended receiver. Camouflage must avoid notice by unintended receivers. A plumage can compromise between those opposing demands. Sex and age differences may record exactly such a compromise. The question is therefore not whether white is adaptive. The useful question asks for whom, where and when.\n\nSeason makes the problem sharper. Snow cover on tundra is not permanent. Melt exposes dark soil, rock and vegetation in summer. Breeding happens largely after much snow has gone. Females incubate on ground nests in that changing landscape. A barred female on patchy ground may match her background well. A pure white male nearby may stand out clearly. His conspicuousness could still be useful socially. It could advertise territory ownership to rivals. It could also advertise maturity to a potential mate [1]. Judging both birds by one camouflage ruler would mislead. Each plumage must be scored against its own tasks.\n\nPrey cycles add a second layer of uncertainty. Snowy owls are famous for following lemming abundance. In lemming peak years, pairs raise large broods. In poor years, many owls may not breed at all [3]. Winter irruptions southward often follow productive breeding summers. Those movements were once read mainly as starvation flights. Evidence now links them strongly to breeding success [3]. Plumage therefore operates inside a pulsed food economy. A perfectly camouflaged owl still fails without prey. A conspicuous owl may thrive when lemmings are abundant. Any audit of whiteness must separate colour from calories.\n\nClimate change presses on both layers at once. Snow seasons are shortening across much of the north. Seasonal white animals elsewhere already face camouflage mismatch [4,5]. Lemming cycles also appear sensitive to warmer, shorter winters. The snowy owl could thus lose background matching and food peaks together. Those losses are mechanistically different, however. Mismatch is a visual problem measured in contrast and days. Cycle collapse is a demographic problem measured in fledglings. Confusing them produces vague claims about decline. Separating them produces testable expectations.\n\nThe objective of this article is an audit, not a celebration. It examines three claims commonly attached to snowy owl whiteness. The first claim says white plumage is mainly snow camouflage. The second says barring is an inferior or unfinished state. The third says less snow must straightforwardly doom the species. Each claim contains some truth. Each also hides conditions that decide its validity. The original contribution here is a conditional framework for those claims. It combines published evidence with a transparent numerical model. The model is declared invented and illustrative throughout. Its role is to expose logic, not to replace field data.\n\nThree audiences can use that framework. Students gain a case where adaptation has several currencies. Teachers gain numbers that can be checked by hand. Researchers gain a reminder to stratify by sex and age. Pooling all owls into one white category erases the signal. The sections below develop that argument step by step. Theory comes first, then method, then evidence and discussion.\n\nGeography widens the audit further. Snowy owls breed across North America and Eurasia. Tundra backgrounds differ between coasts, islands and interiors. Snow arrives and melts on different schedules by latitude. Lemming species and cycle periods also differ by region. A plumage optimum in Alaska may shift in Siberia. Island populations face different predators and prey communities. Mainland birds can disperse across enormous distances instead. Those contrasts caution against universal statements from one site. They also create natural comparisons for future research. Sites with longer snow should favour whiter males more strongly. Sites with patchier melt should favour barring more strongly. Testing that prediction needs standardised plumage scoring. Photographs alone can mislead through exposure and angle. Spectrophotometry would give comparable reflectance values. Behavioural observations would then link colour to outcomes. Without that chain, correlation remains only suggestion. The present audit therefore stays deliberately theoretical. It organises claims so field tests can target them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Evolutionary explanations of colour usually begin with crypsis. Crypsis reduces detection by matching the visual background. Seasonal colour change is the clearest version in snowy regions. Many mammals and birds moult between brown and white coats. Snowshoe hares are the classic experimental example [4]. Their white winter coat matches snow covered ground. Their brown summer coat matches snow free ground. Photoperiod largely schedules the moult, not immediate snowfall. That scheduling creates risk when snow duration changes. White hares on bare ground become easy targets [4]. Reviews across birds and mammals confirm the same pattern [5]. Camouflage against snow is the main function of seasonal moults. Limited plasticity means mismatch can grow under warming [5].\n\nThe snowy owl differs from that classic pattern. It does not turn brown for summer. It stays white based through the whole year. Barring density varies by sex and age instead [1,2]. Delayed plumage maturation stretches that variation over years. Yearlings of both sexes are heavily marked. Males whiten more completely as they grow older. Females keep substantial barring as adults [1]. This is sexual colour dimorphism built on a white base. A pure crypsis account predicts convergence on the best match. Observed divergence therefore demands additional selective pressures. Social signalling is the leading candidate in recent review [1]. Female barring is proposed to serve camouflage mainly. Male whiteness is proposed to advertise age and status. It may also advertise genotypic quality to females [1].\n\nSignalling theory explains why conspicuousness can pay. A signal is useful when receivers change their behaviour. Rivals may retreat from a clearly mature territory holder. Females may prefer males whose plumage proves survival. Whiteness accumulated over years is hard to fake quickly. It can therefore act as an honest badge of age. The cost is visibility to predators and prey. That cost depends on background and season. On snow, the badge is cheap because contrast stays low. On bare tundra, the same badge becomes expensive. Selection should then balance mating gains against survival losses. Different balances for males and females are plausible. Females incubate exposed ground nests for weeks. Their survival and nest concealment weigh heavily. Males hunt and display away from the nest more often. Their signalling gains may outweigh higher visibility.\n\nBackground matching also needs a receiver centred definition. Human eyes are not the relevant measuring instrument. Lemmings, voles, foxes and rival owls see differently. Light levels on tundra vary from polar day to twilight. Movement often betrays an animal more than static colour. A perched owl scanning from a mound is a silhouette. A flying owl crosses sky, snow and dark ground in seconds. Contrast computed from plumage alone is only a first proxy. Still, proxies are useful when their limits are declared. They show which comparisons a fuller visual model must test. They also prevent verbal claims from floating free of magnitude.\n\nMismatch research adds a temporal dimension to crypsis. Mismatch counts days when colour and background disagree. Mills and colleagues quantified that risk in snowshoe hares [4]. Shorter snowpack was forecast to multiply mismatched days. Zimova and colleagues generalised the mechanism across species [5,6]. Arctic foxes show that morphs can differ in mismatch exposure. White foxes experienced relatively low mismatch in one study. Blue foxes were mismatched against snow much of the year. Yet brown on white mismatch showed no evident cost there [6]. That asymmetry matters for owls too. Being too dark on snow may not equal being too white on soil. Predators, prey and behaviour decide which direction hurts.\n\nThe second theoretical pillar is pulsed resource ecology. Lemming populations fluctuate strongly between years. Peaks can be many times higher than troughs. Specialist predators track those pulses by moving widely. Satellite tracking shows huge breeding dispersal in female snowy owls. Distances between successive breeding sites averaged hundreds of kilometres [7]. Owls settled where local lemming abundance was relatively high [7]. Mobility thus converts local scarcity into a search problem. It works only while some regions still offer peaks. Synchronised regional collapse would remove that escape route. Greenland data show how severe cycle collapse can become. Snowy owl fledgling production fell by about ninety eight percent there [8]. That figure came from long term monitoring at two sites [8].\n\nFeeding ecology reviews confirm the depth of specialisation. A worldwide review compared fifteen breeding season studies. Lemmings dominated diet in most of those studies [3]. In ten studies they exceeded seventy percent of prey items. Voles mattered in some regions and years [3]. The authors call the owl primarily an obligate lemming predator for breeding. That phrase should be read carefully. Adults can eat many prey types outside breeding. Reproduction, however, seems chained to small mammal pulses. Winter irruptions then export the surplus young southward. Robillard and colleagues tested two explanations for irruptions [9]. Winter abundance followed previous summer prey abundance. Breeding success explained irruptions better than starvation flight [9].\n\nThese theories generate distinct predictions. Crypsis predicts best performance on matching backgrounds. Signalling predicts male whiteness beyond the camouflage optimum. Pulsed resources predict reproduction tracking lemming peaks. Mismatch theory predicts rising costs as snow seasons shorten. A good audit keeps those predictions separate. It also states what evidence would weaken each one. For example, equal hunting success across backgrounds would weaken crypsis. No female preference for whiter males would weaken signalling. Stable breeding through lemming troughs would weaken specialisation. The framework below applies that discipline with simple arithmetic.\n\nOptimality thinking ties these theories together. A trait optimum balances marginal gains against marginal costs. Extra whiteness gains signal value for a male. Extra whiteness loses concealment on darkening ground. The optimum sits where those curves cross. Different roles move the crossing point. Incubation shifts female optimum toward barring. Territory advertisement shifts male optimum toward white. Dispersal shifts juvenile optimum toward markings. Season moves every optimum as backgrounds change. A fixed plumage cannot track weekly melt. It must compromise across the whole annual cycle. Moult timing adds one adjustable margin. Feather replacement is slow and energetically expensive, though. Birds cannot repaint themselves for each snowfall. That constraint explains persistent mismatch in many species [5]. It also explains why behaviour matters so much. Choosing perches, nest sites and hunting grounds adjusts exposure. Movement between regions adjusts it at larger scale [7]. Colour is only the slowest layer of adaptation."
+    },
+    {
+      "title": "Approach",
+      "text": "This article uses a theoretical literature audit. It reports no new fieldwork and no new animal data. The first step was source selection from recognised journals. Priority went to snowy owl plumage and feeding studies. Reviews were included for synthesis and recent context. Seasonal colour research supplied the mismatch comparison. Inclusion criteria required a clear link to colour, snow or prey. Exclusion criteria removed purely anecdotal sighting reports. Popular summaries were used only to locate primary sources. Every retained source is cited in the reference list. Citation order follows first appearance in the text.\n\nThe second step was claim extraction. Three common claims were written in testable form. Each claim was then matched against the selected sources. Supporting evidence and complicating evidence were both recorded. Special attention went to sex and age differences. Nestling plumage studies show markings differ early in life [2]. Males already show more spots and fewer bars. Females show more bars on flight feathers [2]. That early divergence warns against pooling age classes. Growth studies likewise describe rapid plumage development in nestlings [10]. Downy young pass through white and dark grey stages. Flight feathers erupt within the first month [10]. Colour is therefore a moving target during development.\n\nThe third step built a declared invented composite model. All numerical inputs in that model are invented for teaching. They are not measurements from any owl population. Plumage whiteness scores summarise three classes. The adult male score is 0.92 on a zero to one scale. The adult female score is 0.68 on the same scale. The juvenile score is 0.55 on the same scale. Background whiteness scores summarise three tundra states. Continuous snow scores 0.95, patchy melt scores 0.60. Bare tundra scores 0.30 on the same invented scale. Contrast is the absolute difference between owl and background. Capture probability declines linearly with contrast in the model. That linear rule is a deliberate simplification. Real visual systems and behaviour are not linear.\n\nThe fourth step converted contrast into illustrative payoff. Each owl receives twenty hunting encounters in the scenario. Gross payoff equals encounters multiplied by capture probability. A fixed maintenance cost of two units is subtracted. Net payoff therefore compares plumage classes within backgrounds. It does not estimate real energy budgets. A separate scenario varied snow season length. White plumage duration was fixed at 240 invented days. Snow seasons of 240, 210, 180 and 150 days were compared. Mismatch days equal white duration minus snow duration. A final scenario varied lemming abundance index. Fledglings per pair rose with that index in invented steps. Winter migrants assumed sixty percent juvenile survival. That survival value is also invented and declared.\n\nAnalysis followed a compare and contrast protocol. Model rankings were compared across backgrounds first. They were then compared with published qualitative evidence. Agreement was treated as consistency, not confirmation. Disagreement would have forced revision of the framework. Sensitivity was checked by inspecting extreme cases. Perfect matching gives zero contrast and maximum capture. Maximum contrast still leaves some capture success. That floor reflects hearing, movement cues and luck. Owls also hunt by sound and from perches. Colour is only one channel in prey detection. The protocol therefore forbids single trait conclusions.\n\nLimitations are explicit and substantial. Invented scores cannot estimate real selection coefficients. Human whiteness is not lemming or fox vision. The model ignores moult timing within individuals. It ignores weather, light angle and prey behaviour. It also ignores learned hunting skill with age. Older whiter males may hunt better through experience. That confound could mimic a plumage advantage in field data. Published sources carry their own geographic limits. Greenland cycle collapse may not generalise everywhere [8]. Alaska nestling results may differ in Eurasian populations [2]. The audit treats those limits as part of the result.\n\nA final methodological step checked internal arithmetic. Every table value was recomputed from stated inputs. Contrast values follow directly from whiteness scores. Capture values follow the declared linear rule. Payoff values follow encounters, capture and fixed cost. Mismatch shares follow days divided by white period. Migrant values follow fledglings, pairs and survival. Rounding was kept to two decimals or one decimal. Small rounding differences do not change rankings. Ranking stability was the relevant robustness criterion. If tiny input changes flipped rankings, claims would weaken. Here rankings flip only when backgrounds change category. That pattern supports the conditional interpretation. It does not validate the invented input values themselves. Readers should reuse the method, not the numbers. Local studies can replace scores with measured reflectance. They can replace capture rules with filmed hunting outcomes. The framework is portable precisely because inputs are explicit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns what white actually means. Snowy owl plumage is not one uniform trait. Adult males approach pure white after several years [1]. Adult females remain visibly barred for life [1]. Juveniles carry the heaviest markings of all [1,2]. Nestlings already differ by sex in feather markings. Males show more spots than bars on remiges. Females show more bars than spots on the same feathers [2]. Field sexing from those markings matched molecular results. That study examined 140 nestlings from 34 nests [2]. The finding matters beyond identification technique. It proves divergence is built into development early. Whiteness is thus a trajectory, not a fixed label. Any claim about white owls must specify whose plumage. Pooling classes would average away the biology.\n\nThe second result comes from the composite contrast model. Table 1 reports contrast for three plumage classes. On continuous snow, the adult male contrast is 0.03. The adult female contrast there is 0.27. The juvenile contrast there is 0.40. The whitest bird matches snow best, as expected. On patchy melt ground, rankings reverse completely. Female contrast falls to 0.08 on that background. Juvenile contrast falls to 0.05 there. Male contrast rises to 0.32 on patchy ground. On bare tundra, the juvenile matches best at 0.25. The female follows at 0.38 contrast. The male reaches 0.62, the worst match shown. Evidence from the model is therefore conditional. No plumage class wins on every background. That simple result already breaks the textbook shortcut.\n\nCapture probabilities translate contrast into hunting terms. The invented rule gives 0.54 for males on snow. Females reach 0.43 and juveniles 0.37 there. On patchy ground, juveniles reach 0.53 instead. Females reach 0.51 and males only 0.41. On bare tundra, juveniles lead again at 0.44. Females follow at 0.38 and males at 0.27. Net payoff after costs preserves those rankings. Table 2 shows male payoff falling from 8.8 to 3.4. Female payoff peaks at 8.2 on patchy ground. Juvenile payoff peaks at 8.6 on patchy ground. The numbers are invented, but the logic is general. Background change can flip which phenotype is favoured. Selection averaged over seasons depends on background frequencies. A longer bare season shifts advantage toward darker plumage. A longer snow season shifts advantage toward whiter plumage.\n\nThat logic aligns with seasonal colour research elsewhere. Snowshoe hares suffer when white coats meet bare ground [4]. Reviews find camouflage is the main moult function [5]. Mismatch grows when photoperiod schedules colour inflexibly [4,5]. Snowy owls cannot moult into brown summer plumage. Their flexibility lies in barring, behaviour and movement. Females already carry the patchy ground compromise. Juveniles carry an even darker version. Adult males carry the snow specialist extreme. The species thus spreads risk across classes. That spread may buffer environmental variation. It also means climate impacts will differ by class. White males face the largest visual mismatch increase. Barred females and juveniles face smaller increases. Demographic models should not apply one mismatch rate to all.\n\nSignalling evidence explains why males accept that risk. Holt proposes two social functions for male whiteness [1]. It advertises age and status to other males. It advertises quality and maturity to females [1]. Delayed maturation makes the badge informative. A young male cannot instantly look like an old one. Years of survival are written into feather pattern. Rivals can assess that history at a distance. Females can assess it before committing to a nest. Those benefits arrive during the breeding season. Breeding backgrounds are often patchy or bare, however. The badge is therefore most visible when most costly. That tension is exactly what signalling theory predicts. Costly visibility can keep a signal honest. Cheap signals are easier to fake and less trusted.\n\nFemale barring fits the opposite balance. Incubating females sit exposed on ground nests. Their plumage should match nest surroundings closely. Patchy tundra with stones and vegetation rewards barring. The model gives females their best payoff there. Field natural history points the same way [1]. Females also defend nests and handle prey deliveries. Concealment protects eggs, chicks and the female herself. A pure white female would advertise the nest location. Foxes and jaegers could use that cue. Selection on females should therefore resist full whitening. Observed lifelong barring matches that expectation. The second textbook claim thus fails. Barring is not an unfinished attempt at whiteness. It is a different optimum for a different role.\n\nJuvenile darkness adds a third optimum. Young owls are inexperienced hunters and weak competitors. They disperse into unfamiliar wintering areas. Many irruption birds seen far south are young [3,9]. Their barred plumage matches patchy fields and shorelines. It may also signal subordinate status to adults. Subordinate signals can reduce dangerous aggression. That hypothesis needs direct testing in snowy owls. Still, it fits delayed maturation patterns broadly [1]. Darker young plumage is common in raptors. It often marks age honestly to conspecifics. Camouflage and status may reinforce each other here. Both favour markings over pure white. The juvenile is not a defective adult. It is dressed for dispersal and learning.\n\nSnow duration scenarios quantify the climate side. Table 3 fixes white duration at 240 invented days. A 240 day snow season gives zero mismatch days. A 210 day season gives 30 mismatch days. That equals 12.5 percent of the white period. A 180 day season gives 60 mismatch days. That equals 25.0 percent of the white period. A 150 day season gives 90 mismatch days. That equals 37.5 percent of the white period. The arithmetic is trivial but the implication is not. Mismatch share grows faster than intuition suggests. Losing 90 snow days mismatches over a third of the period. Hare research forecasts similar multiplications of mismatched days [4]. Arctic fox work shows morph specific exposure [6]. Owl classes should likewise diverge in exposure. White males accumulate the costliest mismatch days. Barred classes may even gain matching days. Bare ground suits them better than deep snow does.\n\nLemming scenarios tell a separate demographic story. Table 4 varies an invented lemming abundance index. At index 0.2, fledglings per pair equal 0.3. At index 1.0, fledglings rise to 1.8. At index 3.0, fledglings reach 4.6 per pair. At index 6.0, fledglings reach 7.2 per pair. Winter migrants per 100 pairs follow the same curve. They rise from 18 to 108 to 276. They reach 432 at the highest index. Those invented steps mirror published qualitative patterns. Breeding output tracks prey pulses strongly [3,8,9]. Irruptions export surplus young after peak years [9]. Plumage contrast does not enter that calculation. A mismatched owl in a lemming peak may still breed well. A perfectly matched owl in a trough may skip breeding. Food can therefore swamp colour in annual outcomes. Long term selection still sees both forces. Demography in any single year mostly sees food.\n\nMobility mediates the food problem. Tracked females moved enormous distances between breeding attempts [7]. Mean dispersal between years was about 725 kilometres. Some individuals moved over 2000 kilometres [7]. They settled where lemmings were relatively abundant [7]. That behaviour converts patchy prey into usable opportunity. It also spreads owls across varied snow regimes. A bird can leave a mismatched, prey poor region. It can settle where snow and lemmings align better. Movement is thus part of the adaptation. Static plumage analysis misses that behavioural flexibility. Climate change threatens the option itself, however. If lemming peaks synchronise downward across regions, nowhere helps. Greenland cycle collapse shows regional failure is possible [8]. Fledgling production there fell by about 98 percent [8]. No plumage pattern compensates for absent prey.\n\nThe third textbook claim can now be judged. Less snow does not straightforwardly doom the species. It raises mismatch mainly for the whitest class. It may improve matching for barred classes. It also interacts with prey cycles and movement. The graver threat may be lemming cycle instability. Warm winters can ice over lemming burrows and food. Cycle amplitude then shrinks or collapses [8]. Breeding specialisation turns that into reproductive failure [3]. Conservation focused only on camouflage would miss the mechanism. Protecting tundra prey dynamics matters at least as much. Monitoring should track snow days and lemming indices together. It should also record plumage class of breeders. Otherwise opposing class trends cancel in pooled counts.\n\nSeveral tests could sharpen this framework. Hunting success could be filmed across background types. Plumage scores could be measured spectrophotometrically by class. Female choice could be tested against male whiteness. Rival responses could be measured with model owls. Mismatch days could be computed from satellite snow data. Breeding output could be regressed on lemming indices. Each test targets one mechanism at a time. That separation is the audit main methodological lesson. Adaptation stories fail when mechanisms are blended. They improve when each claim carries its own evidence. The snowy owl rewards that discipline richly. Its whiteness is real, conditional and incomplete. Its barring is functional, not accidental. Its future depends on snow, prey and movement together.\n\nBehavioural flexibility deserves separate emphasis. Owls choose where to perch and where to nest. A white male can select snow patches for display. A barred female can select mottled ground for incubation. Juveniles can hunt field edges and shorelines in winter. Such microhabitat choice reduces realised mismatch below plumage predictions. It also complicates field tests of colour effects. Observers must record background at the bird exact position. Landscape averages would blur the relevant contrast. Prey behaviour adds another behavioural layer. Lemmings use burrows, runways and snow cover for protection. Their exposure changes with snow depth and melt timing. An owl may be visible yet still catch exposed prey. Conversely, a hidden owl may find no prey above ground. Hunting success therefore mixes visibility with prey availability. Studies that ignore prey exposure will misattribute effects. The composite model separates those terms conceptually. Capture probability carries the visibility term alone. Lemming index carries the availability term alone. Real data should preserve that separation during analysis.\n\nAge structure creates a further feedback. Productive lemming years produce many juvenile owls. Those juveniles are darker than breeding adults. Wintering grounds then hold a darker average plumage. Poor years produce few juveniles and older wintering birds. Average whiteness of observed owls rises without any evolution. Citizen science photographs could easily misread that shift. Apparent whitening might only reflect missing young birds. Apparent darkening might reflect one successful breeding season. Demography can masquerade as adaptation in snapshots. Longitudinal marking avoids that trap. Known age birds reveal true plumage trajectories [1,2]. Cohort tracking reveals recruitment pulses after prey peaks [9]. Both designs are slower than photo surveys. Both answer questions photos cannot settle. The audit therefore ranks evidence by design, not volume. A thousand unaged sightings weigh less than tracked cohorts."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was an audit of whiteness. It asked when white plumage helps snowy owls hunt. It asked when whiteness instead signals age and sex. It asked when shrinking snow turns advantage into liability. The method combined literature review with a declared composite model. The model compared plumage classes across three backgrounds. It also varied snow duration and lemming abundance. All model numbers were invented and declared as such. Published evidence supplied the biological constraints.\n\nThe results reject a single function explanation. Older males approach an almost unmarked white plumage. Females retain brown barring throughout adult life. Juveniles are darker and more heavily marked still. In the model, males match continuous snow best. Their contrast there is only 0.03. Females and juveniles match patchy ground better. Juveniles match bare tundra best of all. Net payoff rankings flip with background change. Male payoff falls from 8.8 on snow to 3.4 bare. Juvenile payoff peaks at 8.6 on patchy ground. Camouflage value is therefore conditional, never universal.\n\nSignalling explains the male extreme beyond camouflage. Whiteness advertises age, status and quality to receivers. Delayed maturation makes that badge hard to fake. Female barring fits nest concealment on patchy tundra. Juvenile markings fit dispersal, learning and subordination. Barring is thus a different optimum, not a defect. Each class is dressed for its own tasks. Pooling classes erases that functional structure. Future studies should always stratify by sex and age.\n\nClimate conclusions must separate two distinct routes. Shorter snow raises visual mismatch, mainly for white males. In the scenario, mismatch reaches 90 invented days. That equals 37.5 percent of the white period. Barred classes may gain matching days meanwhile. Lemming cycle instability threatens reproduction more directly. Breeding output tracks prey pulses across studies. Irruptions follow breeding success, not simple starvation. Mobility helps owls find remaining prey peaks. Regional cycle collapse removes that escape option.\n\nThe conclusion is therefore conditional optimism with warnings. Whiteness remains advantageous on snow and socially valuable. It becomes costly on bare ground without prey. Conservation should protect tundra prey dynamics and movement routes. Monitoring should track snow, lemmings and plumage class together. Teachers can use the model arithmetic in class. Students can see adaptation as competing currencies. The white owl is not a perfect match. It is a negotiated compromise written in feathers. That compromise is more interesting than the emblem. It is also more honest about evolution.\n\nFor teaching, the case offers a compact exercise. Students can recompute every table by hand. They can then change one invented input at a time. Longer snow seasons restore the white male advantage. Shorter seasons transfer advantage to barred classes. Higher lemming indices raise output regardless of plumage. Each manipulation isolates one causal lever. Discussion can then ask which lever nature actually moves. Climate moves snow duration and prey cycles simultaneously. Evolution moves plumage only across generations. Behaviour and movement respond within individual lifetimes. Those different timescales explain much apparent contradiction. A trait can be adaptive historically yet costly currently. It can also persist through behavioural compensation. Judging it requires stating timescale and background explicitly. That habit transfers far beyond one Arctic owl. It applies to every adaptation story students meet. Camouflage, signalling, snow mismatch and lemming cycles must stay analytically separate. Whiteness, barring and juvenile markings each answer different selective questions. Snow duration, background patchiness and prey abundance set the conditions. Sex, age, season and movement decide which condition applies. That separation is the final lesson of this audit. It protects students, teachers and researchers from elegant but incomplete adaptation stories everywhere."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared invented composite: plumage contrast by tundra background.",
+      "source": "Declared invented teaching values computed in this article; plumage classes after [1,2].",
+      "rows": [
+        [
+          "Plumage class",
+          "Whiteness score",
+          "Snow contrast",
+          "Patchy contrast",
+          "Bare contrast"
+        ],
+        [
+          "Adult male",
+          "0.92",
+          "0.03",
+          "0.32",
+          "0.62"
+        ],
+        [
+          "Adult female",
+          "0.68",
+          "0.27",
+          "0.08",
+          "0.38"
+        ],
+        [
+          "Juvenile",
+          "0.55",
+          "0.40",
+          "0.05",
+          "0.25"
+        ]
+      ]
+    },
+    {
+      "caption": "Declared invented composite: net hunting payoff by background.",
+      "source": "Declared invented teaching values computed in this article from Table 1 contrast values.",
+      "rows": [
+        [
+          "Plumage class",
+          "Snow net payoff",
+          "Patchy net payoff",
+          "Bare net payoff"
+        ],
+        [
+          "Adult male",
+          "8.8",
+          "6.2",
+          "3.4"
+        ],
+        [
+          "Adult female",
+          "6.6",
+          "8.2",
+          "5.6"
+        ],
+        [
+          "Juvenile",
+          "5.4",
+          "8.6",
+          "6.8"
+        ]
+      ]
+    },
+    {
+      "caption": "Declared invented composite: mismatch days as snow season shortens.",
+      "source": "Declared invented teaching scenario computed in this article; mismatch concept after [4,5].",
+      "rows": [
+        [
+          "Snow season days",
+          "White period days",
+          "Mismatch days",
+          "Mismatch share"
+        ],
+        [
+          "240",
+          "240",
+          "0",
+          "0.0%"
+        ],
+        [
+          "210",
+          "240",
+          "30",
+          "12.5%"
+        ],
+        [
+          "180",
+          "240",
+          "60",
+          "25.0%"
+        ],
+        [
+          "150",
+          "240",
+          "90",
+          "37.5%"
+        ]
+      ]
+    },
+    {
+      "caption": "Declared invented composite: breeding output across lemming abundance.",
+      "source": "Declared invented teaching values computed in this article; prey pulse pattern after [3,8,9].",
+      "rows": [
+        [
+          "Lemming index",
+          "Fledglings per pair",
+          "Winter migrants per 100 pairs"
+        ],
+        [
+          "0.2",
+          "0.3",
+          "18"
+        ],
+        [
+          "1.0",
+          "1.8",
+          "108"
+        ],
+        [
+          "3.0",
+          "4.6",
+          "276"
+        ],
+        [
+          "6.0",
+          "7.2",
+          "432"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Contrast C = |W_owl - W_background|, where W is an invented whiteness score from 0 to 1",
+    "Adult male on snow: C = |0.92 - 0.95| = 0.03",
+    "Capture probability p = 0.55 - 0.45C, an invented linear teaching rule",
+    "Net payoff = 20p - 2.00, for twenty invented encounters and fixed cost",
+    "Mismatch days = white period days - snow season days = 240 - 150 = 90",
+    "Winter migrants per 100 pairs = 100 x fledglings per pair x 0.60 invented survival"
+  ],
+  "references": [
+    {
+      "authors": "Holt, D. W.",
+      "year": 2022,
+      "title": "Why are snowy owls white and why have they evolved distinct sexual color dimorphism? A review of questions and hypotheses",
+      "source": "Journal of Raptor Research",
+      "database": "BioOne",
+      "source_site": "bioone.org",
+      "url": "https://doi.org/10.3356/jrr-21-56",
+      "doi": "10.3356/jrr-21-56"
+    },
+    {
+      "authors": "Seidensticker, M. T.; Holt, D. W.; Detienne, J.; Talbot, S. L.; Gray, K.",
+      "year": 2011,
+      "title": "Sexing young snowy owls",
+      "source": "Journal of Raptor Research",
+      "database": "BioOne",
+      "source_site": "bioone.org",
+      "url": "https://doi.org/10.3356/JRR-11-02.1",
+      "doi": "10.3356/JRR-11-02.1"
+    },
+    {
+      "authors": "Holt, D. W.; Larson, M. D.; Seidensticker, M. T.; Hiro, S. P.",
+      "year": 2024,
+      "title": "A worldwide review of snowy owl feeding ecology: the importance of lemmings and voles in a changing climate",
+      "source": "Birds",
+      "database": "MDPI",
+      "source_site": "mdpi.com",
+      "url": "https://doi.org/10.3390/birds5030022",
+      "doi": "10.3390/birds5030022"
+    },
+    {
+      "authors": "Mills, L. S.; Zimova, M.; Oyler, J.; Running, S.; Abatzoglou, J. T.; Lukacs, P. M.",
+      "year": 2013,
+      "title": "Camouflage mismatch in seasonal coat color due to decreased snow duration",
+      "source": "Proceedings of the National Academy of Sciences",
+      "database": "PNAS",
+      "source_site": "pnas.org",
+      "url": "https://doi.org/10.1073/pnas.1222724110",
+      "doi": "10.1073/pnas.1222724110"
+    },
+    {
+      "authors": "Zimova, M.; Hackländer, K.; Good, J. M.; Melo-Ferreira, J.; Alves, P. C.; Mills, L. S.",
+      "year": 2018,
+      "title": "Function and underlying mechanisms of seasonal colour moulting in mammals and birds: what keeps them changing in a warming world?",
+      "source": "Biological Reviews",
+      "database": "Wiley Online Library",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1111/brv.12405",
+      "doi": "10.1111/brv.12405"
+    },
+    {
+      "authors": "Zimova, M.; Moberg, D.; Mills, L. S.; Dietz, A. J.; Angerbjörn, A.",
+      "year": 2022,
+      "title": "Colour moult phenology and camouflage mismatch in polymorphic populations of Arctic foxes",
+      "source": "Biology Letters",
+      "database": "PubMed Central",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1098/rsbl.2022.0334",
+      "doi": "10.1098/rsbl.2022.0334"
+    },
+    {
+      "authors": "Therrien, J. F.; Gauthier, G.; Pinaud, D.; Bêty, J.",
+      "year": 2014,
+      "title": "Irruptive movements and breeding dispersal of snowy owls: a specialized predator exploiting a pulsed resource",
+      "source": "Journal of Avian Biology",
+      "database": "Wiley Online Library",
+      "source_site": "onlinelibrary.wiley.com",
+      "url": "https://doi.org/10.1111/jav.00426",
+      "doi": "10.1111/jav.00426"
+    },
+    {
+      "authors": "Schmidt, N. M.; Ims, R. A.; Høye, T. T.; Gilg, O.; Hansen, L. H.; Hansen, J.; Lund, M.; Fuglei, E.; Forchhammer, M. C.; Sittler, B.",
+      "year": 2012,
+      "title": "Response of an arctic predator guild to collapsing lemming cycles",
+      "source": "Proceedings of the Royal Society B",
+      "database": "PubMed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://doi.org/10.1098/rspb.2012.1490",
+      "doi": "10.1098/rspb.2012.1490"
+    },
+    {
+      "authors": "Robillard, A.; Therrien, J. F.; Gauthier, G.; Clark, K. M.; Bêty, J.",
+      "year": 2016,
+      "title": "Pulsed resources at tundra breeding sites affect winter irruptions at temperate latitudes of a top predator, the snowy owl",
+      "source": "Oecologia",
+      "database": "Springer",
+      "source_site": "link.springer.com",
+      "url": "https://doi.org/10.1007/s00442-016-3588-3",
+      "doi": "10.1007/s00442-016-3588-3"
+    },
+    {
+      "authors": "Holt, D. W.",
+      "year": 2016,
+      "title": "Mass growth rates, plumage development, and related behaviors of snowy owl (Bubo scandiacus) nestlings",
+      "source": "Journal of Raptor Research",
+      "database": "BioOne",
+      "source_site": "bioone.org",
+      "url": "https://doi.org/10.3356/rapt-50-02-131-143.1",
+      "doi": "10.3356/rapt-50-02-131-143.1"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not owl measurements.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented teaching values are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived the audit framework, reviewed the cited literature, performed the illustrative calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used to draft and check this article under the author direction; the author remains responsible for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
