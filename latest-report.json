@@ -1,44 +1,110 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit",
+      "title": "Old Water, Young Springs: Auditing Aquifer Age, Capture and the Recovery Debt After Pumping Stops",
+      "discipline": "Biology",
+      "bncc": "EM13CNT105",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:53:22Z",
+      "published_long": "27 December 2026, 02:53 UTC (GMT)",
+      "abstract": "A water table that takes decades to refill is often described as a savings account. That image hides a harder problem. The water leaving a spring today may be young, while the water drawn by a deep well nearby may have entered the ground before the well existed. The objective of this article is to audit how aquifer age, pumping capture and recovery time can disagree inside one groundwater system. The method is a theoretical analysis that joins published evidence on groundwater discharge, fossil water and well failure to a declared invented composite aquifer with fully stated values. The analysis shows that pumping below mean recharge can still capture most natural discharge, that a small young fraction can carry most contamination risk, and that storage recovery after pumping stops can lag for decades. The conclusion is that recharge alone is an unsafe licence to pump. A defensible limit must reserve discharge for springs and wetlands, report age as a distribution rather than one mean, and book the recovery debt before the first well is drilled. This contribution extends the usual recharge balance into a three ledger audit of flow, age and time.",
+      "keywords": [
+        "groundwater recharge",
+        "pumping capture",
+        "groundwater age",
+        "young water fraction",
+        "spring discharge",
+        "aquifer recovery"
+      ],
+      "code": "TmJPfLrCRAvD"
+    },
+    {
+      "slug": "cephalotus-follicularis-heterophylly-convergent-digestive-enzymes-constitutive-pitcher",
+      "title": "Cephalotus follicularis heterophylly and convergent digestive enzymes in a constitutive pitcher",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:04:00Z",
+      "published_long": "27 December 2026, 00:04 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how Cephalotus follicularis separates photosynthesis from prey capture through heterophylly. The method is a structured analysis of genomic, transcriptomic, proteomic and physiological evidence on its pitcher and flat leaves. The results show that digestive enzymes were repeatedly co-opted from stress-responsive protein families. Convergent amino acid substitutions also link its chitinases, phosphatases and ribonucleases to other pitcher plants. Evidence further indicates largely constitutive enzyme activity rather than strong prey-induced jasmonate signalling. Flat leaves therefore subsidise an expensive trap whose glands remain ready before prey arrives. This division changes the usual cost-benefit account of botanical carnivory. The conclusion is that heterophylly buffers the carbon cost of carnivory. It also permits a permanently armed digestive surface in nutrient-poor wetlands. This contribution extends convergence theory from trap shape to regulatory strategy. It therefore predicts different responses to prey pulses among independently evolved pitcher lineages. Seasonal switching between leaf types aligns investment with temperature and prey availability. Gland placement, hood protection and retained fluid further increase the return on readiness. Microbial activity and phylogenetic constraint remain alternative contributors that require direct tests.",
+      "keywords": [
+        "Cephalotus follicularis",
+        "heterophylly",
+        "convergent evolution",
+        "digestive enzymes",
+        "carnivorous plants",
+        "jasmonate signalling"
+      ],
+      "code": "PKLpYi807nQK"
+    },
+    {
+      "slug": "lobaria-pulmonaria-tripartite-lichen-cephalodia-holobiont-forest-continuity",
+      "title": "Lobaria pulmonaria as a tripartite holobiont: cephalodia, microbiome and forest continuity",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:04:00Z",
+      "published_long": "27 December 2026, 00:04 UTC (GMT)",
+      "abstract": "The objective of this study is to explain Lobaria pulmonaria as a tripartite holobiont rather than a single organism. The method is a structured analysis of metaproteomic, microbiome, physiological and forest-ecology evidence. The results show a clear division of labour among partners. The fungal mycobiont builds and protects the thallus. The green alga Dictyochloropsis reticulata supplies most photosynthetic carbon. Nostoc cyanobacteria inside cephalodia fix nitrogen for the partnership. Associated bacteria add vitamin, hormone and stress-related functions. Evidence also shows that moisture, light, logging and climate reshape growth and microbiome composition. The conclusion is that forest continuity protects an entire symbiotic system, not merely a fungal species. This contribution extends lichen biology from dual symbiosis to managed multi-partner ecology. It therefore predicts that conservation must maintain bark, humidity, light and dispersal together. Melanisation screens ultraviolet radiation but cannot replace water. Dispersal limitation and bark chemistry further filter where new thalli establish. Nutrient addition does not always stimulate growth, so local limitation must be diagnosed rather than assumed. Together, these findings link cellular cooperation to landscape history.",
+      "keywords": [
+        "Lobaria pulmonaria",
+        "tripartite lichen",
+        "cephalodia",
+        "holobiont",
+        "nitrogen fixation",
+        "forest continuity"
+      ],
+      "code": "JZl6wuDiDBuc"
+    },
+    {
+      "slug": "plasmodium-falciparum-pfemp1-var-gene-switching-cytoadherence-sequestration-severe-malaria",
+      "title": "PfEMP1, var Gene Switching, Cytoadherence and Sequestration in Plasmodium falciparum Severe Malaria",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:54:25Z",
+      "published_long": "26 December 2026, 23:54 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how PfEMP1, var gene switching, cytoadherence and sequestration jointly produce persistence and severe malaria in Plasmodium falciparum. The method is an integrative analysis of var repertoire organisation, mutually exclusive expression, endothelial receptor binding, domain-cassette associations, recombination and acquired immunity evidence. The result is a linked model in which each parasite expresses one PfEMP1 variant from roughly sixty var genes, infected erythrocytes adhere to microvascular endothelium, and switching changes both antigenic identity and tissue-binding phenotype. Evidence shows that EPCR-binding and VAR2CSA variants connect molecular adhesion to cerebral and pregnancy-associated disease, while CD36 binding and rosetting illustrate broader sequestration strategies. The conclusion is that virulence emerges from coupling immune evasion to vascular address selection, not from antigenic variation alone. This synthesis contributes a novel framework connecting epigenetic switching, PfEMP1 domain architecture, endothelial biology, splenic avoidance and vaccine design. Tissue context and immune history are evaluated explicitly throughout this synthesis. Intervention timing and measurable endpoints are distinguished in every major claim.",
+      "keywords": [
+        "Plasmodium falciparum",
+        "PfEMP1",
+        "var gene switching",
+        "cytoadherence",
+        "sequestration",
+        "severe malaria"
+      ],
+      "code": "z493rz59OLKw"
+    }
+  ],
   "rejected": [
     {
-      "file": "biology-bacteria-respiration-examination-preparation-methods-and-evidence-332.json",
+      "file": "coastal-shoal-catch-surplus-production-replenishment-debt-audit.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-bacteria-respiration-examination-preparation-methods-and-evidence-332 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-fungi-respiration-distance-learning-methods-and-evidence-333.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-fungi-respiration-distance-learning-methods-and-evidence-333 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-viruses-respiration-vocational-training-methods-and-evidence-331.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-viruses-respiration-vocational-training-methods-and-evidence-331 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "exotic-pasture-grass-seed-rain-distance-cerrado-edge-audit.json",
-      "reasons": [
-        "theme already published or too similar to published 'exotic-pasture-grass-invading-native-cerrado-review' title 'Exotic pasture grass invading and suffocating native Cerrado: fire, competition and restoration' (title word overlap 40%/24%, must be under 40%; shared words: ['cerrado', 'exotic', 'native', 'pasture']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: exotic-pasture-grass-seed-rain-distance-cerrado-edge-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'exotic-pasture-grass-invading-native-cerrado-review' title 'Exotic pasture grass invading and suffocating native Cerrado: fire, competition and restoration' (title word overlap 40%/24%, must be under 40%; shared words: ['cerrado', 'exotic', 'native', 'pasture']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coastal-shoal-catch-surplus-production-replenishment-debt-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 188327,
+  "batch_inbox_bytes": 234734,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-TmJPfLrCRAvD",
+    "Dragonfly-PKLpYi807nQK",
+    "Dragonfly-JZl6wuDiDBuc",
+    "Dragonfly-z493rz59OLKw"
+  ]
 }
