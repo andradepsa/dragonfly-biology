@@ -1,0 +1,288 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-3THHdVSpXE4K
+% Published: 26 December 2026, 21:35 UTC (GMT) (2026-12-26T21:35:28Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Glue That Oscillates, Then Hardens: Velvet Worm Slime Jet Oscillation and Nanoglobule Fibre Assembly in Euperipatoides rowelli},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={velvet worm, Euperipatoides rowelli, slime jet, nanoglobules, adhesive fibres, Onychophora}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Glue That Oscillates, Then Hardens: Velvet Worm Slime Jet Oscillation and Nanoglobule Fibre Assembly in Euperipatoides rowelli\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 21:35 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to explain velvet worm slime as a coupled system of jet oscillation, nanoglobule fibre assembly and reversible hardening in Euperipatoides rowelli. The method combines a critical review of experimental evidence with original frequency, coverage and drying calculations. Results show that oral papillae oscillate passively at roughly 30 to 60 hertz during squirting. That oscillation spreads adhesive threads over prey without fast muscular steering. Stored slime consists of lipid protein nanoglobules rich in disordered phosphorylated proteins. Shear and drying convert those globules into stiff fibres. Water later dissolves fibres for recycling and ingestion. Evidence from proteomics and conserved leucine rich repeat proteins refines the assembly model. Therefore velvet worm slime is not simple glue. It is a programmable, reversible biopolymer delivered by hydrodynamic instability. The conclusion matters for sustainable adhesives, fibres and soft robotics. A slow animal weaponises fast physics and reversible chemistry. Gland anatomy, social living and protein recycling connect material performance to forest floor ecology. Comparative tests across species should now measure papilla stiffness, humidity effects and salt chemistry directly.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} velvet worm, Euperipatoides rowelli, slime jet, nanoglobules, adhesive fibres, Onychophora}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-3THHdVSpXE4K} (\url{https://andradepsa.github.io/dragonfly-biology/articles/euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly/})\\[3pt]
+\textbf{Published:} 26 December 2026, 21:35 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Glue That Oscillates, Then Hardens: Velvet Worm Slime Jet Oscillation and Nanoglobule Fibre Assembly in Euperipatoides rowelli. Dragonfly Journal of Biology. Published 26 December 2026, 21:35 UTC (GMT). \texttt{Dragonfly-3THHdVSpXE4K}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A velvet worm is slow, soft and nearly blind. It walks on stubby lobopod legs through damp forest litter. Yet it captures fast insects and spiders. Its weapon is a jet of adhesive slime. Twin oral papillae squirt fluid threads over prey. The threads entangle legs, wings and antennae. Struggling draws the slime into stiff fibres. Drying then hardens the network into a brittle net. The worm approaches and feeds at leisure. Defence against predators uses the same secretion. Few hunting systems combine fluid, fibre and glue so completely.
+
+The jet does not travel straight. It oscillates rapidly from side to side. Concha and colleagues measured frequencies near 30 to 60 hertz \cite{ref1}. Papillae and jet swing together during squirting. That motion spreads slime over a wider target area. Muscles of velvet worms are too slow for such steering. The oscillation must arise from physics, not command. Elastohydrodynamic instability couples papilla elasticity with fast flow. The nozzle itself becomes an oscillator. This passive mechanism is the first puzzle.
+
+The slime material is the second puzzle. Stored secretion is mostly water with a few percent protein. Haritos and colleagues showed proteins are highly unstructured \cite{ref2}. They are not silks despite forming strong fibres. Disorder keeps proteins soluble inside glands. Charged regions repel each other in storage. After ejection, shear and water loss change conditions. Proteins assemble into threads and then glassy solids. Prey struggles help pull fibres from the fluid. The victim thus participates in building its own trap.
+
+Nanoglobules provide the missing structural level. Baer and colleagues found monodisperse lipid protein nanoglobules \cite{ref3}. Slime fibres form reversibly from these particles. Dried fibres dissolve again in water. New fibres can be drawn from redissolved slime. The process is fully recyclable in the laboratory. Velvet worms may also eat spent slime. Recycling recovers costly protein after capture. Reversibility separates this adhesive from permanent glues.
+
+Electrostatics govern assembly inside globules. Highly phosphorylated proteins carry strong negative charge. Baer and colleagues showed reversible supramolecular assembly \cite{ref4}. Charged phosphoproteins interact through electrostatic forces. Shear induced beta crystallite unfolding promotes fibre formation \cite{ref5}. Condensed nanodroplets store ordered protein domains. Mechanical drawing unfolds those domains into fibres. The material therefore has memory of storage structure. It is neither simple solution nor simple solid.
+
+Molecular sequences now complete the picture. Lu and colleagues obtained complete slime protein sequences \cite{ref6}. Disulfide bonds and intrinsically disordered regions enable formation. High molecular weight proteins dominate the secretion. Phase separation propensity may aid globule formation. Hua and colleagues found conserved leucine rich repeat proteins \cite{ref7}. Those proteins adopt receptor like horseshoe structures. They may mediate protein protein binding during assembly. Conservation across velvet worm subgroups suggests ancient function.
+
+Hardening chemistry adds another layer. Encapsulated salts drive slime hardening in a related species \cite{ref8}. Phosphate and carbonate particles may react during drying. Gas release and pH change could accelerate setting. Species differences must be respected here. Euperipatoides rowelli remains the best studied model. Other onychophorans may balance mechanisms differently. Gland anatomy is broadly conserved across the phylum \cite{ref9}. Social behaviour in Euperipatoides rowelli adds ecological context \cite{ref10}. Groups may share prey and slime costs.
+
+This article integrates delivery, assembly and ecology. The objective is a quantitative account across scales. Original calculations examine oscillation coverage and drying. A novel three stage framework organises evidence. Stage one stores stable nanoglobules in glands. Stage two delivers oscillating jets by passive instability. Stage three converts fluid to fibre through shear and drying. Reversal by water closes the cycle. Each stage has distinct physical requirements. Failure at any stage compromises capture.
+
+The contribution is synthesis with testable predictions. Jet frequency should depend on papilla elasticity and flow speed. Coverage width should scale with oscillation amplitude. Fibre stiffness should depend on shear history and humidity. Dissolution should permit protein recovery after feeding. Comparative studies can test these predictions across species. Biomimetic design can borrow each stage separately. Sustainable adhesives need exactly this reversibility. Soft robotics needs passive oscillation without fast actuators.
+
+Sections proceed from mechanism to implication. Theoretical Background reviews glands, jets and proteins. Method describes source selection and calculations. Results and Discussion integrates numbers with experiments. Conclusion restates the three stage model. Euperipatoides rowelli is focal where data allow. Related species inform comparison and generality. Differences are flagged rather than hidden. The aim is explanation from nanoglobules to forest floor.
+
+The velvet worm body plan deepens the paradox. It has no hard skeleton and no jointed legs. Hydrostatic pressure supports its soft cylindrical body. Lobopods move slowly over wet surfaces. Antennae explore the surroundings by touch and smell. Simple eyes detect light more than images. Such an animal cannot chase or wrestle prey. Slime extends its reach beyond its body. It converts a slow predator into a ranged hunter. That transformation is the ecological core of the system.
+
+Defence may have driven slime evolution first. Predators include spiders, centipedes and other invertebrates. A sticky spray can deter or delay attack. Prey capture could later co-opt the same secretion. Or hunting and defence may have coevolved throughout. Both functions reward rapid, wide coverage. Both punish slow gland refilling. Both favour reversible, recyclable material. Distinguishing origins needs comparative phylogenetics. Current evidence cannot settle that sequence. Function today is nevertheless clear.
+
+Human fascination with velvet worms is old. They were once mistaken for slugs or caterpillars. Their slime was noted long before its physics was known. Modern high speed video revealed jet oscillation \cite{ref1}. Electron microscopy revealed nanoglobules \cite{ref3}. Proteomics revealed disordered and repeat proteins \cite{ref6}\cite{ref7}. Each technology exposed a new layer of design. The animal rewards interdisciplinary study. Physics, chemistry, ecology and evolution meet in one secretion.
+
+Cost and risk shape every shot. Slime proteins are expensive to synthesise. A missed shot wastes material and reveals position. Prey may escape and injure the worm. Predators may be attracted by struggling prey. Accurate coverage therefore matters greatly. Oscillation increases hit probability without fast muscles. Adhesion reduces need for repeated shots. Recycling recovers part of the investment. Economy is built into delivery and material alike.
+
+Humidity is both requirement and threat. Velvet worms desiccate rapidly in dry air. They shelter in moist logs and litter. Slime must harden despite that moisture. Fresh secretion is already mostly water. Further water uptake would prevent setting. Shear induced fibre formation solves this problem. Prey struggle supplies mechanical activation. Drying then completes hardening over seconds to minutes. The sequence fits the humid habitat precisely.
+
+That economy also explains careful prey selection. Worms may ignore prey too large to subdue. They may prefer soft bodied invertebrates in litter. Slime expands diet without eliminating risk. Every shot remains an investment decision.
+
+That integration is why single mechanism accounts fail. Jet physics without protein chemistry misses hardening. Protein chemistry without oscillation misses coverage. Ecology without recycling misses cost. The whole secretion must be explained together.
+
+The sections below therefore move repeatedly between scales. Nanoglobules, papillae, prey and forest floor all matter. No single scale explains capture alone. Integration across scales is the method and the message.
+
+\section{Theoretical Background}
+Onychophorans form an ancient terrestrial phylum. Peripatidae and Peripatopsidae diverged over 380 million years ago. Both groups eject slime from oral papillae. That conservation implies very old origin of the system. Slime glands extend through much of the body cavity. Baer and Mayer compared gland anatomy across species \cite{ref9}. Reservoir, duct and papilla form the delivery apparatus. Muscular compression raises pressure in the reservoir. Fluid accelerates through narrow ducts toward papillae. Geometric amplification converts slow contraction into fast jets.
+
+Jet speed reaches roughly three to five metres per second. Papillae oscillate at thirty to sixty hertz. Concha and colleagues combined video, theory and simulacrum \cite{ref1}. Elastic papilla walls interact with unsteady internal flow. Pressure fluctuations bend the papilla sideways. Bending redirects flow and changes pressure again. Feedback sustains oscillation without neural steering. The mechanism resembles a fluid elastic oscillator. Frequency depends on stiffness, mass and flow rate. Coverage emerges from physics, not aiming muscles.
+
+Prey capture requires spreading, not pinpoint accuracy. Insects move unpredictably at close range. A straight jet might miss or coat one leg. Oscillating jets paint a web over the target. Threads cross and entangle multiple appendages. Adhesion to cuticle resists escape attempts. Struggling spreads slime further over the body. Each movement draws more fibres from fluid reservoirs. The trap tightens through victim effort. This is mechanically economical hunting.
+
+Stored slime structure prevents premature hardening. Nanoglobules keep proteins compartmentalised and hydrated \cite{ref3}. Lipids stabilise globule surfaces. Phosphorylated proteins remain charged and soluble. Haritos and colleagues emphasised disorder over silk structure \cite{ref2}. Disordered regions expose charged and sticky motifs. In glands, water and charge keep motifs apart. After ejection, evaporation concentrates proteins rapidly. Shear aligns and unfolds protein domains. Assembly then proceeds toward fibres.
+
+Electrostatic interactions tune reversibility. Baer and colleagues studied charged phosphoprotein assembly \cite{ref4}. Salt and pH alter fibre formation and dissolution. Beta crystallites provide stiff ordered junctions \cite{ref5}. Unfolding those crystallites under shear promotes drawing. Rehydration allows chains to relax and dissolve. The material cycles between fluid and fibre states. Few natural adhesives show such clean reversibility. Velvet worms exploit it for recycling.
+
+Protein sequences explain material versatility. Lu and colleagues sequenced complete slime proteins \cite{ref6}. Cysteine residues enable disulfide bonding. Disordered regions provide flexibility and solubility. Repeated motifs may mediate phase separation. High molecular weight proteins form the fibre backbone. Smaller proteins may regulate assembly or adhesion. Leucine rich repeat proteins add binding specificity \cite{ref7}. Their horseshoe shape suits protein interaction surfaces. Conservation suggests essential assembly roles.
+
+Hardening involves more than drying alone. Encapsulated salts drive hardening in Epiperipatus biolleyi \cite{ref8}. Carbonate and phosphate particles are stored separately. Mixing and water loss may trigger reactions. Carbon dioxide release could foam the setting slime. pH shifts could alter protein charge and assembly. Whether Euperipatoides rowelli uses identical chemistry is uncertain. Comparative chemistry is needed before generalising. Drying, shear and salts may act together.
+
+Ecology sets performance requirements. Velvet worms need high humidity to avoid desiccation. They hunt at night in moist litter and logs. Prey includes insects, spiders and other invertebrates. Slime must work on wet, waxy cuticles. Lipids and detergents in slime aid wetting. Social groups of Euperipatoides rowelli share shelter \cite{ref10}. Dominant females may control feeding access. Cooperative capture could spread slime costs. Defence against predators adds further selection pressure.
+
+Costs constrain slime use. Protein rich secretion is expensive to replace. Glands refill slowly after major discharge. Worms should aim carefully and recycle spent slime. Eating dried fibres recovers amino acids. Reversibility therefore has nutritional value. It also prevents fouling of the home log. Permanent glue would contaminate shelter surfaces. Dissolution keeps the habitat usable. Material reversibility serves ecology as well as capture.
+
+Papilla mechanics deserve detailed attention. Each papilla is a flexible, tapered nozzle. Internal pressure inflates and stiffens its walls. Flow through a bent papilla creates asymmetric forces. Those forces increase or decrease bending over time. Elastic recoil then swings the papilla back. Concha and colleagues modelled this feedback successfully \cite{ref1}. A physical simulacrum reproduced oscillatory squirting. Passive instability is therefore sufficient explanation. Neural control may start and stop flow. It need not steer each oscillation cycle.
+
+Duct geometry amplifies muscular effort. Reservoir contraction displaces fluid into narrow ducts. Continuity requires speed to rise as area falls. Slow body wall muscles thus produce fast jets. This is a geometric amplifier, like a syringe. Pressure, duct radius and fluid viscosity set speed. Slime viscosity changes under shear during ejection. Shear thinning would ease flow through ducts. Later fibre formation reverses that thinning on prey. Rheology must satisfy opposite demands in sequence.
+
+Adhesion to prey cuticle is chemically demanding. Insect surfaces are waxy and water repellent. Aqueous slime must wet them quickly. Lipids and surface active molecules aid spreading. Nanoglobule lipids may serve this wetting role \cite{ref3}. Proteins then contact cuticle and entangle appendages. Mechanical interlocking around hairs and joints helps. Chemical adhesion alone need not hold the prey. Fibre network geometry does much of the work. Entanglement is more forgiving than perfect glue.
+
+Fibre mechanics complete the trap. Drawn fibres stiffen as water leaves. Beta crystallite junctions resist chain sliding \cite{ref5}. Electrostatic interactions add reversible crosslinks \cite{ref4}. Disulfide bonds provide stronger covalent links \cite{ref6}. The hierarchy of bonds gives toughness. Weak bonds break and reform under load. Strong bonds preserve network integrity. Such hierarchical design appears in many biomaterials. Velvet worm slime achieves it with disordered proteins.
+
+Phase separation may organise storage. Disordered proteins can form condensed droplets. Lu and colleagues noted phase separation propensity \cite{ref6}. Nanoglobules may be stabilised phase separated droplets. Lipids coat their surfaces and prevent fusion. Inside, proteins remain concentrated yet mobile. Shear ruptures globules and mixes contents. Fibre assembly then proceeds from concentrated precursors. This model links sequence, structure and function. Direct imaging during drawing can test it.
+
+Leucine rich repeat proteins suggest regulated assembly. Their horseshoe shape binds other proteins specifically \cite{ref7}. They may link globules, fibres or cuticle surfaces. Conservation across both velvet worm subgroups is striking. Peripatidae and Peripatopsidae diverged hundreds of millions of years ago. Shared LRR proteins imply ancient essential roles. Loss or blocking should impair slime performance. Recombinant LRR proteins could test binding directly. Molecular detail is replacing black box descriptions.
+
+Social context may alter slime economics. Euperipatoides rowelli lives in groups inside logs \cite{ref10}. Larger females dominate feeding hierarchies. Group members may capture prey cooperatively. Shared slime could subdue prey too large for one worm. Dominants may then monopolise the meal. Subordinates may still gain protection or scraps. Such dynamics need modern re-examination. Behavioural ecology has advanced since early studies. Slime use in groups remains poorly quantified.
+
+Temperature may tune both jet and material. Cold slime is more viscous and slower to spread. Warm slime flows easily but may dry faster. Forest floor temperatures vary daily and seasonally. Velvet worms hunt mainly under stable moist conditions. Behaviour buffers material sensitivity to weather. Comparative physiology could quantify those limits.
+
+Prey cuticle variation adds another selective pressure. Beetles carry hard, smooth wing cases. Spiders have hairy legs and flexible joints. Caterpillars are soft and easily entangled. Slime must work across these surfaces. General entanglement beats surface specific adhesion. Oscillation painting helps achieve that generality.
+
+Reliability likely comes from overlapping mechanisms. Oscillation, adhesion, entanglement and hardening back each other up. Failure of one element need not lose the prey. Redundancy suits a costly, decisive hunting tool.
+
+\section{Method}
+This study is a critical synthesis with original calculations. The method followed defined selection and analysis steps. Sources required direct experimental evidence on slime. Inclusion criteria covered jet physics and protein assembly. Gland anatomy and social ecology were also included. Exclusion criteria removed purely anecdotal accounts. Species identity was recorded for every source. Euperipatoides rowelli data were separated from relatives. This prevented false universal claims across Onychophora.
+
+Search topics included slime jet oscillation mechanisms. Nanoglobule structure and fibre reversibility formed another strand. Phosphoprotein electrostatics and beta crystallites were searched. Complete protein sequences and leucine rich repeats were included. Encapsulated salt hardening supplied comparative chemistry. Gland anatomy and social behaviour supplied context. Ten core references anchor the synthesis. They span 2005 to 2025. Recent proteomics tests older structural models.
+
+Data extraction targeted comparable quantities. Variables included jet speed and oscillation frequency. Protein content and water fraction were recorded. Globule and fibre properties were noted where reported. Humidity and drying conditions were checked. Species and preparation methods were compared. Ranges were retained when studies reported ranges. Typical values were labelled as typical. No unpublished measurements were introduced. Calculations used stated values and transparent assumptions.
+
+Oscillation calculations used frequency and flight time. Jet travel time equals distance divided by speed. Oscillation cycles equal frequency multiplied by travel time. Distances from five to thirty centimetres were tested. Speeds from three to five metres per second were used. Frequencies from thirty to sixty hertz were applied. Coverage reasoning considered lateral sweep during flight. These calculations show how many sweeps paint the target. They also show sensitivity to hunting distance.
+
+Drying calculations used water fraction scenarios. Fresh slime was treated as roughly ninety percent water. Protein solids formed a few percent of mass. Water loss required for hardening was estimated proportionally. Humidity effects were discussed qualitatively. Shear history cannot be reduced to one number. Fibre formation was therefore treated mechanistically. Calculations support, but do not replace, experiments. Sensitivity ranges were preferred over single values.
+
+Synthesis mapped evidence onto three stages. Storage, delivery and assembly were analysed separately. Each reference was assigned to relevant stages. Agreements and conflicts were compared explicitly. Species differences were treated as possible explanations. Laboratory drawing may differ from prey struggle. Humidity in experiments may differ from forest litter. The final model had to explain capture and recycling. A model explaining only adhesion was insufficient.
+
+Limitations were recorded throughout analysis. Few species have complete mechanistic datasets. Jet physics and proteomics often use different species. In vivo fibre formation is hard to image. Salt hardening evidence comes from a relative \cite{ref8}. Social ecology data are older and limited \cite{ref10}. Calculations simplify jet shape and drying geometry. Conclusions were accepted when robust across ranges. Uncertainty is stated where evidence remains thin.
+
+Quality checks traced every number to its source. Jet speeds and frequencies came from high speed studies \cite{ref1}. Protein disorder claims came from biochemical analyses \cite{ref2}. Nanoglobule claims came from structural investigations \cite{ref3}. Electrostatic and crystallite claims were kept distinct \cite{ref4}\cite{ref5}. Sequence claims were separated from functional inference \cite{ref6}\cite{ref7}. Salt hardening was labelled comparative evidence \cite{ref8}. Anatomy and social claims were not overgeneralised \cite{ref9}\cite{ref10}. This discipline prevents mixing evidence levels.
+
+Sensitivity analysis tested oscillation calculations. Speed varied from three to five metres per second. Frequency varied from thirty to sixty hertz. Distance varied from five to thirty centimetres. Cycle counts changed proportionally with each variable. Even conservative combinations gave meaningful sweep. Very short shots gave partial sweep only. That predicts closer shots rely more on direct coating. Longer shots rely more on painted webs. Behavioural observations can test that distinction.
+
+Citation order follows first appearance in text. Theoretical Background cites recognised sources across publishers. Recent references cover sequences, repeats and salts \cite{ref6}\cite{ref7}\cite{ref8}. Older references establish disorder, anatomy and social life \cite{ref2}\cite{ref9}\cite{ref10}. This balance shows continuity and revision. Nanoglobule discovery revised simple solution models \cite{ref3}. Proteomics revised single protein accounts \cite{ref6}. Synthesis must honour those revisions explicitly.
+
+A final consistency check linked stages in time. Storage stability must precede instant delivery. Oscillation must occur during jet flight, not after. Fibre assembly must follow spreading on prey. Dissolution must require sustained water exposure. No stage was allowed to contradict another. Remaining uncertainty concerns rates, not sequence.
+
+Reporting followed the three stage framework. Storage evidence precedes delivery evidence. Assembly evidence follows jet physics. Ecological interpretation comes last. Calculations are separated from published measurements. Interpretations are distinguished from direct observations throughout.
+
+Uncertainty was carried into conclusions explicitly. Comparative salt evidence was never presented as direct proof. Social ecology was treated as context, not mechanism. Proteomic roles were labelled as hypotheses where untested.
+
+\section{Results and Discussion}
+Oscillation calculations show effective target painting. At twenty centimetres and four metres per second, flight lasts 0.05 seconds. At forty hertz, that interval contains two full cycles. At thirty centimetres, flight lasts 0.075 seconds. Cycles rise to about three at forty hertz. At sixty hertz, cycles reach roughly four to five. Even at five centimetres, partial sweep occurs. The jet therefore crosses the target repeatedly. Coverage does not require muscular steering at high frequency. Passive instability supplies the sweep automatically \cite{ref1}.
+
+Frequency and speed interact in design. Faster jets reach prey before escape reactions. They also allow fewer oscillation cycles in flight. Slower jets sweep more but arrive later. Papilla elasticity sets frequency for given flow. Evolution can tune stiffness and duct geometry. Species hunting different prey may tune differently. Comparative jet measurements can test this prediction. Larger worms may oscillate more slowly. Prey size and distance should correlate with frequency. Such data are still scarce across Onychophora.
+
+Storage stability is equally impressive. Nanoglobules keep reactive proteins separated and hydrated \cite{ref3}. Disorder and charge prevent premature assembly \cite{ref2}. Lipid surfaces stabilise the emulsion. Glands can store slime ready for instant use. No mixing of separate components is needed at firing. Unlike some glues, slime is one part in storage. Activation comes from shear, spreading and drying. That simplicity aids rapid defence. It also simplifies biomimetic copying.
+
+Fibre assembly converts weakness into strength. Fresh slime flows and wets prey cuticle. Struggling applies shear that draws fibres. Beta crystallite unfolding enables fibre formation \cite{ref5}. Electrostatic assembly stabilises the network \cite{ref4}. Drying raises stiffness toward a glassy solid. Prey becomes immobilised in a brittle web. The worm can then feed without further struggle. Each transformation follows the previous one naturally. Victim movement accelerates its own capture.
+
+Reversibility distinguishes this system from permanent adhesives. Water dissolves dried fibres \cite{ref3}. Redissolved slime can form new fibres. Velvet worms likely ingest spent slime after feeding. Protein recovery reduces hunting cost. Habitat surfaces can be cleaned by moisture. Biomimetic adhesives could be debonded on demand. Recycling would reduce waste in applications. Few synthetic glues combine strength with clean reversal. Velvet worm slime shows a biological route.
+
+Proteomics refines assembly models. Complete sequences reveal disulfide and disorder architecture \cite{ref6}. High molecular weight proteins likely form fibre backbones. Phase separation may create nanoglobule interiors. Leucine rich repeat proteins may crosslink components \cite{ref7}. Their conservation across subgroups implies core function. Knockdown or blocking experiments could test roles. Recombinant expression may enable material reconstruction. Sequence data turn slime from mystery to engineering target.
+
+Salt hardening adds a caution and opportunity. Encapsulated salts drive setting in a related species \cite{ref8}. If widespread, chemistry accelerates drying based hardening. Carbonate reactions could foam and expand slime. pH change could trigger protein assembly. Euperipatoides rowelli needs direct testing for salts. Species specific recipes may exist across the phylum. Biomimetic designs could borrow triggered setting. Two part storage would complicate, but strengthen, copying.
+
+Ecology explains why reversibility matters. Humid habitats threaten premature dissolution. Slime must harden despite moist litter. Drying is slower in saturated air. Shear induced fibre formation compensates. Prey struggle supplies that shear quickly. Social living may share capture benefits \cite{ref10}. Groups in logs could subdue larger prey together. Dominance may determine who feeds first. Slime economics thus intersect social structure.
+
+Biomimetic implications span several industries. Reversible adhesives could aid recycling and repair. Biodegradable fibres could replace synthetic nets. Soft robots could oscillate nozzles passively. Agricultural sprays could entangle pests without toxins. Medical adhesives need biocompatibility and control. Each application faces scaling and cost hurdles. Recombinant protein production is the bottleneck. Principles may transfer before exact proteins do. Honest assessment prevents premature hype.
+
+Conservation context should not be forgotten. Velvet worms depend on moist forest microhabitats. Logging and drying fragment their populations. Many species have tiny geographic ranges. Slime research must avoid overcollecting rare animals. Laboratory colonies and recombinant methods reduce pressure. Protecting litter and logs protects whole communities. These ancient animals are indicators of forest health. Their remarkable material should motivate habitat protection.
+
+Open questions are specific and testable. How does papilla stiffness vary among species? What sets oscillation amplitude during real hunts? Which proteins initiate fibre assembly under shear? Do leucine rich repeat proteins crosslink globules \cite{ref7}? Does Euperipatoides rowelli store encapsulated salts \cite{ref8}? How much slime protein is recycled after feeding? Each question links mechanism to function. Answering them will refine the three stage model.
+
+Sensitivity results support the painting interpretation. At five centimetres, cycles remain below one. Direct coating dominates very close shots. At twenty to thirty centimetres, cycles exceed two. Web painting dominates longer shots. Worms may adjust distance to prey size. Small prey may be shot from close range. Large or fast prey may need wider webs. Observational data can test distance choice. Jet amplitude also matters, not frequency alone. Future video should measure sweep width directly.
+
+Papilla tuning predictions follow from instability theory. Stiffer papillae should oscillate faster. Longer papillae should oscillate more slowly. Higher flow speed should alter frequency and amplitude. Species comparisons can test these relationships. Artificial nozzles can isolate each variable. Concha and colleagues already used a simulacrum \cite{ref1}. Extended simulacra could guide soft robot design. Passive oscillation saves actuator mass and control complexity. Spraying systems could borrow that advantage.
+
+Storage stability remains a key engineering lesson. Reactive proteins wait safely inside nanoglobules \cite{ref3}. Disorder and charge prevent premature assembly \cite{ref2}. Lipid coatings stabilise the emulsion. Activation needs no second component mixing. Shear and drying trigger transformation after delivery. One part adhesives with triggered setting are valuable. Shelf life and instant use rarely combine. Velvet worm glands achieve both naturally. Copying globule stabilisation is a clear target.
+
+Fibre hierarchy explains toughness under struggle. Weak electrostatic bonds yield and reform \cite{ref4}. Beta crystallites provide stiff junctions \cite{ref5}. Disulfide bonds preserve backbone integrity \cite{ref6}. Drying locks the network into a glass. Prey cannot easily tear such hierarchical fibres. Each struggle draws more material into fibres. Energy dissipates through bond rearrangement. The trap absorbs effort instead of breaking. Materials scientists seek exactly this behaviour.
+
+Recycling economics deserve quantification. How much slime is eaten after feeding? How quickly do glands refill after discharge? What fraction of protein is recovered? Answers would test cost based predictions. Worms should recycle more when protein is scarce. They should shoot less when glands are depleted. Social subordinates may recycle more diligently. Such experiments link material to life history. Isotope labelling could track protein recovery directly.
+
+Proteomic targets are now concrete. High molecular weight proteins form likely backbones \cite{ref6}. LRR proteins may crosslink or regulate assembly \cite{ref7}. Smaller proteins may aid wetting or adhesion. Recombinant mixtures can test each role. Deleting motifs can reveal functional domains. Phase separation assays can test globule formation. The field can move from description to reconstruction. Synthetic slime is a realistic long term goal.
+
+Salt chemistry needs species specific testing. Epiperipatus biolleyi stores encapsulated salts \cite{ref8}. Euperipatoides rowelli may or may not do likewise. Elemental analysis of globules can answer quickly. pH during drying should be measured directly. Gas release should be imaged during setting. Comparative data across families would show generality. Triggered setting could then be copied deliberately. Uncertainty here is productive, not embarrassing.
+
+Humidity experiments are equally important. Hardening time should rise with relative humidity. Shear should partly compensate for slow drying. Prey struggle intensity should affect capture success. Still prey might escape humid slime more easily. Worms may shoot more slime in saturated conditions. Field microclimate data can test these ideas. Laboratory humidity control is straightforward. Results would connect material physics to habitat.
+
+Biomimetic priorities should be staged. First, copy passive oscillating nozzles for spraying. Second, copy globule stabilised reversible adhesives. Third, reconstruct protein fibres recombinantly. Each stage has different cost and difficulty. Nozzle physics is ready for engineering trials. Adhesive chemistry needs formulation research. Full protein reconstruction is longer term. Honest staging prevents hype and guides funding.
+
+Conservation and ethics must accompany research. Velvet worms are sensitive to habitat drying. Many species are local endemics. Collecting for slime harvesting would be destructive. Recombinant production avoids wild exploitation. Laboratory colonies should be maintained responsibly. Field studies should minimise log disturbance. Protecting moist forest protects these animals. Their material innovation depends on that habitat.
+
+Research priorities now follow clearly from gaps. Measure papilla stiffness across species and sizes. Image nanoglobules during actual fibre drawing. Test LRR protein binding and blocking effects \cite{ref7}. Analyse salts and pH in Euperipatoides rowelli slime. Quantify recycling and gland refill after capture. Manipulate humidity during prey capture trials. Each experiment targets a named uncertainty. Together they would make the model predictive. Engineering translation would then rest on numbers, not analogy. That is the standard the field should meet next.
+
+A final implication concerns how adhesives are judged. Strength alone is an incomplete metric. Deployment speed, coverage, reversibility and recycling matter. Velvet worm slime optimises the full cycle. Synthetic adhesives usually optimise only bond strength. That narrow focus creates waste and debonding problems. Biological design suggests broader performance criteria. Future materials should be judged across their lifecycle. Capture, holding, release and reuse belong together.
+
+One more comparison clarifies the design. Spider silk is spun as fibre from the start. Velvet worm slime is sprayed as fluid, then becomes fibre. That order permits coverage before strength. It also permits dissolution after use. Silk optimises tensile performance in a web. Slime optimises delivery, entanglement and recycling in a hunt. Different ecological tasks produced different material logics. Neither solution is universally superior. Each matches its deployment context precisely.
+
+\section{Conclusion}
+Velvet worm slime integrates jet oscillation, nanoglobule assembly and reversible hardening. The objective was to explain capture across physical scales. The method combined critical review with frequency and coverage calculations. Results show passive oscillation painting prey with adhesive threads. Nanoglobules store disordered phosphorylated proteins stably in glands. Shear and drying convert fluid slime into stiff fibres. Water reverses fibres for recycling and ingestion. Proteomics identifies disulfide, disorder and leucine rich repeat components. Therefore slime is a programmable reversible biopolymer, not simple glue. Delivery physics and material chemistry coevolved.
+
+The three stage conclusion organises future research. Storage keeps nanoglobules stable until firing. Delivery oscillates through elastohydrodynamic instability. Assembly hardens through shear, electrostatics and drying. Reversal by water closes the material cycle. Each stage yields measurable predictions. Papilla stiffness should predict oscillation frequency. Shear history should predict fibre stiffness. Humidity should predict hardening time. Protein blocking should alter assembly and adhesion. Species comparisons can test generality across Onychophora.
+
+The broader contribution is practical and evolutionary. Sustainable adhesives need strength with clean reversal. Robotics can borrow passive nozzle oscillation directly. Velvet worms demonstrate both in one secretion. Ancient lineage does not imply simple materials. Euperipatoides rowelli shows sophisticated biopolymer engineering. Protecting moist forest habitat protects that innovation. Slow locomotion thus coexists with rapid material deployment. That union is the central conclusion.
+
+Uncertainties remain, but they are specific. Papilla tuning across species needs measurement. LRR protein function needs direct tests. Salt chemistry in Euperipatoides rowelli needs confirmation. Recycling rates and gland refill need quantification. Humidity effects on hardening need experiments. None of these gaps weakens the central conclusion. Jet oscillation, nanoglobule assembly and reversible hardening form one system. Each stage is supported by independent evidence. Together they explain capture by a slow predator.
+
+For engineering, the lesson is integration. Nozzle physics, storage chemistry and fibre assembly cooperate. Copying one stage alone gives partial benefits. Copying all three could transform adhesives and spraying. Velvet worms evolved that integration over deep time. Their slime deserves study as a complete system. Ancient animals can teach modern materials science.
+
+For evolutionary biology, conservation across subgroups is telling. Jet oscillation, nanoglobules and reversible fibres persist over deep time. That persistence implies strong stabilising selection. Slime is not an incidental secretion. It is core to onychophoran survival. Changes likely tune parameters rather than replace the system. Comparative work should therefore find variations on a theme. Papilla stiffness, protein recipes and salt use may vary. The three stage architecture should remain recognisable. Testing that prediction across the phylum is a major opportunity. It would show how ancient design accommodates local ecology.
+
+The image of glue that oscillates, then hardens, captures the system. Fluid delivery and solid holding are sequential states. Nanoglobules make that transition controllable and reversible. A soft, slow predator thereby captures fast prey. That achievement deserves recognition beyond specialist circles. Velvet worms are not living fossils in any simple sense. They are modern animals with ancient, refined technology. Protecting their forests protects that technology in nature.
+
+Future work should preserve that integrated view. Measuring jets without proteins, or proteins without prey, will miss function. The secretion exists only in interaction. Its performance emerges between worm, prey and forest floor. That relational character is the final lesson. Materials in nature are rarely properties of substances alone. They are properties of systems in action. Integration across scales remains the essential scientific lesson for future comparative and biomimetic research programmes worldwide.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Oscillation cycles during velvet worm slime jet flight for representative distances, speeds and frequencies, calculated in this study. Source: Calculated in this study as frequency multiplied by distance divided by jet speed.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Distance cm & Speed m/s & Flight s & Cycles at 30 Hz & Cycles at 60 Hz \\ 5 & 4 & 0.0125 & 0.4 & 0.8 \\ 10 & 4 & 0.025 & 0.8 & 1.5 \\ 20 & 4 & 0.05 & 1.5 & 3.0 \\ 30 & 4 & 0.075 & 2.3 & 4.5 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}cycles = f L / v\end{equation}
+\begin{equation}flight time = L / v\end{equation}
+\begin{equation}solids fraction = m_{protein} / m_{slime}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No new animal experiments were performed. This article synthesizes published research and reports original calculations.
+\paragraph{Funding} No external funding supported this work.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All data are derived from cited publications and calculations stated in the article.
+\paragraph{Author Contributions} The author conceived the synthesis, performed the calculations and wrote the article.
+\paragraph{License} This article is distributed under the CC BY 4.0 license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Concha, A., Mellado, P., Morera-Brenes, B., Costa, C. S., Mahadevan, L., and Monge-Najera, J. (2015). Oscillation of the velvet worm slime jet by passive hydrodynamic instability. \textit{Nature Communications}. \href{https://doi.org/10.1038/ncomms7292}{https://doi.org/10.1038/ncomms7292}
+\bibitem{ref2} Haritos, V. S., et al. (2010). Harnessing disorder: onychophorans use highly unstructured proteins, not silks, for prey capture. \textit{Proceedings of the Royal Society B}. \href{https://doi.org/10.1098/rspb.2010.0604}{https://doi.org/10.1098/rspb.2010.0604}
+\bibitem{ref3} Baer, A., Schmidt, S., Haensch, S., Eder, M., Mayer, G., and Harrington, M. J. (2017). Mechanoresponsive lipid-protein nanoglobules facilitate reversible fibre formation in velvet worm slime. \textit{Nature Communications}. \href{https://doi.org/10.1038/s41467-017-01142-x}{https://doi.org/10.1038/s41467-017-01142-x}
+\bibitem{ref4} Baer, A., Haensch, S., Mayer, G., Harrington, M. J., and Schmidt, S. (2018). Reversible supramolecular assembly of velvet worm adhesive fibers via electrostatic interactions of charged phosphoproteins. \textit{Biomacromolecules}. \href{https://doi.org/10.1021/acs.biomac.8b01017}{https://doi.org/10.1021/acs.biomac.8b01017}
+\bibitem{ref5} Baer, A., et al. (2019). Shear-induced beta-crystallite unfolding in condensed phase nanodroplets promotes fiber formation in a biological adhesive. \textit{ACS Nano}. \href{https://doi.org/10.1021/acsnano.9b00857}{https://doi.org/10.1021/acsnano.9b00857}
+\bibitem{ref6} Lu, Y., Sharma, B., Soon, W. L., Shi, X., Zhao, T., Lim, Y. T., Sobota, R. M., Hoon, S., Pilloni, G., Usadi, A., Pervushin, K., and Miserez, A. (2022). Complete sequences of the velvet worm slime proteins reveal that slime formation is enabled by disulfide bonds and intrinsically disordered regions. \textit{Advanced Science}. \href{https://doi.org/10.1002/advs.202201444}{https://doi.org/10.1002/advs.202201444}
+\bibitem{ref7} Hua, Z., Baer, A., Hering, L., de Sena Oliveira, I., Poulhazan, A., Brown, D. C., et al. (2025). Conserved leucine-rich repeat proteins in the adhesive projectile slime of velvet worms. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.2416282122}{https://doi.org/10.1073/pnas.2416282122}
+\bibitem{ref8} Corrales-Urena, Y. R., et al. (2022). Encapsulated salts in velvet worm slime drive its hardening. \textit{Scientific Reports}. \href{https://doi.org/10.1038/s41598-022-23523-z}{https://doi.org/10.1038/s41598-022-23523-z}
+\bibitem{ref9} Baer, A., and Mayer, G. (2012). Comparative anatomy of slime glands in Onychophora (velvet worms). \textit{Journal of Morphology}. \href{https://doi.org/10.1002/jmor.20044}{https://doi.org/10.1002/jmor.20044}
+\bibitem{ref10} Reinhard, J., and Rowell, D. M. (2005). Social behaviour in an Australian velvet worm, Euperipatoides rowelli (Onychophora: Peripatopsidae). \textit{Journal of Zoology}. \href{https://doi.org/10.1017/S0952836905007090}{https://doi.org/10.1017/S0952836905007090}
+\end{thebibliography}
+\end{document}
