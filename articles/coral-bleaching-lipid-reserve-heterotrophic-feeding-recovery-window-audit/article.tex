@@ -1,0 +1,301 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-a6pNtQPS75Jj
+% Published: 27 December 2026, 03:15 UTC (GMT) (2026-12-27T03:15:27Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={White but Not Empty: Lipid Reserves, Heterotrophic Feeding and the Bleached Coral Recovery Window},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={coral bleaching, heterotrophic feeding, lipid reserves, recovery window, energy budget, symbiosis}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}White but Not Empty: Lipid Reserves, Heterotrophic Feeding and the Bleached Coral Recovery Window\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 03:15 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT101 · Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit how heterotrophic feeding and lipid reserves shape the recovery window of a bleached coral. The method is a theoretical energy ledger for a declared invented composite colony, comparing unbleached, low-feeding, moderate-feeding, and high-feeding states through thirty days of heat and sixty days of recovery. Photosynthetic income, feeding income, maintenance cost, and reserve depletion are stated explicitly, with sensitivity checks for heat duration, maintenance, and symbiont income. The results show that low feeding crosses a critical reserve threshold within the heat event, moderate feeding survives with debt, and high feeding preserves most reserves while still falling short of break-even. A colony starting with low reserves survives through strong feeding but with a much thinner margin. During recovery, weak feeders continue losing reserve, moderate feeders repay slowly, and strong feeders repay quickly. The conclusion is that feeding buys time by shrinking the daily deficit, while reserves determine how long that deficit remains tolerable. Colour return alone cannot prove recovery, because the energy account may still be in debt.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} coral bleaching, heterotrophic feeding, lipid reserves, recovery window, energy budget, symbiosis}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-a6pNtQPS75Jj} (\url{https://andradepsa.github.io/dragonfly-biology/articles/coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit/})\\[3pt]
+\textbf{Published:} 27 December 2026, 03:15 UTC (GMT)\\[3pt]
+\textbf{How to cite:} White but Not Empty: Lipid Reserves, Heterotrophic Feeding and the Bleached Coral Recovery Window. Dragonfly Journal of Biology. Published 27 December 2026, 03:15 UTC (GMT). \texttt{Dragonfly-a6pNtQPS75Jj}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A coral can turn white and still be alive. The pale skeleton shows through living tissue. The animal has lost many of its algal partners. Those partners normally supply much of its daily energy. Without them, the coral must spend stored reserves. It may also catch more food from the water. Whether it recovers depends on time, heat, and energy. Colour alone does not settle that question.
+
+Mass bleaching has become more frequent under ocean warming. Recurrent events now leave shorter intervals for recovery \cite{ref1}. A colony that survives one hot season may enter another weakened. Its tissue may be thin before the next event begins. Its lipid stores may already be partly spent. The visible return of colour can hide that debt. Recovery therefore needs an energy account, not only a colour score.
+
+Feeding is the second income in that account. Corals capture zooplankton and other particles with tentacles. Some bleached corals increase this heterotrophic feeding. Grottoli and colleagues linked such plasticity to resilience \cite{ref2}. Yet feeding cannot help every species equally. Polyp size, prey supply, flow, and tissue condition all matter. A strong feeder and a weak feeder face different clocks.
+
+This article asks a narrow question about that clock. How long can a bleached coral stay above a critical reserve? The answer depends on starting lipid stores. It also depends on daily feeding income. It depends on maintenance costs during and after heat. Small daily differences compound over a long hot season. A deficit of fractions can decide survival after weeks.
+
+The objective is to audit that recovery window transparently. The method uses a declared invented composite coral. No reef was visited for this article. No colony was measured, fed, or heated. Every number is a round teaching value. The arithmetic is stated so readers can challenge it. Changing any input changes the window in a visible way.
+
+Four states carry the comparison through the article. The first state is an unbleached reference colony. The second is bleached and feeds poorly. The third is bleached and feeds strongly. The fourth feeds moderately between those extremes. A fifth check lowers the starting reserve. That check separates income from savings. Both can protect a colony, but they protect differently.
+
+The central claim is simple and conditional. Heterotrophic feeding buys time by shrinking the daily deficit. It rarely erases the deficit during severe bleaching. Lipid reserves then determine how long that smaller deficit is tolerable. Feeding and reserves are therefore complements, not substitutes. A rich reserve with no income still drains. Strong income with tiny reserves can still arrive too late.
+
+This framing matters for reef monitoring after heat waves. A white colony with good feeding conditions is not safe. A white colony in prey-poor water is not doomed by colour alone. Managers need the duration of heat and the state before it. They also need signs of tissue loss and disease. Energy arithmetic cannot replace those observations. It can stop a single snapshot from carrying too much meaning.
+
+The article also separates survival from full recovery. Staying alive through heat is only the first gate. Rebuilding tissue and symbionts costs energy afterwards. Reproduction may be delayed even after colour returns. A colony can cross the heat gate and still lose ground. The recovery window therefore has two parts. The first part is endurance during bleaching. The second part is repayment after temperatures fall.
+
+Readers should keep the invented status in view throughout. The composite is not a species average. It is not a forecast for any named reef. It does not estimate mortality in the field. Its value lies in exposing which quantities must be measured. If those quantities differ, the conclusion must move. That discipline is the point of the audit.
+
+The contribution of this article is a new framework for reading bleaching. It extends colour-based assessment with an explicit energy clock. That clock links feeding, reserves, and heat duration in one account. The framework is deliberately small enough to check by hand. A teacher can rebuild every number on one page. A researcher can replace each input with measured values. Smallness is a feature here, not a lack of ambition.
+
+Consider two colonies that look equally white. One sits in flowing water rich in zooplankton. The other sits in still water with little prey. Their photographs may be almost identical. Their energy trajectories may be entirely different. The first may hold reserves for months. The second may cross into tissue loss within weeks. A monitoring programme that records only colour misses that divergence. The ledger makes the hidden difference visible and testable.
+
+Consider also two colonies with equal feeding. One entered the heat event after a good season. The other entered after spawning or a previous bleaching. Their feeding behaviour may match perfectly. Their starting reserves may differ by half. The poorer colony reaches danger much sooner. History therefore belongs inside the assessment. Present appearance and present behaviour are not enough.
+
+\section{Theoretical Background}
+Coral bleaching begins with a partnership under stress. Reef corals host photosynthetic dinoflagellates inside their tissues. The symbionts transfer fixed carbon to the host. The host supplies shelter, carbon dioxide, and nutrients. Heat and strong light can destabilise this exchange \cite{ref3}. The coral then expels symbionts or loses their pigments. Tissue becomes transparent over the white skeleton.
+
+That loss is an energy shock before it is a colour change. Photosynthetic income falls while maintenance continues. The host must respire, repair proteins, and defend tissue. Mucus production and immune activity also cost energy. Stored lipids and other reserves cover part of the gap. If the gap persists, tissue thins and mortality risk rises. Bleaching severity therefore interacts with duration \cite{ref3}.
+
+Ocean warming has compressed the time between such shocks. Hughes and colleagues documented recurrent mass bleaching at global scale \cite{ref1}. Recovery intervals that once spanned many years have shortened. A colony may face renewed heat before rebuilding reserves. This makes the starting condition of each event important. Past bleaching is not erased when colour returns. It can remain written in tissue and lipid stores.
+
+Adaptive responses have been proposed for decades. Baker and colleagues described symbiont shuffling after bleaching \cite{ref4}. A coral may host a more heat-tolerant symbiont type afterwards. That shift could raise tolerance in a later event. It could also carry costs under normal temperatures. Tolerance, growth, and reproduction do not always move together. Adaptation is therefore a trade-off, not a free upgrade.
+
+Symbiont identity helps explain uneven bleaching among neighbours. Berkelmans and van Oppen linked symbiont type to thermal tolerance \cite{ref5}. Colonies on the same reef can respond very differently. Host genetics and prior exposure add further variation. Microhabitat flow and shading also matter. Any single threshold for all corals will mislead. The composite in this article respects that limit by staying hypothetical.
+
+Host resistance has genetic and physiological components. Palumbi and colleagues compared corals from variable and stable pools \cite{ref6}. Some corals tolerated heat through host gene expression patterns. Others depended more on their symbiont communities. Resistance is thus distributed across the partnership. It is not located in one partner alone. Energy reserves sit downstream of both partners.
+
+Protection from prior mild exposure is not guaranteed. Ainsworth and colleagues found that earlier bleaching did not always protect \cite{ref7}. In their Great Barrier Reef analysis, protection had limits. Severe or repeated stress can overwhelm acclimation. This finding warns against a simple training metaphor. A coral is not an athlete strengthened by every hardship. Beyond a threshold, hardship mainly spends reserves.
+
+Spatial patterns reinforce the role of exposure history. Hughes and colleagues mapped mass bleaching across reef regions \cite{ref8}. Local temperature histories shaped where bleaching occurred. The same regional heat did not produce identical outcomes everywhere. Prior conditions and local environment modified the response. An energy ledger must therefore be local in application. Global drivers set the stage, not the final balance.
+
+Global analyses show bleaching spread across many reef systems. Sully and colleagues analysed two decades of bleaching observations \cite{ref9}. Events occurred widely, with strong regional differences. That breadth makes simple refuge assumptions risky. It also raises the value of mechanisms that travel across sites. Energy income, reserves, and duration are such mechanisms. Their values remain site specific, but their logic is general.
+
+Heterotrophy is the mechanism at the centre of this audit. Grottoli and colleagues showed bleached corals could feed more \cite{ref2}. Species that raised feeding maintained energy reserves better. Species that did not feed enough lost reserves. This contrast is the empirical seed of the model. Feeding plasticity can convert a fatal deficit into a survivable one. It does so by slowing reserve depletion.
+
+Ocean acidification adds a second pressure on the same budget. Anthony and colleagues found bleaching and productivity loss under acidification \cite{ref10}. Calcification and tissue maintenance may become more expensive. A coral then pays more to stand still. In ledger terms, maintenance rises while income is threatened. The present model holds maintenance fixed for clarity. Real reefs may face a moving cost line.
+
+Historical ecology also cautions against treating bleaching as new in kind. Glynn reviewed bleaching as an ecological phenomenon with varied causes \cite{ref11}. Heat is central in modern mass events, but stressors combine. Sediment, disease, freshwater, and nutrients can interact. A purely thermal account can miss those interactions. The energy frame helps because many stressors converge on costs. It still cannot identify which stressor caused a given event.
+
+Lipid reserves deserve separate attention in that frame. Lipids store dense energy in coral tissue. They support maintenance, reproduction, and recovery. Seasonal cycles can change lipid levels before heat arrives. Spawning can draw reserves down at a vulnerable moment. Two colonies with equal feeding may start with unequal savings. Their recovery windows will differ for that reason alone.
+
+The theory therefore predicts three measurable quantities. First, photosynthetic income during and after bleaching. Second, heterotrophic income from captured food. Third, reserve size relative to a critical tissue threshold. Maintenance cost links all three quantities over time. If any quantity is guessed, the window is guessed. The audit makes each guess explicit and replaceable.
+
+Energy allocation theory ties these observations together. An organism divides acquired energy among competing functions. Maintenance usually claims the first share. Growth, storage, and reproduction receive what remains. Under stress, the order of payment changes outcomes. A coral that protects tissue may sacrifice reproduction. A coral that spawns during stress may weaken tissue. The ledger simplifies allocation to one reserve pool. That simplification is visible and can be refined.
+
+Resilience language often hides such allocation choices. A resilient colony may survive but stop growing. It may grow but fail to reproduce. It may reproduce but enter the next event depleted. Each outcome counts differently for reef recovery. Population recovery needs recruits as well as survivors. Energy spent on survival is not available for larvae. The recovery window should therefore extend beyond tissue survival.
+
+Threshold behaviour is another key theoretical idea. Gradual reserve loss can produce sudden visible decline. Tissue may look intact while reserves fall. Once reserves pass a critical level, repair slows. Disease and partial mortality can then accelerate. The change appears abrupt although the cause accumulated slowly. A threshold line in the model captures that pattern. It should not be mistaken for a measured biological constant.
+
+Feedbacks can tighten the trap after bleaching. Thinner tissue may capture prey less effectively. Fewer symbionts mean less photosynthetic income. Slower repair leaves tissue exposed to disease. Each effect worsens the next day's balance. Positive feedback turns a deficit into a spiral. The main model holds feeding and income fixed. Real colonies may slide faster than the ledger suggests. That bias makes the composite optimistic for weak feeders.
+
+Recovery also has feedbacks in the opposite direction. Returning symbionts raise photosynthetic income. Healthier tissue captures food more effectively. Better income rebuilds reserves and tissue. The colony can climb out of the danger zone. This is why early recovery conditions matter so much. A calm, prey-rich month can change the trajectory. A storm or disease outbreak can reverse it.
+
+\section{Approach}
+The method is a structured theoretical audit. It is not a field study or laboratory experiment. No coral, reef, tank, or prey field was observed. The numerical colony is a declared invented composite. Its values are round, explicit, and internally consistent. Readers should treat outputs as conditional arithmetic. They are not measurements and not mortality estimates.
+
+Energy is expressed in arbitrary reserve units. The starting reserve equals one hundred units. A critical threshold equals thirty units. Falling to that threshold marks danger, not certain death. The threshold represents thin tissue and weak repair capacity. It is a teaching line drawn for comparison. Real thresholds vary by species, size, and condition.
+
+Daily income has two parts in the model. Photosynthetic income comes from symbiont carbon transfer. Heterotrophic income comes from captured food. Daily maintenance is the cost of staying alive. Maintenance includes respiration, repair, mucus, and defence. The daily net balance equals total income minus maintenance. A negative balance draws down the reserve.
+
+The unbleached reference sets the healthy baseline. Photosynthetic income equals five units per day. Heterotrophic income equals nought point six units. Maintenance equals four units per day. The net balance is therefore plus one point six units. That surplus could support growth or reproduction. The reserve is capped at one hundred for simplicity.
+
+Bleaching cuts photosynthetic income to nought point eight units. That is a fall of eighty-four percent from baseline. Maintenance stays at four units during heat. Holding maintenance fixed isolates the feeding effect. Real maintenance may rise with repair or fall with tissue loss. The sensitivity section returns to that simplification. For now, one moving part is easier to audit.
+
+Three feeding levels define the bleached states. Low feeding keeps heterotrophic income at nought point six. Moderate feeding raises it to one point eight units. High feeding raises it to two point eight units. These levels span weak to strong feeding plasticity. They echo the contrast reported by Grottoli and colleagues \cite{ref2}. They are not copied from any single species.
+
+The heat event lasts thirty days in the main case. Reserve after heat equals the start plus thirty daily balances. Days to the critical threshold equal usable reserve divided by deficit. Usable reserve is the starting reserve minus thirty. This formula applies only when the balance is negative. A surplus state has no depletion date in the model. The cap prevents unlimited accumulation above one hundred.
+
+Recovery lasts sixty days after temperatures fall. Photosynthetic income recovers only partly, to two point five units. Symbionts must regrow, and tissue must be repaired. Feeding levels stay at their bleached-state values. Maintenance returns to four units per day. The recovery balance shows whether repayment has begun. A colony still in deficit after heat is not recovering.
+
+A separate check lowers the starting reserve to fifty-five units. That colony feeds strongly during bleaching. Its daily deficit matches the high-feeding state. Only its savings differ at the start. This check separates income protection from reserve protection. It also mimics a colony weakened by a previous event. Prior debt can shorten a window without changing feeding.
+
+Break-even feeding is calculated directly from the ledger. Required heterotrophic income equals maintenance minus photosynthetic income. During bleaching that requirement is three point two units. High feeding supplies two point eight units. It therefore slows depletion without stopping it. This distinction matters for honest interpretation. Buying time is valuable, but it is not immunity.
+
+Sensitivity checks vary one assumption at a time. Maintenance rises or falls by nought point five units. Heat duration extends from thirty to forty-five days. Photosynthetic income during bleaching doubles or halves. Each check reports the new depletion time. The purpose is to show which inputs dominate. A result that flips under small changes deserves caution.
+
+No personal data, animals, or field sites are involved. Published sources supply the mechanisms and context. Invented values supply only the arithmetic example. Tables repeat the stated inputs and outputs. Equations show every calculation needed for checking. A reader with better local values can substitute them. The structure, not the composite, is the reusable product.
+
+The procedure follows five explicit steps. First, the selection criteria for mechanisms were set from the literature. Second, each mechanism was assigned to one ledger line. Third, round composite values were chosen for every line. Fourth, the analysis compared the four states over heat and recovery. Fifth, sensitivity checks varied duration, maintenance, and symbiont income. This protocol keeps assumptions separate from published evidence. Each source supports a mechanism, not the invented values.
+
+Source selection favoured recognised journals and landmark studies. Inclusion required a direct link to bleaching, feeding, or tolerance. Exclusion removed studies without a clear energy pathway. No sample of colonies was drawn, because none was observed. The word sample would therefore be misleading here. Data in this article means stated composite values. Review of published work supplies context and plausibility bounds. The method is an audit, not a meta-analysis.
+
+Rounding rules were kept simple throughout. Inputs use one decimal place at most. Outputs use one decimal place where division requires it. Reserve values after thirty days are whole units. Days to threshold keep one decimal for comparison. Rounding never changes which side of the threshold a state falls on. Readers can reproduce every figure with basic arithmetic. No hidden software step stands between input and output.
+
+\section{Development and Discussion}
+The unbleached reference runs a clear daily surplus. Income totals five point six units against four units of maintenance. The balance is plus one point six units per day. Over thirty days that surplus would add forty-eight units. The cap holds the reserve at one hundred instead. In a real colony, surplus would fund growth and reproduction. The cap is a modelling convenience, not biology.
+
+Bleaching reverses the sign of the low-feeding balance. Photosynthetic income falls to nought point eight units. Feeding adds only nought point six units. Total income is one point four units. Maintenance remains four units. The daily deficit is two point six units. That deficit is the engine of rapid reserve loss.
+
+At that rate, usable reserve lasts about twenty-seven days. Seventy usable units divided by two point six gives twenty-six point nine. The thirty-day heat event therefore crosses the critical line. Reserve after thirty days equals twenty-two units. The colony ends heat below the thirty-unit threshold. It has survived the arithmetic, but in a weakened state. Tissue repair now competes with basic maintenance.
+
+Moderate feeding changes the clock without removing danger. Heterotrophic income rises to one point eight units. Total income becomes two point six units. The daily deficit falls to one point four units. Usable reserve then lasts exactly fifty days. After thirty days, fifty-eight units remain. The colony stays above the critical threshold. It still ends heat with a substantial debt.
+
+High feeding nearly balances the bleached budget. Heterotrophic income reaches two point eight units. Total income becomes three point six units. The daily deficit shrinks to nought point four units. Usable reserve would last one hundred seventy-five days. After thirty days, eighty-eight units remain. The same heat event becomes a manageable withdrawal. Feeding plasticity has bought a wide safety margin.
+
+The contrast among feeding levels is the first result. Low feeding crosses the threshold inside one month. Moderate feeding survives the month with debt. High feeding survives with most reserves intact. Heat duration alone does not determine the outcome. The daily deficit converts duration into damage. Monitoring that ignores feeding misses that conversion.
+
+Break-even arithmetic sharpens the interpretation. A bleached colony needs three point two feeding units daily. High feeding supplies two point eight units. The shortfall is only nought point four units. Small prey increases could, in principle, close that gap. Small maintenance increases could widen it again. Near break-even, minor environmental changes have large effects. That sensitivity is a warning against confident labels.
+
+The low-reserve check shows the other half of protection. This colony also feeds strongly during bleaching. Its deficit is again nought point four units daily. But it starts with fifty-five units, not one hundred. Usable reserve is only twenty-five units. Time to the threshold falls to sixty-two point five days. After thirty days, forty-three units remain.
+
+That colony still survives the thirty-day event. Yet its margin is far thinner than the rich colony. A second heat pulse would threaten it sooner. Its recovery must repay a larger relative debt. Prior condition therefore changes the meaning of strong feeding. Income and savings multiply each other's value. Neither should be reported without the other.
+
+Recovery separates survival from repayment. Photosynthetic income returns to two point five units. Maintenance stays at four units. Low feeding then gives a balance of minus nought point nine. The already weakened colony keeps losing reserve. After sixty recovery days, it would fall below zero. In reality, tissue loss or death would intervene earlier. The model simply shows that recovery has not begun.
+
+Moderate feeding turns the recovery balance positive. Income totals four point three units against four units of maintenance. The surplus is nought point three units per day. Over sixty days, reserve rises from fifty-eight to seventy-six. Repayment is real but slow. The colony remains below its starting reserve. A new heat event during that interval would find it exposed. Colour may return well before the account is restored.
+
+High feeding repays quickly in the composite. Income totals five point three units in recovery. The surplus is one point three units per day. Reserve rises from eighty-eight toward the cap. It reaches one hundred in about nine days. That speed is probably optimistic for many real corals. Symbiont regrowth and tissue repair take longer. The direction, not the exact day, is the lesson.
+
+The low-reserve strong feeder also repays in recovery. Its surplus matches the high-feeding surplus. Reserve rises from forty-three by seventy-eight units. The cap stops it at one hundred. Arithmetic repayment looks complete within sixty days. Biological repayment may lag behind that arithmetic. Reproductive output and skeletal growth may still suffer. A full reserve index is not proof of full fitness.
+
+Extending heat to forty-five days tests endurance. Low feeding would need one hundred seventeen units of reserve. It crosses the threshold long before day forty-five. Moderate feeding ends with thirty-seven units. It stays above the line, but only just. High feeding ends with eighty-two units. Duration punishes weak feeders first and hardest. Recurrent events shorten the repayment interval as well \cite{ref1}.
+
+Maintenance sensitivity is equally instructive. If maintenance rises to four point five units, deficits grow. Low feeding then depletes usable reserve in about twenty-three days. Moderate feeding lasts about thirty-seven days. High feeding lasts about seventy-eight days. A half-unit cost increase cuts every window. Disease, sediment, or acidification could raise real costs \cite{ref10}. The fixed-maintenance case is therefore optimistic.
+
+If maintenance falls to three point five units, windows lengthen. Low feeding lasts about thirty-three days. Moderate feeding lasts about seventy-eight days. High feeding reaches a small daily surplus. Tissue loss can reduce maintenance in real corals. That reduction is not a benefit in itself. A smaller, thinner colony may cost less to run. Survival with lost tissue is still a loss.
+
+Photosynthetic income during bleaching also matters. Doubling it to one point six units softens every deficit. Low feeding then lasts about thirty-nine days. Moderate feeding lasts about one hundred seventeen days. High feeding moves into surplus. Partial symbiont retention is thus highly protective. Bleaching severity, not only presence, belongs in assessments. Pale and stark white colonies face different budgets.
+
+Halving photosynthetic income to nought point four units reverses that relief. Low feeding lasts about twenty-three days. Moderate feeding lasts about thirty-nine days. High feeding lasts about eighty-eight days. Even strong feeding cannot fully offset severe symbiont loss. This bound keeps the feeding story honest. Heterotrophy is a buffer with limits. It is not a replacement for the symbiosis.
+
+These results align with the mechanism in the literature. Grottoli and colleagues found feeding plasticity linked to resilience \cite{ref2}. The audit adds a transparent clock to that mechanism. It shows how a daily difference becomes a survival margin. It also shows why starting reserves must be measured. A feeding observation without reserve state is incomplete. A reserve estimate without feeding income is also incomplete.
+
+Symbiont shuffling could change later events in this ledger. A more tolerant symbiont might retain more photosynthesis \cite{ref4}. That would raise income during the next heat event. Possible costs under normal conditions remain uncertain. The model can represent shuffling as higher bleached income. It cannot judge whether shuffling will occur. Field evidence must supply that judgement.
+
+Host resistance would enter the ledger through several lines. Tolerant hosts might keep more symbionts under heat \cite{ref6}. They might repair tissue at lower cost. They might also feed more effectively when bleached. Each pathway changes a different input. Lumping them as generic resilience hides the mechanism. The audit forces each claim onto a specific line. That is where evidence can confirm or refute it.
+
+Prior exposure should not be entered as automatic protection. Ainsworth and colleagues showed protection can fail \cite{ref7}. In ledger terms, a previous event may lower reserves. It may also raise tolerance through symbiont change. The net effect depends on which change dominates. Assuming protection without measuring reserves is risky. The low-reserve check shows how debt can dominate.
+
+For managers, the practical message is about timing. Prey-rich conditions during heat may extend survival. Reducing other stressors may lower maintenance costs. Protecting herbivores and water quality supports reef recovery broadly. None of these actions stops ocean warming. Local action buys time within a global driver \cite{ref8}. Buying time is worthwhile only if the driver is also addressed.
+
+For researchers, the audit lists measurements that matter most. Lipid content before heat sets the starting reserve. Feeding rates during bleaching set heterotrophic income. Symbiont density sets photosynthetic income. Respiration and tissue thickness inform maintenance and threshold. Repeated measures beat single snapshots for every line. The window is a trajectory, not a photograph.
+
+Several limitations bound every conclusion here. The composite merges traits from no single species. Reserve units are arbitrary and uncalibrated. The critical threshold is a teaching line. Maintenance is fixed in the main case. Disease, competition, and storms are absent. Reproduction and growth are represented only as surplus use. None of the outputs estimates field mortality.
+
+Those limits do not make the arithmetic useless. They define what the arithmetic can claim. It can compare mechanisms under stated assumptions. It can reveal which measurements would change a judgement. It can prevent colour from standing in for energy. It cannot rank real reefs or species. Used within those bounds, the ledger is a disciplined teaching tool. Used beyond them, it would become false precision.
+
+A worked comparison shows why daily rates deserve attention. The difference between low and moderate feeding is one point two units. That sounds trivial beside a reserve of one hundred. Over thirty days it becomes thirty-six units. Over sixty days it becomes seventy-two units. Time is the multiplier that makes small rates decisive. Short experiments can miss effects that matter over a season. Duration must match the ecological question being asked.
+
+The same logic applies to maintenance differences. A half-unit daily cost seems minor in isolation. Over a forty-five-day event it totals twenty-two point five units. That amount exceeds the entire margin of some states. Stressors that raise maintenance therefore deserve quantitative attention. Sediment clearing, disease defence, and repair all draw on reserves. Their combined cost may rival the feeding effect. Ignoring them flatters the survival estimate.
+
+Prey supply deserves the same careful treatment. Feeding income in the model is a fixed daily value. Real prey fields vary with tides, season, and flow. Night feeding may differ from day feeding. Colony shape changes how water delivers particles. A strong feeder in poor water may eat little. Behaviour and environment jointly set realised income. Measuring tentacle activity alone cannot settle the ledger.
+
+Colony size adds another layer the composite omits. Large colonies hold more total tissue and reserves. They may also suffer partial mortality in patches. Surviving patches can regrow over dead skeleton. Small colonies have less margin for partial loss. Reserve per unit tissue may matter more than total reserve. Scaling the ledger to colony size needs real measurements. The present units describe one abstract tissue pool.
+
+Species differences remain the largest caution. Some corals rely heavily on photosynthesis. Others feed readily even when unbleached. Polyp size and prey capture differ widely. Lipid storage strategies also differ among species. A single composite cannot rank those strategies. It can only show what each strategy implies. Applying the ledger requires species-specific inputs. Without them, the output is a teaching example only.
+
+Teaching use is nevertheless a genuine strength. Students can change one input and predict the result. They can test whether feeding or reserves matter more. They can discover that break-even is a precise idea. They can see why duration transforms small deficits. The exercise joins physiology, ecology, and arithmetic. It also teaches the difference between a model and a measurement. That difference is central to scientific literacy.
+
+\section{Conclusion}
+The objective was to audit the bleached coral recovery window. The method used a declared invented composite energy ledger. Photosynthetic income, feeding income, maintenance, and reserves were explicit. Four feeding and reserve states faced the same heat. Recovery after heat was audited separately from endurance. Every output followed from stated arithmetic.
+
+The results show feeding buying time by shrinking daily deficits. Low feeding crossed the critical threshold within thirty days. Moderate feeding survived with a clear reserve debt. High feeding survived with most reserves intact. Strong feeding still fell short of full break-even. Reserves decided how long each deficit remained tolerable.
+
+Recovery added a second gate after survival. Weak feeders kept losing reserve after temperatures fell. Moderate feeders repaid slowly over sixty days. Strong feeders repaid quickly in the composite. Colour return alone therefore cannot prove recovery. The energy account must also return toward balance.
+
+The conclusion is conditional and practical. Measure reserves, feeding, symbiont income, and maintenance together. Treat invented ledgers as tools for asking better questions. Do not treat them as forecasts for real reefs. Within those bounds, heterotrophic feeding is a genuine buffer. It widens the recovery window, but it does not close the heat problem.
+
+The new framework also clarifies what evidence would change minds. Measured feeding rates could move a colony between states. Measured lipid content could reset the starting reserve. Measured respiration could raise or lower maintenance. Each measurement targets a named line in the ledger. Disagreement then becomes specific and productive. Vague optimism and vague pessimism both lose their shelter. Numbers invite correction in a way adjectives do not.
+
+For reef protection, the message is balanced. Local actions can support feeding conditions and reduce extra costs. They cannot cancel sustained ocean warming. Global emissions decide how often heat events return. Local care decides how much margin colonies hold meanwhile. Both scales matter, and neither excuses neglect of the other. Buying time only helps if the time is used well. The ledger shows how quickly bought time can be spent.
+
+A final caution returns to the invented composite. Its values are round because they are illustrative. Its threshold is a line because teaching needs a line. Its states are few because comparison needs clarity. Real reefs are messier in every direction. That messiness is a reason to measure, not to abandon models. A transparent model tells researchers what to measure first. In that role, this audit has done its work.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite energy ledger during thirty days of bleaching heat. Values are teaching calculations in arbitrary reserve units, not measurements of any real coral or reef. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.394\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.975\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X}\toprule State & Photosynthesis & Feeding & Maintenance & Daily balance & Reserve after 30 days & Days to threshold \\ Unbleached reference & 5.0 & 0.6 & 4.0 & +1.6 & 100 (capped) & No depletion \\ Bleached, low feeding & 0.8 & 0.6 & 4.0 & -2.6 & 22 & 26.9 \\ Bleached, moderate feeding & 0.8 & 1.8 & 4.0 & -1.4 & 58 & 50.0 \\ Bleached, high feeding & 0.8 & 2.8 & 4.0 & -0.4 & 88 & 175.0 \\ Bleached, high feeding, low reserve & 0.8 & 2.8 & 4.0 & -0.4 & 43 & 62.5 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite recovery ledger for sixty days after heat, with photosynthetic income partly restored to 2.5 units. Values are teaching calculations, not field observations. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.069\hsize\raggedright\arraybackslash}X>{\hsize=0.899\hsize\raggedright\arraybackslash}X>{\hsize=0.899\hsize\raggedright\arraybackslash}X>{\hsize=0.947\hsize\raggedright\arraybackslash}X>{\hsize=1.186\hsize\raggedright\arraybackslash}X}\toprule State & Reserve at heat end & Recovery balance & Reserve after 60 days & Interpretation \\ Low feeding & 22 & -0.9 & Below zero & Recovery has not begun \\ Moderate feeding & 58 & +0.3 & 76 & Slow repayment \\ High feeding & 88 & +1.3 & 100 (capped) & Fast repayment \\ High feeding, low reserve & 43 & +1.3 & 100 (capped) & Repayment from thinner margin \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Daily balance = photosynthetic income + heterotrophic income - maintenance cost\end{equation}
+\begin{equation}Low feeding: 0.8 + 0.6 - 4.0 = -2.6 units/day; days to threshold = (100 - 30) / 2.6 = 26.9 days\end{equation}
+\begin{equation}Moderate feeding: 0.8 + 1.8 - 4.0 = -1.4 units/day; days to threshold = 70 / 1.4 = 50.0 days\end{equation}
+\begin{equation}High feeding: 0.8 + 2.8 - 4.0 = -0.4 units/day; days to threshold = 70 / 0.4 = 175.0 days\end{equation}
+\begin{equation}Low reserve, high feeding: days to threshold = (55 - 30) / 0.4 = 62.5 days\end{equation}
+\begin{equation}Break-even feeding during bleaching = maintenance - photosynthesis = 4.0 - 0.8 = 3.2 units/day\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real coral, reef or bleaching event.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Hughes, Terry P.; Kerry, James T.; Álvarez-Noriega, Mariana; Álvarez-Romero, Jorge G.; Anderson, Kristen D.; Baird, Andrew H.; Babcock, Russell C.; Beger, Maria; Bellwood, David R.; Berkelmans, Ray; Bridge, Tom C. L.; Butler, Isabel R.; Byrne, Maria; Cantin, Neal E.; Comeau, Steeve; Connolly, Sean R.; Cumming, Graeme S.; Dalton, Steven J.; Diaz-Pulido, Guillermo; Eakin, C. Mark; Fisher, Rebecca; Gilmour, James; Harrison, Hugo B.; Heron, Scott F.; Hobbs, Jean-Paul A.; Hoey, Andrew S.; Hoogenboom, Mia O.; Kennedy, Emma V.; Liu, Gang; McWilliam, Michael J.; Pandolfi, John M.; Pears, Rachel J.; Pratchett, Morgan S.; Schoepf, Verena; Stella, Jessica S.; Torda, Gergely; Wachenfeld, David R.; Willis, Bette L.; Wilson, Shaun K. (2017). Global warming and recurrent mass bleaching of corals. \textit{Nature}. \url{https://doi.org/10.1038/nature21707}
+\bibitem{ref2} Grottoli, Andréa G.; Rodrigues, Lisa J.; Palardy, James E. (2006). Heterotrophic plasticity and resilience in bleached corals. \textit{Nature}. \url{https://doi.org/10.1038/nature04565}
+\bibitem{ref3} Hoegh-Guldberg, Ove; Poloczanska, Elvira S.; Skirving, William; Dove, Sophie (2017). Coral reef ecosystems under climate change and ocean acidification. \textit{Frontiers in Marine Science}. \url{https://doi.org/10.3389/fmars.2017.00158}
+\bibitem{ref4} Baker, Andrew C.; Starger, Craig J.; McClanahan, Tim R.; Glynn, Peter W. (2004). Corals' adaptive response to climate change. \textit{Nature}. \url{https://doi.org/10.1038/430741a}
+\bibitem{ref5} Berkelmans, Ray; van Oppen, Madeleine J. H. (2006). The role of zooxanthellae in the thermal tolerance of corals: a 'nugget of hope' for coral reefs in an era of climate change. \textit{Proceedings of the Royal Society B}. \url{https://doi.org/10.1098/rspb.2006.3567}
+\bibitem{ref6} Palumbi, Stephen R.; Barshis, Daniel J.; Traylor-Knowles, Nikki; Bay, Rachael A. (2014). Mechanisms of reef coral resistance to future climate change. \textit{Science}. \url{https://doi.org/10.1126/science.1251336}
+\bibitem{ref7} Ainsworth, Tracy D.; Heron, Scott F.; Ortiz, Juan C.; Mumby, Peter J.; Grech, Alana; Ogawa, Daisie; Eakin, C. Mark; Leggat, William (2016). Climate change disables coral bleaching protection on the Great Barrier Reef. \textit{Science}. \url{https://doi.org/10.1126/science.aac7615}
+\bibitem{ref8} Hughes, Terry P.; Anderson, Kristen D.; Connolly, Sean R.; Heron, Scott F.; Kerry, James T.; Lough, Janice M.; Baird, Andrew H.; Baum, Julia K.; Berumen, Michael L.; Bridge, Tom C.; Claar, Danielle C.; Eakin, C. Mark; Gilmour, James P.; Graham, Nicholas A. J.; Harrison, Hugo; Hobbs, Jean-Paul A.; Hoey, Andrew; Hoogenboom, Mia; Jacobson, Madison; Liu, Gang; McWilliam, Michael J.; Pears, Rachel J.; Pratchett, Morgan; Torda, Gergely; Wilson, Shaun K. (2018). Spatial and temporal patterns of mass bleaching of corals in the Anthropocene. \textit{Science}. \url{https://doi.org/10.1126/science.aan8048}
+\bibitem{ref9} Sully, Shannon; Burkepile, Deron E.; Donovan, Mary K.; Hodgson, Gregor; van Woesik, Robert (2019). A global analysis of coral bleaching over the past two decades. \textit{Nature Communications}. \url{https://doi.org/10.1038/s41467-019-09238-2}
+\bibitem{ref10} Anthony, Kenneth R. N.; Kline, David I.; Diaz-Pulido, Guillermo; Dove, Sophie; Hoegh-Guldberg, Ove (2008). Ocean acidification causes bleaching and productivity loss in coral reef builders. \textit{Proceedings of the National Academy of Sciences}. \url{https://doi.org/10.1073/pnas.0804478105}
+\bibitem{ref11} Glynn, Peter W. (1993). Coral reef bleaching: ecological perspectives. \textit{Coral Reefs}. \url{https://doi.org/10.1007/BF00303779}
+\end{thebibliography}
+\end{document}
