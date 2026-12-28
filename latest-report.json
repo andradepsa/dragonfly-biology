@@ -1,27 +1,72 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "growth-tradeoffs-oak-nutrient-addition.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      "slug": "vulcanolepas-osheai-stalked-filter-feeding-on-kermadec-vent-chimneys",
+      "title": "Vulcanolepas osheai: stalked filter feeding on Kermadec vent chimneys",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:14:18Z",
+      "published_long": "22 December 2026, 19:14 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the vent stalked barnacle (Vulcanolepas osheai) persists in hydrothermal vents near 1,200 metres across Kermadec Arc, New Zealand. The method compares evidence on anatomy, feeding, reproduction, distribution, physiology, genetics, threats and monitoring for this uncommon crustacean. Adults reach a capitulum about 30 millimetres long and depend on filtered particles and bacterial material. Key traits include a long flexible stalk, calcareous plates on the capitulum and feathery cirri sweeping vent water. Reproduction through brooded larvae released as cyprids links local adults to recruitment in neighbouring patches. The result shows that trait, food supply and habitat structure jointly govern condition, survival and replacement. Evidence also shows vulnerability to seabed mining on volcanic arcs, vent fluid variability and narrow arc distribution. Its ecological role through filter feeding in vent plumes extends beyond single-species persistence. Therefore, conservation should protect adult habitat, nursery sites, corridors and source populations together. Monitoring condition, recruitment, occupancy and genetic connectivity can warn before losses become irreversible. The contribution is a novel framework connecting distinctive biology to measurable indicators and decisions. That distinctiveness is clear: a stalked barnacle living on vent chimneys. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "vent stalked barnacle",
+        "vulcanolepas osheai",
+        "crustacean ecology",
+        "invertebrate conservation",
+        "kermadec arc"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: growth-tradeoffs-oak-nutrient-addition | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "RGW5aUZcGDtG"
     },
     {
-      "file": "vps34-complex-i-pi3p-production-and-endosomal-identity-specification.json",
-      "reasons": [
-        "abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "wadden-sea-mudflats-shorebird-shellfish-sea-level-rise",
+      "title": "Wadden Sea mudflats: migratory shorebird food webs, shellfish beds and sea level rise",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:15:45Z",
+      "published_long": "22 December 2026, 19:15 UTC (GMT)",
+      "abstract": "The objective here is to examine how accelerating sea level rise and sediment starvation reshapes tidal sediment transport and benthic production across the intertidal mudflat and saltmarsh coast of the Wadden Sea of the Netherlands, Germany and Denmark. The method combines a structured literature review with monitoring records and experimental evidence. Studies were selected for replicated design, clear indicators and relevance to management decisions. Results show that knots track shellfish size and cannot switch prey easily, and that this mechanism drives functional decline. Evidence indicates threshold behaviour in saltmarsh area trend and in the delivery of refuelling habitat on global flyways. Connected refuges buffer extreme seasons, while isolated fragments lose functions fastest. Warning signals include trends in mudflat elevation change and growing variability between seasons. Therefore managers should prioritise trilateral monitoring with shared thresholds before thresholds are crossed. This article contributes a practical framework joining diagnosis, monitoring and intervention. This novel framework can be adapted to comparable ecosystems facing similar pressures. Implications extend to livelihoods, equity and climate adaptation planning in the Wadden Sea of the Netherlands, Germany and Denmark. Uncertainty about rates remains, but the direction of change is consistent across studies. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "Wadden Sea",
+        "mudflat",
+        "shorebirds",
+        "sea level rise",
+        "cockles"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vps34-complex-i-pi3p-production-and-endosomal-identity-specification | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'retinoic-acid-gradient-patterning-of-hindbrain-rhombomere-identity' (abstract similarity 0.58, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "4mVcOu0k1RYU"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "vriesea-hieroglyphica-tank-bromeliad-phytotelmata.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy' title 'Tank bromeliad rosettes housing frog nurseries in canopy' (title word overlap 57%/31%, must be under 40%; shared words: ['bromeliad', 'canopy', 'nurseries', 'tank']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vriesea-hieroglyphica-tank-bromeliad-phytotelmata | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy' title 'Tank bromeliad rosettes housing frog nurseries in canopy' (title word overlap 57%/31%, must be under 40%; shared words: ['bromeliad', 'canopy', 'nurseries', 'tank']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wadden-sea-tidal-flats-lugworm-shorebirds-sediment.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wadden-sea-tidal-flats-lugworm-shorebirds-sediment | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 104745,
+  "batch_inbox_bytes": 201783,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-RGW5aUZcGDtG",
+    "Dragonfly-4mVcOu0k1RYU"
+  ]
 }
