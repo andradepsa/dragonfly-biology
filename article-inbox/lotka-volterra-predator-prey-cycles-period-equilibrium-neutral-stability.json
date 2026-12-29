@@ -1,0 +1,231 @@
+{
+  "abstract": "Objective: This study determines how Lotka-Volterra parameters set predator-prey equilibrium abundances and cycle period, and why the classic model produces neutral cycles whose amplitude remembers initial conditions. Method: Equilibrium prey and predator densities and small-oscillation period were computed exactly across prey growth, attack rate, conversion efficiency and predator mortality values, with parameter changes compared one at a time. Results: With prey growth 1.1, attack rate 0.02, conversion efficiency 0.5 and predator mortality 0.8 per unit time, equilibrium was 80 prey and 55 predators, with period about 6.7 time units. Doubling prey growth doubled equilibrium predators but left equilibrium prey unchanged, while halving predator mortality halved equilibrium prey. Conclusion: The contribution is a parameter-by-parameter account of cycle anatomy. Prey equilibrium is set by predator needs, predator equilibrium by prey productivity, and period by the geometric mean of prey growth and predator mortality, a division of labour that rich models inherit, modify or break in identifiable ways.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Ecology",
+    "Population dynamics",
+    "Theoretical biology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on Lotka-Volterra predator-prey cycles.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations, and computed tables are reported in the manuscript, so every result can be reproduced from the stated values without additional data.",
+    "ethics": "No animals, human participants, or field collections were involved; the study is a theoretical and computational analysis of published biological theory.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\frac{dN}{dt}=aN-bNP",
+    "\\frac{dP}{dt}=ebNP-dP",
+    "T\\approx\\frac{2\\pi}{\\sqrt{ad}}"
+  ],
+  "keywords": [
+    "Lotka-Volterra model",
+    "predator-prey cycles",
+    "equilibrium",
+    "cycle period",
+    "neutral stability",
+    "consumer-resource dynamics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:20:00Z",
+  "references": [
+    {
+      "authors": "Rosenzweig, Michael L.",
+      "database": "science",
+      "doi": "10.1126/science.171.3969.385",
+      "source": "Science",
+      "title": "Paradox of enrichment: destabilization of exploitation ecosystems in ecological time",
+      "url": "https://doi.org/10.1126/science.171.3969.385",
+      "year": 1971
+    },
+    {
+      "authors": "Zhou, Shengrong; Liu, Yufen; Wang, Gang",
+      "database": "elsevier",
+      "doi": "10.1016/j.tpb.2004.06.007",
+      "source": "Theoretical Population Biology",
+      "title": "The stability of predator-prey systems subject to the Allee effects",
+      "url": "https://doi.org/10.1016/j.tpb.2004.06.007",
+      "year": 2005
+    },
+    {
+      "authors": "Stouffer, Daniel B.; Bascompte, Jordi",
+      "database": "pnas",
+      "doi": "10.1073/pnas.1014353108",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Compartmentalization increases food-web persistence",
+      "url": "https://doi.org/10.1073/pnas.1014353108",
+      "year": 2011
+    },
+    {
+      "authors": "Bairey, Efrat; Kelsic, Eric D.; Kishony, Roy",
+      "database": "nature",
+      "doi": "10.1038/ncomms12285",
+      "source": "Nature Communications",
+      "title": "High-order species interactions shape ecosystem diversity",
+      "url": "https://doi.org/10.1038/ncomms12285",
+      "year": 2016
+    },
+    {
+      "authors": "Momeni, Babak; Xie, Lin; Shou, Wenying",
+      "database": "elife",
+      "doi": "10.7554/elife.25051",
+      "source": "eLife",
+      "title": "Lotka-Volterra pairwise modeling fails to capture diverse pairwise microbial interactions",
+      "url": "https://doi.org/10.7554/elife.25051",
+      "year": 2017
+    },
+    {
+      "authors": "van den Berg, Nikki I.; Machado, Daniel; Santos, Sara; Rocha, Isabel; Chacón, Juan; Harcombe, William R.; Mitri, Sara; Patil, Kiran Raosaheb",
+      "database": "nature",
+      "doi": "10.1038/s41559-022-01746-7",
+      "source": "Nature Ecology and Evolution",
+      "title": "Ecological modelling approaches for predicting emergent properties in microbial communities",
+      "url": "https://doi.org/10.1038/s41559-022-01746-7",
+      "year": 2022
+    },
+    {
+      "authors": "Grunert, K.; Holden, H.; Jakobsen, E. R.; Stenseth, Nils C.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.2017463118",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Evolutionarily stable strategies in stable and periodically fluctuating populations: the Rosenzweig-MacArthur predator-prey model",
+      "url": "https://doi.org/10.1073/pnas.2017463118",
+      "year": 2021
+    },
+    {
+      "authors": "Zhang, Jingsong; Cunningham, Jacob J.; Brown, Joel S.; Gatenby, Robert A.",
+      "database": "nature",
+      "doi": "10.1038/s41467-017-01968-5",
+      "source": "Nature Communications",
+      "title": "Integrating evolutionary dynamics into treatment of metastatic castrate-resistant prostate cancer",
+      "url": "https://doi.org/10.1038/s41467-017-01968-5",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Prey multiply, predators eat them and multiply in turn, prey crash, predators starve, and the wheel turns again. Few ecological patterns are as recognisable as predator-prey cycles, from snowshoe hares and lynx to plankton and their grazers. The Lotka-Volterra equations capture that wheel in two lines of mathematics. Their very simplicity makes them a permanent reference point: every richer consumer-resource model is understood by how it departs from this baseline.\n\nThe problem addressed here is parameter anatomy. Students learn that cycles occur, but often cannot say which parameter sets equilibrium prey, which sets equilibrium predators, and which set the period. Intuition frequently guesses wrong, expecting richer prey growth to mean more prey at equilibrium. In the classic model it means more predators instead. This study computes equilibria and periods across parameter changes so each parameter's job is visible and checkable.\n\nLotka and Volterra derived the equations independently in the 1920s, from chemical kinetics and fisheries observations respectively. Volterra was prompted by Adriatic fish catches during wartime fishing reductions. The model's neutral cycles, neither damping nor growing, are structurally fragile: small changes to assumptions convert them to spirals or limit cycles. That fragility is scientifically useful. It tells us real persistent cycles need mechanisms the classic model omits, such as prey self-limitation, predator satiation or refuges.\n\nThe objective is to map equilibrium and period as functions of four parameters. Prey growth a, attack rate b, conversion efficiency e and predator mortality d define the system. Baseline values give equilibrium of eighty prey and fifty-five predators. Each parameter is then changed alone, doubling or halving, and equilibrium response recorded. Period is computed from the small-oscillation approximation across growth and mortality combinations. The design isolates each parameter's role without simulation ambiguity.\n\nA novel emphasis is the division of labour among parameters as a headline result. Prey equilibrium depends only on predator-side quantities: mortality, attack and conversion. Predator equilibrium depends only on prey growth and attack rate. Period depends only on prey growth and predator mortality. These separations are exact in the classic model and surprising to most readers. Printing them as a table converts algebra into ecological intuition that transfers to richer models.\n\nThree questions organise the analysis. First, how do equilibria respond to each parameter change? Second, what sets cycle period, and how does amplitude behave? Third, which added mechanisms stabilise or destabilise the neutral cycles, from prey carrying capacity to predator functional response? The third question connects the baseline to Rosenzweig's paradox of enrichment [1] and modern food-web theory. Baseline first, departures second, is the order that makes departures interpretable.\n\nScope conditions are the classic assumptions, stated plainly. Prey grow exponentially without resource limitation. Predators eat in proportion to prey density without satiation or handling time. Conversion of eaten prey to predator births is constant. Populations are continuous, well mixed and deterministic, without age structure, refuges or stochasticity. Every assumption is false in detail. The model's value is showing what those assumptions alone imply, so reality's additions can be identified.\n\nApplications extend beyond ecology. Microbial communities are modelled with Lotka-Volterra interactions among species, though pairwise terms may fail for diverse interactions. Momeni, Xie and Shou showed pairwise modelling failing to capture diverse microbial pairwise interactions. Cancer treatment has borrowed predator-prey and evolutionary dynamics for therapy design. Zhang and colleagues integrated evolutionary dynamics into treatment of metastatic prostate cancer. The equations travel because consumer-resource logic travels.\n\nReaders should distinguish equilibrium from typical abundance. In neutral cycles, populations orbit equilibrium without settling there. Time averages over a full cycle equal equilibrium values in the classic model, a neat theorem. But peaks and troughs, which determine extinction risk and harvest experience, depend on amplitude. Amplitude is set by initial conditions and conserved thereafter. That memory is the signature of neutral stability, and it separates this model from limit-cycle systems.\n\nHare-lynx fur records made cycles famous before equations explained them. Trapping returns oscillated with a period near ten years, predators lagging prey. Similar lags appear in voles and weasels, lemmings and stoats, and plankton successions. Phase lag is the visible signature of consumer-resource feedback. The equations reproduce that lag automatically: predator peaks follow prey peaks by roughly a quarter period. Timing relationships in data therefore test the mechanism, not only abundance levels.\n\nFisheries supplied Volterra's original puzzle and still supply management stakes. Reducing fishing during wartime changed catch composition toward predators, suggesting release from harvest pressure. Modern harvest models add effort, selectivity and economics to consumer-resource cores. Cycle anatomy helps separate harvest effects from natural oscillation. Misreading a cycle trough as stock collapse, or a peak as recovery, wastes both money and credibility.\n\nBiological control programmes live or die by parameter fingerprints. Released predators must attack efficiently, convert prey into offspring, and survive between prey outbreaks. Table 1 shows which trait improvements lower pest equilibrium. Attack rate and conversion both help; predator mortality hurts control. Selecting control agents by those traits is applied cycle anatomy. Programmes that ignore them release predators and hope.\n\nThese applications share a need for baseline clarity before complexity. Rich models with refuges, age structure and stochasticity are necessary for prediction. But their behaviour is interpreted against the neutral baseline they depart from. Without baseline anatomy, simulation output is opaque. With it, each added mechanism has an identifiable signature to look for.\n\nField estimation of attack rate and conversion efficiency is difficult, and that difficulty should be acknowledged. Equilibria inferred from abundances can constrain parameter combinations even when individual parameters resist measurement. Anatomy tells researchers which combinations abundance data identify. That guidance saves field effort.\n\nManagement conclusions drawn from illustrative parameters would be malpractice. Anatomy is general; numbers are local. That distinction, stated plainly, protects both theory and practice. Local measurement remains irreplaceable.\n\nParsimony matters when interventions are expensive. Acting on the simplest mechanism that explains cycle anatomy saves resources for monitoring. Richer mechanisms should be invoked when fingerprints demand them, not by default.\n\nStarting there is not nostalgia. It is method: baseline first, departures identified, mechanisms added only as fingerprints require. A century of cycle science validates that order.\n\nUsefulness, not realism in every detail, is the correct standard for a null model. Judged by that standard, neutral cycles remain indispensable.\n\nPractical recommendations grounded in exact baseline arithmetic travel well across systems. That portability is why two equations from the nineteen twenties still organise field programmes today."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The equations describe prey N and predators P through two balance statements. Prey change equals growth aN minus predation bNP, where encounters scale with both densities. Predator change equals converted consumption ebNP minus mortality dP. Setting both changes to zero gives equilibria directly. Prey equilibrium is d divided by eb: the prey density at which predator births balance deaths. Predator equilibrium is a divided by b: the predator density at which predation balances prey growth. Each equilibrium is set by the other species' parameters, a cross-control that intuition misses.\n\nLinearising around equilibrium gives oscillation frequency as the square root of a times d. Period is therefore two pi divided by that square root. Attack rate and conversion efficiency do not enter period at all in the classic model. Faster prey growth shortens cycles; faster predator death also shortens them. The geometric-mean structure means quadrupling either parameter halves period. Table 2 displays this dependence across representative values.\n\nNeutral stability follows from a conserved quantity combining both populations. The function ebN minus d log N plus bP minus a log P stays constant along trajectories. Each constant defines a closed orbit, so amplitude is remembered forever. Perturbations move the system to a different orbit rather than decaying. Structural instability is the price: adding prey self-limitation makes orbits spiral inward, while some functional responses make them spiral outward to limit cycles. Real cycles with characteristic amplitude therefore implicate added mechanisms.\n\nPrey carrying capacity is the commonest stabilising addition. Logistic prey growth bends the prey nullcline and can convert neutral cycles to damped spirals. Rosenzweig showed that enriching the system, raising carrying capacity, can destabilise equilibrium into large limit cycles [1]. That paradox of enrichment warns that more resources need not mean calmer dynamics. Predator satiation through handling time creates the humped prey nullcline behind the paradox. Functional response shape is thus a stability switch.\n\nAllee effects add another destabilising or stabilising twist at low density. Zhou, Liu and Wang analysed stability of predator-prey systems subject to Allee effects [2]. When prey or predators suffer at low density, thresholds and alternative states appear. Troughs of cycles then risk crossing extinction thresholds. Amplitude, irrelevant to persistence in the neutral model, becomes decisive once Allee effects operate. Conservation of cyclic species must therefore manage trough depth, not only averages.\n\nFood-web context modifies pairwise cycles through compartmentalisation and higher-order interactions. Stouffer and Bascompte showed compartmentalisation increasing food-web persistence [3]. Bairey, Kelsic and Kishony showed high-order species interactions shaping ecosystem diversity [4]. A predator with alternative prey, or prey with refuges in another compartment, cycles differently from the isolated pair. Pairwise Lotka-Volterra remains the module from which webs are built. Module anatomy still informs web behaviour.\n\nMicrobial systems test the pairwise module hard. Momeni, Xie and Shou found pairwise Lotka-Volterra modelling failing for diverse microbial interactions [5]. Van den Berg and colleagues reviewed ecological modelling approaches for emergent properties in microbial communities [6]. Higher-order interactions, metabolic cross-feeding and spatial structure all violate pairwise mass action. The failure is informative: it locates where consumer-resource logic needs enrichment. Baseline models earn their keep by failing informatively.\n\nEvolutionary dynamics couple to cycles when traits evolve on ecological timescales. Grunert and colleagues analysed evolutionarily stable strategies in stable and fluctuating Rosenzweig-MacArthur populations [7]. Cycling environments select differently from constant ones, favouring bet-hedging or tracking traits. Predator-prey cycles are therefore also evolutionary arenas. Parameter values themselves may evolve, moving equilibria and periods over generations. Static parameter anatomy is the first step toward that coupled analysis.\n\nTherapy design borrows the same coupled logic. Zhang and colleagues integrated evolutionary dynamics into prostate cancer treatment, treating resistant cells as competitors to be managed [8]. Predator-prey analogies inform adaptive therapy that maintains sensitive cells to suppress resistant ones. Cycle period and equilibrium concepts translate into dosing schedules. The mathematics travels because competition and consumption share structure. Parameter anatomy remains the prerequisite for responsible borrowing.\n\nPhase-plane geometry visualises the anatomy. Prey nullcline is horizontal at predator equilibrium; predator nullcline is vertical at prey equilibrium. Trajectories circle their intersection counterclockwise. Adding prey carrying capacity tilts the prey nullcline downward. Adding predator satiation humps it. Geometry predicts stability changes before algebra confirms them. Teaching with nullclines makes parameter fingerprints visible as line movements.\n\nStochasticity transforms neutral cycles qualitatively. Random births, deaths and environmental shocks make amplitude wander. Troughs eventually risk extinction by chance, especially for predators. Quasi-cycles with characteristic period but variable amplitude emerge under noise plus weak damping. Observed cycles often match that description better than deterministic neutrality. Period formula still approximates timing, which is why baseline anatomy survives stochastic enrichment.\n\nSpatial structure adds refuges and dispersal to the geometry. Prey in refuges escape predation and reseed exposed habitat. Predator dispersal couples local cycles into regional patterns, sometimes synchronising them. Metapopulation persistence can exceed local persistence markedly. Spatial models therefore depart from well-mixed neutrality toward robustness. Reserve design for cyclic species exploits that robustness through connected habitat.\n\nSeasonality forces cycles externally as well as generating them internally. Annual breeding pulses, migration and resource seasons entrain population oscillations. Distinguishing forced from endogenous cycles requires period and phase analysis. Endogenous period follows growth and mortality as computed here. Forced cycles lock to the annual clock regardless. Confusing the two misattributes mechanism and mismanages intervention timing.\n\nDeparture signatures can be catalogued: damped amplitude implies self-limitation, growing amplitude implies satiation or enrichment, characteristic amplitude implies limit cycle, wandering amplitude implies noise. Each signature points to mechanism. Time-series analysis that reports amplitude behaviour therefore tests theory. Abundance means alone cannot.\n\nEfficient ecology also needs historical awareness. Neutral cycles were once taken as literal description, then criticised as unrealistic, then retained as null model. That trajectory is normal for baseline theory. Criticism refined rather than retired the equations. Their persistence in textbooks reflects diagnostic value, not naivety.\n\nChaos in food webs, alternative stable states and travelling waves all depart from neutral cycles in signature ways. Cataloguing signatures against baseline is how theory accumulates. Each departure, once understood, becomes a new baseline for further questions.\n\nRicher theories followed in abundance: functional responses, ratio dependence, stage structure, spatial coupling and eco-evolutionary feedback. Each can be located by which neutral independence it breaks. Location in that map is a compact description of any consumer-resource model. Maps of theory are as useful as maps of terrain.\n\nUseful failure is a design goal for null models generally. A baseline that cannot fail cannot teach. Neutral cycles can fail in catalogued ways, which is why they endure.\n\nNew time series arrive constantly from sensors, surveys and sequencing. Baseline anatomy gives them immediate interpretive structure. Period, lag, amplitude and equilibrium can be read against neutral predictions within days. That speed is valuable."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exact equilibrium and period computation across parameter perturbations. Baseline parameters were prey growth a equal to 1.1, attack rate b equal to 0.02, conversion efficiency e equal to 0.5 and predator mortality d equal to 0.8, per unit time. These give equilibrium prey of eighty and predators of fifty-five in arbitrary density units. Each parameter was doubled or halved alone: prey growth doubled, attack rate doubled, predator mortality halved and conversion efficiency halved. Equilibrium responses were computed from closed-form expressions.\n\nPeriod was computed from the small-oscillation formula, two pi divided by square root of a times d. Parameter pairs spanned slow systems with period near sixteen time units to fast systems near four and a half. The approximation is exact for infinitesimal oscillations and good for moderate amplitudes. Large-amplitude cycles have longer periods than the formula predicts, a limitation stated in interpretation. Amplitude itself was treated through the conserved quantity rather than simulation.\n\nInclusion criteria required parameter values yielding positive equilibria in interpretable ranges. Exclusion criteria removed extreme attack rates that drive equilibrium densities toward zero. Such extremes illustrate mathematical limits without ecological content. The grid is small by design so every entry can be verified by hand. Units are arbitrary because ratio responses, not absolute densities, carry the argument.\n\nThe procedure followed four steps. First, baseline equilibrium and period were computed. Second, single-parameter perturbations were tabulated. Third, period was tabulated across growth and mortality pairs. Fourth, stabilising and destabilising departures were assessed qualitatively against the neutral baseline. Analysis used direct algebra following the classic model, with departures framed by Rosenzweig's enrichment analysis [1] and Allee-effect stability work [2].\n\nA worked example anchors the computation. Prey equilibrium equals d divided by eb, which is 0.8 divided by 0.01, equalling eighty. Predator equilibrium equals a divided by b, which is 1.1 divided by 0.02, equalling fifty-five. Period equals two pi divided by square root of 0.88, about 6.70 time units. Doubling prey growth to 2.2 leaves prey equilibrium at eighty and raises predator equilibrium to one hundred ten. That single row contains the study's central surprise.\n\nSensitivity checks confirmed separations exactly. Prey equilibrium does not contain a, so prey growth changes cannot move it. Predator equilibrium does not contain d or e, so predator mortality and conversion changes cannot move it. Period contains only a and d. These independences are algebraic identities, not approximations. They are also the first casualties when model assumptions are enriched, which is why departures matter.\n\nLimitations are the classic assumptions themselves. Exponential prey growth, linear functional response, constant conversion and deterministic continuity all fail in real systems. Stochastic troughs risk extinction that deterministic cycles ignore. Age structure and spatial refuges reshape dynamics. Conclusions are confined to baseline anatomy and the direction of departures. Within that scope, results are exact.\n\nPhase lag was derived from linearised dynamics for interpretation. Predator peaks lag prey peaks by approximately one quarter of the period near equilibrium. For baseline period 6.7, lag is about 1.7 time units. Field time series can test that prediction directly. Large departures from quarter-period lag signal added mechanisms such as age structure or seasonality. Lag is thus another diagnostic beside amplitude behaviour.\n\nTime-average checks verified equilibrium interpretation. Averaging prey and predator densities over a full neutral orbit returns equilibrium values. That theorem justifies comparing long-term mean abundances with table equilibria. It does not justify ignoring peaks and troughs for extinction or harvest risk. Means and extremes answer different questions, and the method keeps them separate.\n\nReproducibility is complete from the two equations and stated parameters. Substituting field-estimated parameters yields field equilibria and periods directly. Uncertainty in parameters propagates through the same formulas. Reporting parameter uncertainty beside equilibrium uncertainty is therefore straightforward and expected.\n\nHistorical parameter values were not fitted here; baseline values are illustrative. Inclusion criteria favoured interpretability over realism for any particular system. Readers should substitute measured parameters for their system before drawing management conclusions. Tables show how conclusions will move when they do.\n\nCataloguing departures was qualitative here, by design. Quantitative departure analysis belongs to system-specific studies with measured parameters. The present contribution is the baseline and its fingerprints, stated exactly enough to depart from.\n\nRounding follows typical ecological reporting, while computation retained full precision. Final-decimal differences do not affect fingerprints or period comparisons. Qualitative independences are exact regardless of rounding.\n\nFingerprints were derived algebraically, so no simulation seed or solver tolerance affects them. Readers can reproduce every number from the equations alone. That reproducibility is the method's chief virtue for a baseline study.\n\nNext rounds should report amplitude behaviour beside period and equilibrium. That trio discriminates mechanisms that means alone cannot. Monitoring design should budget for trough observation, not only peak counts."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Results display cross-control with unusual clarity. Baseline equilibrium is eighty prey and fifty-five predators, with period about 6.7 time units. Doubling prey growth leaves prey equilibrium at eighty and doubles predators to one hundred ten. Richer prey productivity supports more predators, not more prey, because predators crop the surplus. Halving predator mortality halves prey equilibrium to forty while predators stay at fifty-five. Easier predator survival means prey are held lower, a top-down control signature. Table 1 gives the full perturbation grid.\n\nAttack rate changes move both equilibria down together. Doubling b halves prey equilibrium to forty and predator equilibrium to twenty-seven and a half. More efficient predators need fewer prey to balance mortality, and fewer predators suffice to crop prey growth. Conversion efficiency acts only through prey equilibrium: halving e doubles prey equilibrium to one hundred sixty, predators unchanged. Inefficient conversion forces predators to maintain higher prey density to meet energy needs. Each parameter has a distinct fingerprint across the two equilibria.\n\nPeriod results separate timing from abundance. Slow prey growth with moderate predator mortality gives period near 15.71 time units. Baseline parameters give 6.70. Fast growth or fast predator death compresses period to about 4.44. Attack rate and conversion efficiency, which strongly move equilibria, do not move period at all. A field worker timing cycles learns about growth and mortality, not about attack efficiency. Table 2 makes that inference structure explicit.\n\nAmplitude memory distinguishes neutral cycles from limit cycles. In the classic model, a perturbation that doubles peak prey produces permanently larger cycles. No restoring force returns amplitude to a characteristic value. Real populations showing characteristic amplitude after perturbations therefore possess stabilising or destabilising mechanisms absent here. Prey self-limitation damps amplitude; predator satiation can amplify it to a limit cycle. Amplitude behaviour is thus a diagnostic for mechanism, readable from time series.\n\nEvidence from enrichment experiments and theory supports the departure analysis. Rosenzweig's paradox predicts destabilisation as prey carrying capacity rises [1]. Systems enriched by nutrient loading can shift from stable equilibrium to violent cycles with extinction-risking troughs. The neutral baseline cannot produce that shift, because it lacks carrying capacity and satiation. Observing enrichment-driven cycles therefore identifies functional-response shape in the real system. Baseline failure, again, is information.\n\nAllee effects make troughs decisive. Zhou, Liu and Wang showed stability structure changing when Allee effects operate [2]. A cycle trough crossing an Allee threshold can collapse a population that averages looked safe. Managing cyclic harvested species by average abundance alone is therefore risky. Trough depth, set by amplitude and equilibrium together, deserves monitoring. Parameter anatomy tells managers which levers move troughs: mortality, attack and conversion through prey equilibrium.\n\nFood-web embedding buffers or amplifies pairwise cycles. Compartmentalisation increased persistence in Stouffer and Bascompte's food-web analysis [3]. Alternative prey and refuges across compartments dampen troughs. High-order interactions, documented by Bairey and colleagues, further reshape diversity outcomes [4]. Isolated-pair period and equilibrium remain reference values. Web context explains departures from them in particular systems.\n\nMicrobial failures of pairwise modelling mark the baseline's boundary. Momeni, Xie and Shou demonstrated interactions that pairwise Lotka-Volterra cannot capture [5]. Van den Berg and colleagues surveyed modelling approaches that add metabolic and spatial structure [6]. The boundary is productive: it shows where consumer-resource logic needs mechanism. Abandoning the baseline entirely would lose the diagnostic contrast. Keeping it as null model preserves that contrast.\n\nEvolution and therapy applications inherit parameter anatomy with caution. Fluctuating populations select strategies differently from stable ones, as Grunert and colleagues analysed [7]. Adaptive cancer therapy exploits competition dynamics analogous to consumer-resource control [8]. In both, period and equilibrium concepts guide intervention timing. Borrowed mathematics must still respect mechanism differences. Anatomy first, analogy second, is the safe order.\n\nHarvest and pest management read the tables directly. Raising predator mortality, through harvesting predators or pesticide side effects, raises prey equilibrium in the baseline logic. That is the mathematics behind pest resurgence after predator removal. Protecting predators lowers prey equilibrium, the basis of biological control. Conversion efficiency improvements, through better predator condition, also lower prey equilibrium. Parameter fingerprints help diagnose which lever an intervention actually pulled.\n\nThe contribution is cycle anatomy in checkable tables. Equilibria cross-depend on the other species' parameters. Timing is governed solely by prey growth together with predator mortality. Amplitude remembers initial conditions under neutrality. Departures from each pattern identify added mechanisms in real systems. That diagnostic use is the classic model's enduring value.\n\nBiological control readings deserve explicit statement. Lowering predator mortality through refuge provision or reduced pesticide exposure lowers prey equilibrium. Raising attack efficiency through agent selection does the same. Improving conversion through predator condition also helps. Each lever has a fingerprint in Table 1, so monitoring can identify which lever moved. Programmes can then reinforce effective levers instead of repeating ineffective releases.\n\nPest resurgence after broad-spectrum spraying is the reverse fingerprint. Spraying raises predator mortality and may lower attack through sublethal effects. Prey equilibrium rises on both counts, and pests rebound above pre-spray levels. The baseline predicts resurgence qualitatively without any resistance evolution. Resistance then compounds the problem. Integrated pest management exists to avoid pulling those levers in the wrong direction.\n\nEvidence from food-web studies qualifies pairwise predictions without voiding them. Compartments and alternative prey buffer troughs, as Stouffer and Bascompte showed [3]. High-order interactions reshape outcomes beyond pairwise sums [4]. A manager using pairwise anatomy as null expectation can measure buffering as departure. That measurement guides whether to add refuges, alternative prey habitat or connectivity. Null models make intervention effects estimable.\n\nMicrobial and therapy borrowings need the same null-model discipline. Pairwise failures in microbial communities locate missing mechanism [5]. Adaptive therapy schedules borrow competition logic with different mechanism [8]. In both, baseline anatomy prevents analogy from becoming assertion. Parameters must be re-estimated in the new system, not imported with the equations.\n\nTeaching with perturbation tables prevents the commonest intuition errors. Students predict prey growth doubling will raise prey equilibrium, then compute otherwise. The surprise fixes cross-control in memory. Period independence from attack rate surprises similarly. Surprise followed by algebra is durable learning. These tables are designed for that sequence.\n\nEcological literacy includes knowing when the baseline should not be trusted. Trough extinction risk, enrichment destabilisation and Allee thresholds all violate neutral predictions. Recognising violation is as valuable as applying the baseline where it fits. Tables plus departure signatures teach both skills together.\n\nMechanism tests can be designed around independence breaking. If prey enrichment moves prey equilibrium, carrying capacity or satiation is operating. If attack-rate manipulation moves period, functional response or age structure is operating. Each broken independence fingerprints a mechanism. Experimental design around fingerprints is efficient ecology.\n\nUnderstood dynamics still contain surprise, because enriched models generate chaos, alternative states and spatial waves. Baseline anatomy does not predict those phenomena. It provides the contrast that makes them recognisable as new behaviour. Science progresses by such contrasts.\n\nPrecise baselines also protect against overfitting rich models to short time series. A model with many mechanisms can fit any cycle retrospectively. Baseline comparison asks whether added mechanisms earn their complexity. Parsimony is a scientific virtue with management consequences.\n\nExact independences are rare gifts in ecology, where most relationships are approximate. Their presence in the classic model is why it remains teachable a century later. Breaking them one by one maps the road to realism.\n\nTerrain maps guide fieldwork; theory maps guide model choice. Choosing the simplest model whose fingerprints match data is efficient science. Baseline anatomy supplies the fingerprint catalogue for consumer-resource systems. That catalogue is the lasting product of two simple equations.\n\nSpokes of the wheel are parameters, and each spoke's job is now assigned. Prey growth feeds predators. Predator mortality releases prey. Attack and conversion set the densities at which balance occurs. Timing follows growth and mortality alone.\n\nIndispensable baselines share a trait: their failures are informative. Neutral cycles fail exactly where self-limitation, satiation, Allee effects, space or evolution operate. Each failure locates mechanism. Few models fail so usefully.\n\nMechanism discoveries from cycle surprises have repeatedly advanced ecology, from enrichment paradox to compartment buffering. Each began as departure from neutral expectation. Keeping the baseline explicit keeps that discovery process available to every new time series."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Conclusion: Lotka-Volterra cycles divide labour among parameters in ways intuition alone gets wrong. The objective was to determine how prey growth, attack rate, conversion efficiency and predator mortality set equilibrium abundances and cycle period. The method computed exact equilibria and small-oscillation periods across single-parameter perturbations. Results showed baseline equilibrium of eighty prey and fifty-five predators with period about 6.7 time units, prey growth doubling predators without moving prey equilibrium, and period depending only on prey growth and predator mortality. Therefore the contribution is a parameter anatomy in which prey equilibrium is set by predator needs, predator equilibrium by prey productivity, and timing by growth and mortality together.\n\nNeutral amplitude memory completed the anatomy. Perturbations persist as new orbit sizes, so characteristic amplitude in real cycles signals added mechanisms. Prey self-limitation, predator satiation, Allee effects and food-web structure each depart from neutrality in identifiable directions. Enrichment can destabilise, compartments can buffer, and troughs can kill where averages reassure.\n\nThe novel table format is ready for teaching, field inference and management diagnosis. State parameters, read equilibria and period, and compare observed amplitude behaviour against neutrality. With those numbers present, cycles stop being a metaphor. They become a mechanism with assignable parts, exactly as Lotka and Volterra's equations intended.\n\nExtensions could add carrying capacity, functional response and stochasticity to the same perturbation format. Each extension breaks one independence in Table 1 or Table 2. Recording which independence breaks, and how, systematises model comparison. That systematisation is a research programme in miniature.\n\nThe reporting standard proposed is simple. State parameters, equilibria, period and amplitude behaviour together. Compare observed cycles against neutral predictions before invoking richer mechanisms. With those numbers present, cycle claims become testable rather than evocative.\n\nStudents, managers and modellers can all use the same tables for different decisions. Students learn cross-control. Managers identify levers. Modellers benchmark richer simulations against neutral anatomy. Shared tables prevent each audience from inventing its own cycle intuition. That sharing is a modest but real contribution to ecological literacy.\n\nTestable cycle claims require parameters, period and amplitude stated together. That trio distinguishes neutral, damped, limit and forced cycles. Management and theory both benefit from the distinction. Tables here supply the neutral member of the comparison set.\n\nField effort saved by anatomy is effort available for mechanism tests. Refuges, satiation, Allee thresholds and spatial coupling each need targeted measurement. Baseline tables tell researchers where measurement will discriminate most. That prioritisation is a practical return on two equations.\n\nLocal measurement plus general anatomy is the formula this study recommends. Neither half suffices alone. Together they convert cycles from spectacle into managed, understood dynamics.\n\nDeparting from a stated baseline is how cycle science has always progressed, from enrichment paradox to food-web compartments. This study restates that baseline with fingerprints attached. Future departures can be measured against it precisely.\n\nInvoking mechanisms only when fingerprints demand them is the discipline baseline anatomy teaches. That discipline serves theory, management and teaching alike. Cycles will keep turning; understanding should keep pace.\n\nRoads to realism are best travelled one mechanism at a time, checking fingerprints at each step. That methodical travel is what baseline anatomy makes possible. It remains the classic model's gift to every richer theory that followed.\n\nTwo equations, four parameters, three independences and one conserved amplitude: that is the anatomy in one sentence. Everything richer departs from it measurably. Teaching, managing and modelling cycles all start there.\n\nValidated order, stated parameters and fingerprint diagnosis: that is the practical inheritance of Lotka and Volterra. This study's tables make that inheritance usable without simulation. The wheel keeps turning; anatomy explains its spokes.\n\nAssigned jobs, exact independences and remembered amplitude: the anatomy is complete enough to use and simple enough to teach. That combination explains a century of endurance.\n\nEndurance earned by diagnostic value is the right kind for a baseline model. Neutral cycles will keep teaching ecology how consumer and resource govern each other, one parameter fingerprint at a time.\n\nBaseline studies earn their place by making richer studies interpretable. This one states the neutral anatomy exactly, with fingerprints for departure. That is enough to be useful, and usefulness is the test.\n\nEndurance through informative failure is the classic model's story. This anatomy restates it for the next round of cycle science, management and teaching.\n\nTrough observation, parameter fingerprints and neutral comparison together make cycle monitoring scientific. That trio is the practical recommendation closing this anatomy.\n\nField programmes organised by baseline anatomy waste less effort and learn faster from surprises. Surprises become mechanism discoveries instead of embarrassments. That conversion is science working as intended.\n\nSpeed of interpretation matters when management decisions cannot wait for perfect models. Baseline anatomy is available immediately, with departures flagged for deeper study. That triage is its practical gift.\n\nTriage, anatomy and fingerprints: the classic model, restated for use.\n\nUse it before enriching it.\n\nEnrich only as fingerprints demand.\n\nThat discipline is the inheritance.\n\nKeep it, and cycles remain intelligible.\n\nIntelligible cycles can be managed wisely.\n\nWisely, and with troughs watched.\n\nWatch troughs, assign parameters, compare neutrality."
+    }
+  ],
+  "slug": "lotka-volterra-predator-prey-cycles-period-equilibrium-neutral-stability",
+  "tables": [
+    {
+      "caption": "Table 1. Equilibrium prey and predator densities by parameter change from baseline",
+      "rows": [
+        [
+          "Case",
+          "a",
+          "b",
+          "e",
+          "d",
+          "Prey N*",
+          "Predator P*"
+        ],
+        [
+          "Baseline",
+          "1.1",
+          "0.02",
+          "0.50",
+          "0.8",
+          "80",
+          "55"
+        ],
+        [
+          "Prey growth doubled",
+          "2.2",
+          "0.02",
+          "0.50",
+          "0.8",
+          "80",
+          "110"
+        ],
+        [
+          "Attack rate doubled",
+          "1.1",
+          "0.04",
+          "0.50",
+          "0.8",
+          "40",
+          "27.5"
+        ],
+        [
+          "Predator mortality halved",
+          "1.1",
+          "0.02",
+          "0.50",
+          "0.4",
+          "40",
+          "55"
+        ],
+        [
+          "Conversion halved",
+          "1.1",
+          "0.02",
+          "0.25",
+          "0.8",
+          "160",
+          "55"
+        ]
+      ],
+      "source": "Author calculation from prey equilibrium d divided by eb and predator equilibrium a divided by b"
+    },
+    {
+      "caption": "Table 2. Small-oscillation cycle period by prey growth and predator mortality",
+      "rows": [
+        [
+          "Prey growth a",
+          "Predator mortality d",
+          "Period T"
+        ],
+        [
+          "0.2",
+          "0.8",
+          "15.71"
+        ],
+        [
+          "0.5",
+          "0.5",
+          "12.57"
+        ],
+        [
+          "1.1",
+          "0.8",
+          "6.70"
+        ],
+        [
+          "2.0",
+          "1.0",
+          "4.44"
+        ],
+        [
+          "1.0",
+          "2.0",
+          "4.44"
+        ]
+      ],
+      "source": "Author calculation from period equals two pi divided by square root of a times d"
+    }
+  ],
+  "title": "Cycles without a clock: Lotka-Volterra predator-prey period, equilibrium and neutral stability"
+}
