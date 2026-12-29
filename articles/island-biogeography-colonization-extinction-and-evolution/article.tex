@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 21 December 2026, 13:40 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT202 · UNESCO ISCED 0511 Biology, UNESCO Fields of Science 2417 Plant Biology, OECD FORD 1.6 Biological Sciences\par}
+\vspace{3pt}{\small\color{dggray}UNESCO ISCED 0511 Biology, UNESCO Fields of Science 2417 Plant Biology, OECD FORD 1.6 Biological Sciences\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to explain how island biogeography links coloniz
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-Fvi3gbPegNLW} (\url{https://d-fly.pages.dev/r/Dragonfly-Fvi3gbPegNLW})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-Fvi3gbPegNLW} (\url{https://andradepsa.github.io/dragonfly-biology/articles/island-biogeography-colonization-extinction-and-evolution/})\\[3pt]
 \textbf{Published:} 21 December 2026, 13:40 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Island biogeography, colonization, extinction and evolution: area, isolation and time. Dragonfly Journal of Biology. Published 21 December 2026, 13:40 UTC (GMT). \texttt{Dragonfly-Fvi3gbPegNLW}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -190,11 +190,11 @@ Research funding should favour long-term island observatories. Short projects mi
 
 The final message is hopeful but conditional. Island extinctions are concentrated, predictable and often preventable. Eradications work, biosecurity works, and protected area networks can preserve evolutionary potential. At the same time, climate change and global transport are tightening the constraints. Colonization, extinction and evolution will continue regardless of human preference. The choice is whether those processes produce resilient endemic diversity or homogenized communities dominated by a few transportable species. Island biogeography gives the measurements needed to choose deliberately. Acting on them is the difference between studying island life and keeping it \cite{ref8}.
 
-The comparison with bird migration and other mobile systems is instructive. Islands show what happens when movement is rare and populations are small; flyways show what happens when movement is obligatory and seasonal. Both require networks rather than isolated reserves. Both punish management by fixed boundaries and fixed dates. Island biogeography contributes the clearest mathematics of area, isolation and turnover. Applied with trait data, phylogenies and local knowledge, that mathematics becomes a conservation instrument. The goal is not to freeze islands in an imagined past. It is to keep colonization, persistence and evolution working for native lineages into a changed future \cite{ref7}\cite{ref8}.
+The comparison with bird migration and other mobile systems are instructive. Islands show what happens when movement is rare and populations are small; flyways show what happens when movement is obligatory and seasonal. Both require networks rather than isolated reserves. Both punish management by fixed boundaries and fixed dates. Island biogeography contributes the clearest mathematics of area, isolation and turnover. Applied with trait data, phylogenies and local knowledge, that mathematics becomes a conservation instrument. The goal is not to freeze islands in an imagined past. It is to keep colonization, persistence and evolution working for native lineages into a changed future \cite{ref7}\cite{ref8}.
 
 Measured against the framework proposed here, success has a clear signature: native colonization and recruitment exceed native extinction, endemism persists, and invasive arrivals are intercepted before establishment. Where that signature appears, island biogeography is not only describing diversity. It is helping to keep the processes that create diversity alive.
 
-\begin{table}[htbp]\centering\caption{How area, isolation and island age affect colonization, extinction and speciation. Source: Synthesis of references [1], [2], [6] and [8]; directions are general tendencies, not universal laws.}\begin{tabular}{llll}\toprule Factor increase & Colonization & Extinction & Speciation / endemism \\ Area & Slight increase (target effect) & Decrease & Increase \\ Isolation & Decrease & Increase via less rescue & Increase if colonization occurs \\ Island age (young to mature) & Variable & Decrease as habitats grow & Increase \\ Island age (mature to old) & Variable & Increase as area erodes & Decrease \\ Human transport & Strong increase for aliens & Increase for natives & Disrupted by gene flow and loss \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{How area, isolation and island age affect colonization, extinction and speciation. Source: Synthesis of references [1], [2], [6] and [8]; directions are general tendencies, not universal laws.}\begin{tabularx}{\linewidth}{>{\hsize=0.982\hsize\raggedright\arraybackslash}X>{\hsize=1.055\hsize\raggedright\arraybackslash}X>{\hsize=0.908\hsize\raggedright\arraybackslash}X>{\hsize=1.055\hsize\raggedright\arraybackslash}X}\toprule Factor increase & Colonization & Extinction & Speciation / endemism \\ Area & Slight increase (target effect) & Decrease & Increase \\ Isolation & Decrease & Increase via less rescue & Increase if colonization occurs \\ Island age (young to mature) & Variable & Decrease as habitats grow & Increase \\ Island age (mature to old) & Variable & Increase as area erodes & Decrease \\ Human transport & Strong increase for aliens & Increase for natives & Disrupted by gene flow and loss \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}\frac{dS}{dt}=I(S,A,D)+G(S,A,D,t)-E(S,A,D,t)\end{equation}
 
 \section*{Declarations}

@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 21 December 2026, 09:50 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT116 · Biology marine biology, UNESCO Open Science, OECD Learning Compass 2030\par}
+\vspace{3pt}{\small\color{dggray}Biology marine biology, UNESCO Open Science, OECD Learning Compass 2030\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective is to examine intertidal zonation reflects tolerance gradients exp
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-4xHDR9fAQz14} (\url{https://d-fly.pages.dev/r/Dragonfly-4xHDR9fAQz14})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-4xHDR9fAQz14} (\url{https://andradepsa.github.io/dragonfly-biology/articles/intertidal-zonation-tidal-exposure-tolerance-gradients/})\\[3pt]
 \textbf{Published:} 21 December 2026, 09:50 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Intertidal Zonation Reflects Tolerance Gradients of Exposure and Competition. Dragonfly Journal of Biology. Published 21 December 2026, 09:50 UTC (GMT). \texttt{Dragonfly-4xHDR9fAQz14}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -174,8 +174,8 @@ Replication across Zambezi floodplain and other regions tests whether patterns t
 
 Feedback between intertidal zonation and linkage creates memory in otherwise linear systems. Disturbance resets coordination trajectories and exposes hidden mangrove dependencies. Monitoring catch per unit effort over time detects heritable change before crises become irreversible. Further contextual evidence on intertidal zonation in rocky shore barnacle and mussel bands would refine estimates of tolerance and aquifer. Feedback between intertidal zonation and barrier creates memory in otherwise aquatic systems. Restoration efforts succeed when they rebuild ocean processes, not only species lists. Rare events can dominate difference outcomes despite low average tidal exposure values. Further fundamental evidence on intertidal zonation in rocky shore barnacle and mussel bands would refine estimates of criterion and maturation. Replication across Ethiopian highlands and other regions tests whether patterns travel. Further deep evidence on intertidal zonation in rocky shore barnacle and mussel bands would refine estimates of persistence and conductance.
 
-\begin{table}[htbp]\centering\caption{Key contrasts in intertidal zonation and what each pattern signals for tidal exposure. Source: Synthesis proposed in this article from evidence on rocky shore barnacle and mussel bands.}\begin{tabular}{llll}\toprule Contrast & Mechanism & Illustrative system & Signal \\ intertidal zonation & upper shore species withstand desiccation while lower shore dominants exclude them below & rocky shore barnacle and mussel bands & zonation patterns repeating worldwide \\ tidal exposure & marine protected area modulates intertidal zonation through presence feedback & Oregon forests & chlorophyll concentration \\ seal & generation time interacts with tidal exposure under integrated conditions & rocky shore barnacle and mussel bands & dissolved oxygen \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Evidence types used to evaluate intertidal zonation claims and their main limitations. Source: Methodological synthesis in this article.}\begin{tabular}{llll}\toprule Evidence & Strength & Limitation & Use \\ hydrophone arrays & Direct measurement & Context specificity & fish biomass \\ Comparative review & Generality across systems & Heterogeneous reporting & tidal exposure \\ Long term monitoring & Temporal trends & Cost and continuity & comparison \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Key contrasts in intertidal zonation and what each pattern signals for tidal exposure. Source: Synthesis proposed in this article from evidence on rocky shore barnacle and mussel bands.}\begin{tabularx}{\linewidth}{>{\hsize=0.571\hsize\raggedright\arraybackslash}X>{\hsize=1.640\hsize\raggedright\arraybackslash}X>{\hsize=0.894\hsize\raggedright\arraybackslash}X>{\hsize=0.894\hsize\raggedright\arraybackslash}X}\toprule Contrast & Mechanism & Illustrative system & Signal \\ intertidal zonation & upper shore species withstand desiccation while lower shore dominants exclude them below & rocky shore barnacle and mussel bands & zonation patterns repeating worldwide \\ tidal exposure & marine protected area modulates intertidal zonation through presence feedback & Oregon forests & chlorophyll concentration \\ seal & generation time interacts with tidal exposure under integrated conditions & rocky shore barnacle and mussel bands & dissolved oxygen \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Evidence types used to evaluate intertidal zonation claims and their main limitations. Source: Methodological synthesis in this article.}\begin{tabularx}{\linewidth}{>{\hsize=0.940\hsize\raggedright\arraybackslash}X>{\hsize=1.099\hsize\raggedright\arraybackslash}X>{\hsize=1.037\hsize\raggedright\arraybackslash}X>{\hsize=0.924\hsize\raggedright\arraybackslash}X}\toprule Evidence & Strength & Limitation & Use \\ hydrophone arrays & Direct measurement & Context specificity & fish biomass \\ Comparative review & Generality across systems & Heterogeneous reporting & tidal exposure \\ Long term monitoring & Temporal trends & Cost and continuity & comparison \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}IntertidalZonationOutcome = MechanismStrength \times Context - ConstraintCost\end{equation}
 \begin{equation}EvidenceWeight = Replication + MeasurementPrecision - BiasRisk\end{equation}
 
@@ -192,14 +192,14 @@ Feedback between intertidal zonation and linkage creates memory in otherwise lin
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Whittaker, R. H. (1972). Evolution and Measurement of Species Diversity. \textit{Taxon}. \url{https://search.crossref.org/search/works?q=Evolution+and+Measurement+of+Species+Diversity&from_ui=yes}
-\bibitem{ref2} Hayflick, L.; Moorhead, P. S. (1961). The Serial Cultivation of Human Diploid Cell Strains. \textit{Experimental Cell Research}. \url{https://search.crossref.org/search/works?q=The+Serial+Cultivation+of+Human+Diploid+Cell+Strains&from_ui=yes}
-\bibitem{ref3} The Tabula Sapiens Consortium (2022). The Tabula Sapiens: A Multiple-Organ, Single-Cell Transcriptomic Atlas of Humans. \textit{Science}. \url{https://search.crossref.org/search/works?q=The+Tabula+Sapiens%3A+A+Multiple-Organ%2C+Single-Cell+Transcriptomic+Atlas+of+Humans&from_ui=yes}
-\bibitem{ref4} Hallmann, C. A. et al. (2017). More Than 75 Percent Decline over 27 Years in Total Flying Insect Biomass in Protected Areas. \textit{PLOS ONE}. \url{https://search.crossref.org/search/works?q=More+Than+75+Percent+Decline+over+27+Years+in+Total+Flying+Insect+Biomass+in+Protected+Areas&from_ui=yes}
-\bibitem{ref5} Kilpatrick, A. M.; Randolph, S. E. (2012). Drivers, Dynamics, and Control of Emerging Vector-Borne Zoonotic Diseases. \textit{The Lancet}. \url{https://search.crossref.org/search/works?q=Drivers%2C+Dynamics%2C+and+Control+of+Emerging+Vector-Borne+Zoonotic+Diseases&from_ui=yes}
-\bibitem{ref6} Blackman, F. F. (1905). Optima and Limiting Factors. \textit{Annals of Botany}. \url{https://search.crossref.org/search/works?q=Optima+and+Limiting+Factors&from_ui=yes}
-\bibitem{ref7} Mora, C. et al. (2011). How Many Species Are There on Earth and in the Ocean?. \textit{PLOS Biology}. \url{https://search.crossref.org/search/works?q=How+Many+Species+Are+There+on+Earth+and+in+the+Ocean%3F&from_ui=yes}
-\bibitem{ref8} Rosenberg, K. V. et al. (2019). Decline of the North American Avifauna. \textit{Science}. \url{https://search.crossref.org/search/works?q=Decline+of+the+North+American+Avifauna&from_ui=yes}
-\bibitem{ref9} Anzalone, A. V.; Randolph, P. B.; Davis, J. R.; et al. (2019). Search-and-Replace Genome Editing Without Double-Strand Breaks or Donor DNA. \textit{Nature}. \href{https://doi.org/10.1038/s41586-019-1711-4}{https://doi.org/10.1038/s41586-019-1711-4}
+\bibitem{ref1} Waller, C. (2012). Zonation in a cryptic Antarctic intertidal macrofaunal community. \textit{Antarctic Science}. \href{https://doi.org/10.1017/s0954102012000867}{https://doi.org/10.1017/s0954102012000867}
+\bibitem{ref2} Haider, A.; Ivkić, A.; Kroh, A.; Mansour, A.; et al. (2021). Fossil molluscan fauna reflects zonation of a Late Pleistocene reef of the Red Sea. \textit{Copernicus GmbH}. \href{https://doi.org/10.5194/egusphere-egu21-16060}{https://doi.org/10.5194/egusphere-egu21-16060}
+\bibitem{ref3} Liu, Z.; Liu, X.; Li, J.; Li, X.; et al. (2025). Tidal-vegetation interactions drive the reverse zonation of polycyclic aromatic hydrocarbons distribution and risk in a Shell Ridge Island Intertidal Zone. \textit{Elsevier BV}. \href{https://doi.org/10.2139/ssrn.5709028}{https://doi.org/10.2139/ssrn.5709028}
+\bibitem{ref4} Scrosati, R. (2026). Abundance of seaweeds and invertebrates along gradients of intertidal elevation, wave exposure, and ice scour in Nova Scotia (Canada) in 2005. \textit{Frontiers in Marine Science}. \href{https://doi.org/10.3389/fmars.2026.1813472}{https://doi.org/10.3389/fmars.2026.1813472}
+\bibitem{ref5} Gordon, D. (1987). Intertidal Ecology and Tidal Power Impacts. \textit{OCEANS '87}. \href{https://doi.org/10.1109/oceans.1987.1160705}{https://doi.org/10.1109/oceans.1987.1160705}
+\bibitem{ref6} Lawson, G. (1957). Seasonal Variation of Intertidal Zonation on the Coast of Ghana in Relation to Tidal Factors. \textit{The Journal of Ecology}. \href{https://doi.org/10.2307/2256960}{https://doi.org/10.2307/2256960}
+\bibitem{ref7} EDWARDS, D. (1969). Zonation by Size as an Adaptation for Intertidal Life in Olivella biplicata. \textit{American Zoologist}. \href{https://doi.org/10.1093/icb/9.2.399}{https://doi.org/10.1093/icb/9.2.399}
+\bibitem{ref8} McArley, T.; Hickey, A.; Herbert, N. (2020). Acute high temperature exposure impairs hypoxia tolerance in an intertidal fish. \textit{PLOS ONE}. \href{https://doi.org/10.1371/journal.pone.0231091}{https://doi.org/10.1371/journal.pone.0231091}
+\bibitem{ref9} Escapa, M.; Iribarne, O.; Navarro, D. (2004). Effects of the intertidal burrowing crabChasmagnathus granulatus on infaunal zonation patterns, tidal behavior, and risk of mortality. \textit{Estuaries}. \href{https://doi.org/10.1007/bf02803566}{https://doi.org/10.1007/bf02803566}
 \end{thebibliography}
 \end{document}
