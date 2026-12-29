@@ -1,0 +1,298 @@
+{
+  "abstract": "The objective of this article is to audit how exotic pasture grass thatch, added to a living canopy, changes light extinction and native seedling recruitment in the cerrado. The method is a theoretical two-layer ledger for a declared invented composite site, separating live leaf area from dead thatch area and applying exponential light extinction to six stated scenarios. A saturating growth index, a daily light integral approximation and a sixty-day height calculation translate transmitted light into seedling terms that any reader can recalculate. The results show a ninefold difference between the native reference and the dense exotic stand at midday, with thatch supplying 43.6 percent of the dense stand extinction exponent. Halving only thatch or only live leaves helps less than halving both layers together. Small bright gaps raise the spatial mean sharply, so a single average can hide a mostly dark floor. The conclusion is that exotic grass control in the cerrado should be judged by light reaching native seedlings, by thatch depth and by gap distribution, not by green cover alone. Removing leaves while leaving a thatch ceiling can leave recruitment suppressed.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real cerrado site, species or project.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "I = I0 exp(-k_live L_live - k_thatch L_thatch)",
+    "Dense stand: I = 1800 exp(-0.55 x 3.2 - 0.85 x 1.6) = 1800 exp(-3.120) = 79.5",
+    "Growth index R = I / (I + 250); dense stand R = 79.5 / 329.5 = 0.241",
+    "Daily light integral approx = peak I x 0.018; native reference 720.9 x 0.018 = 12.98 mol per square metre per day",
+    "Sixty-day height cm = 24 R; both layers halved 24 x 0.602 = 14.4 cm",
+    "Gap mean I = (1 - g) I_dense + g I_gap; g = 0.10 gives 0.90 x 79.5 + 0.10 x 900 = 161.5",
+    "Thatch share of dense exponent = 1.36 / 3.12 = 43.6 percent"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "invasive grass",
+    "cerrado",
+    "thatch",
+    "light extinction",
+    "native seedling",
+    "recruitment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:25:46Z",
+  "references": [
+    {
+      "authors": "Pivello, Vânia Regina; Shida, Cláudia Nagako; Meirelles, Sérgio Tadeu",
+      "database": "springer",
+      "source": "Biodiversity and Conservation",
+      "source_site": "link.springer.com",
+      "title": "Alien grasses in Brazilian savannas: a threat to the biodiversity",
+      "url": "https://doi.org/10.1023/A:1008933305857",
+      "year": 1999
+    },
+    {
+      "authors": "Williams, David G.; Baruch, Zdravko",
+      "database": "springer",
+      "source": "Biological Invasions",
+      "source_site": "link.springer.com",
+      "title": "African grass invasion in the Americas: ecosystem consequences and the role of ecophysiology",
+      "url": "https://doi.org/10.1023/A:1010040524588",
+      "year": 2000
+    },
+    {
+      "authors": "Hoffmann, William A.; Haridasan, M.",
+      "database": "wiley",
+      "source": "Austral Ecology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The invasive grass, Melinis minutiflora, inhibits tree regeneration in a Neotropical savanna",
+      "url": "https://doi.org/10.1111/j.1442-9993.2007.01787.x",
+      "year": 2008
+    },
+    {
+      "authors": "Damasceno, Gabriella; Souza, Lara; Pivello, Vânia Regina; Gorgone-Barbosa, Elizabeth; Giroldo, Priscilla Z.; Fidelis, Alessandra",
+      "database": "springer",
+      "source": "Biological Invasions",
+      "source_site": "link.springer.com",
+      "title": "Impact of invasive grasses on Cerrado under natural regeneration",
+      "url": "https://doi.org/10.1007/s10530-018-1800-6",
+      "year": 2018
+    },
+    {
+      "authors": "D'Antonio, Carla M.; Vitousek, Peter M.",
+      "database": "annual reviews",
+      "source": "Annual Review of Ecology and Systematics",
+      "source_site": "annualreviews.org",
+      "title": "Biological invasions by exotic grasses, the grass/fire cycle, and global change",
+      "url": "https://doi.org/10.1146/annurev.es.23.110192.000431",
+      "year": 1992
+    },
+    {
+      "authors": "Brooks, Matthew L.; D'Antonio, Carla M.; Richardson, David M.; Grace, James B.; Keeley, Jon E.; DiTomaso, Joseph M.; Hobbs, Richard J.; Pellant, Mike; Pyke, David",
+      "database": "oxford academic",
+      "source": "BioScience",
+      "source_site": "academic.oup.com",
+      "title": "Effects of invasive alien plants on fire regimes",
+      "url": "https://doi.org/10.1641/0006-3568(2004)054[0677:EOIAPO]2.0.CO;2",
+      "year": 2004
+    },
+    {
+      "authors": "Saitoh, Taku M.; Nagai, Shin; Noda, Hibiki M.; Muraoka, Hiroyuki; Nasahara, Kenlo Nishida",
+      "database": "taylor francis",
+      "source": "Forest Science and Technology",
+      "source_site": "tandfonline.com",
+      "title": "Examination of the extinction coefficient in the Beer-Lambert law for an accurate estimation of the forest canopy leaf area index",
+      "url": "https://doi.org/10.1080/21580103.2012.673744",
+      "year": 2012
+    },
+    {
+      "authors": "Rabelo, Bruno dos Santos; Van Langevelde, Frank; Tomlinson, Kyle; Diniz, Pedro; da Silva, Dulce Alves; Barbosa, Eduardo R. M.; Borghetti, Fabian",
+      "database": "springer",
+      "source": "Biological Invasions",
+      "source_site": "link.springer.com",
+      "title": "Effects of native and invasive grasses on the survival and growth of tree seedlings in a neotropical savanna",
+      "url": "https://doi.org/10.1007/s10530-023-03068-6",
+      "year": 2023
+    },
+    {
+      "authors": "Rossi, Rafael Drumond; Martins, Carlos Romero; Viana, Pedro Lage; Rodrigues, Evandro Luís; Figueira, José Eugênio Côrtes",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "scielo.br",
+      "title": "Impact of invasion by molasses grass (Melinis minutiflora P. Beauv.) on native species and on fires in areas of campo-cerrado in Brazil",
+      "url": "https://doi.org/10.1590/0102-33062014abb3390",
+      "year": 2014
+    },
+    {
+      "authors": "Gorgone-Barbosa, Elizabeth; Daibes, Luís Felipe; Novaes, Rafael B.; Pivello, Vânia Regina; Fidelis, Alessandra",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "scielo.br",
+      "title": "Fire cues and germination of invasive and native grasses in the Cerrado",
+      "url": "https://doi.org/10.1590/0102-33062019abb0337",
+      "year": 2020
+    },
+    {
+      "authors": "Buisson, Elise; Le Stradic, Soizig; Silveira, Fernando A. O.; Durigan, Giselda; Overbeck, Gerhard E.; Fidelis, Alessandra; Fernandes, G. Wilson; Bond, William J.; Hermann, Julia-Maria; Mahy, Gregory; Alvarado, Swanni T.; Zaloumis, Nicholas P.; Veldman, Joseph W.",
+      "database": "wiley",
+      "source": "Biological Reviews",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Resilience and restoration of tropical and subtropical grasslands, savannas, and grassy woodlands",
+      "url": "https://doi.org/10.1111/brv.12470",
+      "year": 2019
+    },
+    {
+      "authors": "Souza, Cristiele dos Santos; Marins, Gabriel; Camargo, Isabela Fernanda L. G.; Lima, Larissa Boaz de; Gomes, Anabele Stefânia; Borghetti, Fabian",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "scielo.br",
+      "title": "Allelopathic hypotheses revisited: the interactions between native and exotic species in the Brazilian savanna",
+      "url": "https://doi.org/10.1590/0001-3765202520240252",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pasture grass planted for cattle does not stay politely inside a fence. In the cerrado, African forage grasses escape into reserves, roadsides and regenerating fields. There they meet a herbaceous flora that evolved with fire, poor soils and strong seasonality. Pivello and colleagues found alien grasses abundant in Brazilian savanna reserves and negatively associated with most native graminoids [1]. That early warning still frames the problem. The invader is not merely present. It reorganises the conditions under which native plants must start life.\n\nWilliams and Baruch described African grass invasion across the Americas as a change in structure and function, not only in species lists [2]. Biomass allocation to leaves, rapid growth and high gas exchange help these grasses pre-empt resources. In an open savanna, the contested resource is often assumed to be water or nutrients. Light is treated as abundant because the sky is wide and the canopy is low. That assumption fails at seedling height. A native seedling begins below the grass, not above it.\n\nHoffmann and Haridasan tested that lower world directly in a neotropical savanna [3]. Seedlings of native trees survived far worse where Melinis minutiflora dominated than where native grasses dominated. Invaded plots held only 44 percent as many seedlings by the third growing season. Grass biomass in invaded plots was more than twice the native-plot value. Survival fell as grass biomass rose, which pointed toward competition for light. The result invites a sharper question than whether invasion is harmful.\n\nThe unknown is how the harm is partitioned between living leaves and dead material. A dense exotic stand has two ceilings. Green leaves intercept light during the growing season. Fallen stems and leaves then form thatch, a litter layer that persists after growth slows. Managers often cut, graze or burn the visible canopy and record a fall in cover. Yet the floor may remain shaded by the mat they leave behind. This article asks whether thatch alone can keep native recruitment suppressed after partial control.\n\nDamasceno and colleagues showed that invasive grasses reduced cover of native functional groups during natural regeneration of cerrado [4]. They also found less bare soil and more dead cover where invaders were present. Dead cover is therefore not a neutral residue. It is part of the invasion structure. A ledger that counts only live cover misses a mechanism that field studies keep encountering. The contribution here is a novel separation of the two layers in one transparent calculation.\n\nThe audit is theoretical and its site is a declared invented composite. No field plot, species population or management project is represented by the numbers. That declaration matters because the arithmetic is meant to expose a mechanism, not to impersonate measurement. Six scenarios compare a native reference, sparse and dense exotic stands, and three partial-removal cases. The same incident light and the same extinction rules apply throughout. Differences therefore come only from the stated layer values.\n\nThree expectations guide the analysis. First, exponential extinction should make the dense exotic floor much darker than a simple cover percentage suggests. Second, thatch should account for a large share of that darkness, even though it photosynthesises nothing. Third, bright gaps should distort averages, because a few lit patches can raise mean light while most seedlings stay shaded. Each expectation is testable inside the ledger. Each also has a management consequence if it survives sensitivity checks.\n\nThe stakes extend beyond one seedling cohort. Cerrado restoration depends on native grasses, forbs, shrubs and trees reoccupying ground after pasture use. If exotic thatch filters recruitment year after year, the community that returns is the community that tolerates that filter. Species with large seeds, deep reserves or rapid height growth gain an advantage. Small-seeded herbs and slow woody seedlings lose quietly. A light audit therefore speaks to composition, not only to total plant cover.\n\nThe cerrado herbaceous layer is easy to underestimate from a road. Grasses, sedges, forbs and small shrubs carry much of the biome diversity in open physiognomies. Many species flower quickly, set seed in a short season and persist through underground organs. That life history depends on open ground returning after fire or grazing. A permanent exotic mat breaks the rhythm by occupying the ground in every season. Recruitment failure can therefore proceed while adult native plants still stand nearby. Presence of adults is not proof that the next generation can enter.\n\nPasture history explains why the mat is so widespread. African grasses were selected for forage production, persistence under grazing and rapid ground cover. Those virtues become liabilities when plants escape into conservation or restoration areas [2]. Selection for cover is, in effect, selection for shade at seedling height. Selection for persistence is selection for thatch that survives the dry season. The audit treats those breeding and planting choices as ecological mechanisms. It asks what they do to light, in numbers, after the fence has failed.\n\nA seedling bottleneck also has a time dimension. Adult native plants may resprout after fire even when seed recruitment fails for years. That resprouting can mask decline until old individuals die or a severe drought arrives. By then, seed sources may be distant and the exotic mat thicker. Early light restoration is cheaper than later reintroduction. The ledger is designed for that early decision point. It separates a stand that still permits recruitment from one that only looks green and stable."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Exotic grasses transform savannas through feedbacks as well as competition. D'Antonio and Vitousek set out the grass and fire cycle, in which alien grasses alter fuel and fire then favours the grasses again [5]. That framework explains persistence at landscape scale. It does not, by itself, explain why a seedling under a mat fails in a year without fire. For that, the daily resource environment at ground level must be examined. Competition and feedback operate together, at different heights and times.\n\nBrooks and colleagues widened the fire argument into a model of invasive plant and fire regime cycles [6]. Fuel load, continuity and packing change how fire behaves. Thatch is exactly such a fuel property, but it is also a shade cloth before it burns. The same dead layer can suppress seedlings in the wet season and carry flame in the dry season. Treating litter only as fuel misses its first role. Treating it only as shade misses its second role.\n\nLight through a canopy is commonly described by exponential extinction. Saitoh and colleagues examined the extinction coefficient in the Beer and Lambert law for estimating leaf area index from photosynthetically active radiation [7]. Their work shows that the coefficient varies with sky condition and canopy state. A single coefficient is therefore an assumption, not a constant of nature. The present ledger states its coefficients openly and then varies the thatch coefficient. That sensitivity step is part of the theory, not decoration.\n\nThe two-layer form used here follows from that tradition. Live leaves and thatch both intercept photons, but they differ in angle, persistence and response to management. Green exotic leaves are often erect and renewed after rain. Thatch stems collapse into a more horizontal mat near the soil. A horizontal layer intercepts overhead midday light efficiently per unit area. Assigning thatch a higher extinction coefficient is thus a stated structural hypothesis. The sensitivity range tests whether conclusions depend on that choice.\n\nSeedling evidence supports taking grass shade seriously. Rabelo and colleagues compared invasive Urochloa brizantha with a native grass in cerrado conditions [8]. Both grasses reduced tree seedling survival, stem length and biomass. The invasive grass imposed the larger impact. Shade, irrigation and fertilisation did not simply cancel the effect. That pattern warns against a one-resource story in which adding water or nutrients rescues seedlings under a dense mat.\n\nRossi and colleagues found molasses grass accumulating more biomass than most native herbaceous species in campo cerrado [9]. Native monocot biomass fell as molasses grass biomass rose. Eudicots declined in both individuals and species number. The study also linked invasion to more severe fire through combustible biomass. Read together with the seedling work, the picture is consistent. Exotic grass builds a heavy layer, native plants thin out beneath it, and fire behaviour changes above it.\n\nNative cerrado plants are not shade plants waiting for a forest. Many herbaceous species need open ground, seasonal fire and high light near the soil. Their seedlings may germinate after rain into a brief window of moisture. If that window opens under thatch, carbon gain stays low while roots compete below ground. Reserves from a small seed run out quickly. Height growth slows, so the seedling remains inside the darkest stratum for longer. Shade therefore compounds itself through delayed escape.\n\nThatch also changes the surface in ways that light equations do not capture. It can buffer soil temperature, slow evaporation and protect some seeds from predators. Those effects may help a minority of species or life stages. They do not erase the light cost for a photosynthetic seedling that must pay maintenance respiration. A fair audit keeps both possibilities in view. The question is net recruitment under stated conditions, not whether litter has any benefit anywhere.\n\nBelow-ground competition remains a rival and partner mechanism. Exotic grasses root densely and can capture water and nutrients before native seedlings establish. Allelopathic residues may add a chemical filter in some settings. Fire can kill exposed seedlings while grass buds survive below ground. None of those pathways makes light irrelevant. They mean that restoring light is necessary in this model, yet may not be sufficient in a real site. The ledger isolates one term so its size can be judged.\n\nThe theoretical claim is therefore narrow and strong. If live and dead layers multiply through exponential extinction, modest-looking cover can produce a very dark floor. Partial removal of one layer should yield disappointing gains when the other layer remains thick. Spatial gaps should matter disproportionately because transmission is nonlinear. Those are mathematical consequences of the stated structure. Field studies supply the ecological reason to care about them.\n\nLeaf angle helps explain why layer identity matters. Erect live grass leaves let some overhead light pass between blades at midday. Collapsed thatch presents a flatter, more continuous surface to the same sun. Morning and afternoon light arrives at lower angles and meets stems differently. A daily integral therefore depends on sun path as well as peak transmission. The triangular-day approximation in this audit is crude by design. It preserves ranking among scenarios without pretending to model hourly geometry. Field work should measure light across the day, not only at noon.\n\nLight quality adds a signal beyond light quantity. Leaves absorb red light strongly and transmit or reflect more far-red light. Seedlings can detect a low red to far-red ratio as a warning of neighbours overhead. Responses may include stem elongation, altered leaf allocation or delayed branching. Elongation can help a seedling escape, but it spends reserves on stem rather than roots or leaves. Under thatch, the signal and the energy shortage arrive together. The present ledger counts photons, not spectral signals. That omission likely understates the full shade effect for responsive species.\n\nSeed size mediates how long a seedling can wait in darkness. Large seeds carry reserves that support emergence through litter and early stem extension. Small seeds must photosynthesise almost immediately after germination. Cerrado herbs include many small-seeded species whose safe sites are narrow. A thatch layer can therefore filter the community by seed mass before competition for water begins. Species that pass the filter are not necessarily the species restoration aims to recover. Composition shifts even when total seedling counts look acceptable.\n\nResprouting creates a second pathway that can confuse interpretation. Native shrubs and grasses with underground buds may reappear after thatch removal or fire. Their return shows that established plants survived, not that seeds can recruit. Exotic grasses also resprout vigorously, often faster than natives. A restoration plot can thus green up quickly while its seed-recruited diversity stays low. Monitoring should separate resprouts from new seedlings by species. Otherwise, vegetative persistence hides the recruitment failure that this audit addresses."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with a declared invented composite site. It is not a field experiment and it reports no new observations. The approach follows four steps. First, define live and thatch leaf area equivalents for six scenarios. Second, apply exponential extinction with stated coefficients. Third, translate transmitted light into seedling growth and height indices. Fourth, test sensitivity to the thatch coefficient, cloudiness and bright gaps. Every input is printed so the analysis can be repeated by hand.\n\nIncident photosynthetically active radiation at the top of the grass canopy is set at 1800 micromoles per square metre per second. That value represents a bright midday teaching case, not a measured cerrado average. Live leaf area index ranges from 1.2 in the native reference to 3.2 in the dense exotic stand. Thatch area equivalent ranges from 0.3 to 1.6 across the same contrast. These are invented composite values chosen to span open native ground and a closed exotic mat. They are not estimates for any named reserve.\n\nThe extinction coefficient for live leaves is 0.55. The coefficient for thatch is 0.85 in the base case. The higher thatch value encodes the hypothesis that collapsed dead stems lie flatter and intercept overhead light more completely. Saitoh and colleagues showed that extinction coefficients vary with conditions, so the audit later varies the thatch coefficient from 0.65 to 1.05 [7]. No conclusion should rest on the base value alone. A result that flips inside that range is reported as fragile.\n\nTransmission equals the exponential of minus the sum of the two layer products. Midday light at seedling height is incident light multiplied by transmission. The native reference combines 0.55 times 1.2 with 0.85 times 0.3, giving an exponent of 0.915. The dense exotic stand combines 0.55 times 3.2 with 0.85 times 1.6, giving 3.120. Those two exponents already reveal the mechanism. The dense stand does not merely double shade. It more than triples the exponent, and transmission falls exponentially.\n\nSeedling response is represented by a saturating index, light divided by light plus 250. The value 250 is the invented half-saturation light level for a generic native seedling. At that light level the index equals 0.5. Well above it, extra light adds little. Well below it, growth falls almost in proportion to light. This form is deliberately simple. It prevents the audit from claiming that a ninefold light difference must mean a ninefold growth difference.\n\nTwo further translations keep the index honest. Daily light integral is approximated as peak light multiplied by 0.018, assuming a triangular ten-hour day. Sixty-day height is 24 centimetres multiplied by the growth index, assuming 0.4 centimetres per day at full index. Both are declared teaching conversions. They show whether a seedling plausibly escapes a thatch layer of roughly twelve centimetres in the dense case. They are not species growth rates and must not be quoted as such.\n\nThe comparison criteria are fixed before results are read. A control case counts as materially better only if it at least doubles midday light over the dense stand. It counts as approaching the native reference only if its growth index reaches 0.60. Height escape requires more than twelve centimetres in sixty days under the stated conversion. These criteria are audit thresholds, not biological laws. Their purpose is to stop vague language about improvement when numbers remain low.\n\nSource selection favoured studies of exotic grasses in cerrado and neotropical savannas, plus the extinction and fire frameworks. Inclusion required a clear link to invasion, seedling recruitment, litter, fire or canopy light. Exclusion removed general pasture productivity work with no native recruitment bearing. Gorgone-Barbosa and colleagues, for example, enter later for germination timing rather than for shade [10]. The protocol therefore mixes mechanism sources with outcome sources. That mixture is appropriate for a theoretical audit, provided claims stay separated.\n\nUncertainty is handled by sensitivity analysis rather than by false precision. Cloudiness halves incident light. Gap fractions of five, ten and twenty percent mix bright patches at 900 units with dense-stand shade. The thatch coefficient range tests structural doubt. If the dense floor stays dark across those checks, the qualitative verdict is robust. If gaps rescue the mean, the audit must say that distribution, not average cover, is the deciding variable.\n\nUnits and rounding are stated to keep the audit reproducible. Light is reported in micromoles per square metre per second at midday. Transmission is reported as a percentage of incident light. Growth index is dimensionless and bounded between zero and one. Heights are centimetres after sixty days under the declared conversion. Values are rounded after calculation, not before. Small differences in the last decimal place carry no ecological meaning. Large ratios between scenarios carry the argument.\n\nBoundary conditions limit where the ledger applies. It describes a flat, uniformly covered patch at seedling height. It excludes tree canopy shade, slope aspect, smoke, dust and seasonal leaf fall from woody plants. It treats thatch as a uniform layer rather than clumps around tussocks. It assumes seedlings stay at one height while light is calculated. Real seedlings grow, bend toward gaps and lose leaves to herbivores. Those omissions are acceptable for isolating extinction, provided nobody uses the output as a site forecast.\n\nA second sensitivity check varies the half-saturation value. At 150 units, a shade-tolerant generic seedling reaches a growth index of 0.346 in the dense stand. At 400 units, a light-demanding seedling reaches only 0.166. The native reference gives 0.828 and 0.643 under the same two assumptions. Both layers halved gives 0.716 for the tolerant case and 0.486 for the demanding case. Species tolerance changes the margin, not the ranking. Dense thatch remains the worst world in every version."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The native reference transmits 40.1 percent of midday light. Seedlings there receive about 721 micromoles per square metre per second in the invented composite. The growth index is 0.743, comfortably above the half-saturation point. Daily light integral reaches about 13.0 moles per square metre per day under the triangular-day approximation. Sixty-day height reaches 17.8 centimetres. In this reference world, a seedling can grow through a thin litter layer and into brighter air. Light is a resource to use, not a ceiling to escape.\n\nThe sparse exotic stand already changes that world. Transmission falls to 16.9 percent and midday light to about 304 units. The growth index drops to 0.548, near half saturation. Height after sixty days is 13.2 centimetres, barely above the assumed dense thatch depth. This intermediate case matters because invasion is often judged early, when cover looks incomplete. The ledger shows that incomplete exotic cover can still halve the growth index relative to the native reference. Waiting for a closed mat before acting concedes much of the recruitment window.\n\nThe dense exotic stand is qualitatively different. Transmission is only 4.4 percent, giving about 80 units at seedling height. That is one ninth of the native reference value. The growth index falls to 0.241. Daily light integral is about 1.43 moles, again roughly one ninth of the reference. Sixty-day height is only 5.8 centimetres, well inside a twelve-centimetre thatch layer. A seedling in that position spends its first two months in deep shade. Evidence from field seedling studies makes that outcome biologically plausible, even though the numbers here are invented [3][8].\n\nThatch supplies 43.6 percent of that total exponent. Live leaves supply the remaining 56.4 percent. That partition is the central finding of the audit. Dead material is nearly half the shade problem, yet it is the half most likely to be ignored after cutting or grazing. In the native reference, thatch supplies only 27.9 percent of a much smaller exponent. Invasion therefore changes both the amount and the composition of shade. Control that addresses only green tissue attacks barely half the exponent.\n\nHalving thatch alone raises midday light from 80 to about 157 units. That is almost a doubling, so it passes the first audit criterion by a narrow margin in relative terms. The growth index rises only to 0.386, however. Height reaches 9.3 centimetres, still below the escape threshold. A manager could truthfully report that light doubled. A seedling would still live in shade. Relative improvement and absolute sufficiency are different verdicts, and restoration reporting should separate them.\n\nHalving live leaves alone performs slightly better. Midday light rises to about 192 units and the growth index to 0.434. Height reaches 10.4 centimetres. The result still fails the escape criterion and remains far from the native reference. Cutting the canopy without removing the mat leaves a thatch ceiling in place. Grazing that removes green forage but tramples litter into a denser layer could do even worse. The ledger cannot model trampling, but it warns against assuming that defoliation equals light restoration.\n\nHalving both layers together crosses the meaningful thresholds. Midday light reaches about 378 units, more than the sparse exotic stand. The growth index rises to 0.602, meeting the audit criterion for approaching the reference. Height reaches 14.4 centimetres, above the assumed thatch depth. The gain is synergistic in practical terms because the exponent falls from 3.120 to 1.560. Each layer removal makes the other removal more valuable. Sequential control that stops after one layer wastes that synergy.\n\nSensitivity to the thatch coefficient does not rescue the dense stand. With a low coefficient of 0.65, midday light is about 110 units and the growth index is 0.305. With a high coefficient of 1.05, light falls to about 58 units and the index to 0.188. The base case sits between those values at 80 units and 0.241. Even the friendliest structural assumption leaves seedlings below one third of full growth index. The qualitative conclusion is robust. Exact light values are not, and should never be borrowed as field constants.\n\nCloudiness deepens the problem in absolute terms. Halving incident light to 900 units leaves the dense floor at about 40 units. The growth index falls to 0.137. Native reference seedlings would also receive less on a cloudy day, but they start from a far higher base. Seasonal timing therefore matters. Germination after rain often coincides with cloud cover, wet thatch and rapid exotic regrowth. A seedling cohort can meet the darkest version of the mat at its most vulnerable stage.\n\nBright gaps complicate the story in a useful way. If five percent of ground receives 900 units and the rest receives dense shade, mean light rises to about 121 units. At ten percent gaps, the mean reaches about 162 units. At twenty percent, it reaches about 244 units. Those means look like partial control success. Yet eighty to ninety-five percent of seedlings still sit in dense shade. Mean light is therefore a misleading indicator unless the gap fraction and seedling positions are reported with it.\n\nGap ecology also explains patchy recruitment under invasion. Native seedlings may appear in animal trails, termite clearings, burn scars or places where thatch was raked aside. Their presence does not prove that the stand as a whole is permeable. It may prove the opposite, that only gaps permit establishment. Buisson and colleagues emphasised that tropical grassland restoration must work with disturbance regimes and old-growth structure, not against them blindly [11]. Creating and protecting recruitment gaps fits that lesson better than uniform cosmetic cutting.\n\nGermination timing can sharpen the filter. Gorgone-Barbosa and colleagues found invasive grasses generally germinated faster than native grasses, without fire cues stimulating germination [10]. A fast exotic cohort can rebuild live shade while native seedlings are still emerging through thatch. Control timed after exotic germination but before seed set therefore matters. So does leaving native seed sources near gaps. Light restoration without propagules produces bright empty ground, which the invader can recolonise first.\n\nChemical effects may add a further layer that this audit does not quantify. Souza and colleagues found that exotic Andropogon gayanus inhibited initial growth of target species in cerrado allelopathy tests [12]. That result does not prove that every thatch mat is chemically active. It does caution against expecting light alone to explain all suppression. If thatch removal improves light but seedlings still fail, residue chemistry and below-ground competition become the next suspects. The ledger gives a way to test that sequence rather than argue in circles.\n\nFire interacts with thatch in both directions. A burn can remove the mat and open a bright window in one afternoon. It can also kill native seedlings, favour grass buds and, if too frequent, simplify the community. Brooks and colleagues warned that invader-driven fire regime change can lock in dominance [6]. The management question is therefore not burn or never burn. It is whether fire timing, intensity and follow-up control convert thatch removal into native recruitment. A burn followed by exotic regrowth and no seedling protection merely resets the ceiling.\n\nThe results also reinterpret cover monitoring. Two plots can both show sixty percent exotic cover and differ sharply at seedling height. One may have erect live leaves over thin litter. The other may have sparse green shoots over a deep collapsed mat. Cover photographs from above cannot separate those states. Field protocols should add thatch depth, thatch mass, gap fraction and light at five centimetres. Those four measures are cheap compared with years of failed restoration. They also map directly onto the exponent that governs the mechanism.\n\nA practical control sequence follows from the arithmetic. First, reduce live exotic leaf area before seed set. Second, remove or fragment thatch in recruitment zones rather than spreading it evenly. Third, protect bright gaps and add native seed or seedlings there. Fourth, remeasure light at seedling height after regrowth, not only cover from above. Fifth, repeat before the mat rebuilds to the dense exponent. Each step targets a term in the ledger. Omitting the second step is the specific failure this audit was built to expose.\n\nLimits must stay attached to that recommendation. The composite values are invented, the seedling is generic and the coefficients are assumptions. Real cerrado sites vary in soil, fire history, grass species and native seed supply. Some native species tolerate shade better than the generic index allows. Others fail for water or nutrient reasons even in bright gaps. The audit therefore supports a measurement and control logic, not a universal threshold. Its numbers are a teaching instrument with explicit seams.\n\nEven with those limits, the mechanism is hard to dismiss. Field studies show exotic grasses reducing native cover, seedling survival and growth in cerrado systems [4][8][9]. Exponential extinction explains how a dead layer can be a major part of that suppression. Sensitivity checks show the dense floor remains dark under friendlier assumptions. Gap analysis shows why averages can hide the problem. Together, those lines make thatch a first-order variable in invasion control, not a residue to mention in passing.\n\nThe half-saturation sensitivity guards against a generic-seedling objection. A shade-tolerant native might survive the dense stand at an index of 0.346, especially with large seed reserves. A light-demanding herb at 0.166 faces a much harder carbon budget. Both layers halved lifts those values to 0.716 and 0.486 respectively. Control therefore widens the set of species that can recruit, rather than merely helping an average plant. That widening is the restoration goal. A filter that admits only tolerant species produces a biased community, even if it stays green.\n\nThatch removal is not costless and the audit should not be read as a licence to strip soil bare. Litter protects against raindrop impact, slows runoff and can reduce evaporation on exposed ground. Removing it from steep or erodible patches could trade shade suppression for soil loss. The practical target is recruitment zones, contour strips and gaps where native seed is present or added. Removed material should not be dumped where it smothers another native patch. Fragmenting thatch in place may open light paths while retaining some soil cover. The ledger supports opening the ceiling, not sterilising the floor.\n\nSequencing matters because exotic grasses regrow from buds, stolons and seed. A single thatch removal followed by a wet season of neglect can rebuild both layers. Follow-up should occur before new thatch accumulates and before seed set replenishes the bank. Native seedlings planted or sown into gaps need protection during that interval. Herbivores may concentrate on the same bright patches that seedlings need. Fire, if used, must be timed so that native recruits are not the fuel that pays for thatch removal. Each operation should be judged by the light and recruitment it leaves behind.\n\nA monitoring protocol can be built directly from the variables in the tables. Measure incident light above the grass and light at five centimetres in paired readings. Record live cover, thatch depth, thatch mass from small quadrats and gap fraction along transects. Count native seedlings by species and separate them from resprouts. Repeat after control, after first regrowth and at the end of the wet season. If ground light rises but seedlings do not, test seed limitation, herbivory, soil chemistry and below-ground competition next. That sequence turns disagreement into diagnosis.\n\nDecision rules can stay simple without becoming naive. If transmission at seedling height is under ten percent, treat recruitment as light-limited until proven otherwise. If thatch depth exceeds seedling height, remove or fragment thatch in recruitment zones. If gaps hold most seedlings, expand and connect gaps rather than cutting the whole stand uniformly. If both layers halved still leaves light low, look for tree shade, slope or measurement error. These rules are audit heuristics derived from the ledger. Local field calibration should replace them as real measurements accumulate."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit exotic pasture grass thatch as a light filter on native seedling recruitment in the cerrado. The method separated live leaves from dead thatch in a declared invented composite and applied exponential light extinction. The results show a dense exotic stand transmitting only 4.4 percent of midday light, against 40.1 percent in the native reference. Dead thatch accounted for 43.6 percent of that exponent. That single partition changes how control should be judged.\n\nHalving thatch alone almost doubled light yet left the growth index at 0.386. Halving live leaves alone reached only 0.434. Halving both layers raised the index to 0.602 and allowed height escape in the stated conversion. The conclusion is therefore practical as well as theoretical. Cutting green exotic grass while leaving its thatch ceiling can leave native seedlings suppressed. Restoration should remove or fragment thatch in recruitment zones and verify light at seedling height.\n\nBright gaps deserve explicit reporting because they raise mean light while most ground stays dark. A ten percent gap fraction lifted the mean to about 162 units in the ledger. Ninety percent of seedlings would still face dense shade. Monitoring should record gap fraction, thatch depth and ground-level light alongside cover. Those measures distinguish a permeable stand from a dark mat with a few bright holes.\n\nThe contribution is a new framework for separating two ceilings that management often merges. It does not replace field measurement, species knowledge or fire planning. It gives those activities a sharper target. In the cerrado, exotic grass control succeeds when native seedlings receive enough light, for long enough, in enough places. Green cover falling is not the same as recruitment returning. The thatch ceiling must come down with the canopy.\n\nFuture work should replace the invented composite with paired field measurements across invasion gradients. Light at seedling height, thatch mass, gap fraction and seedling fate belong in the same dataset. Species identity and seed mass should be recorded, because a generic index cannot capture the full filter. Control experiments should separate live removal, thatch removal and both together. That design would test the central prediction directly. Until then, the ledger offers a clear warning with checkable arithmetic. A dead layer can govern living recruitment, and ignoring it makes control look better than it is."
+    }
+  ],
+  "slug": "exotic-pasture-grass-thatch-light-extinction-cerrado-seedling-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite two-layer light ledger. Incident midday light is 1800 units, live extinction coefficient 0.55 and thatch coefficient 0.85. Values are teaching calculations, not measurements of any real cerrado site, species or project.",
+      "rows": [
+        [
+          "Scenario",
+          "Live LAI",
+          "Thatch equivalent",
+          "Transmission %",
+          "Midday PAR",
+          "Growth index",
+          "60-day height cm"
+        ],
+        [
+          "Native reference",
+          "1.2",
+          "0.3",
+          "40.1",
+          "720.9",
+          "0.743",
+          "17.8"
+        ],
+        [
+          "Exotic sparse",
+          "2.0",
+          "0.8",
+          "16.9",
+          "303.5",
+          "0.548",
+          "13.2"
+        ],
+        [
+          "Exotic dense",
+          "3.2",
+          "1.6",
+          "4.4",
+          "79.5",
+          "0.241",
+          "5.8"
+        ],
+        [
+          "Dense, thatch halved",
+          "3.2",
+          "0.8",
+          "8.7",
+          "156.9",
+          "0.386",
+          "9.3"
+        ],
+        [
+          "Dense, live halved",
+          "1.6",
+          "1.6",
+          "10.6",
+          "191.6",
+          "0.434",
+          "10.4"
+        ],
+        [
+          "Dense, both halved",
+          "1.6",
+          "0.8",
+          "21.0",
+          "378.2",
+          "0.602",
+          "14.4"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger for the dense exotic stand. Gap cases mix bright patches at 900 units with dense shade. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Case",
+          "Midday PAR",
+          "Growth index",
+          "Interpretation"
+        ],
+        [
+          "Dense base case",
+          "79.5",
+          "0.241",
+          "Deep shade"
+        ],
+        [
+          "Thatch coefficient 0.65",
+          "109.5",
+          "0.305",
+          "Still below one third"
+        ],
+        [
+          "Thatch coefficient 1.05",
+          "57.7",
+          "0.188",
+          "Darker mat"
+        ],
+        [
+          "Cloudy incident light 900",
+          "39.7",
+          "0.137",
+          "Absolute light halves"
+        ],
+        [
+          "Bright gaps 5 percent",
+          "120.5",
+          "0.325",
+          "Mean rises, most ground dark"
+        ],
+        [
+          "Bright gaps 10 percent",
+          "161.5",
+          "0.393",
+          "Mean hides distribution"
+        ],
+        [
+          "Bright gaps 20 percent",
+          "243.6",
+          "0.494",
+          "Recruitment concentrated in gaps"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Thatch Ceiling: Exotic Pasture Grass Litter, Light Extinction and Native Seedling Recruitment in the Cerrado"
+}
