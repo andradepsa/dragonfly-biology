@@ -1,0 +1,294 @@
+{
+  "abstract": "The objective of this theoretical study is to audit canopy bridge success where a paved road splits monkey groups. A crossing count alone cannot show whether most animals accepted a bridge. The method builds a declared composite sample of 620 approaches at three invented bridge designs. Each approach ends as a bridge crossing, a retreat, or a ground crossing. The analysis computes the proportion of successful crossings, unique-user coverage, age and sex differences, uncertainty, and expected ground exposure. The results show that the wood pole design converted 144 of 180 approaches, or 80 percent. The single rope converted only 96 of 240 approaches, or 40 percent. Adult males crossed in 80 percent of approaches. Females carrying infants crossed in only 45 percent. The conclusion is that managers should report approaches before crossings. That denominator reveals refusal, unequal access, and residual ground risk. A bridge with many crossings may still serve few bold individuals. Denominator-based auditing therefore gives a stricter and fairer test of reconnection.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft, structure and check this article under the author's direction; all composite assumptions are declared in the text.",
+    "author_contributions": "The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list; every declared composite input and calculation is fully stated in the text, tables and equations of this article.",
+    "ethics": "No human participants, animals, personal data or field observations were involved; the road, bridges, monkey groups and all counts are declared composite teaching constructions.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Successful proportion A = 96 / 240 = 0.400 = 40.0 percent",
+    "Successful proportion B = 130 / 200 = 0.650 = 65.0 percent",
+    "Successful proportion C = 144 / 180 = 0.800 = 80.0 percent",
+    "Overall successful proportion = 370 / 620 = 0.597 = 59.7 percent",
+    "Odds ratio C versus A = (144 / 36) / (96 / 144) = 4.000 / 0.667 = 6.0",
+    "Unique coverage C = 19 / 32 = 0.594 = 59.4 percent",
+    "Expected ground collisions at 1 percent = 53 x 0.01 = 0.53 expected events",
+    "Approaches for 5 point precision = 1.96^2 x 0.5 x 0.5 / 0.05^2 = 384.2, so 385 approaches",
+    "Effective migrant scenario = 2 dispersers x 0.80 survival x 0.50 breeding = 0.80 effective migrants"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "canopy bridge audit",
+    "monkey road isolation",
+    "approach denominator",
+    "successful crossing proportion",
+    "primate connectivity",
+    "wildlife crossing structures"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:18:37Z",
+  "references": [
+    {
+      "authors": "Forman, R. T. T. and Alexander, L. E.",
+      "database": "annual reviews",
+      "source": "Annual Review of Ecology and Systematics",
+      "source_site": "https://doi.org/10.1146/annurev.ecolsys.29.1.207",
+      "title": "Roads and their major ecological effects",
+      "url": "https://doi.org/10.1146/annurev.ecolsys.29.1.207",
+      "year": 1998
+    },
+    {
+      "authors": "Galea, B. and Humle, T.",
+      "database": "wiley",
+      "source": "Conservation Biology",
+      "source_site": "https://doi.org/10.1111/cobi.13836",
+      "title": "Identifying and mitigating the impacts on primates of transportation and service corridors",
+      "url": "https://doi.org/10.1111/cobi.13836",
+      "year": 2022
+    },
+    {
+      "authors": "Denneboom, D., Bar-Massada, A. and Shwartz, A.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://doi.org/10.1016/j.scitotenv.2021.146061",
+      "title": "Factors affecting usage of crossing structures by wildlife: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.scitotenv.2021.146061",
+      "year": 2021
+    },
+    {
+      "authors": "Soanes, K., Rytwinski, T., Fahrig, L., Huijser, M. P., Jaeger, J. A. G., Teixeira, F. Z., van der Ree, R. and van der Grift, E. A.",
+      "database": "wiley",
+      "source": "Journal of Applied Ecology",
+      "source_site": "https://doi.org/10.1111/1365-2664.14582",
+      "title": "Do wildlife crossing structures mitigate the barrier effect of roads on animal movement? A global assessment",
+      "url": "https://doi.org/10.1111/1365-2664.14582",
+      "year": 2024
+    },
+    {
+      "authors": "Teixeira, F. Z., Printes, R. C., Fagundes, J. C. G., Alonso, A. C. and Kindel, A.",
+      "database": "scielo",
+      "source": "Biota Neotropica",
+      "source_site": "https://doi.org/10.1590/S1676-06032013000100013",
+      "title": "Canopy bridges as road overpasses for wildlife in urban fragmented landscapes",
+      "url": "https://doi.org/10.1590/S1676-06032013000100013",
+      "year": 2013
+    },
+    {
+      "authors": "Gregory, T., Carrasco-Rueda, F., Alonso, A., Kolowski, J. and Deichmann, J. L.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-017-04112-x",
+      "title": "Natural canopy bridges effectively mitigate tropical forest fragmentation for arboreal mammals",
+      "url": "https://doi.org/10.1038/s41598-017-04112-x",
+      "year": 2017
+    },
+    {
+      "authors": "Balbuena, D., Alonso, A., Panta, M., Garcia, A. and Gregory, T.",
+      "database": "crossref",
+      "source": "Diversity",
+      "source_site": "https://doi.org/10.3390/d11040066",
+      "title": "Mitigating tropical forest fragmentation with natural and semi-artificial canopy bridges",
+      "url": "https://doi.org/10.3390/d11040066",
+      "year": 2019
+    },
+    {
+      "authors": "Birot, H., Campera, M., Imron, M. A. and Nekaris, K. A. I.",
+      "database": "wiley",
+      "source": "American Journal of Primatology",
+      "source_site": "https://doi.org/10.1002/ajp.23076",
+      "title": "Artificial canopy bridges improve connectivity in fragmented landscapes: the case of Javan slow lorises in an agroforest environment",
+      "url": "https://doi.org/10.1002/ajp.23076",
+      "year": 2020
+    },
+    {
+      "authors": "Cunneyworth, P. M. K., Donaldson, A. and Onyancha, F.",
+      "database": "crossref",
+      "source": "Folia Primatologica",
+      "source_site": "https://doi.org/10.1163/14219980-bja10002",
+      "title": "Canopy bridges are an economical mitigation reducing the road barrier effect for three of four species of monkeys in Diani, Kenya",
+      "url": "https://doi.org/10.1163/14219980-bja10002",
+      "year": 2022
+    },
+    {
+      "authors": "Aureli, F., Hutschenreiter, A., Araya Gamboa, D., Arevalo-Huezo, E., Avila Atagua, T., Boiledieu, C., Gonzalez Gallina, A., Lindshield, S., Narvaez Rivera, G. M., Rufray, V., Thurber, M. and Spaan, D.",
+      "database": "crossref",
+      "source": "Folia Primatologica",
+      "source_site": "https://doi.org/10.1163/14219980-20211204",
+      "title": "Do spider monkeys use artificial canopy bridges to cross linear infrastructure?",
+      "url": "https://doi.org/10.1163/14219980-20211204",
+      "year": 2022
+    },
+    {
+      "authors": "Garcia, F. de O., Culot, L., de Carvalho, R. E. W. F. and Rocha, V. J.",
+      "database": "springer",
+      "source": "European Journal of Wildlife Research",
+      "source_site": "https://doi.org/10.1007/s10344-022-01569-8",
+      "title": "Functionality of two canopy bridge designs: successful trials for the endangered black lion tamarin and other arboreal species",
+      "url": "https://doi.org/10.1007/s10344-022-01569-8",
+      "year": 2022
+    },
+    {
+      "authors": "Moraes, A. M., Ruiz-Miranda, C. R., Galetti Jr., P. M., Niebuhr, B. B., Alexandre, B. R., Muylaert, R. L., Grativol, A. D., Ribeiro, J. W., Ferreira, A. N. and Ribeiro, M. C.",
+      "database": "elsevier",
+      "source": "Biological Conservation",
+      "source_site": "https://doi.org/10.1016/j.biocon.2018.05.023",
+      "title": "Landscape resistance influences effective dispersal of endangered golden lion tamarins within the Atlantic Forest",
+      "url": "https://doi.org/10.1016/j.biocon.2018.05.023",
+      "year": 2018
+    },
+    {
+      "authors": "Rytwinski, T., Soanes, K., Jaeger, J. A. G., Fahrig, L., Findlay, C. S., Houlahan, J., van der Ree, R. and van der Grift, E. A.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0166941",
+      "title": "How effective is road mitigation at reducing road-kill? A meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0166941",
+      "year": 2016
+    },
+    {
+      "authors": "Monteiro, W. P., Veiga, J. C., Carvalho, C. S., Lanes, E. C. M., Rico, Y. and Jaffe, R.",
+      "database": "crossref",
+      "source": "PeerJ",
+      "source_site": "https://doi.org/10.7717/peerj.6446",
+      "title": "Everything you always wanted to know about gene flow in tropical landscapes (but were afraid to ask)",
+      "url": "https://doi.org/10.7717/peerj.6446",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A paved road can cut a forest canopy in one straight line. For monkeys that travel through branches, the gap is not small. It separates feeding trees, sleeping sites, mates, and escape routes. The animals may still see the other side clearly. Seeing habitat is not the same as reaching it safely. Roads create mortality, avoidance, habitat loss, and movement barriers together [1]. For primates, those effects also include electrocution, hunting access, noise, and reduced genetic exchange [2]. A canopy bridge looks like a direct repair. Ropes, poles, or ladders reconnect two crowns above the asphalt. Photographs of one monkey crossing are persuasive and easy to share. Yet a photograph answers a narrow question. It proves that crossing is possible for that animal. It does not prove that the group can cross. It does not show how many animals approached and turned back. It also hides whether females, juveniles, or infants were excluded. This missing denominator is the centre of the present audit. A systematic review of wildlife crossing structures found a similar gap. Only 28 percent of studies reported successful crossings as a proportion of approaches [3].\n\nMost studies counted crossing events without monitoring approaches to the structure [3]. A global assessment likewise found weak benchmarks in most movement studies [4]. Only 14 percent evaluated whether movement across roads actually changed [4]. Those findings motivate a stricter question for monkey bridges. The research problem is therefore precise. How should canopy bridge use be judged when approaches, retreats, and ground crossings are counted? The objective is to audit bridge claims through that denominator. The contribution is a new approach that separates four outcomes. Those outcomes are approach, acceptance, refusal, and dangerous substitution. Acceptance means crossing on the bridge. Refusal means retreating into the original fragment. Substitution means descending and crossing on the ground. Each outcome carries a different biological meaning. A retreat preserves safety but maintains isolation. A ground crossing restores movement but adds vehicle risk. A bridge crossing restores movement with lower exposure. Counting only bridge crossings merges these very different states. It can reward a bridge placed where animals approach often. It can also punish a bridge in a quiet but important corridor. Raw counts further depend on group size and monitoring effort.\n\nThey depend on season, fruiting, weather, and camera placement. A denominator does not remove those influences. It does, however, expose the decision made at the structure. That decision is where design quality becomes visible. Width, stability, cover, height, and entry vegetation may all matter. So may dominance, age, sex, body mass, and prior experience. The audit therefore treats every approach as a small trial. The sample of trials reveals who accepts the offered route. This framing is novel for the catalogue theme examined here. Earlier work on this road and monkey theme stressed isolation generally. The present paper instead audits the arithmetic of reported use. Its new approach asks what happened before each celebrated crossing. It also asks who never appeared in the crossing total. The analysis uses declared composite data, not field observations. Three invented bridge designs receive comparable approach records. The designs are a single rope, a double-rope ladder, and a wood pole. Two invented monkey groups contain 32 identified individuals in total. The numbers are teaching assumptions stated openly. They are not measurements from any real road or population.\n\nTheir purpose is to make every calculation checkable. Readers can replace the inputs with local monitoring data. The same protocol then yields a local verdict. The paper first reviews road effects and canopy bridge evidence. It then defines the audit protocol step by step. Next it develops the composite calculations and their limits. Finally it proposes reporting criteria for future bridge monitoring. The central claim is modest but consequential. Approaches should be reported before crossings are celebrated. Without approaches, success has no denominator. Without a denominator, refusal remains invisible. Invisible refusal can leave a group divided for years. The bridge may still help some individuals. Help for some individuals is valuable. It is not automatically reconnection for the group. Distinguishing those claims protects both animals and budgets. It directs repairs toward designs that hesitant animals accept. It also prevents premature declarations that isolation has ended. Consider two bridges with identical crossing totals. One receives fifty approaches and converts forty-five. The other receives five hundred approaches and converts forty-five. Their numerators are equal, but their meanings differ radically. The first bridge accepts ninety percent of decisions.\n\nThe second accepts only nine percent. A numerator-only report would call them equally successful. It might even fund replicas of the weaker design. The denominator prevents that expensive confusion. It also protects a quiet bridge from unfair removal. Low crossings may reflect low approach pressure, not rejection. A remote corridor may matter during rare dispersal events. Its value appears only when approaches and outcomes are separated. The same logic applies across seasons. Fruiting trees can draw many approaches in one month. Crossing totals then rise without any design improvement. Acceptance rates reveal whether behaviour actually changed. Managers need that distinction before claiming progress. Teachers can use the example in ecology classes. Students often treat a count as a rate. The bridge case makes the error concrete and memorable. It links fractions to animal welfare and public spending. That educational value fits the curricular theme of ecosystem intervention. Interventions should be evaluated, not merely installed and photographed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Road ecology begins with the road as more than a surface. The road-effect zone extends into neighbouring habitat [1]. Noise, light, runoff, dust, and human access alter that zone. Edge trees may die or lose crown connections. Animals may avoid otherwise suitable forest near traffic. Mortality is only the most visible outcome. Behavioural avoidance can isolate populations without any carcass. For arboreal primates, vertical position matters greatly. A species that rarely descends faces a different barrier. The asphalt gap interrupts branches, lianas, and shaded routes. Descent exposes the animal to vehicles and predators. It may also expose the animal to dogs and people. Galea and Humle reviewed 327 studies of primate corridors [2]. They found habitat loss and fragmentation widely reported [2]. Collisions, electrocution, impeded movement, and genetic effects also appeared [2]. Their review warns against treating one mitigation as universal. Species traits and landscape context change the outcome. Canopy bridges are nevertheless a plausible targeted tool. Teixeira and colleagues monitored rope overpasses near Porto Alegre [5]. Brown howler monkeys used bridges between urban forest remnants [5]. Bridges with more surrounding forest recorded more species [5].\n\nThe authors still noted unmeasured demographic and genetic outcomes [5]. That caution is exactly the denominator problem in another form. Use was demonstrated, but population reconnection was not. Natural canopy bridges provide an important comparison. Gregory and colleagues studied natural bridges over a pipeline clearing [6]. Arboreal mammals used those vegetated connections frequently [6]. A living bridge offers branches, cover, food cues, and multiple grips. An artificial rope offers a narrower behavioural choice. Balbuena and colleagues compared natural and semi-artificial bridges [7]. Crossing rates on natural bridges were high in their study [7]. The semi-artificial liana bridge added a possible intermediate option [7]. These studies suggest that structure and vegetation matter. They do not imply that every artificial design performs equally. Birot and colleagues monitored bridges for Javan slow lorises [8]. Lorises began using bridges about thirteen days after installation [8]. Ground use fell sharply after bridges were installed [8]. Home ranges also tended to expand after installation [8]. That study linked use to behaviour beyond the structure. It therefore moved closer to functional connectivity. Cunneyworth and colleagues studied monkeys in Diani, Kenya [9].\n\nThree of four monkey species used canopy bridges there [9]. Baboons rarely used them, despite crossing the road area [9]. Crossing rates did not follow simple predictions from body mass [9]. Traffic volume related differently to ground and bridge crossing by species [9]. Species identity and social behaviour clearly mattered. A single bridge success rate can hide that variation. Aureli and colleagues examined spider monkey bridge use [10]. They found five systematically monitored cases without spider monkey use [10]. Other mammals used some of those same structures [10]. Absence for the target species was therefore informative. A total crossing count would have masked that failure. Design details such as tail anchoring may matter [10]. Vegetation below the bridge may also affect willingness [10]. Garcia and colleagues compared pole and rope bridges in Brazil [11]. The wood pole bridge had a higher crossing probability [11]. Four of five tested species preferred the wood pole [11]. Black lion tamarins used the pole design in that trial [11]. Seasonal differences also affected the number of crossings [11]. Preference evidence requires a choice denominator.\n\nAnimals must encounter both options before preference is inferred. Landscape genetics adds a longer timescale. Moraes and colleagues studied golden lion tamarin gene flow [12]. Landscape resistance explained genetic kinship in fragmented Atlantic Forest [12]. Roads were part of that resistant landscape matrix [12]. Permeable land cover was essential for dispersal and gene flow [12]. A bridge crossing by a resident is not yet dispersal. Dispersal requires leaving, surviving, settling, and breeding. Gene flow requires successful reproduction after movement. The audit therefore separates movement from effective migration. Denneboom and colleagues formalised the approach denominator [3]. Their proportion of successful crossings compared crossings with approaches [3]. Only a minority of crossing-structure studies reported that proportion [3]. Soanes and colleagues added the benchmark requirement [4]. Movement should be compared with pre-road or control conditions [4]. Crossing structures allowed movement in most datasets they reviewed [4]. Improved movement occurred in only about sixty percent [4]. Prevention of decline was less common still [4]. Canopy bridges were among the better supported measures for arboreal mammals [4]. Support is not the same as automatic success.\n\nThe theoretical expectation is therefore conditional. Stable, covered, well-placed bridges should raise acceptance. Hesitant age and sex classes should reveal design weakness first. Retreats should fall as acceptance rises. Ground crossings should fall if the bridge substitutes safely. Unique users should broaden beyond a few bold adults. Those predictions structure the audit criteria below. They also prevent a single total from deciding the verdict. Behavioural theory predicts hesitation at novel structures. Animals balance food reward against exposure and fall risk. Social learning can reduce hesitation over time. A bold individual may demonstrate safe passage to others. Followers may then accept a design they first refused. Early monitoring can therefore underestimate eventual acceptance. Late monitoring can miss the cost of the learning period. Retreats during learning still mean lost feeding opportunities. Ground crossings during learning still carry vehicle risk. Time since installation belongs beside every rate. Habituation curves should be plotted by week or month. A rising acceptance curve suggests learning is occurring. A flat low curve suggests a persistent design barrier. A falling curve may signal damage, predators, or vegetation loss.\n\nEach pattern calls for a different management response. Dominance adds another behavioural layer. A dominant male may guard an entry crown. Subordinates may approach, hesitate, and retreat without touching the bridge. Their retreat records social exclusion, not design rejection alone. Video review can separate blocking from voluntary refusal. The audit protocol should code visible blocking events. Otherwise managers may widen a bridge that mainly needs a second entry. Two entries can reduce monopolisation by one animal. Parallel routes can also separate opposing traffic. Those hypotheses become testable only with approach data."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical audit, not a field study. No monkeys were observed, captured, collared, or disturbed. The method combines published evidence with declared composite data. Source selection favoured reviews, primate studies, and bridge trials. The selection criteria required a clear road, canopy, or crossing link. Studies also needed an interpretable movement or connectivity outcome. The composite sample is invented for transparent calculation. It contains three bridge designs over one imagined paved road. Design A is a single rope between two crowns. Design B is a double-rope ladder with cross rungs. Design C is a horizontal wood pole with side ropes. Each design is monitored for the same invented period. The two monkey groups contain 18 and 14 individuals. The combined identified population therefore contains 32 animals. An approach is defined before any counting begins. In this protocol, an approach starts within five metres of an entry. The animal must orient toward the bridge or road gap. A pause, inspection, or partial entry still counts. The approach ends with one of three recorded outcomes. The first outcome is a complete bridge crossing.\n\nThe second outcome is a retreat into the entry fragment. The third outcome is descent followed by ground crossing. Repeated approaches by one animal count as separate trials. Unique users are recorded separately from trial counts. That separation prevents one bold animal from inflating coverage. Age and sex class are recorded for every approach. The classes are adult male, adult female, juvenile, and infant-carrying female. Infant-carrying females are separated because their risk differs. Their balance, speed, and escape options may be constrained. The data protocol also records direction of travel. Direction matters because food and sleeping sites may differ. Traffic volume should be recorded beside each approach. Weather, season, and bridge condition should also be recorded. Those covariates are not varied in the composite arithmetic. Keeping them fixed isolates the denominator logic. The analysis follows six explicit steps. Step one checks that outcomes sum to total approaches. Step two computes the proportion of successful crossings. That proportion is bridge crossings divided by approaches. Step three computes retreat and ground substitution rates. Step four compares unique users with the identified population.\n\nStep five compares acceptance across age and sex classes. Step six estimates uncertainty and residual ground exposure. The criteria for a strong bridge are stated in advance. A strong design should convert most approaches into crossings. It should also keep ground substitution low. It should be used by many unique individuals. It should not exclude infant-carrying females or juveniles. It should approach the acceptance of a natural branch benchmark. The invented natural benchmark converts 170 of 200 approaches. That benchmark equals 85 percent successful crossing. It is a teaching comparator, not a universal standard. Local species and sites require local benchmarks [4]. Road-kill mitigation evidence also informs the ground-risk step. Rytwinski and colleagues meta-analysed 50 road-kill mitigation studies [13]. Crossing structures without fencing showed no detectable road-kill effect [13]. Fencing with crossing structures performed much better for large mammals [13]. Arboreal bridges cannot simply copy ground fencing logic. Still, residual ground crossings deserve explicit attention. Gene-flow evidence informs the final interpretation step. Monteiro and colleagues reviewed landscape effects on tropical gene flow [14]. They found important gaps in functional connectivity evidence [14].\n\nMovement data alone rarely prove genetic exchange [14]. The audit therefore refuses to equate crossings with migrants. A separate effective-migrant calculation is shown only as a scenario. It multiplies dispersers by survival and breeding probabilities. Those probabilities are declared assumptions, not estimates. Sensitivity checks vary the collision probability per ground crossing. They also vary the number of approaches needed for precision. A simple binomial standard error approximates uncertainty. That approximation treats approaches as independent trials. Real approaches are clustered by individual, group, and day. Confidence intervals from real data should account for clustering. The composite intervals are therefore optimistic teaching values. Their role is to show why small samples mislead. The procedure is deliberately reproducible with pencil arithmetic. Every input appears in the tables or equations. No hidden model converts counts into verdicts. Readers can audit each division and multiplication. That transparency is the methodological contribution of the paper. A new approach is useful only if others can repeat it. The protocol can be applied to camera traps or direct observation. Cameras must view both entries and the ground below.\n\nOtherwise retreats and substitutions will be undercounted. Observers must define an approach before monitoring starts. Changing the definition midway would corrupt the denominator. Selection of bridge sites must also be reported. A bridge at a habitual crossing point differs from a random site. Both may be useful, but their rates are not directly comparable. The audit therefore demands site history beside every rate. Field implementation needs practical safeguards. Camera traps should cover both entries continuously. A third camera should watch the ground below. Synchronised timestamps prevent double counting one approach. Individual identification should use natural marks where possible. Uncertain identities should be coded as unknown, not guessed. Unknown identity still counts in the approach denominator. It simply cannot contribute to unique-user coverage. Weatherproof housings and battery checks protect data continuity. Missing camera days must be reported as missing effort. They must never be treated as zero approaches. Observers should calibrate outcome coding before monitoring. Two coders should independently score a shared video sample. Disagreements should refine the written protocol definitions. That calibration step improves reliability across sites. Ethical review should precede any marking or capture.\n\nNon-invasive identification is preferable for this audit. The protocol needs no handling of wild monkeys. It observes decisions that animals make voluntarily. Data sheets should preserve raw approach-level records. Aggregated percentages alone prevent later reanalysis. Raw records allow clustering, season, and direction checks. They also allow independent auditors to verify every rate."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite data contain 620 approaches in total. Bridge crossings account for 370 of those approaches. Retreats account for 197 approaches. Ground crossings account for the remaining 53 approaches. The three outcomes sum exactly to 620. The overall proportion of successful crossings is 59.7 percent. That average hides large design differences. The single rope received 240 approaches. It produced 96 bridge crossings, 120 retreats, and 24 ground crossings. Its successful proportion is therefore 40 percent. Half of all single-rope approaches ended in retreat. One in ten ended on the ground. A report saying ninety-six crossings would sound successful. The denominator shows that most approaches did not cross. The double-rope ladder received 200 approaches. It produced 130 crossings, 50 retreats, and 20 ground crossings. Its successful proportion is 65 percent. Retreats fall to 25 percent of approaches. Ground substitution remains 10 percent, however. The ladder improves acceptance without removing ground risk. The wood pole received 180 approaches. It produced 144 crossings, 27 retreats, and 9 ground crossings. Its successful proportion is 80 percent. Retreats fall to 15 percent of approaches. Ground substitution falls to 5 percent.\n\nThe pole has fewer approaches than the rope. It nevertheless produces more bridge crossings. Raw counts alone would rank the pole first here. They would not reveal how large the acceptance gap is. The pole converts twice the share of approaches. Its odds of crossing are six times the rope odds. That odds ratio follows directly from the table. Pole odds are 144 crossings against 36 non-crossings. Rope odds are 96 crossings against 144 non-crossings. The ratio of those odds is exactly six. This is a large behavioural difference in the scenario. It aligns qualitatively with pole preference evidence from Brazil [11]. It should not be read as a universal design law. Species, span, height, sway, and entry trees can change results. Spider monkeys may reject structures that other species accept [10]. Slow lorises may accept simple lines after habituation [8]. Kenyan monkeys differed strongly by species and traffic context [9]. Design ranking must therefore stay local and empirical. The natural benchmark converts 85 percent of approaches. The pole reaches 80 percent, close to that benchmark. The ladder reaches 65 percent, twenty points below it.\n\nThe rope reaches 40 percent, less than half the benchmark. Benchmarking prevents celebration of merely nonzero use [4]. A bridge can be used daily and still underperform. Unique-user coverage adds a second correction. The single rope is used by six unique individuals. Six of 32 animals equal 18.8 percent coverage. Those six animals produce 96 crossings. That is sixteen crossings per unique user. The ladder is used by eleven unique individuals. Eleven of 32 animals equal 34.4 percent coverage. Its 130 crossings average 11.8 per unique user. The pole is used by nineteen unique individuals. Nineteen of 32 animals equal 59.4 percent coverage. Its 144 crossings average 7.6 per unique user. The pole therefore spreads use across more animals. The rope concentrates use in a small bold subset. That distinction matters for group reconnection. A few males crossing repeatedly do not move infants. They do not guarantee female dispersal or mate access. They may still transfer information or reach food. Those benefits should be named accurately, not exaggerated. Age and sex results sharpen the same point. Adult males approach 180 times and cross 144 times.\n\nTheir successful proportion is 80 percent. Adult females approach 200 times and cross 110 times. Their successful proportion is 55 percent. Juveniles approach 160 times and cross 80 times. Their successful proportion is 50 percent. Infant-carrying females approach 80 times and cross 36 times. Their successful proportion is only 45 percent. The overall 59.7 percent average hides this inequality. A bridge accepted by males may still block reproduction. It may separate mothers from food or safe sleeping trees. It may force juveniles to descend or stay behind. Group cohesion can then fracture at the road edge. Some animals cross while others call from the entry crown. That social cost never appears in a crossing total. Monitoring should therefore report class-specific denominators. Small classes need longer monitoring, not silent omission. Uncertainty also differs by sample size. The pole proportion is 80 percent from 180 approaches. Its simple standard error is about 3.0 percentage points. An approximate 95 percent interval spans about six points each way. The rope proportion is 40 percent from 240 approaches. Its standard error is about 3.2 percentage points.\n\nThe design gap remains far larger than that uncertainty. By contrast, a pilot with twenty approaches would be fragile. Fourteen crossings from twenty approaches equal 70 percent. The standard error would exceed ten percentage points. Such a pilot cannot support a strong effectiveness claim. About 385 approaches are needed for five-point precision near 50 percent. That calculation uses the standard binomial planning formula. Clustering by individual would require even more data. Managers should therefore budget monitoring as part of mitigation. Installation without monitoring buys an untested hypothesis. Residual ground crossings create the safety ledger. Fifty-three ground crossings remain in the composite sample. If collision probability were one percent per ground crossing, expected collisions would be 0.53. That is an expected value, not a predicted carcass count. If collision probability were two percent, expectation would double to 1.06. If it were half a percent, expectation would fall to 0.27. The sensitivity range matters more than any single value. Traffic speed and volume would set the local probability. Road-kill meta-analysis warns that structures alone may not reduce deaths [13]. For monkeys, guiding vegetation may matter more than fencing.\n\nEntry crowns should lead animals toward the bridge. Ground descent points should not be made more attractive. Power lines near entries require insulation or relocation [5]. A bridge that ends beside a live cable creates a new hazard. Maintenance is another hidden denominator. A broken rope converts approaches into retreats or ground crossings. Inspection intervals should be reported with use rates. A bridge missing for one month is not a failed design. It is an absent treatment during that month. Analysis should separate installed days from broken days. Seasonal fruiting can also shift approach pressure. Garcia and colleagues found more crossings in the dry season [11]. Seasonal approach rates should therefore be reported separately. Pooling seasons can hide a design that fails when food is scarce. Direction can hide a similar asymmetry. Animals may cross toward fruit but refuse the return. Evening return failure can strand juveniles across the road. Direction-specific denominators would expose that pattern. The composite scenario does not vary direction. Real protocols should record it from the first day. Effective migration requires still more evidence. Suppose two of the nineteen pole users are true dispersers.\n\nSuppose each has an 80 percent survival probability. Suppose each then has a 50 percent breeding probability. Expected effective migrants equal 0.8 for that period. That scenario falls below one effective migrant. It does not prove genetic isolation or rescue. It shows why crossing totals cannot settle the question. Landscape genetics can test longer-term exchange directly [12]. Genetic sampling has costs and ethical constraints. It should follow, not replace, behavioural denominator monitoring. Monteiro and colleagues emphasise gaps in tropical gene-flow evidence [14]. Careful movement data can narrow where genetic sampling matters most. The audit also changes cost-effectiveness calculations. Suppose each bridge costs the same invented amount to monitor. Cost per crossing would favour the pole modestly. Cost per unique user would favour the pole strongly. Cost per infant-carrying female crossing would be stricter still. Funders should choose the denominator matching their stated goal. If the goal is fewer deaths, ground crossings matter most. If the goal is group cohesion, class coverage matters most. If the goal is gene flow, effective migrants matter most. One crossing total cannot serve all three goals.\n\nReporting approaches makes those choices explicit. It also creates a repair pathway. High retreats suggest stability, cover, or entry problems. High ground substitution suggests placement or guidance problems. Low unique coverage suggests social or dominance barriers. Low infant-carrying acceptance suggests width or grip problems. Each diagnosis points to a different intervention. Without denominators, every failure looks like low use. Low use might trigger removal of a promising bridge. It might also trigger a second bridge in the wrong place. Denominator auditing is therefore practical, not merely statistical. Its limits must remain clear. Approaches are harder to define than crossings. Animals may inspect a bridge without intending to cross. Dominant animals may block entries and inflate retreats. Cameras may miss approaches outside the entry zone. Ground crossings may occur far from the bridge. Those biases require transparent field definitions. They do not justify returning to numerator-only reporting. A biased denominator can be improved and sensitivity-tested. A missing denominator cannot be recovered later. The contribution is thus a reporting standard. Every bridge claim should state approaches, crossings, retreats, and ground crossings. It should state unique users and class-specific rates.\n\nIt should state monitoring days and bridge condition. It should compare results with a named benchmark. Only then should it claim reconnection. A worked sensitivity check shows the value of stratification. Suppose the pole design were moved to the rope site. Approach pressure might rise from 180 to 240. At eighty percent acceptance, crossings would reach 192. Retreats and ground crossings would total only 48. The same site would then produce twice the rope crossings. More importantly, non-crossings would fall from 144 to 48. That is a reduction of ninety-six failed approaches. Each avoided failure may mean food, safety, or social contact. Suppose instead that acceptance stayed at forty percent. Moving the structure would change little for the animals. Site placement and design quality would need separate trials. A crossover design could test both factors ethically. Bridges could be upgraded in stages across comparable sites. Before-and-after approach rates would then support causal inference. Control sites without upgrades would strengthen that inference [4]. Such designs cost more than simple installation reports. They cost less than repeating an ineffective structure everywhere. The denominator also improves equity analysis.\n\nInfant-carrying females cross in forty-five percent of approaches. Raising that rate to seventy percent would matter greatly. From eighty approaches, crossings would rise from 36 to 56. Twenty additional safe crossings would occur in the scenario. Those crossings protect both mother and infant. A design change aimed at that class could outperform general widening. Side rails, lower sway, and covered entries deserve priority testing. The audit identifies whose acceptance should guide redesign."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit canopy bridge success through approaches. The method counted crossings, retreats, and ground substitutions together. The results show why that denominator changes the verdict. The invented single rope produced many crossings but low acceptance. Only 40 percent of its approaches became bridge crossings. Half ended in retreat, and few unique animals used it. The invented wood pole converted 80 percent of approaches. It also reached more unique users and fewer ground crossings. Adult males accepted bridges far more readily than infant-carrying females. That inequality would vanish inside a single crossing total. The conclusion is that approaches must be reported first. Crossings without approaches cannot prove group reconnection. Retreats reveal refusal that design changes may repair. Ground crossings reveal residual vehicle exposure. Unique users reveal whether bold individuals dominate the record. Class-specific rates reveal who remains separated by the road. Benchmarks reveal whether use is merely present or adequate [4]. Published evidence supports canopy bridges as promising tools [5][6][11]. It also shows species-specific refusal and context dependence [9][10]. Denominator auditing respects both sides of that evidence. It neither dismisses bridges nor credits them automatically.\n\nFuture monitoring should define an approach before installation. It should record outcome, identity, class, direction, and traffic. It should report broken days and seasonal approach pressure. It should follow dispersers before claiming gene flow [12][14]. Managers can then repair the exact point of failure. A paved road isolates monkey groups through behaviour as well as asphalt. Reconnection must therefore be measured at the moment of decision. Count the approach, and the bridge must earn its claim. Several reporting rules follow from the analysis. First, never publish crossings without approaches. Second, always separate retreats from ground substitutions. Third, report unique users beside total crossing events. Fourth, stratify acceptance by age and sex class. Fifth, name the benchmark used for success. Sixth, report monitoring effort and bridge condition. Seventh, distinguish movement from dispersal and gene flow. These rules are inexpensive compared with bridge construction. They mainly require planning before cameras are installed. They also make failures useful rather than embarrassing. A low acceptance rate is diagnostic information. It tells managers where animals still experience isolation. Hiding that rate protects a project narrative, not monkeys.\n\nTransparent denominators build trust with funders and communities. Residents who slow down for wildlife deserve honest evidence. Road agencies need comparable rates across many structures. Conservation groups need to know which designs merit replication. Students need examples where arithmetic changes an ecological conclusion. The approach denominator supplies that example clearly. It turns a photograph into a testable claim. It turns refusal into data rather than absence. It turns a bridge from an object into a measured intervention. That transformation is the lasting contribution of this audit. Future studies can refine the protocol with real approach records. Until then, composite arithmetic shows what must be counted. The practical message can be stated in one sentence. Judge a canopy bridge by the fate of every approach. That sentence is simple enough for a road agency briefing. It is also rigorous enough for a scientific monitoring plan. It directs attention to animals that turn away. Those animals are usually missing from success stories. Their behaviour may reveal the next design improvement. A wider pole may help mothers carrying infants. A second entry may help subordinates avoid dominants.\n\nBetter crown connections may reduce ground descent. Longer habituation may raise acceptance without new construction. Each remedy follows from a different denominator pattern. Without approach records, remedies are guesses. With approach records, remedies become testable interventions. The same standard should apply to future catalogue themes. Ecosystem interventions deserve outcome denominators, not installation counts. Planted corridors, fish passages, and nest boxes raise similar questions. How many animals approached, accepted, refused, or substituted dangerously? That question generalises beyond monkeys and roads. It protects conservation spending from numerator illusions. It also honours the animals whose refusal carries information. A monkey turning back is not a missing data point. It is evidence that isolation persists at that entry. Counting that evidence is the first step toward ending it. Approaches before crossings is therefore more than a title. It is a discipline for honest reconnection claims."
+    }
+  ],
+  "slug": "paved-road-monkey-approach-crossing-denominator-canopy-bridge-use-audit",
+  "tables": [
+    {
+      "caption": "Declared composite approaches and outcomes for three invented canopy bridge designs over a paved road.",
+      "rows": [
+        [
+          "Design",
+          "Approaches",
+          "Bridge crossings",
+          "Retreats",
+          "Ground crossings",
+          "Successful percent",
+          "Unique users"
+        ],
+        [
+          "A single rope",
+          "240",
+          "96",
+          "120",
+          "24",
+          "40.0",
+          "6"
+        ],
+        [
+          "B double-rope ladder",
+          "200",
+          "130",
+          "50",
+          "20",
+          "65.0",
+          "11"
+        ],
+        [
+          "C wood pole",
+          "180",
+          "144",
+          "27",
+          "9",
+          "80.0",
+          "19"
+        ],
+        [
+          "Total",
+          "620",
+          "370",
+          "197",
+          "53",
+          "59.7",
+          "32 identified animals"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all bridges, groups, approaches and outcomes are invented assumptions, not measurements."
+    },
+    {
+      "caption": "Declared composite approach outcomes by age and sex class across all invented bridge designs.",
+      "rows": [
+        [
+          "Class",
+          "Approaches",
+          "Bridge crossings",
+          "Non-crossings",
+          "Successful percent"
+        ],
+        [
+          "Adult male",
+          "180",
+          "144",
+          "36",
+          "80.0"
+        ],
+        [
+          "Adult female",
+          "200",
+          "110",
+          "90",
+          "55.0"
+        ],
+        [
+          "Juvenile",
+          "160",
+          "80",
+          "80",
+          "50.0"
+        ],
+        [
+          "Female carrying infant",
+          "80",
+          "36",
+          "44",
+          "45.0"
+        ],
+        [
+          "Total",
+          "620",
+          "370",
+          "250",
+          "59.7"
+        ]
+      ],
+      "source": "Declared composite teaching model computed in this article; all classes, approaches and crossings are invented assumptions, not measurements."
+    }
+  ],
+  "title": "Approaches Before Crossings: Auditing Canopy Bridge Use Where a Paved Road Splits Monkey Groups"
+}
