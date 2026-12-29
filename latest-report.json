@@ -1,12 +1,78 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "yucca-brevifolia-joshua-tree-yucca-moth-obligate-pollination",
+      "title": "Yucca brevifolia Joshua trees depend on yucca moths and episodic desert recruitment",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how an obligate pollinator mutualism persists as climate shifts upslope in Yucca brevifolia, the Joshua tree. The method compares morphology, physiology, ecology, reproduction and conservation evidence from Mojave Desert of California, Nevada, Utah and Arizona. It weighs obligate moth pollination, seed dispersal by rodents and clonal sprouting against habitat limits, partner dependence and measurable thresholds. The main result is that persistence depends on linked processes rather than one celebrated trait. Evidence on tree height (commonly 5 to 12 metres in mature stands) and leaf length (about 15 to 35 centimetres with serrated edges) anchors the comparison. Threats from warming, drought, wildfire from invasive grasses and development act by breaking those links at different life stages. Therefore protection should secure habitat processes, partners and recruitment together, not isolated specimens. The contribution is a testable framework using moth pollination, seed dispersal and fire risk as indicators. This matters for Mojave flagship, wildlife shelter and test case for climate refugia and for wider plant conservation under rapid environmental change. Seasonal timing, projection and sustainability modify every threshold discussed in this synthesis.",
+      "keywords": [
+        "joshua tree",
+        "yucca brevifolia",
+        "yucca moth",
+        "obligate mutualism",
+        "mojave desert"
+      ],
+      "code": "rQ2X6Nq6Mdzc"
+    },
+    {
+      "slug": "zebra-mussel-hudson-river-filtration-food-web",
+      "title": "Zebra mussels in the Hudson River: filtration rates, phytoplankton collapse and benthic-pelagic coupling",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "This article examines long-term monitoring of filtration, native mussel refuges and ballast-water prevention in the tidal freshwater Hudson River in New York. The objective is to test whether the intervention changes outcomes for the zebra mussel (Dreissena polymorpha), not merely effort. The approach synthesises published studies and monitoring evidence, including phytoplankton chlorophyll series, mussel density surveys and zooplankton counts. Each claimed effect is matched to indicators, thresholds and a stated counterfactual alternative. Results show conditional support: gains appear where tidal river shoals, rocky banks and submerged infrastructure remains intact and threats are controlled. Where mistaking clearer water for a healthier river while pelagic production collapses, the same effort produces little measurable response. Behavioural signals respond first, while recruitment and genetic exchange deliver slower verdicts. Therefore managers should fund monitoring with the intervention, judge phytoplankton chlorophyll over several years, and protect surrounding habitat. The contribution is a falsifiable, transferable checklist of conditions rather than a universal endorsement.",
+      "keywords": [
+        "zebra mussel",
+        "hudson river",
+        "filtration",
+        "phytoplankton",
+        "invasive bivalve"
+      ],
+      "code": "h3Osgx2vPxKq"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "acanthaster-planci-crown-thorns-starfish-reef-outbreaks.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: acanthaster-planci-crown-thorns-starfish-reef-outbreaks | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "zapata-rail-cryptic-wetland-cuba.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: zapata-rail-cryptic-wetland-cuba | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "zostera-marina-eelgrass-wasting-disease-blue-carbon-estuaries.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: zostera-marina-eelgrass-wasting-disease-blue-carbon-estuaries | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 237617,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-rQ2X6Nq6Mdzc",
+    "Dragonfly-h3Osgx2vPxKq"
+  ]
 }
