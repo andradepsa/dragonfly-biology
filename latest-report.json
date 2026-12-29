@@ -1,78 +1,85 @@
 {
   "approved": [
     {
-      "slug": "desmosomal-plakophilin-arrhythmogenic-cardiomyopathy",
-      "title": "Desmosomal plakophilin and arrhythmogenic cardiomyopathy: intercalated disc adhesion under mechanical load",
+      "slug": "nectar-bats-pollinate-agave-blooms-during-night-desert-foraging",
+      "title": "Nectar bats pollinate agave blooms during night desert foraging",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:04:00Z",
-      "published_long": "23 December 2026, 10:04 UTC (GMT)",
-      "abstract": "The objective of this review is to explain desmosomal plakophilin and arrhythmogenic cardiomyopathy: intercalated disc adhesion under mechanical load as an integrated biological system. It asks how mechanical stretch and plakophilin-2 armadillo repeats jointly control desmosome assembly at intercalated discs under changing conditions in right ventricular myocardium. The method combined structured literature selection, explicit inclusion criteria and comparison across endurance athletes and experimental preparations. Evidence was weighed by causal strength, quantitative consistency and replication across independent methods and laboratories. The main result is that desmoglein-2 cadherins provides essential structure for intermediate filament anchorage, while plakophilin-2 gene dosage tunes the system conditionally rather than absolutely. Findings also show that mechanical cohesion of myocardium depends on reserve capacity, a constraint that simple linear models frequently ignore. Quantitative anchors, including the observation that plakophilin-2 variants account for roughly one third to one half of genotype-positive arrhythmogenic cardiomyopathy cases, limit plausible mechanisms and expose where measurement remains weak. The conclusion is that progress requires causal, longitudinal and calibrated studies linking mechanism to physiological outcomes. Attention to desmocollin-2, ventricular arrhythmias and sudden cardiac death keeps the account clinically and experimentally grounded. This synthesis therefore contributes a novel framework separating established evidence, contested claims and open questions for future research.",
+      "published_at": "2026-12-22T14:43:00Z",
+      "published_long": "22 December 2026, 14:43 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how nectar bats pollinate agave blooms during night desert foraging, and why that process matters beyond a single textbook example. The approach compares evidence on nectar feeding bat, agave flower stalk and night blooming inflorescence across laboratory and field settings. Analysis focuses on pollen load per bat, seed set per inflorescence and foraging distance per night, because those readouts separate mechanism from compensation. Results show that nectar feeding bat does not act alone, since pollen dusted bat fur and desert foraging route reshape timing, magnitude and reversibility of responses. Evidence from perturbation, observation and comparative study indicates a shared pattern of thresholds, feedback and context dependence. Finding after finding points to nectar sugar reward as a useful early marker, while nectar volume per flower warns when compensation is nearing exhaustion. The review also identifies where bat roost cave colony can mislead interpretation, especially when roost colony size trend is reported without environmental or physiological context. Therefore the conclusion is that nectar bat pollination of desert agave blooms should be measured as a dynamic system, not as a static trait. This synthesis contributes a practical ordering for future study, beginning with nectar feeding bat, then pollen load per bat, and then responses of agave flower stalk. Such ordering can guide experiments, conservation or care decisions that depend on bat visitation rate per stalk and on the resilience of agave seed set outcome.",
       "keywords": [
-        "plakophilin-2",
-        "desmosome",
-        "cardiomyopathy",
-        "intercalated disc",
-        "adhesion"
+        "nectar feeding bat",
+        "agave flower stalk",
+        "pollen load per bat",
+        "night blooming inflorescence"
       ],
-      "code": "2LKs1i7WdiAx"
+      "code": "XwT4bzTHgjlI",
+      "republished": true
     },
     {
-      "slug": "diaphragm-phrenic-motor-unit-fatigue-resistance",
-      "title": "Diaphragm phrenic motor units and fatigue resistance: lifelong rhythmic breathing mechanics",
+      "slug": "newts-regenerate-a-lens-from-pigmented-iris-cells",
+      "title": "Newts regenerate a lens from pigmented iris cells",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:40:00Z",
-      "published_long": "23 December 2026, 10:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain diaphragm phrenic motor units and fatigue resistance: lifelong rhythmic breathing mechanics as an integrated biological system. It asks how carbon dioxide drive and phrenic motor neurons C3 to C5 jointly control rhythmic inspiratory contraction under changing conditions in quiet breathing. The method combined structured literature selection, explicit inclusion criteria and comparison across maximal exercise and experimental preparations. Evidence was weighed by causal strength, quantitative consistency and replication across independent methods and laboratories. The main result is that slow oxidative type I fibres provides essential structure for motor unit recruitment order, while exercise intensity tunes the system conditionally rather than absolutely. Findings also show that continuous ventilation depends on reserve capacity, a constraint that simple linear models frequently ignore. Quantitative anchors, including the observation that the diaphragm performs roughly twenty thousand contractions per day and normally resists fatigue through oxidative fibre predominance, limit plausible mechanisms and expose where measurement remains weak. The conclusion is that progress requires causal, longitudinal and calibrated studies linking mechanism to physiological outcomes. Attention to fast fatigue-resistant units, ventilator-induced diaphragm atrophy and hypercapnic respiratory failure keeps the account clinically and experimentally grounded. This synthesis therefore contributes a novel framework separating established evidence, contested claims and open questions for future research.",
+      "published_at": "2026-12-22T16:54:00Z",
+      "published_long": "22 December 2026, 16:54 UTC (GMT)",
+      "abstract": "The objective of this review is to, theoretically, elucidate how newts regenerate a lens from pigmented, mechanistically, iris cells, with emphasis on the dorsal iris epithelium, the pigmented epithelial cell and the lens vesicle. The approach compares evidence on lens, uniquely, regeneration, newt and transdifferentiation within experimental, comparative and observational reports. Focus falls on process, timing, background and estimation, because each can change the construal of the crystallin protein programme. The findings show that the, firstly, depigmentation step and the cell cycle re entry interact preferably than acting as isolated causes. Evidence also indicates compensation, thresholds and trade offs, indeed, that simple proportional interpretations tend to miss. A novel scheme is hypothesised, exactly, in which the lentectomy injury sets boundary settings, largely, for the influence of the fibroblast growth factor signal. Methodological evaluation reviews gathering, calibration, reproduction, bias and the selection of measures. The input is a contextual synthesis linking iris, traditionally, pigment cells to measurable outcomes and testable predictions. In conclusion, therefore, progress depends on, observationally, tracking the regenerated lens fibre together with the ventral iris comparison over relevant timescales. Such studies should clarify where treatment, stewardship or additional theory will contribute most. Added background from the visual axis, substantially, restoration and the depigmentation step helps distinguish robust patterns, reasonably, from artifacts of particular procedures, cohorts, seasons, samples or controlled records.",
       "keywords": [
-        "diaphragm",
-        "phrenic nerve",
-        "motor units",
-        "fatigue",
-        "ventilation"
+        "lens regeneration",
+        "newt",
+        "transdifferentiation",
+        "iris pigment cells"
       ],
-      "code": "BQ8jqpV85l8h"
+      "code": "5LLE2ggglndv",
+      "republished": true
+    },
+    {
+      "slug": "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater",
+      "title": "Noctiluca bioluminescence triggered by shear stress in seawater",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:00:00Z",
+      "published_long": "23 December 2026, 13:00 UTC (GMT)",
+      "abstract": "This review objective examines noctiluca bioluminescence triggered by shear stress in seawater as an integrated biological system with testable parts. Focus falls on luciferin luciferase reaction together with scintillon organelles and mechanosensitive calcium channels in warm coastal bays on dark nights. Method steps combine structured literature analysis, cross study comparison and mechanistic synthesis of published evidence. Findings indicate shear stress activation modulates blue light emission spectra when temperature, resources or social context change. Additional evidence connects predator burglar alarm effect with circadian control of brightness during growth, reproduction and seasonal transitions. The original contribution lies in separating drivers, mediators and outcomes instead of listing correlations. In conclusion, bloom formation in bays behaves conditionally, and threshold position predicts whether responses strengthen or collapse. Priority measurements include flash kinetics in milliseconds paired with nutrient conditions for blooms across ages, seasons and habitats. Sensitivity analysis ranks bloom formation in bays above circadian control of brightness for controlling regional configuration variance. A feedback loop joins blue light emission spectra, shear stress activation and tactile dimension in wetlands. Maternal effects prime nutrient conditions for blooms before offspring encounter luciferin luciferase reaction or intercellular perception.",
+      "keywords": [
+        "luciferin luciferase reaction",
+        "scintillon organelles",
+        "mechanosensitive calcium channels",
+        "shear stress activation"
+      ],
+      "code": "0cYa0wXzALnv",
+      "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "dermanyssus-gallinae-red-poultry-mite-hens.json",
+      "file": "neuronal-microexons-switching-protein-interactions-during-brain-development.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'microglia-synaptic-pruning-development-immune' title 'Microglia Prune Weak Synapses During Brain Development' (title word overlap 43%/25%, must be under 40%; shared words: ['brain', 'development', 'during']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dermanyssus-gallinae-red-poultry-mite-hens | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "deroceras-reticulatum-grey-field-slug-crop-damage.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: deroceras-reticulatum-grey-field-slug-crop-damage | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sexual-selection-rosewood-reciprocal-transplants.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sexual-selection-rosewood-reciprocal-transplants | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neuronal-microexons-switching-protein-interactions-during-brain-development | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'microglia-synaptic-pruning-development-immune' title 'Microglia Prune Weak Synapses During Brain Development' (title word overlap 43%/25%, must be under 40%; shared words: ['brain', 'development', 'during']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 250064,
+  "batch_inbox_bytes": 214640,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2LKs1i7WdiAx",
-    "Dragonfly-BQ8jqpV85l8h"
+    "Dragonfly-XwT4bzTHgjlI",
+    "Dragonfly-5LLE2ggglndv",
+    "Dragonfly-0cYa0wXzALnv"
   ]
 }
