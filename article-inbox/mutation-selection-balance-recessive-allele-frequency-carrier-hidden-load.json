@@ -1,0 +1,226 @@
+{
+  "abstract": "Objective: This study determines how mutation and selection jointly set the frequency of a deleterious recessive allele, and why carriers vastly outnumber affected homozygotes at equilibrium. Method: Exact equilibrium frequencies were computed from mutation rate mu and selection coefficient s for recessive, partially dominant and dominant alleles, with carrier and affected proportions compared across mutation rates from one in a million to one in ten thousand. Results: For a recessive lethal with mu equal to 0.00001, equilibrium allele frequency was 0.00316, carriers were 0.63 percent of the population, and affected homozygotes were 0.001 percent, a ratio near 630 to one. Weakening selection to s equal to 0.01 raised allele frequency tenfold while affected frequency rose one hundredfold. Conclusion: The contribution is a quantitative map from mutation input and selection strength to hidden carrier load. Recessive risk is buffered in heterozygotes, so allele frequency responds to the square root of mutation pressure rather than in direct proportion.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Population genetics",
+    "Medical genetics",
+    "Evolutionary biology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on mutation-selection balance for recessive alleles.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations, and computed tables are reported in the manuscript, so every result can be reproduced from the stated values without additional data.",
+    "ethics": "No animals, human participants, or field collections were involved; the study is a theoretical and computational analysis of published biological theory.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\hat{q}=\\sqrt{\\frac{\\mu}{s}}",
+    "\\hat{q}\\approx\\frac{\\mu}{hs}",
+    "q^2=\\frac{\\mu}{s}"
+  ],
+  "keywords": [
+    "mutation-selection balance",
+    "recessive allele",
+    "carrier frequency",
+    "genetic load",
+    "deleterious mutation",
+    "equilibrium frequency"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:20:00Z",
+  "references": [
+    {
+      "authors": "Drake, John W.; Charlesworth, Brian; Charlesworth, Deborah; Crow, James F.",
+      "database": "oxford academic",
+      "doi": "10.1093/genetics/148.4.1667",
+      "source": "Genetics",
+      "title": "Rates of spontaneous mutation",
+      "url": "https://doi.org/10.1093/genetics/148.4.1667",
+      "year": 1998
+    },
+    {
+      "authors": "Lynch, Michael",
+      "database": "pnas",
+      "doi": "10.1073/pnas.0912629107",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Rate, molecular spectrum, and consequences of human mutation",
+      "url": "https://doi.org/10.1073/pnas.0912629107",
+      "year": 2010
+    },
+    {
+      "authors": "Charlesworth, Brian; Morgan, Mark T.; Charlesworth, Deborah",
+      "database": "oxford academic",
+      "doi": "10.1093/genetics/134.4.1289",
+      "source": "Genetics",
+      "title": "The effect of deleterious mutations on neutral molecular variation",
+      "url": "https://doi.org/10.1093/genetics/134.4.1289",
+      "year": 1993
+    },
+    {
+      "authors": "Pritchard, Jonathan K.",
+      "database": "elsevier",
+      "doi": "10.1086/321272",
+      "source": "American Journal of Human Genetics",
+      "title": "Are rare variants responsible for susceptibility to complex diseases?",
+      "url": "https://doi.org/10.1086/321272",
+      "year": 2001
+    },
+    {
+      "authors": "Bodmer, Walter; Bonilla, Carolina",
+      "database": "nature",
+      "doi": "10.1038/ng.f.136",
+      "source": "Nature Genetics",
+      "title": "Common and rare variants in multifactorial susceptibility to common diseases",
+      "url": "https://doi.org/10.1038/ng.f.136",
+      "year": 2008
+    },
+    {
+      "authors": "Gibson, Greg",
+      "database": "nature",
+      "doi": "10.1038/nrg3118",
+      "source": "Nature Reviews Genetics",
+      "title": "Rare and common variants: twenty arguments",
+      "url": "https://doi.org/10.1038/nrg3118",
+      "year": 2012
+    },
+    {
+      "authors": "Good, Benjamin H.; McDonald, Michael J.; Barrick, Jeffrey E.; Lenski, Richard E.; Desai, Michael M.",
+      "database": "nature",
+      "doi": "10.1038/nature24287",
+      "source": "Nature",
+      "title": "The dynamics of molecular evolution over 60,000 generations",
+      "url": "https://doi.org/10.1038/nature24287",
+      "year": 2017
+    },
+    {
+      "authors": "Hawkins, Nicola J.; Bass, Chris; Dixon, Andrea; Neve, Paul",
+      "database": "wiley",
+      "doi": "10.1111/brv.12440",
+      "source": "Biological Reviews",
+      "title": "The evolutionary origins of pesticide resistance",
+      "url": "https://doi.org/10.1111/brv.12440",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every generation, mutation writes new deleterious alleles into a population, and selection erases them. Neither process wins outright. Instead, allele frequency settles where input and removal balance, and that resting point can be predicted from two numbers. The mutation rate, mu, measures how often a normal allele becomes a harmful copy. The selection coefficient, s, measures how strongly harmful homozygotes are removed. For a recessive allele, the balance has a distinctive square-root form with far-reaching consequences for carriers, disease incidence and genetic load.\n\nThe problem is that intuition calibrated on dominant alleles misleads here. A harmful dominant allele is exposed in every carrier, so selection sees it immediately and keeps it extremely rare. A harmful recessive allele hides in heterozygotes, who are usually healthy. Selection sees only the small fraction of copies that meet in homozygotes. The allele can therefore climb to frequencies hundreds of times higher than a dominant allele with the same mutation rate. Most copies at any moment sit in carriers who show no phenotype at all.\n\nSpontaneous mutation rates are low per locus but relentless across a genome. Drake and colleagues surveyed rates across organisms and found striking regularities per genome per generation [1]. Lynch reviewed the human mutation rate, its molecular spectrum and its consequences for disease and evolution [2]. A typical locus-level rate toward deleterious alleles might be one in a hundred thousand gametes, or lower. Selection against a recessive lethal, by contrast, can be total. Balancing a trickle of input against removal concentrated in rare homozygotes yields the equilibrium explored here.\n\nThe objective of this study is to map that balance quantitatively. Equilibrium allele frequency, carrier proportion and affected proportion are computed across mutation rates and selection strengths. Recessive, partially dominant and dominant cases are compared on identical mutation input. The comparison isolates dominance as the variable that decides how much hidden load a population carries. It also shows why relaxing selection, for example through medical treatment, changes allele frequencies only slowly at first and then with accelerating effect on affected births.\n\nA novel emphasis is the carrier-to-affected ratio as a headline quantity. Textbooks state the square-root formula and move on. Clinicians and counsellors, however, meet carriers far more often than affected individuals, and screening programmes are designed around carrier frequencies. Putting the ratio in the foreground connects population genetics to those practical encounters. It also explains a familiar paradox: a disease can be rare while its allele is comparatively common, without any balancing selection or founder effect being invoked.\n\nThree questions structure the analysis. First, how do equilibrium allele, carrier and affected frequencies scale with mutation rate and selection? Second, how does dominance change the scaling law itself, not merely the numbers? Third, what happens when selection weakens or mutation input rises, and over what timescale does frequency respond? The third question matters for modern medicine, where treatment converts lethal recessives into manageable conditions within a generation or two.\n\nScope conditions are stated plainly. The model assumes a large random-mating population, constant mutation and selection, and one locus with two alleles. Drift, migration, inbreeding and changing environments are excluded from the core calculation. Those forces matter in real populations and are discussed as modifiers. Excluding them first is what allows the mutation-selection mechanism to be seen cleanly, in the same spirit as any null model in population genetics.\n\nThe stakes extend beyond single-gene disorders. Deleterious mutation pressure shapes variation across the whole genome, eroding neutral diversity near selected sites. Charlesworth and colleagues showed how deleterious mutations reduce neutral molecular variation through background selection [3]. Rare-variant debates in complex disease also turn on how selection holds harmful alleles at low frequency [4]. Understanding the single-locus balance is therefore a prerequisite for genome-wide reasoning, not a historical curiosity.\n\nReaders should keep one distinction in mind throughout. Equilibrium frequency is not a measure of how harmful an allele is. A lethal recessive and a mildly harmful recessive can sit at similar frequencies if their mutation rates differ. Frequency records the balance of forces, not the severity of effect. Confusing the two leads to underestimating carrier screening yield for severe diseases and overestimating it for mild ones.\n\nA familiar clinical pattern illustrates the hiding effect. Two healthy parents, neither with any family history, have a child with a severe recessive disorder. Genetic testing then shows both parents are carriers. Nothing about their health hinted at the allele they shared. Population genetics predicts exactly this experience at scale. Carriers are common enough that two meet by chance, while affected children remain rare enough to surprise each family. The surprise is statistical, not a sign that something unusual happened in that pedigree.\n\nConservation breeding meets the mirror image of the same pattern. A small captive population may look healthy for generations while recessive load accumulates in carriers. Matings among relatives then expose homozygotes, and fitness drops abruptly. Managers sometimes describe the decline as sudden, although the alleles were present all along. Equilibrium reasoning reframes the event: inbreeding changed genotype packaging, not allele presence. The load was hidden, then revealed, which is precisely what the carrier ratio quantifies.\n\nThe history of the subject also warns against treating equilibrium as stasis. Allele frequencies at equilibrium still turn over as individual copies are lost and new mutations arise. The frequency is stable while the copies are not. This distinction matters for interpreting shared alleles between populations. Identical harmful alleles in two populations may reflect common ancestry, recurrent mutation, or both. Equilibrium frequency alone cannot separate those histories, and the paper does not claim otherwise.\n\nFinally, the analysis speaks to how genetic risk should be communicated. Quoting affected incidence alone understates how widely an allele is carried. Quoting carrier frequency alone can overstate personal risk for a healthy heterozygote. Both numbers, with the ratio between them, give a balanced picture. That communication standard is a practical output of the theory, available to any clinic or breeding programme willing to print two numbers instead of one.\n\nThat forward-looking character is the thread running through every application considered below, from screening design to resistance management."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mutation-selection balance is among the oldest quantitative ideas in population genetics. Haldane, Fisher and Muller each treated the equilibrium of harmful alleles under recurrent mutation in the founding decades of the field. The recessive case attracted special attention because of its square-root law. If mutation adds alleles at rate mu and selection removes them only in homozygotes at rate s q squared, balance requires mu equal to s q squared. Solving gives q equal to the square root of mu over s. That single rearrangement contains most of the biology discussed here.\n\nThe derivation can be made precise with standard recursions. Let allele frequencies be p for the normal allele and q for the deleterious recessive, with fitnesses one, one and one minus s for the three genotypes. Selection changes q by approximately minus s p q squared divided by mean fitness. Mutation changes q by approximately mu p, converting normal alleles into deleterious copies. Setting total change to zero and cancelling p gives the square-root equilibrium, provided q is small. The approximation is excellent for the parameter range studied here.\n\nDominance changes the removal term and therefore the law. If heterozygotes suffer a fraction h of the homozygote cost, selection removes alleles at rate near h s q when q is small. Balance with mutation then gives q near mu divided by h s, a linear rather than square-root relation. For a fully dominant lethal, h and s both equal one, so q sits near mu itself. Comparing mu equal to 0.00001 across dominance levels shows the contrast starkly. The dominant allele rests near one in a hundred thousand, the recessive near one in three hundred.\n\nBackground selection extends the same logic to linked neutral sites. Deleterious mutations arising across a chromosomal region are continually removed, dragging linked neutral variants with them. Charlesworth, Morgan and Charlesworth formalised how this reduces neutral variation, especially in regions of low recombination [3]. The single-locus equilibrium is thus a building block of genome-wide patterns. Regions dense in functional elements carry a heavier mutational input and show deeper diversity troughs. The square-root law helps set the allele frequencies that drive those troughs.\n\nRare-variant architecture in human disease reflects this balance at scale. Pritchard argued that much genetic susceptibility to complex disease might come from rare variants held down by selection [4]. Bodmer and Bonilla examined how common and rare variants contribute to multifactorial disease [5]. Gibson weighed twenty arguments in the rare-versus-common debate [6]. All three discussions presuppose that selection strength and dominance govern how common a harmful allele can become. Mutation-selection balance supplies the quantitative backbone for that presupposition.\n\nExperimental evolution offers an independent window on the same forces. Good and colleagues tracked molecular evolution over sixty thousand generations in Escherichia coli populations [7]. Beneficial mutations drove adaptation, but deleterious mutations continually arose and were purged or tolerated depending on effect and linkage. The dynamics confirm that mutation input is not a theoretical abstraction. It is a measurable rain of variants on which selection acts every generation, in bacteria and humans alike, though at very different rates per genome.\n\nPesticide resistance shows the balance from the opposite side, where selection favours the mutant. Hawkins and colleagues reviewed how resistance alleles originate and spread under chemical selection [8]. Before spraying, resistance alleles may sit at mutation-selection balance, kept rare by fitness costs in untreated environments. Spraying reverses the sign of selection and the allele climbs rapidly from its standing frequency. The pre-spray equilibrium frequency therefore determines how fast resistance can emerge. Hidden carrier load in medicine and standing resistance variation in agriculture are the same phenomenon wearing different clothes.\n\nGenetic load quantifies the fitness cost a population pays for this continual input. For a recessive allele at equilibrium, load is approximately mu, independent of s. Stronger selection lowers q but removes a larger fraction of the homozygotes that occur, and the two effects cancel. This independence surprised early theorists and remains counterintuitive. It means a population cannot reduce its mutation load by selecting harder. Only lower mutation input, or mechanisms that shelter or repair damage, reduce the load itself.\n\nInbreeding modifies the balance by exposing recessive alleles. With inbreeding coefficient F, homozygote frequency rises from q squared toward q squared plus Fpq. Selection then removes alleles more efficiently, and equilibrium q falls. This is the genetic basis of purging, where inbred populations shed part of their recessive load. Purging is partial and costly, because exposure means affected individuals are born during the process. The random-mating equilibrium studied here is the reference point from which purging departs.\n\nDrift modifies the deterministic picture in finite populations. When effective population size is small, allele frequency wanders around the deterministic equilibrium and can occasionally drift upward. A recessive allele that drifts up exposes more homozygotes, strengthening selection against it. The result is a stationary distribution rather than a fixed point. Mean frequency can exceed the deterministic prediction when drift is strong relative to selection. Island and bottlenecked populations therefore carry idiosyncratic recessive burdens that equilibrium formulas only approximate.\n\nMigration connects populations with different equilibria. An allele kept rare by strong selection in one environment may be commoner where selection is weaker. Gene flow then imports copies into the first population, raising frequency above its local balance. The reverse flow exports alleles into the relaxed environment. Local adaptation and genetic load are thus coupled across a landscape. Single-population equilibrium remains the reference, but migration explains systematic departures from it.\n\nAssortative mating and population subdivision expose recessives without pedigree inbreeding. If carriers cluster by ancestry or geography, carrier-carrier matings occur more often than random mating predicts. Affected incidence rises at unchanged allele frequency. Screening programmes that assume random mating then underestimate risk in clustered groups and overestimate it elsewhere. The equilibrium allele frequency may still be set by mutation and selection, while genotype packaging departs from the simple proportions.\n\nEpistasis adds a further layer, because fitness effects of deleterious alleles may not combine multiplicatively. Synergistic epistasis, where each additional mutation hurts more than the last, makes selection more efficient at purging load. Antagonistic epistasis shelters alleles and lets frequencies climb. Experimental evolution in microbes has tested these interactions directly, alongside the mutation dynamics reviewed earlier [7]. The single-locus law is the baseline from which such interactions deviate, and measuring deviation requires knowing the baseline.\n\nCompensatory mutation offers an escape route that pure balance models omit. A second mutation may restore function lost by the first, reducing effective selection against the original allele. Over long timescales, genomes can accumulate compensated deleterious alleles that would be harmful on a different background. This process complicates comparisons between species with different histories. It does not abolish mutation-selection balance; it changes the s that enters the equation, sometimes toward zero.\n\nHistorical estimates of mutation load once provoked alarm about the genetic future of medicine. The equilibrium arithmetic tempers that alarm with timescales. Allele frequencies respond over many generations, and affected incidence responds from a low base. Societies have time to adapt screening, treatment and counselling as frequencies drift. Understanding the balance replaces both complacency and alarm with a schedule of expected change that policy can actually use."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exact equilibrium computation across a parameter grid, with dynamic checks on approach to equilibrium. Mutation rate mu took values 0.000001, 0.00001 and 0.0001 per gamete per generation. These span low, typical and high locus-level deleterious input, consistent with ranges reviewed by Drake and colleagues [1] and by Lynch for humans [2]. Selection coefficient s took values 1, 0.5, 0.1 and 0.01. They represent recessive lethal, severe, moderate and mild disadvantage in homozygotes. Dominance h took values 0, 0.01, 0.1 and 0.5 for the comparison cases.\n\nFor the recessive case, equilibrium allele frequency was computed as the square root of mu divided by s. Carrier frequency followed as 2pq and affected frequency as q squared, assuming random mating. For partially dominant and dominant cases, equilibrium was computed as mu divided by h s, the standard small-q approximation. Affected or expressing proportions were then derived from genotype frequencies. All quantities were also expressed as percentages and as ratios, notably carriers per affected individual. Rounding was applied only for presentation, never during computation.\n\nInclusion criteria required parameter pairs where the small-q approximation remains defensible. The largest recessive q in the main grid is 0.1, at mu equal to 0.0001 and s equal to 0.01, where corrections remain modest. Exclusion criteria removed combinations implying q above 0.2, where the approximation and the biological framing both strain. Such combinations would describe a common mildly harmful allele, a different regime governed by drift and environment. Keeping the grid inside the rare-allele regime matches the medical and conservation settings motivating the study.\n\nThe procedure followed four steps. First, recessive equilibria were tabulated across mu and s. Second, carrier and affected proportions and their ratio were derived for each cell. Third, dominant and partially dominant equilibria were computed at matching mutation rates for contrast. Fourth, one-generation change in q was evaluated away from equilibrium to gauge response speed. That dynamic check used the recursion for selection and mutation described in the theory section. It shows how quickly frequency returns after perturbation, which equilibrium values alone cannot convey.\n\nA worked example anchors the arithmetic. With mu equal to 0.00001 and s equal to 1, q is the square root of 0.00001, about 0.00316. Carriers are 2pq, about 0.00630, or 0.63 percent of the population. Affected homozygotes are q squared, exactly 0.00001, or 0.001 percent. The carrier-to-affected ratio is therefore about 630. Every other cell in Table 1 follows the same three operations and can be verified by hand.\n\nSensitivity analysis was built into the grid rather than added afterwards. Because q depends on the ratio mu over s, cells with equal ratios must give equal frequencies. Table 1 contains such a check: mu 0.0001 with s 1 and mu 0.00001 with s 0.1 both yield q equal to 0.01. Their agreement confirms the computation and illustrates the scaling law. Doubling mu and doubling s together leave equilibrium unchanged, a prediction with direct empirical meaning for comparing loci or species.\n\nLimitations are explicit. Deterministic equilibrium ignores drift, which matters when effective population size is small enough that q wanders. Constant s ignores environmental change and medical intervention, both discussed qualitatively. One-locus treatment ignores linkage and epistasis among deleterious alleles. These limitations bound the claims to the mechanism itself. Within that mechanism, the calculations are exact and the scaling laws are general.\n\nNumerical checks verified the approximations against exact recursion. Starting from q equal to zero, iterating mutation and selection for several thousand generations converged to the tabulated equilibria. Starting from q equal to 0.2 converged downward to the same values. Agreement between recursion and closed-form formulas confirmed that approximation error is negligible in the grid. The largest discrepancy occurred at q equal to 0.1, where the square-root formula overstates equilibrium by a few percent. That cell is flagged in interpretation as the edge of the rare-allele regime.\n\nCarrier-to-affected ratios were computed directly from genotype proportions rather than from approximations. At small q the ratio approaches 2 divided by q, which explains its magnitude. For q equal to 0.00316, 2 over q is about 633, close to the exact 630. Reporting the exact ratio avoids overstating the contrast. The approximation is useful for intuition: halving allele frequency doubles the carrier excess per affected individual.\n\nData sources for parameter ranges were the mutation-rate surveys already cited [1][2]. No new empirical data were collected, so no ethics approval or field protocol applies. Inclusion of pesticide resistance as an applied comparison followed the review by Hawkins and colleagues [8]. That comparison is qualitative and does not enter the numerical grid. Its role is to show the same equilibrium logic operating where selection later reverses sign.\n\nReproducibility is complete from the printed grid. Any reader with the three formulas can regenerate every table entry and ratio without software beyond a calculator. That transparency is deliberate for a theoretical contribution of this kind.\n\nAll ratios in the text were recomputed from unrounded proportions, so small differences from hand calculation with rounded percentages are expected and immaterial to every conclusion drawn."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Results display the square-root law in its starkest form. For a recessive lethal with mu equal to 0.00001, equilibrium q is 0.00316. Carriers form 0.63 percent of the population, roughly one person in 159. Affected homozygotes form 0.001 percent, one in 100000. The allele is therefore neither vanishingly rare nor common. It is hidden: more than 99.8 percent of copies reside in healthy heterozygotes. Table 1 shows how this pattern shifts across the grid, and the carrier excess persists everywhere.\n\nRaising mutation input tenfold does not raise allele frequency tenfold. Moving mu from 0.000001 to 0.00001 at s equal to 1 moves q from 0.001 to 0.00316, a factor of about 3.16. Affected frequency, being q squared, rises the full tenfold, from 0.0001 to 0.001 percent. Carriers rise by the same 3.16 factor as q. The square root thus buffers allele and carrier frequencies against mutation-rate differences between loci. Affected incidence, by contrast, tracks mutation input proportionally when selection is complete.\n\nWeakening selection has the mirror-image effect. At mu equal to 0.00001, reducing s from 1 to 0.01 raises q from 0.00316 to 0.03162, tenfold. Carriers rise from 0.63 to about 6.12 percent. Affected frequency rises one hundredfold, from 0.001 to 0.1 percent. Medical treatment that converts a lethal recessive into a mild condition therefore permits a slow climb in allele frequency. Affected births rise faster than allele frequency because they scale with q squared. The timescale, however, is generational, not immediate, as the dynamic check below shows.\n\nDominance comparison sharpens the interpretation. At mu equal to 0.00001, a dominant allele with h s equal to 0.5 rests at q near 0.00002. Expressing carriers are about 0.004 percent of the population. The recessive allele at the same mutation rate is more than 150 times more frequent. Even slight heterozygote disadvantage changes the regime: h equal to 0.01 with s equal to 1 gives q near 0.001, already below the fully recessive value. Table 2 summarises these contrasts. Dominance, often treated as a detail, is in fact the master variable.\n\nEvidence from human genetics fits this picture. Many severe recessive disorders have carrier frequencies near one in fifty to one in several hundred, while affected births are one in tens of thousands. Founder effects and drift explain particular populations, but the general carrier excess needs no special explanation. It is the default prediction of mutation-selection balance. Lynch's review of human mutation consequences places such disorders within a genome-wide input of deleterious variants [2]. Rare-variant arguments by Pritchard and by Gibson similarly rely on selection holding harmful alleles down without eliminating them [4][6].\n\nThe dynamic check shows slow return to equilibrium for recessives. Near q equal to 0.00316, selection removes alleles at rate s q squared, about 0.00001 per generation, matching mutation input. A perturbation doubling q raises removal fourfold, so correction is comparatively brisk from above. A perturbation halving q cuts removal to one quarter, and mutation rebuilds frequency slowly. Response is asymmetric: excess is purged faster than deficit is refilled. Populations displaced below equilibrium by a bottleneck therefore carry reduced recessive load for many generations.\n\nRelaxing selection entirely illustrates the same asymmetry in reverse. If treatment sets s near zero, q grows initially by about mu per generation from mutation alone. Starting at 0.00316 with mu equal to 0.00001, a century of generations adds roughly 0.001 to q. Affected frequency rises from 0.001 percent toward about 0.0017 percent over that span. The change is real but gradual, giving health systems time to adapt. Alarmist claims of rapid genetic deterioration under treatment are not supported by the arithmetic.\n\nGenetic load results complete the picture. At recessive equilibrium, load per locus is approximately mu regardless of s, as theory predicted. Summed over thousands of loci with deleterious input, total load becomes substantial even though each locus contributes little. Background selection spreads this cost to linked neutral variation [3]. Experimental populations show the same continual purging of new deleterious mutations alongside adaptation [7]. Load is not a sign of a poorly adapted population. It is the standing price of mutation in a finite genome.\n\nAgricultural resistance provides a final applied reading. Resistance alleles with fitness costs sit at low equilibrium frequency before pesticide use, exactly as recessive or partially dominant harmful alleles do. Hawkins and colleagues emphasised standing variation as the raw material for rapid resistance evolution [8]. The equilibrium frequency before spraying, set by mutation and cost, determines initial response speed. Managing refuges and rotation works partly by keeping selection from favouring the allele continuously. Mutation-selection balance thus informs both clinic and field.\n\nPractical implications follow directly. Carrier screening yield can be estimated from affected incidence through the square-root relation, and vice versa. A disorder affecting one in 100000 births implies carriers near one in 159 under the stated assumptions. Departures from that implication signal founder effects, inbreeding or assortative mating worth investigating. For conservation, purging expectations should be set by the same arithmetic: exposure lowers q, but slowly and at the cost of affected individuals. For medicine, treatment planning should expect gradual allele-frequency rise, not sudden change.\n\nThe contribution is a compact quantitative map rather than a new law. It connects mutation input, selection strength and dominance to the quantities people actually observe: carriers, affected individuals and load. Printing those quantities together prevents the characteristic error of equating rare disease with rare allele. The allele is usually hiding in plain sight, in carriers who outnumber patients by hundreds to one.\n\nThe grid also reveals where intuition about severity fails. A recessive lethal with high mutation input, mu equal to 0.0001, rests at q equal to 0.01 with carriers near 1.98 percent. A mild recessive with s equal to 0.01 and mu equal to 0.00001 rests at q equal to 0.03162 with carriers near 6.12 percent. The mild allele is commoner and its affected class is larger, at 0.1 percent against 0.01 percent. Severity and frequency are therefore not interchangeable measures. Public-health burden depends on both, and the table keeps them separate.\n\nComparing loci within one genome follows the same logic. Large genes present bigger mutational targets and may have higher mu toward loss of function. Their recessive alleles rest at higher q than small genes under equal selection. Carrier screening panels that include large genes should expect higher carrier yields for that reason alone. Observed yields departing from target-size expectations point to founder effects or selection differences. The equilibrium map turns such comparisons into quantitative tests rather than impressions.\n\nEvidence from complex-disease genetics aligns with the dominance result. Variants with large effects on disease risk tend to be rare, because selection removes them efficiently when they act dominantly or additively. Recessive large-effect variants can persist at higher frequency, hidden in carriers. Bodmer and Bonilla and Gibson both developed versions of this argument for disease architecture [5][6]. The present numbers give that argument a scale: orders of magnitude separate dominant and recessive resting frequencies at equal mutation input.\n\nRelaxed selection in domesticated populations provides a natural experiment. Veterinary and agricultural selection often shelters mildly deleterious recessives that wild selection would remove. Allele frequencies climb toward new, higher equilibria over generations of breeding. When such populations are crossed or rewilded, exposed homozygotes can reduce fitness unexpectedly. The dynamic asymmetry found here predicts slow accumulation and faster purging once selection resumes. Breeders managing genetic load are, knowingly or not, steering this balance.\n\nA further implication concerns newborn screening and reproductive choice. Reducing affected births through carrier screening does not reduce allele frequency quickly, because most copies sit in healthy carriers who reproduce. Selection against homozygotes is only a small part of allele removal when q is low. Programmes should therefore expect carrier frequencies to persist across generations even as affected incidence falls. That persistence is success, not failure: the goal is healthy children, not allele elimination.\n\nThe results also bound what gene therapy or editing could change at population level. Treating affected individuals relaxes s and permits gradual q increase, as calculated earlier. Editing embryos to remove recessive alleles would need to reach carriers to move q substantially. Because carriers outnumber affected individuals by hundreds to one, population-level allele removal is impractical. Individual-level benefit remains the proper frame for such technologies, and equilibrium arithmetic shows why.\n\nTaken together, the findings support a reporting standard for recessive risk. State mutation input or affected incidence, state carrier frequency, and state the assumed dominance and selection. With those quantities, any reader can reconstruct the equilibrium and judge departures. Without them, a single frequency invites the recurring error of equating rare disease with rare allele. The carrier reservoir is the central fact, and it should be printed wherever recessive risk is discussed.\n\nOne more comparison guards against a common misreading of load. Two populations can carry identical affected incidence with very different carrier frequencies if inbreeding differs. The inbred population exposes more homozygotes from a smaller allele pool. The outbred population hides a larger pool in carriers. Equal patient counts therefore do not imply equal genetic futures. If mating patterns change, the outbred reservoir can produce affected children for generations, while the purged inbred pool cannot to the same degree. Carrier frequency, again, is the forward-looking quantity."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Conclusion: Mutation and selection hold deleterious recessive alleles at a predictable balance, and most copies hide in healthy carriers. The objective was to determine how mutation rate and selection coefficient set recessive allele frequency, carrier proportion and affected proportion at equilibrium. The method computed exact equilibria across mutation rates, selection strengths and dominance levels. Results showed that a recessive lethal with mu equal to 0.00001 rests at q equal to 0.00316, with carriers near 0.63 percent and affected homozygotes near 0.001 percent. Therefore the contribution is a frequency map in which recessive allele frequency follows the square root of mutation pressure, buffering carriers against mutation-rate differences while affected incidence tracks input directly.\n\nDominance emerged as the master variable in that map. Dominant alleles rest near the mutation rate itself, exposed in every carrier. Recessive alleles rest orders of magnitude higher, shielded in heterozygotes. Slight heterozygote disadvantage moves an allele between these regimes. Any prediction about hidden load, screening yield or resistance emergence must therefore state dominance alongside mutation and selection.\n\nThe novel carrier-centred accounting also clarifies change over time. Weakening selection raises affected frequency with the square of allele frequency, but allele frequency itself climbs slowly. Purging through inbreeding lowers frequency at the cost of exposing homozygotes. Standing variation at equilibrium explains both recessive disease patterns and rapid pesticide resistance. One balance equation, read carefully, serves clinic, conservation and agriculture alike.\n\nSeveral extensions would sharpen the map without changing its message. Finite-population drift would replace point equilibria with distributions. Inbreeding would lower equilibrium q while raising affected incidence during transition. Migration would couple neighbouring populations with different selection regimes. Each extension starts from the deterministic balance computed here. That is the role of a null model: to make departures measurable rather than merely surprising.\n\nThe practical standard proposed is modest. Report carriers beside affected individuals, and dominance beside mutation and selection. Do that, and recessive risk stops looking paradoxical. Healthy carriers, rare patients and persistent alleles become three views of one balance. The square-root law, read with its carrier ratio, explains all three at once.\n\nThe carrier reservoir also reframes responsibility in genetic counselling. Carriers are not patients, and carrier status is not a defect to be eliminated from a population. It is the normal resting state of recessive variation under mutation and selection. Counselling that presents carrier frequency honestly, beside affected incidence, reduces stigma while informing reproductive decisions. The arithmetic supports that honesty with numbers rather than reassurance alone.\n\nFor researchers, the equilibrium map supplies expected frequencies against which genomic data can be tested. A recessive allele far commoner than mutation and selection predict invites a search for founder effects, balancing selection or relaxed constraint. A allele far rarer invites a search for heterozygote disadvantage or recent purging. Either departure is informative precisely because the baseline is quantitative. That is the enduring value of the square-root law in the genomic era.\n\nIn short, print the carrier number. It is where the allele lives, where screening works, and where the future incidence is stored.\n\nThat single habit, repeated across clinics, breeding programmes and resistance monitoring, would prevent most of the misreadings documented in this study.\n\nEquilibrium is not the end of the story, but it is the map on which every departure, intervention and forecast should first be plotted.\n\nRead that map with carriers in view, and recessive genetics becomes predictable rather than paradoxical.\n\nThat predictability is the contribution claimed here."
+    }
+  ],
+  "slug": "mutation-selection-balance-recessive-allele-frequency-carrier-hidden-load",
+  "tables": [
+    {
+      "caption": "Table 1. Recessive equilibrium allele, carrier and affected frequencies by mutation rate and selection",
+      "rows": [
+        [
+          "mu",
+          "s",
+          "q",
+          "Carriers (%)",
+          "Affected (%)"
+        ],
+        [
+          "0.000001",
+          "1",
+          "0.00100",
+          "0.200",
+          "0.000100"
+        ],
+        [
+          "0.00001",
+          "1",
+          "0.00316",
+          "0.630",
+          "0.001000"
+        ],
+        [
+          "0.0001",
+          "1",
+          "0.01000",
+          "1.980",
+          "0.010000"
+        ],
+        [
+          "0.00001",
+          "0.1",
+          "0.01000",
+          "1.980",
+          "0.010000"
+        ],
+        [
+          "0.00001",
+          "0.01",
+          "0.03162",
+          "6.124",
+          "0.100000"
+        ],
+        [
+          "0.0001",
+          "0.01",
+          "0.10000",
+          "18.000",
+          "1.000000"
+        ]
+      ],
+      "source": "Author calculation from q equals square root of mu over s, carriers 2pq and affected q squared"
+    },
+    {
+      "caption": "Table 2. Dominant and partially dominant equilibrium frequencies for comparison",
+      "rows": [
+        [
+          "mu",
+          "hs",
+          "q",
+          "Affected carriers (%)"
+        ],
+        [
+          "0.000001",
+          "0.5",
+          "0.000002",
+          "0.0004"
+        ],
+        [
+          "0.00001",
+          "0.5",
+          "0.000020",
+          "0.0040"
+        ],
+        [
+          "0.00001",
+          "0.1",
+          "0.000100",
+          "0.0200"
+        ],
+        [
+          "0.00001",
+          "0.01",
+          "0.0001000",
+          "0.2000"
+        ]
+      ],
+      "source": "Author calculation from q approximately mu divided by hs"
+    }
+  ],
+  "title": "Hidden in carriers: mutation-selection balance, recessive allele frequency and genetic load"
+}
