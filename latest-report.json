@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "kingman-coalescent-time-most-recent-common-ancestor-sample-size",
-      "title": "Ancestry in reverse: Kingman coalescent, time to most recent common ancestor and sample size",
+      "slug": "moran-process-fixation-probability-selection-drift-population-size",
+      "title": "One mutant against drift: Moran process fixation probability, selection strength and population size",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "research",
@@ -10,20 +10,20 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-29T02:50:00Z",
       "published_long": "29 December 2026, 02:50 UTC (GMT)",
-      "abstract": "Objective: This study determines how time to the most recent common ancestor and total branch length grow with sample size under the Kingman coalescent, and why adding samples adds mutations faster than it adds depth. Method: Expected waiting times for each number of ancestral lineages were summed exactly for sample sizes from 2 to 100 in a diploid population of effective size 10000, with total branch length computed from harmonic numbers. Results: Expected time to the most recent common ancestor rose from 20000 generations for two lineages to 36000 for ten and only 39600 for one hundred, approaching a limit of 40000. Total branch length, by contrast, rose from 4.00 to 20.71 effective-size units over the same range. Conclusion: The contribution is a clear separation of genealogical depth from genealogical length. Sample size mainly adds recent branches where mutations can occur, while the deepest ancestry is dominated by the final two lineages, so diversity, dating and demographic inference must not be read from sample size alone.",
+      "abstract": "Objective: This study determines how fixation probability in the Moran process depends jointly on population size and fitness ratio, and why a beneficial mutant usually still disappears. Method: The exact fixation formula for a single mutant was evaluated across population sizes from 10 to 1000 and fitness ratios from 0.99 to 1.10, comparing each result with neutral expectation. Results: At fitness ratio 1.01, fixation rose from 0.1045 at size 10 to 0.0099 at size 1000, while neutral probability fell from 0.1000 to 0.0010. At ratio 1.10 and size 100, fixation was 0.0909, nine times neutral yet still below one in ten. Conclusion: The contribution is a scale-aware reading of Moran fixation. Selection strength cannot be judged without population size, absolute probability cannot be judged from fold-change over neutrality, and large populations protect advantageous mutants from drift while exposing deleterious mutants to efficient removal in every comparison reported here without exception.",
       "keywords": [
-        "Kingman coalescent",
-        "most recent common ancestor",
-        "genealogy",
-        "effective population size",
-        "branch length",
-        "population genetics"
+        "Moran process",
+        "fixation probability",
+        "genetic drift",
+        "selection coefficient",
+        "finite population",
+        "evolutionary dynamics"
       ],
-      "code": "3mIEqUWwuIj2"
+      "code": "a3J7Dk4P6aN9"
     },
     {
-      "slug": "lander-waterman-sequencing-coverage-poisson-gaps-contig-length",
-      "title": "How much sequencing is enough: Lander-Waterman coverage, Poisson gaps and contig length",
+      "slug": "nicholson-bailey-host-parasitoid-oscillation-aggregation-stability",
+      "title": "Oscillation or persistence: Nicholson-Bailey host-parasitoid dynamics, aggregation and stability",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "research",
@@ -31,58 +31,66 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-29T02:50:00Z",
       "published_long": "29 December 2026, 02:50 UTC (GMT)",
-      "abstract": "Objective: This study determines how sequencing coverage controls uncovered genome fraction, low-depth bases and expected gaps in the Lander-Waterman model. Method: Exact Poisson calculations were performed for coverage from onefold to thirtyfold, illustrating a three gigabase genome and one hundred fifty base reads, with probability of depth below three reads and expected island approximation. Results: Uncovered fraction fell from 36.79 percent at onefold coverage to 4.98 percent at threefold, 0.67 percent at fivefold and 0.0045 percent at tenfold. Probability of depth below three fell from 12.47 percent at fivefold to 0.28 percent at tenfold and near zero at twentyfold. Conclusion: The contribution is a clear separation of mean coverage, depth distribution, uncovered fraction and assembly gaps. Sequencing design must state genome size, read length, coverage, depth distribution, bias and assembly goal together, because average coverage alone hides Poisson gaps, low-depth regions and systematic bias across the genome being sequenced for assembly or variant detection.",
+      "abstract": "Objective: This study determines why the Nicholson-Bailey host-parasitoid model oscillates unstably, and how aggregation of parasitoid attack can stabilise coexistence. Method: Exact equilibria were computed for host growth factor two and searching efficiency 0.10, trajectories were iterated from stated initial densities, and May aggregation equilibria were evaluated across aggregation parameter values from 0.2 to 5. Results: Nicholson-Bailey equilibrium was 13.86 hosts and 6.93 parasitoids, yet iteration from 20 hosts and 5 parasitoids produced widening oscillations, reaching 66.77 hosts by generation ten after near-collapse of parasitoids. Aggregation raised equilibrium densities, to 30.00 hosts and 15.00 parasitoids at aggregation parameter 0.5, and stability required aggregation parameter below one, equivalent to squared coefficient of variation above one. Conclusion: The contribution is a clear separation of equilibrium existence from stability. Host-parasitoid persistence depends on heterogeneity of risk, refuge, density dependence and spatial structure, so a calculated equilibrium without stability analysis cannot predict whether biological control or natural coexistence will endure.",
       "keywords": [
-        "Lander-Waterman model",
-        "sequencing coverage",
-        "Poisson distribution",
-        "genome assembly",
-        "contig length",
-        "shotgun sequencing"
+        "Nicholson-Bailey model",
+        "host-parasitoid",
+        "aggregation",
+        "stability",
+        "biological control",
+        "population oscillations"
       ],
-      "code": "kXMoCidBxhBQ"
-    },
-    {
-      "slug": "monod-chemostat-washout-dilution-rate-substrate-limited-growth",
-      "title": "The pump sets the growth rate: Monod chemostat, washout and substrate-limited growth",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:50:00Z",
-      "published_long": "29 December 2026, 02:50 UTC (GMT)",
-      "abstract": "Objective: This study determines how dilution rate controls steady-state substrate, biomass and productivity in a Monod chemostat, and where washout begins. Method: Exact steady-state formulas were evaluated for maximum growth rate 0.80 per hour, half-saturation constant 0.20 grams per litre, feed substrate 5.0 grams per litre and yield 0.50, across dilution rates from 0.05 to 0.75 per hour and feed concentrations from 0.5 to 10 grams per litre. Results: Residual substrate rose from 0.013 to 3.000 grams per litre as dilution increased, biomass fell from 2.493 to 1.000 grams per litre, and productivity peaked near dilution 0.64 per hour at about 1.344 grams per litre per hour. Critical dilution for washout was 0.769 per hour, below maximum growth rate because feed substrate is finite. Conclusion: The contribution is a clear separation of growth rate, biomass concentration and productivity in continuous culture. The pump sets growth rate at steady state, feed concentration sets biomass capacity, and operating near washout trades productivity against fragility, so chemostat design must state all three quantities together.",
-      "keywords": [
-        "Monod model",
-        "chemostat",
-        "dilution rate",
-        "washout",
-        "substrate limitation",
-        "continuous culture"
-      ],
-      "code": "IwwxefxyTehS"
+      "code": "2U9nD9Z8hY5P"
     }
   ],
   "rejected": [
     {
-      "file": "biology-selection-adaptation-university-classrooms-curriculum-and-progression-993.json",
+      "file": "physalia-physalis-colonial-zooids-wind-drift-strandings.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'velella-by-the-wind-sailor-surface-drift' title 'Velella by-the-wind sailors, sails and surface drift strandings' (title word overlap 43%/23%, must be under 40%; shared words: ['drift', 'strandings', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-selection-adaptation-university-classrooms-curriculum-and-progression-993 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: physalia-physalis-colonial-zooids-wind-drift-strandings | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'velella-by-the-wind-sailor-surface-drift' title 'Velella by-the-wind sailors, sails and surface drift strandings' (title word overlap 43%/23%, must be under 40%; shared words: ['drift', 'strandings', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "physarum-polycephalum-slime-mould-networks-flow-memory.json",
+      "reasons": [
+        "theme already published or too similar to published 'slime-molds-networks-foraging-and-adaptation' title 'Living Networks Without Brains: Foraging, Memory and Adaptation in Physarum and Dictyostelium Slime Molds' (title word overlap 44%/25%, must be under 40%; shared words: ['memory', 'networks', 'physarum', 'slime']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'physarum-slime-mould-network-route-optimisation' title 'Physarum slime mould networks seeking short routes between oat morsels' (title word overlap 44%/27%, must be under 40%; shared words: ['mould', 'networks', 'physarum', 'slime']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'physarum-polycephalum-slime-mould-network-optimisation' title 'Physarum polycephalum slime mould builds efficient networks without a brain' (title word overlap 56%/38%, must be under 40%; shared words: ['mould', 'networks', 'physarum', 'polycephalum', 'slime']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: physarum-polycephalum-slime-mould-networks-flow-memory | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'slime-molds-networks-foraging-and-adaptation' title 'Living Networks Without Brains: Foraging, Memory and Adaptation in Physarum and Dictyostelium Slime Molds' (title word overlap 44%/25%, must be under 40%; shared words: ['memory', 'networks', 'physarum', 'slime']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'physarum-slime-mould-network-route-optimisation' title 'Physarum slime mould networks seeking short routes between oat morsels' (title word overlap 44%/27%, must be under 40%; shared words: ['mould', 'networks', 'physarum', 'slime']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'physarum-polycephalum-slime-mould-network-optimisation' title 'Physarum polycephalum slime mould builds efficient networks without a brain' (title word overlap 56%/38%, must be under 40%; shared words: ['mould', 'networks', 'physarum', 'polycephalum', 'slime']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "piezo1-mechanosensitive-channel-erythrocyte-volume-lymphatic-valves.json",
+      "reasons": [
+        "theme already published or too similar to published 'insect-metamorphosis-hormonal-control' title 'Insect Metamorphosis and Hormonal Control of Development' (title word overlap 40%/17%, must be under 40%; shared words: ['control', 'development']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: piezo1-mechanosensitive-channel-erythrocyte-volume-lymphatic-valves | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'insect-metamorphosis-hormonal-control' title 'Insect Metamorphosis and Hormonal Control of Development' (title word overlap 40%/17%, must be under 40%; shared words: ['control', 'development']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "pileated-woodpecker-deadwood-excavation-forest-cavities.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pileated-woodpecker-deadwood-excavation-forest-cavities | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "pinus-longaeva-bristlecone-pine-tree-rings-millennial-climate.json",
+      "reasons": [
+        "theme already published or too similar to published 'bristlecone-pine-pinus-longaeva-millennial-growth-rings' title 'Bristlecone Pines Record Millennia of Climate in Narrow Annual Growth Rings' (title word overlap 56%/38%, must be under 40%; shared words: ['bristlecone', 'climate', 'narrow', 'pines', 'rings']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pinus-longaeva-bristlecone-pine-tree-rings-millennial-climate | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'bristlecone-pine-pinus-longaeva-millennial-growth-rings' title 'Bristlecone Pines Record Millennia of Climate in Narrow Annual Growth Rings' (title word overlap 56%/38%, must be under 40%; shared words: ['bristlecone', 'climate', 'narrow', 'pines', 'rings']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 183890,
+  "batch_inbox_bytes": 347290,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3mIEqUWwuIj2",
-    "Dragonfly-kXMoCidBxhBQ",
-    "Dragonfly-IwwxefxyTehS"
+    "Dragonfly-a3J7Dk4P6aN9",
+    "Dragonfly-2U9nD9Z8hY5P"
   ]
 }
