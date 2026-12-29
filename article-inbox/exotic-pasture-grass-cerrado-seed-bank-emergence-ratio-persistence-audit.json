@@ -1,0 +1,315 @@
+{
+  "abstract": "The objective of this article is to audit how an exotic pasture grass seed bank in the cerrado can keep outnumbering native emergence after adult plants are removed. The method is a theoretical ledger for a declared invented composite square metre, with stated initial viable seeds, germination fractions, death fractions and persistence fractions for exotic and native seed pools. Every value can be recalculated by hand, and sensitivity cases test fresh seed rain, one fire depletion, mulch-delayed germination and native seed addition. The results show an initial emergence ratio of eight exotic seedlings to one native seedling, falling only to about three to one by the fifth year, even though the two seed banks approach numerical parity. Fresh exotic seed rain creates a high equilibrium bank, while mulch delays emergence yet preserves more seeds for later years. The conclusion is that adult removal alone is an incomplete restoration verdict in invaded cerrado. Managers should report the emergence ratio, bank persistence and seed rain together, because a shrinking bank can still produce a strongly exotic seedling layer for several seasons.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real cerrado site, species or restoration project.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Emergence in year t = seed bank in year t x germination fraction",
+    "Seed bank in year t + 1 = seed bank in year t x persistence fraction",
+    "Persistence fraction = 1 - germination fraction - death fraction; exotic: 1 - 0.30 - 0.15 = 0.55",
+    "Emergence ratio = exotic emergence / native emergence; year one: 720.00 / 90.00 = 8.00",
+    "Native share (%) = 100 x native emergence / total emergence; year five: 100 x 21.61 / 87.49 = 24.7",
+    "Seed bank half-life (years) = ln(0.5) / ln(persistence); exotic: ln(0.5) / ln(0.55) = 1.16 years",
+    "Equilibrium bank with seed rain = annual seed rain / (1 - persistence); exotic: 300 / 0.45 = 666.67 seeds"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "exotic pasture grass",
+    "cerrado",
+    "soil seed bank",
+    "native emergence",
+    "seed persistence",
+    "biological invasion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:33:35Z",
+  "references": [
+    {
+      "authors": "Pivello, Vânia Regina; Shida, Cláudia Nagako; Meirelles, Sérgio Tadeu",
+      "database": "springer",
+      "source": "Biodiversity and Conservation",
+      "source_site": "link.springer.com",
+      "title": "Alien grasses in Brazilian savannas: a threat to the biodiversity",
+      "url": "https://doi.org/10.1023/A:1008933305857",
+      "year": 1999
+    },
+    {
+      "authors": "Rossi, Rafael Drumond; Martins, Carlos Romero; Viana, Pedro Lage; Rodrigues, Evandro Luís; Figueira, José Eugênio Côrtes",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "scielo.br",
+      "title": "Impact of invasion by molasses grass (Melinis minutiflora P. Beauv.) on native species and on fires in areas of campo-cerrado in Brazil",
+      "url": "https://doi.org/10.1590/0102-33062014abb3390",
+      "year": 2014
+    },
+    {
+      "authors": "Xavier, Rafael O.; Christianini, Alexander V.; Pegler, Gabriela; Leite, Marcelo Boccia; Silva-Matos, Dalva M.",
+      "database": "pubmed",
+      "source": "Oecologia",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Distinctive seed dispersal and seed bank patterns of invasive African grasses favour their invasion in a neotropical savanna",
+      "url": "https://doi.org/10.1007/s00442-021-04904-z",
+      "year": 2021
+    },
+    {
+      "authors": "Assis, Geissianny B.; Pilon, Natashi A. L.; Siqueira, Marinez F.; Durigan, Giselda",
+      "database": "wiley",
+      "source": "Restoration Ecology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Effectiveness and costs of invasive species control using different techniques to restore cerrado grasslands",
+      "url": "https://doi.org/10.1111/rec.13219",
+      "year": 2021
+    },
+    {
+      "authors": "D'Antonio, Carla M.; Vitousek, Peter M.",
+      "database": "annual reviews",
+      "source": "Annual Review of Ecology and Systematics",
+      "source_site": "annualreviews.org",
+      "title": "Biological invasions by exotic grasses, the grass/fire cycle, and global change",
+      "url": "https://doi.org/10.1146/annurev.es.23.110192.000431",
+      "year": 1992
+    },
+    {
+      "authors": "Thompson, Ken; Grime, J. Philip",
+      "database": "wiley",
+      "source": "Journal of Ecology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Seasonal variation in the seed banks of herbaceous species in ten contrasting habitats",
+      "url": "https://doi.org/10.2307/2259220",
+      "year": 1979
+    },
+    {
+      "authors": "Hoffmann, William A.; Lucatelli, Verusca M. P. C.; Silva, Franciane J.; Azeuedo, Isaac N. C.; Marinho, Marcelo da S.; Albuquerque, Ana Maria S.; Lopes, Apoena de O.; Moreira, Silvana P.",
+      "database": "wiley",
+      "source": "Diversity and Distributions",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Impact of the invasive alien grass Melinis minutiflora at the savanna-forest ecotone in the Brazilian Cerrado",
+      "url": "https://doi.org/10.1111/j.1366-9516.2004.00063.x",
+      "year": 2004
+    },
+    {
+      "authors": "Gorgone-Barbosa, Elizabeth; Daibes, Luís Felipe; Novaes, Rafael B.; Pivello, Vânia Regina; Fidelis, Alessandra",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "scielo.br",
+      "title": "Fire cues and germination of invasive and native grasses in the Cerrado",
+      "url": "https://doi.org/10.1590/0102-33062019abb0337",
+      "year": 2020
+    },
+    {
+      "authors": "Silva, Raíssa R. P.; Vieira, Daniel L. M.",
+      "database": "wiley",
+      "source": "Applied Vegetation Science",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Direct seeding of 16 Brazilian savanna trees: responses to seed burial, mulching and an invasive grass",
+      "url": "https://doi.org/10.1111/avsc.12305",
+      "year": 2017
+    },
+    {
+      "authors": "Souza, Cristiele dos Santos; Marins, Gabriel; Camargo, Isabela Fernanda L. G.; Lima, Larissa Boaz de; Gomes, Anabele Stefânia; Borghetti, Fabian",
+      "database": "pubmed",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Allelopathic hypotheses revisited: the interactions between native and exotic species in the Brazilian savanna",
+      "url": "https://doi.org/10.1590/0001-3765202520240252",
+      "year": 2025
+    },
+    {
+      "authors": "Xavier, Rafael O.; Alday, Josu G.; Marrs, Rob H.; Matos, Dalva M. S.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Biology",
+      "source_site": "scielo.br",
+      "title": "The role of Pteridium arachnoideum (Kaulf) on the seed bank of the endangered Brazilian Cerrado",
+      "url": "https://doi.org/10.1590/1519-6984.21814",
+      "year": 2016
+    },
+    {
+      "authors": "Gorgone-Barbosa, Elizabeth; Pivello, Vânia R.; Baeza, M. Jaime; Fidelis, Alessandra",
+      "database": "scielo",
+      "source": "Acta Botanica Brasilica",
+      "source_site": "scielo.br",
+      "title": "Disturbance as a factor in breaking dormancy and enhancing invasiveness of African grasses in a Neotropical Savanna",
+      "url": "https://doi.org/10.1590/0102-33062015abb0317",
+      "year": 2016
+    },
+    {
+      "authors": "Medeiros, Natália F.; Fernandes, Geraldo Wilson; Rabello, Ananza Mara; Bahia, Thaíse O.; Solar, Ricardo R. C.",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "scielo.br",
+      "title": "Can our current knowledge and practice allow ecological restoration in the Cerrado?",
+      "url": "https://doi.org/10.1590/0001-3765202120200665",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pasture grass can disappear from view and still rule a site. Cattle may leave, fences may fall, and adult tussocks may be cut. Under the soil surface, however, thousands of viable seeds can remain. Those seeds carry the memory of the pasture into the restoration years. They germinate when rain, light and temperature align. Native cerrado plants must then compete with a crowd that was planted by history.\n\nAfrican forage grasses were introduced into Brazil for livestock production. Several of them escaped pastures and invaded native savanna vegetation. Pivello and colleagues warned early that alien grasses threatened cerrado biodiversity [1]. Their warning concerned visible plants, cover and dominance above ground. The present audit extends that warning below ground. It asks what the buried seed bank does after the visible invader is removed.\n\nMolasses grass illustrates the scale of the problem in campo-cerrado. Rossi and colleagues found higher biomass where this exotic grass invaded [2]. Native monocot biomass fell as molasses grass biomass rose. Eudicot richness and abundance also declined in invaded areas. Such results describe an established invasion, not its aftermath. Restoration begins precisely where that description ends. The adult layer is removed, yet the seed layer remains.\n\nSeed rain and seed banks differ between invasive and native grasses. Xavier and colleagues compared vegetation, seed rain and seed banks in cerrado sites [3]. In savannas, invasive grasses were at least as abundant as natives below ground. Melinis minutiflora also showed a comparatively persistent seed bank there. Dispersal timing differed between invasive and native grasses as well. Those differences mean that one clearing event cannot reset the system.\n\nControl studies confirm that the seed bank needs explicit attention. Assis and colleagues tested fire, herbicides and hoeing against Urochloa decumbens [4]. Most treatments reduced invasive cover to below five percent within two years. Only hoeing recovered both native cover and native richness well. Fire alone failed as a cover treatment, yet depleted the invasive seed bank. That contrast is the seed of this article. Cover success and bank success are different verdicts.\n\nThe problem addressed here is therefore a measurement problem. A project can report exotic cover near zero after treatment. The same project may still face exotic seedlings every rainy season. If reports omit the bank, the public verdict sounds final. If reports include the bank, the verdict becomes a schedule. The schedule states how many seasons of follow-up remain necessary.\n\nThis article makes a specific contribution to that measurement debate. It separates three quantities that are often blurred together. The first quantity is the viable seed bank per square metre. The second quantity is the seedlings emerging from that bank each year. The third quantity is the ratio between exotic and native emergence. A new approach follows from keeping those quantities apart. Persistence of the bank and dominance of emergence can move at different speeds.\n\nThe central claim is deliberately narrow and testable. Even when an exotic bank shrinks faster than a native bank, exotic emergence can stay dominant for years. Two mechanisms produce that lag in the ledger. The exotic pool starts much larger than the native pool. It also germinates at a higher fraction each year. Faster shrinkage therefore coexists with continued numerical dominance above ground.\n\nA declared invented composite square metre carries the arithmetic. No real pasture, reserve or restoration plot is described. Initial seed numbers and annual fractions are stated openly. Readers can replace any value and repeat the calculation. Literature supplies the mechanisms and the ecological caution. Invented numbers supply only a transparent teaching scenario.\n\nThe cerrado context matters for interpreting the result. This biome combines strong rainfall seasonality with frequent fire. Native herbs, shrubs and trees evolved under that regime. Exotic pasture grasses exploit open ground, disturbance and added fertility. Restoration in such a landscape is rarely a single intervention. It is a sequence of removals, plantings, burns and returns.\n\nThree questions organise the audit that follows. How long does exotic emergence stay above native emergence after removal? Which sensitivity case changes that duration most strongly? What should a manager report so that success is not overstated? The answers come from simple equations, not from hidden simulation. Simplicity is a virtue here, because every assumption stays visible.\n\nThe argument also protects native seed banks from romantic exaggeration. A native bank is not automatically a ready-made savanna. Its seeds may be few, dormant, old or poorly matched to the site. Emergence is only the first filter in recruitment. Survival through drought, herbivory and competition comes later. Counting emerged seedlings is necessary, yet still insufficient.\n\nEqually, an exotic bank is not an unstoppable fate. Banks deplete when germination and death exceed new seed input. Preventing seed set is therefore a powerful long-term lever. Each season without fresh exotic rain lowers the starting point. The ledger shows how quickly that lever works under stated fractions. It also shows why patience must be budgeted, not assumed.\n\nA school reader can grasp the core idea without any mathematics. Imagine two jars of seeds buried under one square metre of soil. The exotic jar is larger and opens faster each rainy season. The native jar is smaller and opens more slowly. Even if the exotic jar empties proportionally faster, its seedlings can dominate for years. That simple image explains why clearing adults is only the first chapter.\n\nThe image also clarifies responsibility after a restoration contract ends. Whoever promises recovery must say how long the buried jars will keep opening. A promise without a duration is marketing, not ecology. A duration with stated fractions can be checked, challenged and revised. That checkability protects landowners, funders and native species alike. It also protects honest practitioners from impossible expectations.\n\nBrazilian savanna restoration increasingly works at landscape scale. Corridors, reserves and private lands form a mosaic of seed sources. An exotic bank inside one plot interacts with pasture outside the fence. Wind and animals do not respect project boundaries. The audit therefore treats the plot and its neighbourhood together. Isolation is an assumption that must be earned by buffer management."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Biological invasion by exotic grasses is a feedback process, not a single arrival. D'Antonio and Vitousek described how exotic grasses can alter fire regimes [5]. More continuous fine fuel can make fires more frequent or extensive. Those fires then favour grasses that resprout or germinate quickly. Woody native plants may lose ground under the new regime. The feedback can persist after the original planting motive disappears.\n\nIn the cerrado, that general feedback meets a fire-adapted flora. Native species tolerate fire, yet tolerance has limits and timings. An exotic grass layer changes fuel amount, continuity and seasonality. It also changes shade, litter and soil moisture near the surface. Seedlings experience those changes at their most vulnerable stage. A few centimetres of height can decide survival in the first dry season.\n\nSeed bank theory begins with a distinction between transient and persistent banks. Thompson and Grime classified seed banks by seasonal presence and persistence [6]. Transient seeds remain viable in soil for less than about one year. Persistent seeds survive beyond one year and buffer unpredictable disturbance. That distinction matters because removal dates interact with bank type. A transient bank can be exhausted by one well-timed season. A persistent bank demands a multi-year plan.\n\nPersistence is a balance of exits, not a fixed label. Seeds leave the bank by germinating, dying, decaying or being eaten. Seeds enter through seed rain, burial and movement in soil. Dormancy spreads germination across seasons instead of concentrating it. That spreading can look like failure in year one. In reality, it may be insurance against a bad year. Auditing persistence therefore requires fractions, not adjectives.\n\nEmergence adds another filter between bank and vegetation. A viable seed may stay dormant under litter or deep soil. Another seed may germinate and die before reaching the surface. Light, temperature fluctuation and moisture cues shape those outcomes. Species differ in seed size, coat thickness and dormancy depth. Equal banks can consequently produce unequal seedling layers. The emergence ratio captures that inequality in one number.\n\nField evidence from the cerrado supports each part of this framework. Hoffmann and colleagues documented molasses grass impacts at a savanna-forest ecotone [7]. The invader was associated with altered vegetation structure there. Such ecotones matter because forest and savanna species meet at edges. An exotic grass carpet can narrow the doorway between the two formations. Recruitment then fails before adult competition even begins.\n\nGermination speed is a further advantage for some invaders. Gorgone-Barbosa and colleagues tested fire cues on invasive and native grasses [8]. Heat and smoke did not stimulate germination in their experiment. Invasive grasses nevertheless tended to germinate faster than native grasses. Faster emergence can pre-empt light and surface moisture. In a short rainy window, a few days may matter greatly.\n\nDirect seeding studies show the same contest from the restoration side. Silva and Vieira sowed sixteen native cerrado tree species experimentally [9]. Straw mulch strongly reduced emergence of the invasive Urochloa decumbens. Mulch also raised soil moisture for native seedlings. Some native species grew faster where the invader was suppressed. The lesson is that emergence can be managed, not merely observed.\n\nChemical interactions may add a quieter layer of suppression. Souza and colleagues revisited allelopathic interactions in the Brazilian savanna [10]. An exotic Andropogon inhibited initial growth of all target species tested. A native Andropogon inhibited the exotic molasses grass in return. Allelopathy is not needed to explain the ledger result here. It could, however, widen the gap between emergence and establishment.\n\nSeed limitation links the bank to the surrounding landscape. A site surrounded by pasture receives exotic seed rain every year. A site beside intact cerrado receives more native propagules. Distance, wind, animals and machinery all move seeds. Fence lines and roads often act as invasion corridors. Local bank depletion can therefore be undone by neighbourhood supply. Any audit that ignores seed rain is geographically naive.\n\nNative recovery also depends on which growth forms are missing. Grasses, forbs, shrubs and trees recruit on different timescales. A bank rich in native grasses may still lack woody species. Conversely, planted trees may survive while the herb layer stays exotic. Restoration targets should name the layer being judged. A single percentage for native cover hides that structure.\n\nThe theoretical expectation is now clear enough to formalise. Exotic dominance after removal should decline only as fast as bank depletion and emergence fractions allow. Fresh seed rain should slow or stop that decline. Interventions that raise exotic germination without seed set should deplete the bank faster. Interventions that merely delay germination should postpone, not erase, emergence. Native seed addition should improve the ratio immediately, at a cost.\n\nThese expectations also define what would falsify the audit claim. If exotic and native banks start equal, dominance should vanish quickly. If exotic germination fractions are lower, emergence may favour natives sooner. If native seed rain is large, the ratio should improve faster. The ledger makes those conditions explicit instead of hiding them. That explicitness is the theoretical value of a simple model.\n\nPriority effects give the emergence ratio its ecological bite. Early seedlings capture light before later seedlings unfold leaves. Their roots reach surface moisture while neighbours are still germinating. A numerical majority can thus become a size majority quickly. Size then converts into shade, litter and eventually seed production. The ratio at emergence is an early measure of that cascade.\n\nDormancy complicates any simple race metaphor, however. Some native seeds wait for specific cues that exotic seeds ignore. Waiting can be adaptive where rains are unreliable. It can also surrender the first flush to a faster invader. Theory therefore predicts context dependence, not universal exotic victory. Soil, season and species identity decide how strong the lag becomes.\n\nBelowground buds add a parallel bank that seeds alone cannot describe. Many cerrado herbs resprout from underground organs after fire. That bud bank can restore native cover even when seed emergence is poor. Exotic grasses may also persist through tillers and stolons. A complete site audit would count buds, seeds and vegetative fragments. The present ledger isolates seeds so that one mechanism stays legible.\n\nNutrient legacies form another theoretical pathway worth separating. Pasture fertilisation can leave phosphorus and nitrogen enriched soil. Exotic grasses often exploit enriched soil faster than natives. Native cerrado plants evolved in poor, acidic, aluminium-rich soils. Added fertility can therefore tilt competition after adult removal. Seed ratios measured on enriched soil may look worse than bank ratios predict."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field experiment. No soil was sampled and no seedlings were counted. The composite square metre is declared invented from the start. Its values are teaching assumptions chosen for clear arithmetic. They are not estimates for any named species or place. Literature mechanisms justify the structure, not the exact numbers.\n\nTwo seed pools occupy the same square metre after adult removal. The exotic pasture grass pool starts with 2400 viable seeds. The native pool starts with 600 viable seeds. That four-to-one starting ratio represents a heavily invaded site. It is an assumption to be challenged, not a measurement. Sensitivity cases later test whether conclusions survive changed inputs.\n\nEach year, seeds leave each pool through three routes. A germination fraction produces emerged seedlings in that season. A death fraction removes seeds through decay, predation or fatal germination. The remaining fraction persists in the bank for the next year. The three fractions sum to one for each pool. No seed is created inside the baseline ledger.\n\nThe exotic pool germinates at 0.30 per year. Its death fraction is 0.15 per year. Its persistence fraction is therefore 0.55 per year. The native pool germinates at 0.15 per year. Its death fraction is also 0.15 per year. Its persistence fraction is therefore 0.70 per year.\n\nThose fractions encode two deliberate contrasts. The exotic pool starts larger and germinates faster. The native pool starts smaller and persists longer. This pairing creates the lag examined in the article. It also mirrors qualitative findings on dispersal and persistence differences [3]. Exact fractions remain invented and must not be quoted as data.\n\nEmergence in a year equals bank size multiplied by germination fraction. The next bank equals current bank multiplied by persistence fraction. The emergence ratio divides exotic emergence by native emergence. Native share divides native emergence by total emergence. Half-life divides the logarithm of one half by the logarithm of persistence. Those five operations generate every baseline result.\n\nThe baseline assumes no fresh seed rain after adult removal. That assumption represents perfect prevention of exotic seed set. It also represents no native seed addition or immigration. Real sites rarely satisfy either condition for long. Sensitivity cases therefore relax the assumption in four directions. Each case changes one feature while holding the others fixed.\n\nThe first sensitivity case adds fresh seed rain every year. Exotic rain adds 300 viable seeds per square metre annually. Native rain adds 60 viable seeds per square metre annually. Equilibrium bank size then equals rain divided by one minus persistence. This case represents a site embedded in pasture surroundings. It tests whether local depletion can survive neighbourhood supply.\n\nThe second sensitivity case applies one fire depletion before year one. The exotic bank falls by forty percent in that event. That percentage echoes the seed bank depletion reported by Assis and colleagues [4]. The native bank is left unchanged in this declared scenario. Real fire effects would vary by species, depth and season. The case isolates the value of a single strong depletion.\n\nThe third sensitivity case applies mulch that halves exotic germination. Exotic germination falls from 0.30 to 0.15 under mulch. Seeds that do not germinate are assumed to persist instead. Exotic persistence therefore rises from 0.55 to 0.70. This follows the emergence suppression observed under straw mulch [9]. The case tests delay against depletion over five years.\n\nThe fourth sensitivity case adds native seeds at the start. One variant adds 600 native seeds, doubling the native bank. Another variant adds 1800 native seeds, quadrupling that bank. Exotic values stay at baseline in both variants. This case represents direct seeding or hay transfer. It tests how much native supply must change the ratio.\n\nSeed bank sampling in real projects would need replication and depth control. Xavier and colleagues showed that invaded seed banks can mislead simple expectations [11]. Richness and abundance did not differ simply between invaded and uninvaded areas there. Composition and identity mattered more than totals alone. The ledger therefore tracks exotic and native pools separately. A combined total would hide the very ratio under audit.\n\nDisturbance cues also belong in a realistic reading of the fractions. Gorgone-Barbosa and colleagues found temperature fluctuation broke dormancy in invasive grasses [12]. Bare soil after clearing can thus trigger a germination flush. That flush is dangerous if seedlings set seed. It is useful if seedlings are killed before reproduction. Management timing decides which outcome occurs.\n\nAll calculations use rounded presentation but unrounded intermediate values. Seed counts are expected values, so fractions of a seed can appear. Ratios are rounded to two decimal places in tables. Percentages are rounded to one decimal place. A reader with a pocket calculator can reproduce each line. That reproducibility is the method's main quality claim.\n\nA worked example shows how a reader can audit one table line. Start with the exotic bank of 1320 seeds in year two. Multiply by germination 0.30 to obtain 396 emerged seedlings. Multiply the same bank by persistence 0.55 to obtain 726 seeds for year three. Repeat the native calculation with 420, 0.15 and 0.70. Division of 396 by 63 then gives the ratio 6.29.\n\nUncertainty is handled by scenario contrast rather than by error bars. Invented fractions have no sampling distribution to report. Pretending otherwise would create false statistical confidence. Scenarios instead ask which management lever changes the outcome. That question is the one a restoration planner actually faces. Field measurement can later replace scenarios with confidence intervals.\n\nThe ledger also assumes seedlings do not reproduce within the same year. That assumption matches a management regime that kills flushes before seed set. If exotic seedlings mature and shed seed, rain resumes immediately. The equilibrium case then becomes the relevant forecast. Timing of follow-up visits is therefore part of the method. A visit after seed shed is a different intervention from a visit before it.\n\nThe protocol can be summarised as a short sequence of steps. First, selection of the two pools follows one criterion: origin, exotic or native. Second, each annual step applies germination, death and persistence fractions to the sample square metre. Third, analysis compares emergence, bank size and native share across years. Source selection for mechanisms followed the same discipline, favouring cerrado studies over generic invasion claims. Inclusion required a clear link to seed banks, germination or grass control. Exclusion removed studies that reported cover alone without a recruitment pathway. That review procedure keeps the ledger tied to evidence while its numbers stay declared and invented."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline ledger delivers its first result immediately. In year one, exotic emergence equals 2400 multiplied by 0.30, giving 720 seedlings. Native emergence equals 600 multiplied by 0.15, giving 90 seedlings. The emergence ratio is therefore eight to one. Native seedlings form only 11.1 percent of total emergence. Adult removal has changed the canopy, not the seedling majority.\n\nYear two softens the ratio without reversing it. The exotic bank falls to 1320 viable seeds per square metre. The native bank falls more slowly, to 420 seeds. Exotic emergence is 396 seedlings against 63 native seedlings. The ratio declines to 6.29 to one. Native share rises only to 13.7 percent of emergence.\n\nBy year three, the bank ratio and emergence ratio visibly separate. Banks stand at 726 exotic and 294 native seeds. That bank ratio is about 2.47 to one. Emergence, however, is 217.80 exotic against 44.10 native seedlings. The emergence ratio remains 4.94 to one. Germination fraction doubles the apparent dominance of the exotic pool.\n\nYear four continues the same pattern at lower densities. The exotic bank reaches 399.30 seeds per square metre. The native bank reaches 205.80 seeds per square metre. Emergence is 119.79 exotic and 30.87 native seedlings. Native share finally passes one fifth, at 20.5 percent. A manager visiting only in year four might celebrate progress. The seedling layer is still nearly four fifths exotic.\n\nYear five brings the banks close to numerical parity. Exotic seeds number 219.62 per square metre at the start. Native seeds number 144.06 per square metre at the start. Emergence is 65.88 exotic against 21.61 native seedlings. The ratio is 3.05 to one, not parity. Native share reaches 24.7 percent, still below one quarter.\n\nCumulative emergence tells the restoration story even more starkly. Across five years, exotic emergence totals about 1519.47 seedlings per square metre. Native emergence totals about 249.58 seedlings per square metre. The cumulative ratio is roughly 6.09 to one. Early years dominate that total because banks start largest. Preventing seed set in year one therefore matters disproportionately.\n\nHalf-life calculations explain why the exotic bank shrinks faster. With persistence 0.55, the exotic half-life is about 1.16 years. With persistence 0.70, the native half-life is about 1.94 years. Faster exotic shrinkage sounds like good news. It is good news for the bank, yet not immediate news for emergence. Starting size and germination speed delay the visible benefit.\n\nThe crossover point arrives later than intuition suggests. At the start of year six, banks are 120.79 exotic and 100.84 native seeds. Emergence that year is 36.24 exotic and 15.13 native seedlings. The ratio is still 2.40 to one. Only after further depletion does native persistence dominate. A five-year project can therefore end before emergence parity.\n\nFresh seed rain changes the verdict from delay to equilibrium. With exotic rain of 300 seeds yearly, the exotic bank equilibrates near 666.67 seeds. Annual exotic emergence then stabilises near 200 seedlings. Native rain of 60 seeds yearly equilibrates near 200 banked seeds. Annual native emergence stabilises near 30 seedlings. The long-run ratio settles near 6.67 to one. Neighbourhood pasture supply can thus cancel local depletion entirely.\n\nThat equilibrium result carries a direct management implication. Treating only the restoration plot is insufficient beside seed sources. Buffer strips, roadside control and neighbouring pasture management matter. Preventing seed set in the surrounding matrix protects the plot. Without that protection, follow-up becomes permanent rather than transitional. Budgets should state which of those two futures is being bought.\n\nOne fire depletion helps, but does not finish the task. Reducing the exotic bank by forty percent leaves 1440 seeds. Year-one exotic emergence falls from 720 to 432 seedlings. The ratio against 90 native seedlings improves to 4.80 to one. Five-year cumulative exotic emergence falls to about 911.68 seedlings. Fire is therefore a useful complement, matching the control literature [4]. It is not a substitute for preventing later seed rain.\n\nMulch produces the most instructive trade-off in the ledger. Halving exotic germination cuts year-one emergence to 360 seedlings. The ratio improves immediately to four to one. Yet ungerminated seeds persist, so the bank stays larger. After five years, 403.37 exotic seeds remain under mulch. The baseline leaves only 120.79 exotic seeds after five years. Mulch buys native seedlings time while preserving future risk.\n\nThat trade-off should not be read as an argument against mulch. Silva and Vieira showed mulch can strongly suppress invasive emergence [9]. Native trees may need exactly that early window to establish. The audit point is about reporting duration honestly. Mulch shifts emergence into later years unless follow-up continues. Removing mulch and walking away invites a delayed flush.\n\nNative seed addition improves the ratio from the other side. Adding 600 native seeds doubles the native bank to 1200. Year-one native emergence rises to 180 seedlings. The ratio improves from eight to four to one. Adding 1800 native seeds raises native emergence to 360 seedlings. The ratio then improves to two to one. Supply-side restoration works arithmetically, provided seeds are viable and suitable.\n\nCost and availability decide whether that arithmetic is practical. Native cerrado seed is often scarce, seasonal and species-specific. Medeiros and colleagues found restoration knowledge and practice still uneven in the cerrado [13]. Reference ecosystems and growth-form proportions are frequently neglected. Adding bulk seed without composition targets could recreate a simplified layer. The ratio must therefore be reported by species group, not only in total.\n\nComposition is the ledger's main limitation, and it is serious. Two pools cannot represent hundreds of cerrado species. Some natives persist below ground as buds rather than seeds. Resprouting shrubs may recover without any seed emergence. Some exotic grasses also spread vegetatively from stolons or rhizomes. A seed-only audit undercounts both recovery routes and invasion routes.\n\nDepth structure is a second limitation worth naming. Seeds near the surface germinate or die quickly. Deeper seeds may persist until soil disturbance lifts them. Hoeing can deplete surface seeds while exposing deeper ones. Assis and colleagues found hoeing best for native cover and richness [4]. That result suggests disturbance can help natives when timed well. It also warns that one bank average hides vertical structure.\n\nSeasonality is a third limitation of annual fractions. Cerrado rain arrives in pulses, not as a smooth annual dose. A false start to the rains can kill emerged seedlings. A late rain can favour fast germinators over slow ones. Gorgone-Barbosa and colleagues showed invasive grasses often germinate faster [8]. Annual ratios therefore summarise several risky monthly contests. Field monitoring should sample within the rainy season, not only after it.\n\nAllelopathy and litter chemistry could widen or narrow these ratios. Souza and colleagues found exotic litter inhibited target species growth [10]. Such effects act after emergence, during early establishment. A seedling counted in the ratio may still fail to recruit. Conversely, native litter may suppress the invader in some mixtures. Emergence ratio is an early-warning indicator, not a final census.\n\nThe strongest practical reading combines all sensitivity cases. Prevent exotic seed rain first, because equilibrium defeats depletion. Use fire or hoeing to deplete the bank where appropriate. Use mulch to protect native establishment during the vulnerable window. Add native seeds where the native bank is demonstrably poor. Then monitor emergence ratio each rainy season until natives dominate.\n\nA reporting standard follows from that combined reading. Projects should state initial exotic and native bank estimates separately. They should state annual emergence by origin, not only total cover. They should state whether seed rain was prevented in buffers. They should state the year when native emergence is expected to lead. Those four statements convert optimism into an auditable schedule.\n\nThe ledger also reframes what failure means in year two. A flush of exotic seedlings after clearing is not proof that clearing failed. It may be the bank depleting exactly as expected. Failure is allowing that flush to set seed. Success is killing or suppressing it before reproduction. That distinction protects good projects from premature abandonment.\n\nEqually, early native cover is not proof that the bank is beaten. Planted or resprouting natives can mask a persistent exotic bank. When planting stops or drought opens gaps, the bank answers. Long-term monitoring must therefore outlast the planting ceremony. The relevant finish line is native-led emergence without repeated rescue.\n\nA threshold reading makes the schedule easier to communicate. Native share passes ten percent immediately, yet stays below twenty-five percent for five years. It crosses one quarter only in year six, reaching 29.4 percent. A target of native-led emergence lies beyond the six-year table. Extending the same fractions, parity arrives only after roughly a decade. That extension is arithmetic, not a promise about any real site.\n\nThe decade scale should change how projects are financed. Short grants can fund clearing, planting and first follow-up. They rarely fund ten rainy seasons of monitoring and spot control. Yet the bank operates on the longer clock regardless of funding cycles. Handover plans must therefore name who watches the flushes later. Unfunded vigilance is the hidden subsidy behind many success stories.\n\nSpot control economics follow from declining emergence density. Year-one exotic emergence of 720 seedlings demands broad treatment. Year-five emergence of about 66 seedlings allows targeted removal. Labour per hectare should fall as the bank depletes. That decline rewards persistence with cheaper later seasons. Abandoning the site early forfeits the cheap years and risks reseeding.\n\nNative planting interacts with the ratio in a way tables cannot show. Planted seedlings arrive with size, roots and sometimes protection. They bypass the emergence filter that banked natives must pass. A planted cohort can therefore lead the canopy while emergence stays exotic. Both facts can be true at once without contradiction. Reports should separate planted survival from spontaneous native recruitment.\n\nHerbivory can also rewrite the meaning of an emergence count. Cattle, insects or native herbivores may prefer one origin over another. Selective grazing could suppress exotic seedlings or destroy native ones. Fencing decisions thus belong inside the interpretation of ratios. A ratio measured inside an exclosure may not travel outside it. Context must accompany every reported number.\n\nClimate variability adds a final caution to the annual ledger. A drought year may kill most emerged seedlings of both origins. A wet year may produce an exceptional exotic flush. Averages hide those extremes, yet extremes shape recruitment. Managers should record rainfall beside emergence each season. Without that pairing, a lucky year can masquerade as a technique."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The bank beneath an exotic pasture grass layer decides the restoration schedule. In the declared composite ledger, exotic emergence starts at eight to one. Five years of depletion reduce that ratio only to about three to one. The banks approach parity sooner than the seedling layer does. That lag is the central result of this audit.\n\nThree numbers should travel together in every restoration report. Bank size shows how much invasion memory remains underground. Emergence ratio shows who is winning the current rainy season. Seed rain shows whether depletion will continue or stall. Reporting only adult cover hides all three dynamics. A site can look restored while its bank still votes exotic.\n\nThe contribution of this article is a transparent way to keep those numbers apart. The new approach is deliberately simple, so assumptions stay visible. Managers can replace invented fractions with site measurements. They can then recalculate the expected year of native-led emergence. Simplicity here is not naivety; it is auditability.\n\nSensitivity cases rank the available levers clearly. Preventing fresh exotic seed rain matters most, because rain creates equilibrium. Fire depletion and native seed addition improve the ratio substantially. Mulch protects early native establishment while delaying bank exhaustion. Each lever works on a different term of the same equations. Combined use is therefore stronger than any single technique, as control experiments in cerrado grasslands also suggest [4].\n\nNative recovery remains possible under the ledger, not guaranteed by it. Native persistence eventually overtakes the faster-shrinking exotic bank. That crossover needs years without renewed exotic seed input. It also needs native propagules, suitable microsites and survival through drought. Seed bank arithmetic sets the timetable, not the whole ecology.\n\nFuture field work should measure the fractions this article invents. Burial and retrieval experiments can estimate persistence by species. Emergence trays can separate bank composition from field filters. Buffer seed traps can quantify neighbourhood rain. Those measurements would turn a teaching ledger into a site forecast. Until then, the honest verdict is conditional and scheduled.\n\nRemoving adult exotic grass is the beginning of restoration, not its proof. Proof arrives when native emergence leads, season after season, without rescue. The buried bank must be counted before that proof is claimed. In invaded cerrado, patience is not a virtue added to technique. Patience, budgeted and monitored, is part of the technique itself.\n\nFor teaching, the ledger offers a compact lesson in ecological time. Visible vegetation changes faster than buried propagule pools. Ratios reveal dominance that totals and cover can conceal. Simple fractions can discipline a debate that adjectives leave vague. Students can change one assumption and defend the new schedule. That exercise connects mathematics, biology and land management directly.\n\nThe final recommendation is therefore procedural as much as ecological. Count the bank, count emergence by origin, and stop the rain. Repeat those counts until native seedlings lead without rescue. Only then should a project declare the pasture memory erased. Until that season arrives, restoration is progressing, not finished.\n\nA last distinction protects both science and practice from exaggeration. This article does not claim that every invaded cerrado site needs a decade. Some banks are smaller, some native pools are richer, and some buffers are cleaner. The claim is narrower: duration must be calculated, not assumed. Where fractions are measured, the calculation becomes a forecast. Where fractions are guessed, the calculation exposes the guess. Either way, the buried bank enters the conversation before promises harden. That entry, early and explicit, is the practical change this audit recommends for restoration reporting in the cerrado."
+    }
+  ],
+  "slug": "exotic-pasture-grass-cerrado-seed-bank-emergence-ratio-persistence-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite seed bank ledger for one square metre of invaded cerrado after adult exotic grass removal, with no fresh seed rain. Exotic bank starts at 2400 viable seeds with germination 0.30 and persistence 0.55; native bank starts at 600 viable seeds with germination 0.15 and persistence 0.70. Values are teaching calculations, not measurements of any real site or species.",
+      "rows": [
+        [
+          "Year",
+          "Exotic bank",
+          "Native bank",
+          "Exotic emergence",
+          "Native emergence",
+          "Emergence ratio",
+          "Native share (%)"
+        ],
+        [
+          "1",
+          "2400.00",
+          "600.00",
+          "720.00",
+          "90.00",
+          "8.00",
+          "11.1"
+        ],
+        [
+          "2",
+          "1320.00",
+          "420.00",
+          "396.00",
+          "63.00",
+          "6.29",
+          "13.7"
+        ],
+        [
+          "3",
+          "726.00",
+          "294.00",
+          "217.80",
+          "44.10",
+          "4.94",
+          "16.8"
+        ],
+        [
+          "4",
+          "399.30",
+          "205.80",
+          "119.79",
+          "30.87",
+          "3.88",
+          "20.5"
+        ],
+        [
+          "5",
+          "219.62",
+          "144.06",
+          "65.88",
+          "21.61",
+          "3.05",
+          "24.7"
+        ],
+        [
+          "6",
+          "120.79",
+          "100.84",
+          "36.24",
+          "15.13",
+          "2.40",
+          "29.4"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger. Fresh seed rain adds 300 exotic and 60 native viable seeds yearly; fire depletes the exotic bank by 40 percent once; mulch halves exotic germination and raises exotic persistence to 0.70; native seed addition is applied once at the start. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Case",
+          "Year-one exotic emergence",
+          "Year-one native emergence",
+          "Year-one ratio",
+          "Five-year exotic emergence",
+          "Exotic bank after five years"
+        ],
+        [
+          "Baseline, no seed rain",
+          "720.00",
+          "90.00",
+          "8.00",
+          "1519.47",
+          "120.79"
+        ],
+        [
+          "Fresh seed rain equilibrium",
+          "200.00",
+          "30.00",
+          "6.67",
+          "not applicable",
+          "666.67"
+        ],
+        [
+          "One fire depletion of 40 percent",
+          "432.00",
+          "90.00",
+          "4.80",
+          "911.68",
+          "72.47"
+        ],
+        [
+          "Mulch halves exotic germination",
+          "360.00",
+          "90.00",
+          "4.00",
+          "998.32",
+          "403.37"
+        ],
+        [
+          "Native addition of 600 seeds",
+          "720.00",
+          "180.00",
+          "4.00",
+          "1519.47",
+          "120.79"
+        ],
+        [
+          "Native addition of 1800 seeds",
+          "720.00",
+          "360.00",
+          "2.00",
+          "1519.47",
+          "120.79"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Bank Beneath the Pasture: Exotic Grass Seed Banks, Native Emergence Ratios and Persistence in the Cerrado"
+}
