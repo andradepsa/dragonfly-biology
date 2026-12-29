@@ -1,71 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "woolly-flying-squirrel-himalayan-cliffs-pine-needles-and-three-species-revision",
-      "title": "Cliff roosts, pine needles and three woolly flying squirrel species",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain cliff roosts, pine needles and three woolly flying squirrel species through evidence on pine needles and buds, a thick woolly coat and gliding membrane and forest loss and firewood cutting. The method compares published records, survey evidence and local reports from the Astor valley of Pakistan and the Tibetan plateau margins, applying explicit inclusion criteria and occupancy thinking. Long treated as one rare Himalayan species, woolly flying squirrels were revised in 2021 into three species. They roost in cliff caves, glide at night and eat pine needles, a poor diet few mammals tolerate. Most ranges remain almost unsurveyed. Results show that conifer forest below cliffs quality, cones, bark and lichen availability and control of hunting and poorly known trade jointly shape persistence. Evidence also indicates that roosting in cliff caves by day is a measurable signal for monitoring. The conclusion is therefore practical: protect connected habitat, reduce the main threats and fund repeatable surveys with local partners. This novel synthesis contributes a testable framework for where each of the three species actually occurs. Numbers such as three species recognised in the 2021 revision anchor the discussion in measurable scale.",
-      "keywords": [
-        "woolly flying squirrel",
-        "Eupetaurus",
-        "Himalayan cliffs",
-        "pine needle diet",
-        "squirrel taxonomy"
-      ],
-      "code": "2bzaCtkRKfTH"
-    },
-    {
-      "slug": "xestospongia-muta-giant-barrel-sponge-pumping-filtration",
-      "title": "Xestospongia muta giant barrel sponge: pumping, filtration and reef nutrient retention",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how high-volume pumping and retention of dissolved organic matter shapes survival and wider effects in the giant barrel sponge Xestospongia muta. The method compares mechanistic, ecological and management evidence from Florida, Belize and the wider Caribbean using explicit selection criteria. Studies were coded by pumping rate, barrel diameter, place, season and experimental design. The result shows that choanocyte flagella generating feeding currents buffers stress only within clear environmental thresholds. Evidence that large individuals filter thousands of litres of water daily illustrates the scale of this dependence. Traits including barrel-shaped bodies that can exceed a metre across explain both resilience and sudden vulnerability. Interactions with Synechococcus symbionts and bacterioplankton modify outcomes across sites. Monitoring clearance rate together with water flow gives earlier warning than abundance alone. Therefore, protecting Caribbean fore reefs and deeper reef slopes and managing disease, warming and declining water quality should safeguard water clarity. This conclusion supports mechanism-based monitoring, targeted intervention and long-term comparison across regions and seasons.",
-      "keywords": [
-        "giant barrel sponge",
-        "sponge filtration",
-        "reef nutrients",
-        "choanocytes",
-        "caribbean reefs"
-      ],
-      "code": "xdskpLGwmtxm"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "wyoming-pronghorn-path-migration-bottleneck-highway-crossings.json",
-      "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wyoming-pronghorn-path-migration-bottleneck-highway-crossings | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "yellow-eyed-penguin-forest-nests-hoiho-mainland-decline.json",
-      "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: yellow-eyed-penguin-forest-nests-hoiho-mainland-decline | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 196644,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-2bzaCtkRKfTH",
-    "Dragonfly-xdskpLGwmtxm"
-  ]
+  "code_check": []
 }
