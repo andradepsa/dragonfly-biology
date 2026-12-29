@@ -1,0 +1,266 @@
+{
+  "abstract": "Volcanic sulfur dissolved in rain can feed soil and crops, yet not every deposited kilogram replaces fertilizer. The objective of this article is to audit the fertilizer credit claimed for volcanic sulfur reaching a downwind field. The method is a theoretical ledger for a declared invented composite farm receiving wet deposition, dry deposition and canopy throughfall. Explicit criteria separate background sulfur, volcanic sulfur, first-flush storm losses, plant uptake, soil sulfate retention, leaching and runoff. Results show that thirty kilograms of sulfur per hectare arrive each year in the central case. Only ten kilograms form a defensible fertilizer credit after timing, source and fate corrections. The first three storms deliver forty percent of wet deposition before roots are fully active. Seventy percent of that early pulse leaches below the rooting zone in the model. High sulfate retention in volcanic soil raises the credit, while sandy soil lowers it sharply. The conclusion is that volcanic sulfur in rain and soil deserves a discounted, audited credit rather than a kilogram-for-kilogram substitution. This novel contribution joins first-flush timing, canopy throughfall and acid cost in one transparent account.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every deposition, fate, credit and lime figure is fully derived in the text, tables and equations from the declared model inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; all farm, deposition, fate and demand values are a declared invented composite teaching model.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Total deposition: 18 + 12 = 30 kg S ha-1 yr-1",
+    "Volcanic increment: 30 - 6 = 24 kg S ha-1 yr-1; volcanic share = 24 / 30 = 0.80",
+    "Fate balance: 9 uptake + 7 retention + 11 leaching + 3 runoff = 30 kg S ha-1 yr-1",
+    "Volcanic uptake credit: 9 x 0.80 = 7.2 kg S ha-1 yr-1",
+    "Discounted retained credit: 7 x 0.80 x 0.50 = 2.8 kg S ha-1 yr-1",
+    "Audited fertilizer credit: 7.2 + 2.8 = 10.0 kg S ha-1 yr-1",
+    "First-flush pulse: 18 x 0.40 = 7.2; leached part = 7.2 x 0.70 = 5.04 kg S ha-1",
+    "Acid equivalent: 24,000 g S / 32 g mol-1 = 750 mol S; lime = 750 x 100 g = 75 kg CaCO3 ha-1"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "volcanic sulfur",
+    "sulfur deposition",
+    "canopy throughfall",
+    "first-flush storm",
+    "fertilizer credit",
+    "soil sulfate retention"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:47:49Z",
+  "references": [
+    {
+      "authors": "Martin, E.",
+      "database": "crossref",
+      "source": "Geosciences",
+      "title": "Volcanic plume impact on the atmosphere and climate: O- and S-isotope insight into sulfate aerosol formation",
+      "url": "https://doi.org/10.3390/geosciences8060198",
+      "year": 2018
+    },
+    {
+      "authors": "Delmelle, P.; Stix, J.; Bourque, C. P.-A.; Baxter, P. J.; Garcia-Alvarez, J.; Barquero, J.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology",
+      "title": "Dry deposition and heavy acid loading in the vicinity of Masaya volcano, a major sulfur and chlorine source in Nicaragua",
+      "url": "https://doi.org/10.1021/es000153m",
+      "year": 2001
+    },
+    {
+      "authors": "Lucheta, A. R.; Lambais, M. R.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ciencia do Solo",
+      "title": "Sulfur in agriculture",
+      "url": "https://doi.org/10.1590/S0100-06832012000500001",
+      "year": 2012
+    },
+    {
+      "authors": "Bern, C. R.; Chadwick, O. A.; Kendall, C.; Pribil, M. J.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "title": "Steep spatial gradients of volcanic and marine sulfur in Hawaiian rainfall and ecosystems",
+      "url": "https://doi.org/10.1016/j.scitotenv.2015.02.001",
+      "year": 2015
+    },
+    {
+      "authors": "Aiuppa, A.; Bellomo, S.; Brusca, L.; D'Alessandro, W.; Di Paola, R.; Longo, M.",
+      "database": "springer",
+      "source": "Bulletin of Volcanology",
+      "title": "Major-ion bulk deposition around an active volcano (Mt. Etna, Italy)",
+      "url": "https://doi.org/10.1007/s00445-005-0005-x",
+      "year": 2006
+    },
+    {
+      "authors": "Hawkesford, M. J.; De Kok, L. J.",
+      "database": "wiley",
+      "source": "Plant, Cell and Environment",
+      "title": "Managing sulphur metabolism in plants",
+      "url": "https://doi.org/10.1111/j.1365-3040.2005.01470.x",
+      "year": 2006
+    },
+    {
+      "authors": "Delmelle, P.; Delfosse, T.; Delvaux, B.",
+      "database": "elsevier",
+      "source": "Environmental Pollution",
+      "title": "Sulfate, chloride and fluoride retention in Andosols exposed to volcanic acid emissions",
+      "url": "https://doi.org/10.1016/S0269-7491(03)00196-9",
+      "year": 2003
+    },
+    {
+      "authors": "Cronin, S. J.; Hedley, M. J.; Smith, R. G.; Neall, V. E.",
+      "database": "taylor francis",
+      "source": "New Zealand Journal of Agricultural Research",
+      "title": "Impact of Ruapehu ash fall on soil and pasture nutrient status: October 1995 eruptions",
+      "url": "https://doi.org/10.1080/00288233.1997.9513260",
+      "year": 1997
+    },
+    {
+      "authors": "Pias, O. H. C.; Tiecher, T.; Cherubin, M. R.; Mazurana, M.; Bayer, C.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ciencia do Solo",
+      "title": "Crop yield responses to sulfur fertilization in Brazilian no-till soils: a systematic review",
+      "url": "https://doi.org/10.1590/18069657rbcs20180078",
+      "year": 2019
+    },
+    {
+      "authors": "Ke, P.; Si, G.; Luo, Y.; Cheng, Z.; Yu, Q.; Duan, L.",
+      "database": "crossref",
+      "source": "Forests",
+      "title": "Soil nitrogen and sulfur leaching in a subtropical forest at a transition state under decreasing atmospheric deposition",
+      "url": "https://doi.org/10.3390/f12121798",
+      "year": 2021
+    },
+    {
+      "authors": "Anda, M.; Suparto; Sukarman",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "title": "Characteristics of pristine volcanic materials: beneficial and harmful effects and their management for restoration of agroecosystem",
+      "url": "https://doi.org/10.1016/j.scitotenv.2015.10.157",
+      "year": 2016
+    },
+    {
+      "authors": "Dall'Orsoletta, D. J.; Mumbach, G. L.; Brignoli, F. M.; Gatiboni, L. C.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Engenharia Agricola e Ambiental",
+      "title": "Elemental sulfur recommendation for pH reduction in soils from Southern Brazil",
+      "url": "https://doi.org/10.1590/1807-1929/agriambi.v26n3p212-218",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A volcano exhales sulfur gases whether anyone farms below the plume or not. Rain scrubs part of that sulfur from the air and delivers it to soil. Dry particles and gases also settle on leaves, roofs, pasture and bare ground. The receiving field therefore gains an element that crops genuinely need. Sulfur sits inside cysteine, methionine, enzymes and several defensive compounds. A farmer downwind may reasonably ask whether fertilizer purchases can fall. That practical question hides a harder accounting problem. Deposition is not the same as nutrition, and arrival is not the same as uptake. The problem addressed here is the gap between sulfur deposited and sulfur usefully replacing fertilizer. The central question is how large a fertilizer credit volcanic deposition can honestly support. A second question asks which losses most strongly shrink that credit. Timing, canopy interception, soil retention and leaching all compete for the same atoms. Ignoring those filters turns a real biogeochemical gift into an inflated promise.\n\nVolcanic plumes emit sulfur mainly as sulfur dioxide and hydrogen sulfide. Oxidation in air converts much of that gas into sulfate aerosol and sulfuric acid droplets [1]. Those products travel, dilute, react and eventually return to the surface. Wet deposition arrives dissolved or suspended in rain, fog and snow. Dry deposition arrives as gas uptake and particle settling between storms. Near a persistently degassing volcano, dry fluxes can dominate local acid loading [2]. Farther away, rainfall chemistry often carries the clearest volcanic signal. Neither route guarantees that roots will meet the sulfur at the right moment. A storm before planting may flush sulfate below young roots. A gentle rain during active growth may deliver sulfur almost like fertigation. The same annual total can therefore have very different agricultural value. Annual averages conceal that difference, which is why this audit works seasonally.\n\nSoil sulfur deficiency has become more common in many farming regions. Cleaner industrial air reduced incidental sulfur deposition over large areas. Concentrated nitrogen and phosphorus fertilizers often carry little or no sulfur. Harvests export sulfur in grain, forage, milk and meat every year [3]. Against that background, volcanic deposition looks like a free input. Some volcanic ash falls really have supplied useful sulfur to pasture. Other settings receive so much acid sulfur that vegetation is damaged instead. Benefit and harm are separated by dose, timing, soil buffering and crop sensitivity. A credible account must hold both possibilities without forcing a cheerful verdict. The ledger below therefore charges an acid cost beside the nutrient credit. It also subtracts background sulfur that would have arrived without the volcano. Only the additional, retained and usable fraction earns a fertilizer credit.\n\nCanopy throughfall adds another layer that simple rain gauges miss. Leaves intercept dry deposition during rainless days and weeks. The next storm washes part of that store through the canopy. Throughfall can thus be richer in sulfate than rain falling in the open. Stemflow concentrates a smaller stream along trunks and stems. Litter and bark also exchange ions with passing water. A gauge in a clearing and a gauge under trees measure different deliveries. Neither instrument alone describes what the whole field receives. The audit treats throughfall as a transfer route, never as new sulfur creation. That distinction prevents double counting dry deposition twice. It also explains why the first storm after a dry spell matters so much. Stored sulfate leaves the canopy in a concentrated first flush. Roots, microbes and soil surfaces then face a pulse, not a ration.\n\nThis article makes an original contribution by joining four usually separate accounts. The first account follows sulfur from plume to rain and dry fallout. The second follows canopy storage into throughfall during early storms. The third follows soil sulfate into uptake, retention, leaching and runoff. The fourth converts the surviving fraction into a fertilizer credit and lime cost. The approach is theoretical and uses a declared invented composite farm. No field measurement is claimed for that composite landscape. Every input is stated, and every result can be recomputed by hand. Published studies supply the mechanisms, ranges and warnings behind the model. The novelty lies in the audit rules, not in pretending to discover sulfur chemistry. Those rules can be transferred to real farms once local measurements replace teaching values.\n\nThree cautions frame the whole exercise from the start. First, volcanic deposition also carries chloride, fluoride and acidity in many plumes. A sulfur credit must never be read as a general safety certificate. Second, sulfate retention varies enormously among soil mineralogies. Volcanic Andosols can hold sulfate far more strongly than sandy soils. Third, crop demand sets a ceiling that deposition cannot exceed usefully. Extra sulfur beyond demand may leach, acidify or remain as a soil reserve. It does not keep replacing fertilizer that nobody needed to buy. With those cautions stated, the audit can proceed without exaggeration. The aim is a defensible number, with its discounts visible.\n\nA school-level view of biogeochemical cycles can make sulfur return sound automatic. Diagrams draw an arrow from volcano to cloud, from cloud to rain, and from rain to soil. Arrows rarely show the branch where sulfate slips past roots into drainage. They also rarely show leaves intercepting dry deposition between storms. Students may conclude that whatever falls from the sky feeds the field below. Farmers know that timing can turn the same rain into help or hindrance. A nutrient arriving before planting behaves differently from one arriving during growth. A nutrient stored on a canopy behaves differently from one dissolved in gentle rain. This audit keeps those distinctions visible inside one numerical story. It also connects atmospheric chemistry with the ordinary decision to buy fertilizer. That connection is where the credit either survives scrutiny or collapses. Every discount applied later corresponds to a physical or biological filter. No discount is introduced merely to make the answer look cautious.\n\nThe stakes are modest in kilograms and large in principle. Nutrient credits influence fertilizer orders, soil tests and expectations for yield. A wrong credit repeated across a district becomes a systematic error. It can also distort claims about volcanoes fertilizing surrounding farmland. Popular accounts love the image of ash enriching fields for centuries. That image contains truth, but it compresses very different processes. Ash weathering, gas deposition and rain sulfate operate on separate clocks. This article isolates the rain and dry deposition clock for one year. Doing so makes the fertilizer question answerable with visible arithmetic."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sulfur moves through air, water, soil and living tissue in changing chemical forms. Volcanoes release reduced and oxidized gases from magma and hydrothermal systems. Sulfur dioxide reacts with hydroxyl radicals, ozone, hydrogen peroxide and cloud water. The product is sulfate, the form roots absorb most readily from soil solution. Aerosol sulfate can travel far beyond the visible plume before deposition. Rainout inside clouds and washout below clouds both remove sulfate from air. Isotope studies show that volcanic, marine and sea-salt sulfur mix in rainfall [4]. That mixing warns against crediting every sulfate ion to the volcano. Background subtraction is therefore a scientific duty, not accounting pedantry. A downwind field still receives sea salt, dust, biogenic sulfur and human emissions. Only the increment above a defensible background belongs in a volcanic credit.\n\nBulk deposition collectors around Mount Etna captured strong spatial and temporal variation. Deposition rose with volcanic activity, rainfall patterns and proximity to vents [5]. Such variation undermines any single regional average applied to every farm. Wind direction can make neighbouring valleys receive very different sulfur loads. Altitude changes cloud immersion, fog capture and rainfall amount. A ridge farm may harvest cloud water that a sheltered hollow never sees. Seasonal winds can move the plume away during the growing season. They can also park it over crops precisely when leaves are expanding. Exposure timing matters for both nutrition and leaf injury. Sulfur dioxide entering stomata can help sulfur nutrition at low dose. Higher exposure damages photosynthesis and produces visible leaf lesions. The audit therefore separates soil delivery from direct foliar effects. Foliar uptake is real, but it is not automatically a fertilizer substitute.\n\nOnce sulfate reaches soil, several fates compete within days or weeks. Roots absorb sulfate through regulated high-affinity transporters in root cells [6]. Microbes immobilize some sulfur into organic matter and release it later. Mineral surfaces adsorb sulfate, especially iron and aluminium oxides. Andosols formed from volcanic material often retain anions exceptionally well. Studies downwind of Masaya found sulfate stored in aluminium hydroxy sulfate phases [7]. That storage can protect sulfate from immediate leaching during heavy rain. It can also lock sulfur away from roots for a season or longer. Retention is thus both a savings account and a possible vault. The useful fraction depends on desorption speed during crop demand. A ledger that counts all retained sulfate as available overstates the credit. A ledger that counts none of it understates the value of volcanic soils. The model below credits only half of retained volcanic sulfate in year one.\n\nLeaching is the main leak in humid landscapes with freely draining soil. Sulfate is an anion, so many soils hold it weakly at near-neutral pH. Drainage water carries sulfate downward with calcium, magnesium and potassium. That cation accompaniment links sulfur loss to soil acidification over time. Intense first storms are especially effective at moving stored sulfate. Dry-season accumulation on canopy and soil surfaces meets sudden large water volumes. Preferential flow through cracks and root channels can bypass reactive soil. The pulse may reach drains before roots or microbes can intercept it. Runoff adds a surface route on slopes, compacted tracks and sealed soil. Eroded sediment can carry organic and adsorbed sulfur into streams. Those losses do not make deposition useless, but they cap its value. They also export acidity and nutrients to waterways that farmers may depend on.\n\nAsh fall is a related but distinct delivery route from rain and gas. Ruapehu tephra contained elemental sulfur and soluble sulfate in varying proportions [8]. Pasture sulfur rose after ash fall, and fertilizer needs fell in some areas. Elemental sulfur must oxidize before roots can absorb it as sulfate. Microbes perform that oxidation at rates set by temperature, moisture and particle size. Fine elemental sulfur oxidizes faster and acidifies soil more abruptly. Coarse grains release sulfate slowly, sometimes across several seasons. Rain-borne sulfate needs no such oxidation step before uptake. Dry-deposited sulfur dioxide on wet leaves and soil also converts quickly. The audit therefore treats ash as a comparison case, not as its main input. Mixing ash tonnes with rain kilograms would destroy the clarity of the ledger. Separate routes deserve separate credits, discounts and hazard warnings.\n\nPlant demand provides the final theoretical ceiling for any credit. Crops differ widely in sulfur requirement and in harvest export. Brassicas and legumes generally need more sulfur than cereals. Pasture demand depends on clover content, stocking rate and nitrogen supply. Sulfur and nitrogen nutrition interact because proteins contain both elements. Extra sulfur cannot fix a nitrogen shortage, and extra nitrogen raises sulfur need. Tissue tests and soil sulfate tests help diagnose real deficiency. Yield response trials remain the strongest evidence that sulfur was limiting. Deposition records alone cannot prove that a crop responded. The credit calculated here is therefore an input substitution estimate. It says how much fertilizer sulfur the deposition plausibly replaces. It does not promise a yield increase where sulfur was never limiting. That restraint keeps biogeochemistry from masquerading as agronomic advice.\n\nThroughfall chemistry has its own established logic in forest and crop canopies. Rain passing through leaves gains ions washed from surfaces and leached from tissues. It can also lose ions absorbed by leaves and bark during passage. Net throughfall therefore mixes deposition, canopy exchange and internal cycling. Separating those terms requires open-field collectors beside under-canopy collectors. Stemflow needs separate measurement because its volume is small but concentrated. Litter layers add another exchange surface before water reaches mineral soil. Microbes in litter immobilize and mineralize sulfur during wetting and drying. The first storm after drought often mobilizes a disproportionate solute load. Hydrologists call similar behaviour a first flush in streams and drains. For sulfur accounting, the flush matters because concentration and drainage coincide. High concentration alone would not guarantee loss if soil stored the pulse. Large drainage volume alone would not guarantee loss if concentration stayed low. Loss accelerates when stored sulfate, intense rain and open drainage paths align. That alignment is the central hazard examined in the composite model.\n\nDemand ceilings also vary within a single farm across seasons. A legume-rich pasture phase exports more sulfur than a cereal phase. Cutting forage for hay removes sulfur that grazing would mostly return. Milk and meat export smaller amounts per hectare than harvested forage. Soil organic matter mineralization supplies part of demand in warm seasons. That internal supply reduces the fertilizer gap deposition must fill. Ignoring mineralization would inflate both fertilizer need and deposition credit. The composite demand figure is therefore a net external requirement. It already assumes ordinary internal cycling contributes its share."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent theoretical audit built in explicit steps. Step one defines the composite farm, its area, soil and crop demand. Step two states wet, dry and background deposition as annual inputs. Step three routes canopy storage into throughfall during early storms. Step four partitions deposited sulfur among uptake, retention, leaching and runoff. Step five applies source attribution and demand ceilings to the surviving fraction. Step six converts acidity into an equivalent lime requirement. Step seven tests sensitivity to soil retention, storm timing and deposition level. Each step uses round teaching numbers chosen for checkable arithmetic. The composite is invented and declared as such in every table caption. No reader should mistake its values for measurements from a named volcano. Real application would replace each input with local monitoring data.\n\nThe composite farm covers ten hectares of pasture and forage cropping. It sits downwind of a persistently degassing volcano in a humid climate. Annual rainfall is one thousand two hundred millimetres in the central case. A dry season of four months precedes the main growing season. The soil is a moderately weathered volcanic soil with meaningful sulfate retention. Crop and pasture sulfur demand is twenty kilograms per hectare each year. That demand includes harvest export and unavoidable internal cycling losses. Fertilizer sulfur, if purchased, would be applied in spring as sulfate. The comparison therefore asks what deposition replaces at the right season. Sulfur arriving after harvest earns less credit than sulfur arriving before growth. Sulfur stored safely in soil earns partial credit for the following season. Those timing rules are stated before any result is calculated.\n\nSource selection followed stated inclusion and exclusion criteria. Included sources had to address volcanic sulfur, deposition, soil sulfate or plant uptake. Preference went to peer-reviewed studies with identifiable methods and settings. Reviews were used for mechanisms, while field studies anchored magnitudes. Sources about unrelated sulfur chemistry were excluded from the evidence base. Search terms combined volcano, sulfur deposition, throughfall, soil sulfate and fertilizer. Databases and publisher platforms were checked slowly to avoid duplicate records. Each reference was verified against its title, authors, year and DOI. The sample of twelve references spans field deposition, soil retention and crop response. That breadth matters because the audit crosses atmospheric and agricultural boundaries. A purely atmospheric source list would miss demand ceilings and yield evidence. A purely agronomic list would miss plume behaviour and background mixing [9]. Soil leaching studies were included because storage can leak after inputs change [10].\n\nDeposition inputs were set at eighteen kilograms of sulfur per hectare in rain. Dry deposition adds twelve kilograms per hectare across the same year. Total deposition therefore reaches thirty kilograms per hectare annually. Background deposition without the volcano is set at six kilograms. The volcanic increment is consequently twenty-four kilograms per hectare. That increment is eighty percent of total deposition in the composite. Canopy throughfall is treated as a route for part of dry deposition. It is never added on top of the wet and dry totals. Forty percent of wet deposition arrives in the first three storms. Those storms occur before roots reach full seasonal activity. Seventy percent of that early pulse leaches below the rooting zone. The remaining thirty percent enters soil storage or early uptake.\n\nFate partitioning uses four mutually exclusive destinations for deposited sulfur. Plant uptake receives nine kilograms per hectare in the central case. Soil retention receives seven kilograms in adsorbed and organic pools. Leaching below roots removes eleven kilograms during drainage events. Runoff and erosion remove three kilograms from the field surface. The four fates sum exactly to the thirty kilograms deposited. Source attribution then applies the eighty percent volcanic share to useful fates. Uptake attributable to volcanic sulfur is therefore seven point two kilograms. Retained volcanic sulfur is five point six kilograms before availability discounting. Only half of that retained fraction counts as next-season available credit. The other half remains a longer-term soil reserve in the model. Demand ceiling checks confirm that the credit stays below crop need.\n\nAnalysis compares three accounting rules rather than presenting one magic number. The naive rule credits all thirty kilograms of deposition as fertilizer. The source-corrected rule credits only the twenty-four volcanic kilograms. The audited rule credits uptake plus discounted retained volcanic sulfur. Sensitivity analysis varies leaching, retention, storm share and background level. A high-retention Andosol scenario moves sulfur from leaching into storage. A sandy soil scenario moves sulfur from storage into leaching. A late-storm scenario reduces first-flush loss before root activity. A high-background scenario shrinks the volcanic share of useful fates. Each scenario keeps total deposition and crop demand unchanged unless stated. That discipline isolates which assumption drives the credit. Protocol details, data sources and exclusion rules are reported for reproducibility. The procedure can be repeated with measured throughfall and drainage data.\n\nTwo accounting safeguards deserve emphasis before results are presented. First, throughfall never creates sulfur inside the ledger boundaries. It only moves dry-deposited sulfur from canopy surfaces toward soil. Counting both dry deposition and throughfall as inputs would double count atoms. Second, retained sulfur earns only partial credit in the first year. Full credit would assume instant desorption exactly when crops need sulfate. Zero credit would ignore the real storage capacity of volcanic soils. The half-credit rule is a stated teaching compromise between those extremes. Sensitivity analysis shows how conclusions change when retention assumptions move. Readers who prefer another availability fraction can recompute the credit directly. Transparency about that choice is more valuable than false precision.\n\nThe audit boundary is the field surface and the rooting zone. Sulfur crossing below roots counts as leached for this year. Deeper storage might feed deep-rooted trees in later seasons. That possible recovery earns no credit in the annual farm ledger. Sulfur leaving in runoff counts as lost even if downstream wetlands use it. Boundaries are choices, and stating them prevents hidden disagreements. A catchment audit would draw the boundary differently and credit downstream capture. A multi-year soil audit would track storage until saturation or release. The present boundary matches the fertilizer decision facing one farm."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the contrast between arrival and usable credit. Thirty kilograms of sulfur per hectare arrive in the central case. Twenty-four kilograms are attributable to the volcano after background subtraction. Nine kilograms enter plants from all sources combined during the year. Volcanic sulfur accounts for seven point two kilograms of that uptake. Seven kilograms remain in soil storage from all sources combined. Volcanic sulfur accounts for five point six kilograms of that storage. Half of the stored volcanic fraction earns next-season credit. That discounted storage contribution equals two point eight kilograms. Audited fertilizer credit therefore totals ten kilograms per hectare. The naive claim of thirty kilograms overstates the credit threefold. Even the source-corrected claim of twenty-four kilograms overstates it strongly. Timing and fate, not source alone, create most of the discount.\n\nThe first-flush mechanism explains a large share of the loss. Wet deposition totals eighteen kilograms per hectare across the year. Forty percent arrives in the first three storms after the dry season. That early pulse equals seven point two kilograms per hectare. Roots are sparse, soil is wetting up and drainage pathways reopen. Seventy percent of the pulse leaches below the rooting zone. The leached first-flush amount is five point zero four kilograms. Only two point one six kilograms of the pulse stay within reach. Canopy throughfall intensifies the pulse because dry-season deposits wash off together. Leaves act as collectors during rainless weeks under the plume. The first storm then delivers stored sulfate faster than roots can absorb it. Later storms carry lower concentrations and meet a more active root system. Equal annual totals with different storm timing would earn different credits.\n\nSoil retention decides whether the surviving sulfur becomes a reserve or a loss. In the central case, eleven kilograms leach and seven kilograms remain stored. A high-retention volcanic soil shifts six kilograms from leaching to storage. Storage then reaches thirteen kilograms, while leaching falls to five. Volcanic storage becomes ten point four kilograms after source attribution. Half of that storage earns credit, adding five point two kilograms. Total audited credit rises to twelve point four kilograms per hectare. That result fits evidence that Andosols can retain sulfate strongly [7]. Retention still does not make every stored kilogram immediately available. Desorption, root exploration and microbial turnover govern release timing. A sandy soil scenario moves in the opposite direction. Storage falls to three kilograms and leaching rises to fifteen. Audited credit drops to eight point four kilograms per hectare. Soil mineralogy alone swings the credit by four kilograms.\n\nCrop response evidence supports a ceiling rather than unlimited substitution. Brazilian no-till trials found yield responses only where sulfur was limiting [9]. Soils above a critical sulfate level showed no positive fertilizer response. That finding matters for farms already saturated by volcanic deposition. Extra sulfur there may maintain reserves without replacing any purchase. It may also leach and carry base cations out of the profile. Forest soil studies similarly show sulfur export exceeding input during recovery phases [10]. Stored sulfate from earlier deposition can leak for years after inputs fall. The composite farm could therefore show drainage sulfur above current deposition. That legacy flux would not prove that current deposition is useless. It would show that soil storage has memory and delayed release. Audits must separate current-year credit from legacy leakage in drainage.\n\nAsh and acid costs prevent a one-sided celebration of volcanic sulfur. Fresh volcanic materials can enrich soil while also acidifying and crusting it [11]. Elemental sulfur oxidation releases acidity as sulfate becomes available. Rain-borne sulfuric acid brings protons with the nutrient anion. In the composite, volcanic sulfur totals twenty-four kilograms per hectare. That amount equals seven hundred fifty moles of sulfur per hectare. Full acid expression would yield fifteen hundred moles of protons. Neutralizing that acidity needs about seventy-five kilograms of calcium carbonate. Real soils buffer part of the load through weathering and exchange reactions. Some acidity is also offset by plant sulfate uptake itself. The lime figure is therefore an upper-bound teaching equivalent, not a prescription. Elemental sulfur recommendations for pH reduction show how powerful oxidation can be [12]. A farmer may gain sulfur while slowly spending soil alkalinity.\n\nSensitivity results identify which measurements would most improve a real audit. Background subtraction matters, but fate partitioning matters more. Raising background from six to twelve kilograms halves the volcanic increment. Audited credit would fall from ten to seven point five kilograms. Reducing first-flush leaching from seventy to forty percent saves two point one six kilograms. That saving would raise credit if roots or storage captured the rescued sulfur. Increasing uptake through better timing has a similar direct effect. Throughfall measurement matters because canopy storage concentrates early delivery. Open-field rain gauges alone would miss that concentration mechanism. Drainage lysimeters would test whether leaching assumptions are realistic. Soil sulfate profiles would reveal whether retention is building or saturating. Tissue sulfur and yield strips would test whether credit becomes response. Each measurement replaces one teaching assumption with local evidence.\n\nManagement implications follow from the discounted credit, not from deposition alone. A farmer in the composite could reduce fertilizer sulfur by ten kilograms. Removing all twenty kilograms of planned fertilizer would risk deficiency. Keeping full fertilizer despite deposition would waste money and add leaching. Split application after early storms would match supply to root demand better. Soil testing before spring would show whether stored sulfate survived winter drainage. Lime planning should track pH and exchangeable aluminium, not sulfur alone. Shelterbelts and canopy cover change throughfall distribution across paddocks. Bare soil before first storms raises runoff and erosion losses. Cover crops could capture first-flush sulfate in living tissue. Their roots would hold sulfur until grazing or incorporation returns it. That biological capture may be cheaper than replacing leached fertilizer later.\n\nThe audit also clarifies what volcanic deposition cannot do. It cannot supply nitrogen, phosphorus, potassium or water on demand. It cannot arrive in a chosen week like a fertilizer truck. It cannot avoid accompanying acidity, chloride or fluoride exposure. It cannot guarantee safety for livestock drinking ash-contaminated water. It cannot replace soil testing where deficiency or toxicity is suspected. Those limits do not erase the genuine nutrient contribution. Ten kilograms of sulfur per hectare is agriculturally meaningful. Across ten hectares, the composite credit equals one hundred kilograms yearly. That amount could matter greatly to a small farm budget. Honest discounting protects that value from later disappointment. Exaggerated credit, by contrast, invites deficiency and distrust of science. The ledger approach keeps generosity and caution in the same account.\n\nUncertainty remains largest where the model uses fixed fate fractions. Real uptake depends on species, root depth, nitrogen status and water supply. Real retention depends on pH, oxide content, competing anions and saturation. Real leaching depends on storm intensity, antecedent moisture and drainage design. Phosphate fertilization can displace sulfate from adsorption sites. Liming can reduce sulfate adsorption while improving root growth. Those interactions mean management changes the fate fractions themselves. A one-year ledger should therefore be updated, not carved into stone. Multi-year records would show whether storage accumulates toward saturation. They would also reveal whether plume exposure is stable or episodic. Eruption years need separate treatment from quiet degassing years. Ash thickness, gas flux and rainfall timing can all jump together. The framework handles those jumps by changing inputs, not by changing rules.\n\nA worked comparison with fertilizer timing sharpens the management lesson. Purchased sulfate can be spread after the dangerous first storms have passed. Volcanic deposition cannot be rescheduled around drainage forecasts. Its early pulse arrives precisely when storage surfaces are loaded. Cover crops offer one biological way to intercept that pulse. Living roots absorb sulfate and hold it in tissue through wet weeks. Grazing animals then return much of that sulfur in dung and urine. Incorporation of cover crop residue releases sulfur during decomposition. The release may still miss peak demand if mineralization runs slowly. Species choice, termination date and soil temperature all influence timing. Even imperfect capture beats watching sulfate leave through tile drains. The credit could rise if cover crops converted leaching into uptake. That possibility shows why fate fractions are management variables, not constants. Good stewardship can enlarge the value of a free atmospheric input.\n\nRegional transfer requires humility about plume and soil differences. A farm beside a strongly degassing crater may face toxic exposure. A farm fifty kilometres downwind may receive only a modest supplement. Prevailing winds can reverse the ranking between two neighbouring districts. Soil parent material can matter as much as distance from the vent. Young ash soils, old weathered soils and sandy coastal soils retain sulfate differently. Rainfall intensity can overwhelm retention even where mineralogy looks favourable. Crop choice changes demand, root depth and harvest export together. The composite numbers should therefore travel only with their audit rules. Local deposition gauges and soil tests must replace the teaching inputs. That replacement is the intended use of the framework in practice.\n\nEducation is another use for the discounted ledger. Students can recompute every line with pencil arithmetic and stated inputs. They can then change one assumption and defend the new credit. That exercise teaches source attribution, timing, storage and demand ceilings together. It also shows why a single deposition map cannot set fertilizer rates. Maps remain useful for identifying where measurement should begin. They become misleading only when colour scales turn into purchase orders. The audit framework turns a map into questions about fate and timing. Those questions are exactly where biology re-enters atmospheric chemistry."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how much fertilizer volcanic sulfur can replace. The method joined deposition, canopy throughfall, soil fate and crop demand. Results show thirty kilograms arriving but only ten earning audited credit. First-flush storms, leaching, background sulfur and retention discounts explain the gap. High-retention volcanic soil raises the credit to twelve point four kilograms. Sandy soil lowers it to eight point four kilograms per hectare. Acid cost reaches an upper-bound lime equivalent near seventy-five kilograms. The conclusion is that volcanic sulfur in rain and soil is valuable but discounted. Kilogram-for-kilogram substitution would overstate its fertilizer worth threefold. Source correction alone would still miss timing and fate losses. Canopy throughfall concentrates delivery into the very storms roots handle worst. Soil storage rescues part of that pulse when mineralogy cooperates. This novel contribution provides a transferable audit for downwind farms. Local measurements can replace every teaching value without changing the rules. Throughfall gauges, drainage sampling, soil profiles and tissue tests come first. Yield strips then confirm whether credited sulfur truly replaces fertilizer [9]. Farmers gain a smaller number that they can actually trust. Scientists gain a ledger linking plume chemistry to agricultural decisions. Volcanic sulfur remains a gift, but gifts still need accounting.\n\nThe wider lesson reaches beyond one volcano and one composite farm. Atmospheric deposition is a real input to ecosystems and agriculture alike. Its value nevertheless depends on source attribution, timing and soil fate. Annual totals flatter deposition by hiding first-flush losses. Rain gauges flatter it further when canopy storage goes unmeasured. Fertilizer accounts flatter it most when every kilogram earns full credit. A discounted ledger gives deposition its due without overselling it. That balance matters where sulfur deficiency and acid deposition coexist. Too little credit wastes a free nutrient and money on unneeded fertilizer. Too much credit risks deficiency, yield loss and misplaced confidence. The middle path is measurement guided by explicit accounting rules. Volcanic sulfur will keep falling on fields below active plumes. The task is to count what roots can use, store what soil can hold, and admit what drainage carries away.\n\nFuture work should test the framework where deposition is measured directly. Paired open and throughfall collectors would quantify canopy concentration. Drainage sampling during first storms would test the leaching fraction. Soil sulfate profiles before and after the wet season would track storage. Fertilizer omission strips would reveal whether the credit protects yield. Lime and pH records would show whether acid cost accumulates. Several years of such data would replace teaching fractions with evidence. Eruption and quiet years should be reported separately, never averaged away. The framework is ready for that evidence because its rules are explicit. Until then, its numbers remain a declared composite, not a field claim. That honesty is part of the contribution, not a weakness to hide. A clear model invites correction; a disguised guess resists it.\n\nIn short, deposition is the beginning of the story, not its verdict. Roots, canopy surfaces, soil minerals and drainage water edit that story daily. The audited credit respects every editor in the chain. It leaves farmers with ten usable kilograms instead of thirty imagined ones. That smaller, defensible figure is the real measure of volcanic generosity here [3]."
+    }
+  ],
+  "slug": "volcanic-sulfur-first-flush-storm-canopy-throughfall-fertilizer-credit-audit",
+  "tables": [
+    {
+      "caption": "Fate ledger for a declared invented composite farm receiving volcanic sulfur deposition. Values are teaching inputs in kilograms of sulfur per hectare per year, not field measurements.",
+      "rows": [
+        [
+          "Account",
+          "All sources",
+          "Volcanic share",
+          "Fertilizer credit"
+        ],
+        [
+          "Wet deposition",
+          "18",
+          "part of 24",
+          "not credited directly"
+        ],
+        [
+          "Dry deposition",
+          "12",
+          "part of 24",
+          "not credited directly"
+        ],
+        [
+          "Total deposition",
+          "30",
+          "24",
+          "naive claim 30"
+        ],
+        [
+          "Plant uptake",
+          "9",
+          "7.2",
+          "7.2"
+        ],
+        [
+          "Soil retention",
+          "7",
+          "5.6",
+          "2.8 after half discount"
+        ],
+        [
+          "Leaching below roots",
+          "11",
+          "8.8",
+          "0"
+        ],
+        [
+          "Runoff and erosion",
+          "3",
+          "2.4",
+          "0"
+        ],
+        [
+          "Audited total",
+          "30",
+          "24",
+          "10.0"
+        ]
+      ],
+      "source": "Declared invented composite model derived in the text from stated deposition, background and fate inputs."
+    },
+    {
+      "caption": "Sensitivity of the audited fertilizer credit to soil retention, storm timing and background sulfur in the declared invented composite. Credit values are kilograms of sulfur per hectare per year.",
+      "rows": [
+        [
+          "Scenario",
+          "Change from central case",
+          "Audited credit",
+          "Main lesson"
+        ],
+        [
+          "Central case",
+          "none",
+          "10.0",
+          "one third of deposition"
+        ],
+        [
+          "High-retention Andosol",
+          "leaching 11 to 5, storage 7 to 13",
+          "12.4",
+          "mineralogy rescues sulfur"
+        ],
+        [
+          "Sandy soil",
+          "storage 7 to 3, leaching 11 to 15",
+          "8.4",
+          "weak retention leaks credit"
+        ],
+        [
+          "High background",
+          "background 6 to 12",
+          "7.5",
+          "source share matters"
+        ],
+        [
+          "Late storms",
+          "first-flush loss reduced",
+          "above 10.0",
+          "timing beats annual total"
+        ]
+      ],
+      "source": "Declared invented composite sensitivity calculations derived in the text from the central fate ledger."
+    }
+  ],
+  "title": "Volcanic Sulfur in Rain and Soil: A First-Flush and Canopy Throughfall Audit of the Fertilizer Credit"
+}
