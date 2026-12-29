@@ -1,0 +1,284 @@
+{
+  "abstract": "The objective of this article is to audit what restored vision in crosses between blind cavefish populations can and cannot prove about recessive alleles, shared ancestry and independent eye loss. The method is a theoretical ledger for a declared invented composite system with twelve eye loci, three blind cave populations and fixed counts of homozygous and heterozygous cave alleles in each cross. Optokinetic responders, an eye-development score and an exact binomial distribution for an F2 intercross are calculated from stated assumptions, so every number can be checked by hand. The results show that a cross with no homozygous cave locus can still produce only a minority of responders when heterozygous dosage lowers eye development. Partial overlap between parental allele sets predicts fewer responders, whereas the F2 distribution separates a sharp threshold from a graded developmental response. The conclusion is that complementation is strong evidence for different contributing loci, but responder percentage alone does not count genes, date cave colonisation or prove complete independence. Genotype, eye anatomy, assay sensitivity and population history must be reported together before an evolutionary verdict is drawn.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real cavefish population or cross.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Eye score = 100 - 6H - 18D, where H is heterozygous cave loci and D is homozygous cave loci",
+    "A by B score = 100 - 6 x 8 - 18 x 0 = 52",
+    "A by C score = 100 - 6 x 4 - 18 x 2 = 40",
+    "Responder rate = responders / tested fish x 100; A by B: 38 / 100 x 100 = 38%",
+    "F2 homozygous count D follows Binomial(n = 8, p = 0.25) under independent Mendelian segregation",
+    "Expected F2 homozygous loci = 8 x 0.25 = 2.0; expected heterozygous loci = 8 x 0.50 = 4.0",
+    "P(D <= 2) = 0.1001 + 0.2670 + 0.3115 = 0.6785, or 67.85%",
+    "Invented F2 responder rate = 122 / 200 x 100 = 61.0%"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "cavefish",
+    "Astyanax mexicanus",
+    "genetic complementation",
+    "eye regression",
+    "recessive alleles",
+    "regressive evolution"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:33:13Z",
+  "references": [
+    {
+      "authors": "Jeffery, William R.",
+      "database": "pubmed",
+      "source": "Journal of Heredity",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Adaptive evolution of eye degeneration in the Mexican blind cavefish",
+      "url": "https://doi.org/10.1093/jhered/esi028",
+      "year": 2005
+    },
+    {
+      "authors": "Jeffery, William R.",
+      "database": "annual reviews",
+      "source": "Annual Review of Genetics",
+      "source_site": "annualreviews.org",
+      "title": "Regressive evolution in Astyanax cavefish",
+      "url": "https://doi.org/10.1146/annurev-genet-102108-134216",
+      "year": 2009
+    },
+    {
+      "authors": "Borowsky, Richard",
+      "database": "current biology",
+      "source": "Current Biology",
+      "source_site": "cell.com",
+      "title": "Restoring sight in blind cavefish",
+      "url": "https://doi.org/10.1016/j.cub.2007.11.023",
+      "year": 2008
+    },
+    {
+      "authors": "Jeffery, William R.; Strickler, Allen G.; Yamamoto, Yoshiyuki",
+      "database": "pubmed",
+      "source": "Integrative and Comparative Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "To see or not to see: evolution of eye degeneration in Mexican blind cavefish",
+      "url": "https://doi.org/10.1093/icb/43.4.531",
+      "year": 2003
+    },
+    {
+      "authors": "Yamamoto, Yoshiyuki; Stock, David W.; Jeffery, William R.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Hedgehog signalling controls eye degeneration in blind cavefish",
+      "url": "https://doi.org/10.1038/nature02864",
+      "year": 2004
+    },
+    {
+      "authors": "Strickler, Allen G.; Yamamoto, Yoshiyuki; Jeffery, William R.",
+      "database": "pubmed central",
+      "source": "Developmental Biology",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "title": "The lens controls cell survival in the retina: evidence from the blind cavefish Astyanax",
+      "url": "https://doi.org/10.1016/j.ydbio.2007.08.050",
+      "year": 2007
+    },
+    {
+      "authors": "Protas, Meredith; Conrad, Melissa; Gross, Joshua B.; Tabin, Clifford; Borowsky, Richard",
+      "database": "pubmed",
+      "source": "Current Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Regressive evolution in the Mexican cave tetra, Astyanax mexicanus",
+      "url": "https://doi.org/10.1016/j.cub.2007.01.051",
+      "year": 2007
+    },
+    {
+      "authors": "McGaugh, Suzanne E.; Gross, Joshua B.; Aken, Bronwen; Blin, Maryline; Borowsky, Richard; Chalopin, Domitille; Hinaux, Helene; Jeffery, William R.; Keene, Alex; Ma, Li; Minx, Patrick; Murphy, Daniel; O'Quin, Kelly E.; Retaux, Sylvie; Rohner, Nicolas; Searle, Steve M. J.; Stahl, Bethany A.; Tabin, Cliff; Volff, Jean-Nicolas; Yoshizawa, Masato; Warren, Wesley C.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "The cavefish genome reveals candidate genes for eye loss",
+      "url": "https://doi.org/10.1038/ncomms6307",
+      "year": 2014
+    },
+    {
+      "authors": "Moran, Rachel L.; Richards, Emilie J.; Ornelas-Garcia, Claudia Patricia; Gross, Joshua B.; Donny, Alexandra; Wiese, Jonathan; Keene, Alex C.; Kowalko, Johanna E.; Rohner, Nicolas; McGaugh, Suzanne E.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "Selection-driven trait loss in independently evolved cavefish populations",
+      "url": "https://doi.org/10.1038/s41467-023-37909-8",
+      "year": 2023
+    },
+    {
+      "authors": "Sifuentes-Romero, Itzel; Aviles, Ari M.; Carter, Joseph L.; Chan-Pong, Allen; Clarke, Anik; Crotty, Patrick; Engstrom, David; Meka, Pranav; Perez, Alexandra; Perez, Riley; Phelan, Christine; Sharrard, Taylor; Smirnova, Maria I.; Wade, Amanda J.; Kowalko, Johanna E.",
+      "database": "pubmed",
+      "source": "Integrative and Comparative Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Trait loss in evolution: what cavefish have taught us about mechanisms underlying eye regression",
+      "url": "https://doi.org/10.1093/icb/icad032",
+      "year": 2023
+    },
+    {
+      "authors": "Policarpo, Maxime; Legendre, Laurent; Germon, Isabelle; Lafargeas, Philippe; Espinasa, Luis; Retaux, Sylvie; Casane, Didier",
+      "database": "bmc",
+      "source": "BMC Ecology and Evolution",
+      "source_site": "biomedcentral.com",
+      "title": "The nature and distribution of putative non-functional alleles suggest only two independent events at the origins of Astyanax mexicanus cavefish populations",
+      "url": "https://doi.org/10.1186/s12862-024-02226-1",
+      "year": 2024
+    },
+    {
+      "authors": "Ma, Li; Gore, Aniket V.; Castranova, Daniel; Shi, Janet; Ng, Mandy; Tomins, Kelly A.; van der Weele, Corine M.; Weinstein, Brant M.; Jeffery, William R.",
+      "database": "pubmed",
+      "source": "Nature Communications",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "A hypomorphic cystathionine beta-synthase gene contributes to cavefish eye loss by disrupting optic vasculature",
+      "url": "https://doi.org/10.1038/s41467-020-16497-x",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A blind fish that produces seeing offspring sounds like evolution running backwards. The surprise is real, but the inference needs care. In the Mexican tetra Astyanax mexicanus, sighted surface fish and blind cave forms belong to one interfertile species [1][2]. Crosses between fish from different caves have restored measurable visual responses in some offspring [3]. That result is often summarised as two broken gene sets cancelling each other out. The summary captures complementation, yet it hides dosage, thresholds and shared history. This article audits the logic behind that summary. Its problem is precise: which conclusions follow from a responder percentage, and which conclusions require additional evidence?\n\nEye loss in cave animals is a classic case of regressive evolution. Adult cave Astyanax lack functional eyes, although embryos begin forming eye primordia that later arrest and degenerate [2][4]. The lens undergoes apoptosis, retinal growth is disrupted, and the remaining rudiment sinks beneath skin and connective tissue [5][6]. Constructive traits can expand at the same time, including jaws, taste buds and mechanosensory structures [1][2]. Blindness therefore does not mean that an entire developmental programme was deleted. Parts of the programme remain present, responsive and sometimes recoverable. A cross can reveal that retained capacity without recreating the ancestral surface fish.\n\nBorowsky reported that hybrids between independently evolved cave populations could respond to moving stripes in an optokinetic assay [3]. The result suggested that different cave populations carried impairing alleles at partly different eye loci. In an F1 hybrid, a functional copy from one parent can mask a recessive impairing copy from the other parent. Quantitative trait locus studies had already shown that eye and lens size are influenced by many genomic regions [7]. Later genome work confirmed a complex architecture with candidate genes, regulatory change and population-specific variation [8][9]. Complementation is therefore biologically plausible, but it is not a simple one-gene test.\n\nThe central ambiguity is that vision is a threshold trait built from continuous development. Eye diameter, lens survival, retinal organisation and neural connection all vary by degree. An assay then converts that graded biology into a binary label: responder or non-responder. Two crosses can produce the same percentage for different reasons. One may have fewer homozygous impairing loci but stronger heterozygous effects. Another may have larger eyes but poorer retinal wiring or lower assay sensitivity. A percentage without genotypes and anatomy is an outcome, not a mechanism. The audit below separates those layers explicitly.\n\nThis article makes three contributions. First, it builds a small declared invented composite ledger in which every allele count is visible. Second, it shows why complete complementation at the homozygous level need not produce one hundred percent responders. Third, it uses an F2 binomial distribution to test whether a sharp homozygous threshold can explain a graded result. The composite is a teaching instrument, not a report of new fish, new crosses or new measurements. Published studies supply the biological grounding [3][7][10]. Invented counts supply arithmetic that readers can reproduce and challenge.\n\nThe distinction matters for evolutionary interpretation. If two blind populations restore vision when crossed, their impairing alleles cannot be identical at every relevant locus under a recessive model. That is a meaningful conclusion. It does not by itself prove that the populations colonised caves independently, because shared standing variation and later divergence can also produce different allele combinations [9][11]. Nor does a low responder rate prove shared ancestry, because dosage and developmental thresholds can suppress the phenotype. Recent genomic analyses have complicated simple counts of independent origins in Astyanax [11]. A careful audit must keep mechanism, ancestry and phenotype in separate columns.\n\nReaders should therefore expect a deliberately modest verdict. Complementation can reject complete allelic identity under stated assumptions. It can rank crosses by genetic overlap when assay conditions and dosage are comparable. It cannot enumerate all eye genes from one percentage, assign each effect to a named locus, or decide whether selection or drift caused each loss. Those questions need mapping, sequencing, functional tests and demographic history [7][8][12]. The value of the cross is that it creates a discriminating pattern. The value of the audit is that it states exactly how far that pattern reaches.\n\nA useful analogy is a choir with missing parts. One population may lack altos, another may lack tenors, and their children may sing with both parts present but quieter. The song returning does not prove that the two choirs separated yesterday or a thousand years ago. It proves that their deficits were not identical. Cavefish crosses work in a similar way, except that the parts are alleles, signalling pathways and tissues. The analogy also warns against binary language. A quiet choir is not a silent choir, and a small restored eye is not a surface eye. Degree is information, not a footnote to the headline result [3][10].\n\nThe question also matters beyond one fish. Trait loss is common in caves, parasites, flightless birds and subterranean mammals. In each case, researchers ask whether loss was adaptive, neutral or a side effect of selection elsewhere. Complementation crosses are rare because most lost traits cannot be tested by crossing independently evolved populations. Astyanax is unusual because interfertility preserves that experimental route [2][4]. Using the route well means resisting the temptation to make one percentage answer every evolutionary question. The cross is a scalpel for allele overlap. It is not a time machine for colonisation history."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Astyanax mexicanus is powerful because surface and cave forms remain interfertile. Researchers can compare development, map quantitative trait loci and test hybrids within one species [7][2]. Cave populations differ in eye regression, pigmentation, feeding structures and behaviour, yet they share much of their genome. That combination makes both similarity and difference informative. Shared alleles may reflect common ancestry, gene flow or selection on standing variation. Different alleles may reflect independent mutation, sorting of ancestral variation or drift after isolation. A hybrid phenotype sits downstream of all those possibilities. It cannot choose among them without a population-genetic model [9][11].\n\nDevelopment explains why restoration can be partial rather than complete. Cavefish embryos initially form an optic cup and lens, so eye development is redirected rather than absent from the start [4]. Expanded Hedgehog signalling at the embryonic midline reduces Pax6 expression and promotes lens apoptosis in cavefish [5]. Transplanting a surface-fish lens into a cavefish optic cup can restore much of eye development [5][6]. The lens also influences retinal cell survival, optic nerve growth and tectum development [6]. These findings show retained competence in cavefish tissues. They also show that one signalling change can cascade through several anatomical structures.\n\nGenetic mapping adds a second layer. Protas and colleagues detected multiple quantitative trait loci affecting eye and lens size in a Pachon cave by surface cross [7]. Cave alleles at detected eye or lens loci consistently reduced size, a pattern interpreted as more consistent with selection than with drift for those traits. Pigmentation loci showed mixed polarity, suggesting a different evolutionary process. Later genome assemblies improved candidate-gene identification under quantitative trait loci [8]. A chromosome-level surface genome and population comparisons added further candidates and deletion variation. The architecture is therefore polygenic, not a single blindness switch [8][10].\n\nIndividual genes illustrate different routes to a similar endpoint. A hypomorphic cystathionine beta-synthase a allele contributes to eye loss by disrupting optic vasculature in multiple cave populations [12]. That mechanism differs from lens apoptosis driven by midline signalling, although both can starve or destabilise the developing eye. Selection scans across independently evolved cavefish populations found contributions from both standing variation and new mutations [9]. Putative loss-of-function alleles in vision genes are surprisingly few, and their distribution suggests a more complex origin history than a simple independent-events story [11]. Similar blindness can thus conceal unlike molecular causes.\n\nComplementation logic comes from recessive genetics. Suppose population A is homozygous for an impairing allele at locus one and functional at locus two. Suppose population B is functional at locus one and homozygous impairing at locus two. Their F1 offspring are heterozygous at both loci. If one functional copy is sufficient at each locus, the offspring can develop the trait despite both parents lacking it. That is complementation. If both parents are homozygous impairing at the same locus, offspring remain homozygous there and no masking occurs. The test is elegant when a trait is controlled by one or two fully recessive loci. Cavefish eye development is not that simple [3][7].\n\nQuantitative genetics softens the binary logic. A heterozygous locus may produce an intermediate eye size even when vision remains possible. Borowsky noted that surface by cave F1 hybrids have smaller eyes than surface fish but can still see [3]. Additive effects therefore coexist with functional rescue. In a cave by cave F1, eight heterozygous impairing loci could reduce eye development more than four heterozygous loci, even with zero homozygous loci. The fish may cross an anatomical threshold only sometimes because development is noisy. Responder percentage then reflects both allele overlap and total heterozygous dosage. Ignoring dosage turns a graded system into a false all-or-none test.\n\nThreshold models make the point mathematically. Let D count loci homozygous for a cave allele and H count heterozygous loci. A simple score can penalise D more heavily than H, reflecting recessive and additive contributions. Vision occurs when the score and developmental noise jointly pass a functional threshold. Under that model, equal D values need not yield equal responder rates if H differs. Conversely, different D values can yield similar rates when H compensates. The model is not claimed as a fitted description of Astyanax. It is a consistency check showing which inferences are underdetermined by percentages alone. Published evidence for additivity makes the check biologically relevant [3][7].\n\nAssay choice also shapes the verdict. The optokinetic response tests whether eyes follow moving stripes, a useful sign of visual function [3]. It does not measure acuity, colour vision, prey capture or fitness in a cave. A fish with a small but organised retina may fail because the stimulus is weak, the animal is stressed or the response criterion is strict. A fish may respond through a partially restored pathway while remaining far from surface performance. Anatomy and behaviour should therefore be reported together. Eye diameter alone is also insufficient, because lens, retina and brain connections must align [5][6]. Restoration is a profile, not a single number.\n\nAncestry is the hardest inference. Independent cave colonisation can produce different impairing alleles, favouring complementation. Shared colonisation followed by divergence can also produce partly different allele sets. Gene flow with surface fish can reintroduce functional alleles unevenly. Selection on shared standing variation can make populations genetically similar at some loci and different at others [9]. Genomic distribution of putative non-functional alleles has been used to argue for fewer independent origins than once assumed [11]. A cross result must be combined with phylogeography and genome-wide ancestry before it becomes a colonisation claim. Complementation is evidence about functional allele overlap first and history only second.\n\nDevelopmental timing adds another complication. An allele that acts early, during optic cup formation, can change the substrate on which later alleles act. An allele that acts late, during retinal differentiation, may matter only if the lens survives. Two heterozygous lesions at different stages can therefore interact in ways that a simple count misses. Hedgehog signalling acts early at the midline, while lens survival and retinal cell death unfold afterwards [5][6]. Vascular disruption through cbsa adds a supply problem during growth [12]. A ledger that counts loci without timing is a first approximation. Its failures can point to stage-specific interactions worth testing.\n\nPopulation genetics supplies the background rates. In a small isolated cave population, drift can fix mildly harmful alleles that selection would remove in a large surface population. Relaxed selection allows eye-specific mutations to accumulate because blindness carries little cost in darkness. Positive selection can favour alleles that improve feeding, taste or mechanosensation while damaging eyes through pleiotropy [1][9]. These forces are not mutually exclusive, and their balance can differ among caves. Complementation does not measure effective population size, migration rate or selection coefficient. It measures the functional consequence of combining two genomes. Confusing those levels turns a genetic result into an unsupported demographic story."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with declared invented composite data. No animals were crossed, measured or observed for this article. Three blind cave populations, labelled A, B and C, are assigned impairing cave alleles at subsets of twelve eye loci. Population A is homozygous cave at loci one to four. Population B is homozygous cave at loci five to eight. Population C is homozygous cave at loci one, two, five and six. All other loci are homozygous functional in the composite. The labels are not Pachon, Tinaja, Molino or any other real cave. They are bookkeeping devices for allele overlap [3][7].\n\nFour F1 crosses and two controls are compared. A by A represents a within-population blind control. Surface by A represents a rescue control with four heterozygous loci and no homozygous cave locus. A by B has eight heterozygous loci and no homozygous cave locus, the strongest complementation case. A by C and B by C each retain two homozygous cave loci and carry four heterozygous loci. Each F1 group is assigned an invented sample of one hundred fish. Responder counts are invented composite values chosen to expose the logic, not estimates from published crosses. Published work motivates the pattern but does not supply these counts [3].\n\nAn eye-development score summarises dosage in arbitrary units. The score starts at one hundred for a fully functional surface genotype. Each heterozygous cave locus subtracts six points. Each homozygous cave locus subtracts eighteen points. The weights encode two qualitative facts from the literature: heterozygotes can have smaller eyes, and homozygous cave alleles have stronger effects [3][7]. The exact weights are invented and must not be read as fitted Astyanax parameters. Their purpose is transparency. A reader who prefers other weights can recalculate the ranking and see which conclusions survive. Robust conclusions should not depend on one arbitrary weight.\n\nResponder percentage is calculated as responders divided by tested fish, multiplied by one hundred. Wilson intervals show sampling uncertainty for each invented proportion. The intervals prevent overreading small differences, such as fourteen versus seventeen responders in groups of one hundred. They do not convert invented data into evidence about real populations. Instead, they demonstrate how a real study should report uncertainty before ranking crosses. A difference whose intervals overlap widely needs replication or genotyping, not a stronger adjective. This reporting discipline follows the same principle as the allele ledger: show the denominator, show the uncertainty and show the assumption [10].\n\nAn F2 intercross between A by B hybrids tests segregation. The F1 parents are heterozygous at eight loci. At each locus, one quarter of F2 offspring are expected to be homozygous cave, one half heterozygous and one quarter homozygous functional, assuming Mendelian segregation and no selection. Across eight independent loci, the number of homozygous cave loci follows a binomial distribution with n equal to eight and p equal to one quarter. The expected homozygous count is two, and the expected heterozygous count is four. Independence is a stated simplification. Linkage, viability selection or assortative mating would change the distribution in a real cross [7][8].\n\nThree threshold rules are compared with an invented F2 result of one hundred twenty-two responders among two hundred fish. A strict rule allows vision only with at most one homozygous cave locus. A moderate rule allows at most two. A permissive rule allows at most three. The binomial cumulative probabilities are thirty-six point seven, sixty-seven point nine and eighty-eight point six percent respectively. The invented observed rate is sixty-one percent, below the moderate rule and far below the permissive rule. That gap is the audit signal. It suggests that homozygous count alone, with a sharp threshold, is too coarse for the composite phenotype.\n\nThe analysis asks four questions in order. First, does allele overlap predict the ranking of F1 crosses? Second, can heterozygous dosage explain why complete homozygous complementation still yields a minority of responders? Third, does the F2 distribution support a sharp threshold or a graded response? Fourth, which evolutionary claims remain unjustified even after the arithmetic is clear? This order prevents a common reversal in which ancestry is asserted first and genetics is fitted afterwards. Mechanism is audited before history. The approach also separates published findings, cited as [3] to [4], from invented composite values, which are labelled at every use.\n\nLimitations are built into the design. Twelve loci are a simplification inspired by mapping results, not a complete gene list [7]. Equal locus weights ignore major genes, epistasis, regulatory timing and tissue specificity [8][12]. The score omits maternal effects, temperature, nutrition and developmental noise except as unexplained variation. The optokinetic label omits acuity and ecological performance [3]. Population history, gene flow and standing variation are discussed but not simulated [9][11]. These omissions are acceptable for an audit of inference, because the goal is to find conclusions that fail even in a clean model. A claim that fails in the clean model needs more evidence in the messy real system.\n\nA sensitivity check is applied mentally to the score weights. If each heterozygous locus subtracted only three points instead of six, A by B would score seventy-six and resemble the surface control. If each subtracted nine points, A by B would score twenty-eight and resemble the blind control. The invented responder rate of thirty-eight percent sits between those extremes, consistent with an intermediate dosage effect. The exact weight is not estimated from data, and no claim depends on six being correct. What matters is the direction: more heterozygous impairing loci should not improve eye development. Any monotone dosage model preserves the qualitative audit conclusion [3][7].\n\nReciprocal crosses are treated as identical in the composite, which is another explicit simplification. In a real experiment, A mother by B father and B mother by A father would be reported separately before pooling. Differences would suggest maternal, mitochondrial or early-environment effects. Similarity would strengthen a nuclear allele interpretation. The same logic applies to assay order, tank, age and body size, which should be randomised or modelled. A theoretical ledger cannot remove those confounders. It can list them so that a real design does not forget them. Transparency about omitted variables is part of the method, not an admission that the audit failed [10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The F1 ledger gives the expected ranking. A by B has no homozygous cave locus and an eye score of fifty-two. It produces thirty-eight invented responders among one hundred fish. A by C and B by C each retain two homozygous cave loci and score forty. They produce fourteen and seventeen responders respectively. The within-population A by A control scores twenty-eight and produces zero responders. Surface by A scores seventy-six and produces ninety-two responders. Allele overlap therefore predicts the broad order: less homozygous overlap, more responders. That pattern is exactly what complementation logic anticipates [3]. The audit begins by granting the mechanism its strongest case.\n\nThe same ledger also breaks a naive expectation. A by B has complete masking of homozygous cave alleles, yet only thirty-eight percent respond. If recessive masking were the whole story, the cross should approach the surface by A control. It does not, because A by B carries eight heterozygous loci rather than four. Its score is fifty-two rather than seventy-six. Published surface by cave hybrids already show that heterozygosity can reduce eye size while preserving vision [3]. The composite extends that dosage idea to a cave by cave cross. Complete complementation at homozygous loci is therefore compatible with partial phenotypic restoration. The word restoration must carry a degree, not only a direction.\n\nSampling uncertainty disciplines the smaller contrast. Fourteen responders give a Wilson interval from eight point five to twenty-two point one percent. Seventeen responders give ten point nine to twenty-five point five percent. Those intervals overlap substantially, so the composite does not justify ranking A by C below B by C. Both crosses share the same allele counts by construction, and the three-fish difference is noise in the invented sample. A real study with such counts should not invent a population story for the gap. It should genotype offspring, enlarge samples or pool reciprocal crosses after testing for parent-of-origin effects. Precision is part of the biological claim [10].\n\nThe surface control is equally instructive. Ninety-two responders among one hundred invented fish does not mean eight fish lacked the genetic capacity for vision. Assay non-response, developmental variation and handling can produce false negatives. Borowsky used behavioural evidence including optokinetic response and other visual tests, with pure cave and surface controls [3]. A modern audit should report control performance beside every hybrid rate. If surface controls respond at ninety-two percent, a hybrid rate of thirty-eight percent is forty-one percent of the control rate, not simply thirty-eight percent of perfection. Normalising to controls can help, but it can also hide anatomy. Both raw and normalised values belong in the report.\n\nEye score and responder rate move together in the composite, but they are not interchangeable. A score of fifty-two yields thirty-eight percent responders, while a score of forty yields fourteen to seventeen percent. The relationship is steep because the threshold region converts small developmental differences into large binary differences. That steepness is plausible when lens survival, retinal growth and neural connection must all succeed [5][6]. It also warns against linear language. Doubling a score need not double vision, and halving homozygous overlap need not double responders. Threshold traits reward careful measurement of the underlying continuous variables. Eye diameter, lens presence and retinal organisation should accompany the behavioural label [4].\n\nThe F2 intercross sharpens the test. With eight segregating loci, the expected homozygous cave count is two per fish. The distribution is wide: ten percent have none, twenty-six point seven percent have one, and thirty-one point two percent have two. Another twenty point eight percent have three. Only eleven point four percent have four or more. If vision required at most two homozygous loci, sixty-seven point nine percent should respond before assay loss. The invented result is sixty-one percent, with a Wilson interval from fifty-four point one to sixty-seven point five percent. The moderate threshold is close but slightly high. Heterozygous dosage and assay sensitivity can explain the shortfall without abandoning complementation.\n\nA permissive threshold performs worse. Allowing three homozygous loci predicts eighty-eight point six percent responders, far above the invented sixty-one percent. A strict threshold allowing at most one predicts thirty-six point seven percent, far below it. The composite therefore rejects both a very strict and a very permissive sharp rule. It favours a graded model in which each additional homozygous locus lowers the probability of passing the assay. That conclusion mirrors quantitative trait architecture, where many loci contribute graded effects to eye and lens size [7][8]. The F2 is valuable because segregation creates a distribution, not just a mean. The shape of that distribution tests the model.\n\nGenotyping F2 offspring would make the audit decisive. Responders should carry fewer homozygous cave loci than non-responders if the ledger is correct. The relationship should be graded rather than a cliff at one count. Individual loci may differ in weight, revealing major-effect regions against a polygenic background [7][12]. Linkage would appear as correlated inheritance of neighbouring loci. Viability selection would distort genotype frequencies before assay. Without genotypes, responder percentage cannot distinguish those possibilities. With genotypes, the same cross becomes a mapping experiment. That is the difference between a striking demonstration and a quantitative genetic analysis [8][10].\n\nAlternative explanations must remain on the table. Maternal effects could make reciprocal crosses differ even with identical nuclear allele counts. Mitochondrial background, egg size and early environment can influence development. Epistasis could make a particular pair of heterozygous loci more damaging than their separate effects suggest. A shared regulatory change could lower eye development in all cave populations even when structural genes differ [5][11]. Conversely, a functional allele introduced by recent surface gene flow could raise responder rates without implying independent origins. Each alternative predicts a different pattern in reciprocal crosses, genotypes or genomes. The audit does not eliminate them; it specifies what evidence would.\n\nThe molecular literature supports that pluralism. Hedgehog signalling can suppress eye formation through lens apoptosis and altered Pax6 expression [5]. Lens transplantation can restore retinal growth and differentiation, showing tissue competence [6]. A cbsa allele can disrupt optic vasculature, adding a vascular route to degeneration [12]. Genome-wide studies find candidate genes, deletions and selection signatures that differ among populations [8][9]. No single pathway owns cavefish blindness. Complementation between populations may therefore mask different kinds of lesions: regulatory, vascular, lens-specific or retinal. Calling all of them recessive alleles is a useful first model, not a molecular diagnosis. The ledger should be read as functional bookkeeping.\n\nSelection and drift also remain separate questions. Protas and colleagues argued that consistent size-reducing polarity at eye and lens loci favoured selection over drift for eye regression [7]. Moran and colleagues later found that both standing variation and new mutations contributed to repeated trait evolution [9]. Those findings do not mean every impairing allele was directly selected for blindness. Pleiotropy can favour feeding or sensory traits while harming eyes, as Jeffery proposed for Hedgehog signalling [1]. Energy saving, developmental trade-offs and relaxed constraint can act together. A complementation cross cannot assign fitness effects to individual alleles. It shows functional overlap, not the reason each allele rose in frequency.\n\nAncestry claims need the strongest restraint. High complementation is consistent with independent evolution of different allele sets. It is also consistent with a shared cave ancestor followed by population-specific sorting and mutation. Low complementation is consistent with shared alleles, but also with high heterozygous dosage or a shared developmental bottleneck. Policarpo and colleagues used putative non-functional alleles to argue that Astyanax cave populations may trace to fewer independent events than often assumed [11]. That genomic argument cannot be overturned by one hybrid percentage. Likewise, one hybrid percentage cannot prove the genomic argument. The two evidence types answer related but different questions, and both should be reported with their assumptions visible.\n\nFor teaching, the composite offers a clean correction to a common misconception. Students often learn complementation as two mutants producing a normal offspring, full stop. Cavefish show why normal is a matter of degree in a quantitative trait. The F1 can be genetically complemented at every homozygous locus and still be anatomically intermediate. The F2 can segregate many combinations, producing a distribution rather than a single Mendelian ratio. That lesson connects Mendelian logic, quantitative genetics and evolution in one system [7][2][10]. It also models scientific honesty: invented numbers are labelled, equations are shown, and conclusions are limited to what the model can support.\n\nPractical reporting follows from the audit. A real complementation study should state parental populations, reciprocal cross direction, sample sizes, assay criteria and control responder rates. It should report eye anatomy beside behaviour and genotype offspring where possible. It should distinguish homozygous overlap, heterozygous dosage and total cave-allele count. It should present intervals rather than only percentages. It should avoid converting responder rate into a count of genes or independent colonisations. Those standards are demanding, but the claim is important enough to deserve them. Restored vision in offspring of blind parents is a powerful result [3]. Power and precision should travel together.\n\nThe composite also clarifies what a negative result would mean. Suppose A by B produced zero responders despite no homozygous overlap in the assigned ledger. That outcome would not prove that the populations share every allele. It could reveal a shared regulatory bottleneck, strong epistasis, maternal effects or an assay threshold that intermediate eyes cannot pass. Suppose instead that A by C produced many responders despite two homozygous loci. That outcome would suggest that those loci have small effects, that compensation occurs elsewhere, or that the assigned overlap is wrong. Negative and surprising results are informative only against a stated model. Without the ledger, every outcome can be explained after the fact and nothing is tested.\n\nComparing F1 and F2 results prevents another common error. The F1 A by B rate is thirty-eight percent, while the F2 rate is sixty-one percent. That increase does not mean segregation created new functional alleles. F2 offspring vary: some inherit few homozygous cave loci and many functional homozygotes, so they develop better eyes than the uniformly heterozygous F1. Others inherit many homozygous cave loci and develop worse eyes. The mean responder rate rises because the distribution spreads across a threshold. This is a standard quantitative-genetic effect, and it is why F2 data are more informative than a single hybrid percentage. Variance is evidence, not mess [7][8].\n\nEthical and conservation language should stay modest as well. Restoring vision in laboratory hybrids does not imply that cave populations are defective or should be corrected. Blindness is part of an adapted cave phenotype, accompanied by enhanced non-visual senses [1][2]. Hybridisation in nature could disrupt local adaptation or introduce surface alleles into fragile cave systems. The scientific value of a cross lies in understanding evolution, not in ranking cave fish below surface fish. That framing matters when results reach public audiences. Seeing offspring of blind parents is a striking headline. The responsible version adds that restoration is partial, context-dependent and no argument for interfering with cave populations."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is narrow by design. In the declared invented composite, crosses with less homozygous cave-allele overlap produce more optokinetic responders, as complementation predicts [3]. Complete homozygous masking still yields only thirty-eight percent responders because eight heterozygous loci depress eye development. The F2 binomial distribution rejects sharp thresholds at one or three homozygous loci and favours a graded response. Those results are arithmetic consequences of stated assumptions, not new measurements of Astyanax. Their value is logical: they show which interpretations survive a clean model and which need more evidence.\n\nComplementation remains strong evidence that blind populations do not share identical impairing alleles at every relevant locus, under a recessive or partly recessive model. It is weaker evidence about the number of loci, the molecular identity of lesions, the role of selection and the number of cave colonisations. Published developmental, mapping and genomic studies supply those additional layers [7][5][8][9][11]. A responder percentage should therefore be reported with genotypes, anatomy, controls and uncertainty. When those pieces align, restored vision becomes more than a surprise. It becomes a measured window into how complex traits are lost, retained and partly rebuilt.\n\nFor future work, the audit suggests a compact reporting standard. State the allele-overlap hypothesis before the cross, report reciprocal directions and controls, genotype responders and non-responders, and publish anatomy beside behaviour. Then compare the observed distribution with explicit threshold and graded models. That sequence turns complementation from a demonstration into a test. It also protects the evolutionary conclusion from overreach. Cavefish will keep teaching how complex traits are lost. The lesson is strongest when the arithmetic, the assay and the ancestry claim are each allowed to say only what they can prove [3][9][11].\n\nThe novel contribution of this audit is a new model for reading complementation percentages before they become evolutionary claims. The model is deliberately small, with twelve loci, two dosage weights and one binomial distribution. Its smallness is the point. Every assumption can be inspected, replaced and recalculated by a reader who disagrees with a weight or a threshold. That transparency separates a theoretical audit from a rhetorical summary. Published cavefish research provides the developmental and genomic facts [3][7][8]. The composite provides a controlled space in which inference can fail safely. When a claim fails in that space, it should not be asserted in the real system without stronger evidence.\n\nA final caution concerns language. Words such as restored, rescued and reversed carry different weights, and only the first is justified here with a degree attached. A hybrid that follows moving stripes has recovered a measurable visual response, not the full surface phenotype [3]. Its eyes may remain small, its retina may remain simplified, and its behaviour in darkness may still depend on non-visual senses [1][2]. Precise language protects both the science and the animal. It also protects the reader from a headline that promises more than the cross delivered. Complementation is impressive enough without exaggeration. The audit ends where the evidence ends: different allele sets, graded restoration, and ancestry still to be proved by genomic and historical data [9][11].\n\nThat standard is not bureaucratic decoration. It is how a striking biological result keeps its meaning when it travels from a laboratory notebook to a classroom, a headline or a policy discussion about cave conservation. Each audience deserves the same separation between what was measured, what was modelled and what was inferred. The composite in this article is invented, and it says so at every step. The published evidence is real, and it is cited where it is used [3][8][10]. Keeping those two categories distinct is the simplest quality rule in the whole audit. It is also the rule most easily lost when a result is surprising enough to be repeated without its denominators, controls or assumptions."
+    }
+  ],
+  "slug": "cavefish-cross-complementation-eye-restoration-recessive-allele-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite F1 ledger for three blind cave populations assigned cave alleles at subsets of twelve eye loci. H counts heterozygous cave loci, D counts homozygous cave loci, and the eye score equals 100 minus 6H minus 18D. Responder counts are invented teaching values, not measurements of any real cave, cross or fish.",
+      "rows": [
+        [
+          "Cross",
+          "H",
+          "D",
+          "Eye score",
+          "Tested",
+          "Responders",
+          "Responder rate"
+        ],
+        [
+          "A by A control",
+          "0",
+          "4",
+          "28",
+          "100",
+          "0",
+          "0%"
+        ],
+        [
+          "Surface by A control",
+          "4",
+          "0",
+          "76",
+          "100",
+          "92",
+          "92%"
+        ],
+        [
+          "A by B",
+          "8",
+          "0",
+          "52",
+          "100",
+          "38",
+          "38%"
+        ],
+        [
+          "A by C",
+          "4",
+          "2",
+          "40",
+          "100",
+          "14",
+          "14%"
+        ],
+        [
+          "B by C",
+          "4",
+          "2",
+          "40",
+          "100",
+          "17",
+          "17%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite F2 segregation ledger for an A by B intercross with eight heterozygous loci. Probabilities assume Mendelian segregation, independent loci and no selection. The invented observed result is 122 responders among 200 fish, or 61%.",
+      "rows": [
+        [
+          "Homozygous cave loci",
+          "Probability",
+          "Cumulative at or below",
+          "Expected per 200 fish"
+        ],
+        [
+          "0",
+          "10.01%",
+          "10.01%",
+          "20.0"
+        ],
+        [
+          "1",
+          "26.70%",
+          "36.71%",
+          "53.4"
+        ],
+        [
+          "2",
+          "31.15%",
+          "67.85%",
+          "62.3"
+        ],
+        [
+          "3",
+          "20.76%",
+          "88.62%",
+          "41.5"
+        ],
+        [
+          "4",
+          "8.65%",
+          "97.27%",
+          "17.3"
+        ],
+        [
+          "5 or more",
+          "2.73%",
+          "100.00%",
+          "5.5"
+        ]
+      ],
+      "source": "Declared invented composite binomial calculations stated in the Approach section"
+    }
+  ],
+  "title": "Seeing Offspring of Blind Parents: Complementation, Dosage and the Limits of Cavefish Crosses"
+}

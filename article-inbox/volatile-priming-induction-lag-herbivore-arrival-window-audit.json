@@ -1,0 +1,298 @@
+{
+  "abstract": "The objective of this article is to audit the timing of volatile priming between neighbouring trees. A warning signal can arrive quickly through the air. Readiness in the receiver may still build slowly. It may also fade before any herbivore arrives. The method is a theoretical ledger for a declared invented composite receiver. Readiness rises with a four-hour build half-time. It peaks at twenty-four hours in the base case. It then decays with a seventy-two-hour half-life. Damage is scored from an unprimed index of one hundred. Full readiness cuts that index by forty percent at most. The results show a narrow useful window. Readiness reaches one half at four hours. It stays above one half until about ninety-four hours. Damage falls from 100.0 at zero hours to 60.6 at twenty-four hours. It rises again to 80.3 at ninety-six hours. Slow building harms early arrivals most. Fast decay harms late arrivals most. The conclusion is that priming claims need an arrival time. Without that time, protection cannot be judged honestly. A signal, a lag and a decay must be reported together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real tree, herbivore or forest.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Build phase, delay d up to 24 h: readiness R(d) = 1 - 0.5^(d/4)",
+    "Decay phase, delay d after 24 h: R(d) = 0.984 x 0.5^((d-24)/72)",
+    "Damage index = 100 x (1 - 0.40 x R); at 24 h: 100 x (1 - 0.40 x 0.984) = 60.6",
+    "Damage saved = 100 - damage index; at 6 h: 100 - 74.1 = 25.9 units",
+    "Readiness at least 0.5 from d = 4 h until d = 24 + 72 x log2(0.984/0.5) = 94.4 h",
+    "Readiness at least 0.8 from d = 9.3 h until d = 24 + 72 x log2(0.984/0.8) = 45.5 h",
+    "Sensitivity check, slow build at 6 h: R = 1 - 0.5^(6/8) = 0.405; damage = 100 x (1 - 0.40 x 0.405) = 83.8"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "volatile priming",
+    "herbivore arrival",
+    "readiness lag",
+    "plant defence",
+    "neighbouring trees",
+    "chemical signalling"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:28:57Z",
+  "references": [
+    {
+      "authors": "Baldwin, Ian T.; Schultz, Jack C.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rapid changes in tree leaf chemistry induced by damage: evidence for communication between plants",
+      "url": "https://doi.org/10.1126/science.221.4607.277",
+      "year": 1983
+    },
+    {
+      "authors": "Arimura, Gen-ichiro; Ozawa, Rika; Shimoda, Takeshi; Nishioka, Takaaki; Boland, Wilhelm; Takabayashi, Junji",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Herbivory-induced volatiles elicit defence genes in lima bean leaves",
+      "url": "https://doi.org/10.1038/35020072",
+      "year": 2000
+    },
+    {
+      "authors": "Engelberth, Juergen; Alborn, Hans T.; Schmelz, Eric A.; Tumlinson, James H.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Airborne signals prime plants against insect herbivore attack",
+      "url": "https://doi.org/10.1073/pnas.0308037100",
+      "year": 2004
+    },
+    {
+      "authors": "Heil, Martin; Silva Bueno, Juan Carlos",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Within-plant signaling by volatiles leads to induction and priming of an indirect plant defense in nature",
+      "url": "https://doi.org/10.1073/pnas.0610266104",
+      "year": 2007
+    },
+    {
+      "authors": "Frost, Christopher J.; Appel, Heidi M.; Carlson, John E.; De Moraes, Consuelo M.; Mescher, Mark C.; Schultz, Jack C.",
+      "database": "wiley",
+      "source": "Ecology Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Within-plant signalling via volatiles overcomes vascular constraints on systemic signalling and primes responses against herbivores",
+      "url": "https://doi.org/10.1111/j.1461-0248.2007.01043.x",
+      "year": 2007
+    },
+    {
+      "authors": "Frost, Christopher J.; Mescher, Mark C.; Dervinis, Christopher; Davis, John M.; Carlson, John E.; De Moraes, Consuelo M.",
+      "database": "wiley",
+      "source": "New Phytologist",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Priming defense genes and metabolites in hybrid poplar by the green leaf volatile cis-3-hexenyl acetate",
+      "url": "https://doi.org/10.1111/j.1469-8137.2008.02599.x",
+      "year": 2008
+    },
+    {
+      "authors": "Heil, Martin; Karban, Richard",
+      "database": "elsevier",
+      "source": "Trends in Ecology and Evolution",
+      "source_site": "sciencedirect.com",
+      "title": "Explaining evolution of plant communication by airborne signals",
+      "url": "https://doi.org/10.1016/j.tree.2009.09.010",
+      "year": 2010
+    },
+    {
+      "authors": "Dicke, Marcel; Baldwin, Ian T.",
+      "database": "elsevier",
+      "source": "Trends in Plant Science",
+      "source_site": "sciencedirect.com",
+      "title": "The evolutionary context for herbivore-induced plant volatiles: beyond the cry for help",
+      "url": "https://doi.org/10.1016/j.tplants.2009.12.002",
+      "year": 2010
+    },
+    {
+      "authors": "Kessler, Andre; Baldwin, Ian T.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Defensive function of herbivore-induced plant volatile emissions in nature",
+      "url": "https://doi.org/10.1126/science.291.5511.2141",
+      "year": 2001
+    },
+    {
+      "authors": "Karban, Richard; Yang, Louie H.; Edwards, Kyle F.",
+      "database": "wiley",
+      "source": "Ecology Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Volatile communication between plants that affects herbivory: a meta-analysis",
+      "url": "https://doi.org/10.1111/ele.12205",
+      "year": 2014
+    },
+    {
+      "authors": "Ali, Mohamed; Sugimoto, Koichi; Ramadan, Abdelaziz; Arimura, Gen-ichiro",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "nature.com",
+      "title": "Memory of plant communications for priming anti-herbivore responses",
+      "url": "https://doi.org/10.1038/srep01872",
+      "year": 2013
+    },
+    {
+      "authors": "Mauch-Mani, Brigitte; Baccelli, Ivan; Luna, Estrella; Flors, Victor",
+      "database": "annual reviews",
+      "source": "Annual Review of Plant Biology",
+      "source_site": "annualreviews.org",
+      "title": "Defense priming: an adaptive part of induced resistance",
+      "url": "https://doi.org/10.1146/annurev-arplant-042916-041132",
+      "year": 2017
+    },
+    {
+      "authors": "Kalske, Aino; Shiojiri, Kaori; Uesugi, Akane; Sakata, Yuzu; Morrell, Kimberly; Kessler, Andre",
+      "database": "current biology",
+      "source": "Current Biology",
+      "source_site": "cell.com",
+      "title": "Insect herbivory selects for volatile-mediated plant-plant communication",
+      "url": "https://doi.org/10.1016/j.cub.2019.08.011",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tree under insect attack releases volatile chemicals into the air. A neighbouring tree may receive those chemicals without being touched. Popular accounts often call this exchange a warning. The word warning suggests instant readiness in the receiver. Biology is rarely that simple or that fast. A signal can travel in seconds on moving air. A defensive response inside a leaf takes much longer. Genes must be transcribed after perception of the cue. Proteins must then be made and deployed. Hormone pathways must rise, fall and interact. The gap between signal arrival and readiness is the problem here.\n\nEarly shared-air experiments made the idea famous. Baldwin and Schultz reported rapid chemical changes in undamaged tree seedlings [1]. Those seedlings shared air with damaged neighbours in enclosures. Phenolic compounds rose within about two days in that work [1]. The result suggested an airborne cue between plants. It did not prove instant protection in a forest. It also did not measure herbivore arrival timing. Later work separated several different receiver responses. Some receivers switch defence genes on directly. Arimura and colleagues showed defence gene activation in lima bean leaves [2]. The leaves received volatiles from mite-infested conspecific leaves [2]. Artificial wounding volatiles did not produce the same pattern [2]. That distinction matters for any timing claim. Herbivore-specific blends are not generic damage smells.\n\nOther receivers mainly become primed rather than fully defended. Engelberth and colleagues exposed intact corn seedlings to green leaf volatiles [3]. Exposed seedlings later produced more jasmonic acid after attack [3]. They also emitted more volatile sesquiterpenes after attack [3]. The first exposure alone was not the full defence. It changed the speed and strength of the later response. This is the core meaning of priming in this article. Priming is readiness, not completed protection. A primed tree still needs time after attack begins. It may nevertheless respond faster than an unprimed tree.\n\nField evidence strengthened the priming interpretation. Heil and Silva Bueno studied lima bean plants at a natural site [4]. Volatiles induced extrafloral nectar secretion in undamaged receiver leaves [4]. The same volatiles also primed a stronger response to later damage [4]. Extrafloral nectar attracts predatory arthropods to the plant [4]. That defence therefore depends on a third trophic level. Timing then includes predator arrival as well. A nectar reward produced too late may help little. A reward produced too early may be wasted.\n\nWithin-plant signalling shows the same timing issue. Frost and colleagues found volatile priming between poplar leaves [5]. Leaves with weak vascular connection still primed their defences [5]. Airborne signals overcame a vascular constraint in that system [5]. The result supports speed of transport through air. It does not remove the lag of biochemical preparation. Transport speed and response speed are different quantities. Confusing them inflates claims about warning systems. A fast message can still meet a slow receiver.\n\nGreen leaf volatiles can prime defence genes and metabolites. Frost and colleagues exposed hybrid poplar to cis-3-hexenyl acetate [6]. Later gypsy moth feeding met a primed transcriptional response [6]. Oxylipin signalling genes were among the primed targets [6]. Terpene release was also primed by the exposure [6]. Such results make a readiness curve plausible. They do not give one universal curve for all trees. Species, dose, leaf age and season all matter. A theoretical audit must therefore declare its assumptions. It must not dress invented numbers as field measurements.\n\nThe contribution of this article is a timing audit framework. It links signal time, readiness build-up and readiness decay. It then asks when a herbivore must arrive. Arrival too early finds a receiver still preparing. Arrival near the peak finds maximum readiness. Arrival too late finds a faded memory. The same signal can therefore help, partly help or fail. The difference is not the existence of volatiles. The difference is the clock attached to the claim. This framing complements distance and dilution audits. Distance asks whether enough signal arrives. Timing asks whether readiness survives until attack.\n\nThree questions organise the analysis that follows. First, how fast must readiness build to matter? Second, how long can readiness persist usefully? Third, which assumption controls the answer at each arrival time? The answers come from a declared invented composite ledger. Every number in that ledger can be checked by hand. No number is presented as a measurement of a real tree. The literature supplies mechanisms and qualitative constraints. Arithmetic supplies the consequences of stated timing assumptions. Together they expose what a priming claim must specify.\n\nThe stakes are practical as well as conceptual. Forest managers may hear that trees warn each other. Crop growers may hear that volatile dispensers prime defence. Both claims need a schedule, not only a mechanism. A dispenser released after herbivores arrive may be late. A dispenser released a week early may be wasted. Repeated release may solve decay but raise cost. It may also attract herbivores or their enemies. Timing is therefore a design variable, not a footnote. The audit below makes that variable explicit and testable.\n\nA simple classroom image helps to fix the distinction. Imagine two neighbouring trees after caterpillars attack the first. The second tree receives volatile molecules within minutes. Its leaves do not become defended within minutes. Perception, signalling and protein production still lie ahead. If caterpillars move across that same morning, benefit is partial. If they move the next day, benefit may be maximal. If they move the next week, benefit may be small. Nothing about the signal changed across those scenarios. Only the arrival clock changed. That is why timing deserves its own audit. It converts a vivid metaphor into a measurable schedule. It also protects students from overclaiming what plants do. Plants respond chemically; they do not telephone warnings. The response is real, but it is biochemical and delayed. Engelberth and colleagues captured that delay experimentally [3]. Their exposed seedlings responded more strongly after later attack [3]. The word after carries the whole timing problem."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Plant volatile signalling sits inside a wider chemical network. Heil and Karban reviewed how airborne plant communication could evolve [7]. They stressed that receivers may eavesdrop on emitter cues [7]. An emitter need not benefit from warning a neighbour. Selection may favour signalling within the same crown instead. Neighbours then exploit information leaking through the air. This evolutionary caution matters for language. Warning implies intention and benefit to the receiver. Cue and eavesdropping imply neither intention nor generosity. Timing analysis does not need intentional language. It only needs emission, perception and response curves.\n\nDicke and Baldwin placed herbivore-induced volatiles in an evolutionary context [8]. They argued against reducing volatiles to a cry for help [8]. Volatiles can attract predators and parasitoids of herbivores [8]. They can repel some herbivores seeking oviposition sites. They can also inform other plant tissues. Each function has a different clock. Predator attraction needs predators nearby and active. Oviposition deterrence needs adult insects choosing hosts. Receiver priming needs biochemical preparation before feeding. One emission event can serve several clocks at once. Success in one function does not prove success in another.\n\nDirect defence and indirect defence also differ in timing. Kessler and Baldwin mimicked volatile emissions in natural tobacco populations [9]. Three compounds increased egg predation by a generalist predator [9]. Linalool and the full blend reduced lepidopteran oviposition [9]. Those effects act before or during herbivore establishment. Priming acts by changing the receiver response after establishment. A study measuring eggs cannot settle priming lag. A study measuring transcripts cannot settle predator arrival. Each endpoint must match the claimed mechanism. Timing audits should state the endpoint in plain words.\n\nMeta-analysis supports a real average effect of neighbour damage. Karban, Yang and Edwards collected forty-eight well-replicated studies [10]. Resistance increased overall in plants with damaged neighbours [10]. That average hides wide variation among systems. It also hides variation in exposure and challenge timing. Some studies challenge receivers soon after exposure. Others challenge receivers days or months later. Pooling them without a time axis can blur mechanism. A positive average does not mean every schedule works. A null result at one delay does not refute priming. The delay itself may explain the null result.\n\nMemory gives priming a persistence mechanism. Ali and colleagues studied maize exposed to herbivore-induced volatiles [11]. Receiver plants resisted larvae better after lags up to five days [11]. A trypsin inhibitor gene showed recalled expression after challenge [11]. The authors linked part of this memory to DNA methylation changes [11]. Such memory explains why readiness need not vanish overnight. It also implies decay as marks and transcripts turn over. Persistence is therefore finite and measurable in principle. A claim of permanent readiness would need special evidence. Ordinary priming should be modelled with a decay term.\n\nGeneral priming theory supports the same structure. Mauch-Mani and colleagues described priming as an adaptive defence state [12]. Primed plants activate defences faster, more strongly, or both [12]. The state can persist after the initial stimulus ends [12]. It can also carry costs when attack never comes. Those costs may be small compared with full induction. Small is not the same as zero, however. Repeated false alarms could accumulate a real burden. Decay limits that burden by resetting the receiver. Decay also creates the late-arrival problem studied here.\n\nSelection can shape both emission and reception. Kalske and colleagues compared goldenrod populations with different herbivory histories [13]. Plants selected by herbivory induced resistance in all neighbours [13]. Plants under herbivore exclusion induced resistance mainly in kin [13]. Chemical information transfer therefore responded to natural selection [13]. Receiver sensitivity is not a fixed physical constant. It is a trait shaped by local herbivore pressure. Timing parameters may likewise vary among populations. A universal half-life for priming is unlikely. Local measurement should replace borrowed constants in applied work.\n\nFour time scales must be kept apart. Emission lag is the delay before the emitter releases volatiles. Transport time is the travel time through moving air. Induction lag is the delay before receiver readiness builds. Persistence time is the period before readiness decays. Many popular summaries merge all four into one instant. That merger creates the illusion of a telephone call. Real signalling is closer to a slow biochemical relay. Green leaf volatiles can appear within minutes of damage. Terpene blends may rise over hours after herbivory begins. Receiver transcripts may change before defensive proteins accumulate. Herbivore feeding damage accumulates during every delay.\n\nDose interacts with timing in both directions. A brief strong exposure may prime faster than a weak one. A long weak exposure may equal a short strong dose. Receiver perception may also saturate at high concentration. Extra signal then adds cost without extra readiness. Wind direction can turn exposure on and off repeatedly. Intermittent exposure may restart or extend the build-up phase. A simple ledger cannot capture every plume fluctuation. It can still show which timing claims are fragile. Fragility is useful information for experiment design. Robust windows deserve field testing first.\n\nThe theoretical expectation is a humped readiness curve. Readiness starts near zero before exposure. It rises as perception and transcription proceed. It approaches a ceiling set by dose and receiver state. It later falls as the primed state decays. Damage should mirror that hump in reverse. Early attack meets low readiness and high damage. Peak attack meets high readiness and low damage. Late attack meets faded readiness and rising damage. This article tests that expectation with declared arithmetic. The shape is the hypothesis, not a measured law.\n\nReceiver state before exposure also shapes the curve. A drought-stressed tree may prime more slowly than a watered tree. A shaded leaf may invest less in defence than a sunlit leaf. Young leaves often differ from old leaves in value. Valuable tissue may justify faster and stronger priming. Cheap tissue may be abandoned to herbivores instead. Nutrient supply can limit protein-based defences after priming. Prior attack can leave the receiver already induced. Prior false alarms can leave it refractory or exhausted. These states move both build speed and ceiling. They may also change decay after the peak. Frost and colleagues found priming across poplar leaves [5]. Leaf position and vascular connection still structured that response [5]. Heil and Karban likewise emphasised ecological context over universal rules [7]. A timing curve is therefore a local property. It belongs to a species, tissue, season and history. Borrowing parameters without those qualifiers invites error."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field experiment. No trees were measured for this article. No herbivores were released or observed. All numerical scenarios are declared invented composites. They combine plausible timing shapes for teaching and checking. Literature citations ground the mechanisms behind the shapes. Arithmetic then shows the consequence of each assumption. Any reader can reproduce every table entry by hand. That reproducibility is the point of the ledger. Hidden parameters would defeat the audit purpose.\n\nTime zero marks the start of receiver exposure. Exposure is assumed sufficient to trigger priming. Distance, wind and dilution are held outside the model. That exclusion is deliberate and declared. Earlier audits can ask whether signal arrives at all. This audit asks what happens after arrival. Herbivore arrival delay is measured in hours from time zero. Delays tested are zero, two, six and twelve hours. Longer delays are twenty-four, forty-eight, ninety-six and one hundred sixty-eight hours. One hundred sixty-eight hours equals seven days. The grid spans same-day attack and week-later attack.\n\nReadiness is a dimensionless fraction between zero and one. Zero means no priming benefit at attack. One means the maximum benefit allowed in the scenario. During the first twenty-four hours, readiness builds upward. The build half-time is four hours in the base case. Half-time means half the remaining gap closes in that period. After twenty-four hours, readiness decays downward. The decay half-life is seventy-two hours in the base case. Half-life means half the peak readiness remains after that period. The peak is therefore fixed at twenty-four hours by construction.\n\nDamage is an index, not a leaf-area measurement. An unprimed receiver scores one hundred damage units. Full readiness reduces damage by forty percent at most. Damage therefore equals one hundred times one minus zero point four times readiness. At readiness zero point five, damage equals eighty units. At readiness one, damage equals sixty units. The forty percent ceiling is an invented composite assumption. It is varied later between twenty and sixty percent. No claim is made that real trees obey this ceiling. The ceiling simply converts readiness into a visible consequence.\n\nThe first table reports the base case across arrival delays. It lists delay, readiness and damage index together. It also lists damage saved against the unprimed score. Saved damage is one hundred minus the damage index. Percentage saving equals saved units in this scaling. That equality follows from the one-hundred-unit baseline. Readers should not mistake it for a field percentage. It is a bookkeeping convenience inside the composite. The table caption repeats the invented status of the values. Repetition is intentional because tables travel alone.\n\nThe second table varies one assumption at a time. Build half-time becomes two hours or eight hours. Decay half-life becomes thirty-six or one hundred forty-four hours. Maximum protection becomes twenty or sixty percent. Each variant is read at six, twenty-four and ninety-six hours. Those three delays represent early, peak and late arrival. One-at-a-time variation identifies the controlling assumption. It does not estimate interactions between parameters. Real systems may couple dose, build speed and decay. The audit treats coupling as a later refinement. Simple sensitivity comes before complex simulation.\n\nTwo threshold windows summarise the base case. The first asks when readiness reaches at least one half. The second asks when readiness reaches at least zero point eight. Thresholds are arbitrary but transparent audit marks. One half marks a clearly useful primed state. Zero point eight marks near-peak readiness. Window start and end are solved from the same equations. No extra fitting is involved in those solutions. The windows translate curves into scheduling language. A manager can compare them with herbivore phenology. A researcher can compare them with challenge delays.\n\nAverage damage under uniform arrival is also computed. Uniform arrival means every delay in an interval is equally likely. Intervals tested cover the first day and first week. They also cover days two to seven after exposure. Uniform arrival is another declared simplification. Real herbivores arrive in pulses tied to weather and season. The average still exposes a common reporting trap. Peak protection can coexist with modest average protection. Reporting only the peak overstates expected benefit. Reporting only the average hides the useful window. Both numbers belong in an honest claim.\n\nCosts are discussed qualitatively, not added to damage units. Priming may consume resources before any attack occurs. It may alter growth, reproduction or attraction of enemies. Those costs use different currencies from leaf damage. Adding them without conversion would fake precision. The audit therefore keeps benefit arithmetic separate from cost discussion. A full fitness model would need measured conversion rates. Such rates are species-specific and rarely available. Declaring the omission is better than inventing a conversion. Limitations are stated again in the discussion section.\n\nCitation practice follows the same transparency rule. Each mechanism claim points to a published source. Composite numbers point only to the stated equations. The text never cites literature for invented values. That separation protects both literature and arithmetic. Literature can be checked in the reference list. Arithmetic can be checked from the equations section. A reader who rejects a parameter can substitute another. The framework survives parameter replacement by design. That is the intended use of this theoretical article.\n\nTwo reading rules prevent misuse of the tables. First, never quote a damage value without its delay. A value of 60.6 belongs only to twenty-four-hour arrival. A value of 80.3 belongs only to ninety-six-hour arrival. Second, never quote readiness without its parameter set. Base readiness assumes four-hour building and seventy-two-hour decay. Sensitivity rows show how quickly those values move. These rules mirror good practice in the cited literature. Ali and colleagues reported resistance by lag after exposure [11]. Karban and colleagues reported pooled effects across schedules [10]. Mauch-Mani and colleagues separated primed state from activation [12]. The ledger follows that separation in every row. It also keeps invented values visibly labelled as composite. A reader who needs field values must measure them. The audit tells that reader exactly what to measure."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case produces a clear humped readiness curve. At zero hours, readiness is zero and damage is 100.0. The signal has arrived, but preparation has not begun. At two hours, readiness reaches 0.293 and damage falls to 88.3. Some benefit exists, yet most damage remains. At six hours, readiness reaches 0.646 and damage falls to 74.1. The receiver is now clearly primed in the composite. At twelve hours, readiness reaches 0.875 and damage is 65.0. At twenty-four hours, readiness peaks at 0.984. Damage reaches its minimum of 60.6 at that delay. The curve then turns downward as decay dominates. At forty-eight hours, readiness is 0.781 and damage is 68.8. At ninety-six hours, readiness is 0.492 and damage is 80.3. At one hundred sixty-eight hours, readiness is 0.246. Damage has climbed back to 90.2 after one week. The warning has not vanished, but most benefit has.\n\nThreshold windows make the schedule easier to read. Readiness reaches one half at four hours by construction. It stays at or above one half until about ninety-four hours. The useful window therefore lasts roughly ninety hours. That window opens after a short induction lag. It closes about four days after exposure begins. Near-peak readiness is much narrower. Readiness reaches zero point eight at about nine point three hours. It falls below zero point eight at about forty-five point five hours. The near-peak window lasts roughly thirty-six hours. A claim of strong protection must hit that narrower window. A claim of moderate protection has more scheduling room. Precision about strength therefore changes the required timing.\n\nEarly arrival is controlled mainly by build speed. With a two-hour build half-time, six-hour damage is 65.0. With the base four-hour half-time, six-hour damage is 74.1. With an eight-hour half-time, six-hour damage is 83.8. The spread across build speeds is 18.8 damage units. Decay assumptions cannot affect the six-hour result. Decay has not started before the twenty-four-hour peak. Maximum protection also matters early, of course. Weak protection gives 87.1 damage at six hours. Strong protection gives 61.2 damage at six hours. Still, among timing parameters, build speed rules early arrival. Experiments challenging receivers within hours must measure induction lag. Otherwise they may mistake slow preparation for absent priming.\n\nLate arrival is controlled mainly by decay speed. At ninety-six hours, base damage is 80.3 units. Fast decay raises ninety-six-hour damage to 90.2 units. Slow decay lowers ninety-six-hour damage to 72.2 units. The spread across decay speeds is 18.0 damage units. Build speed matters little by that late delay. Fast and slow building differ by only 2.5 units at ninety-six hours. The receiver has forgotten most of its starting speed. It remembers mainly how slowly readiness faded. Long-lag experiments must therefore measure persistence directly. A single late challenge cannot separate weak priming from fast decay. Repeated challenges at several delays can separate them.\n\nPeak arrival is controlled mainly by maximum protection. At twenty-four hours, base damage is 60.6 units. Weak protection raises peak damage to 80.3 units. Strong protection lowers peak damage to 40.9 units. The spread is 39.4 damage units at the peak. Timing variants move peak damage far less. Fast building gives 60.0 and slow building gives 65.0. Decay variants do not change the peak by construction. Studies challenging only at the expected peak measure ceiling. They learn little about lag or persistence. Such designs can overstate field value badly. Herbivores rarely schedule arrival at the receiver peak.\n\nAverage damage exposes that overstatement clearly. Uniform arrival during the first day gives mean damage near 69.5. Uniform arrival during the first week gives mean damage near 77.4. Arrival only between day two and day seven gives 78.7. Peak damage is 60.6, far below every average. The gap between peak and weekly average is about 16.8 units. That gap is the price of unscheduled herbivore arrival. A dispenser programme should budget with the average. A mechanism paper may report the peak response. Confusing those two reports misleads practice. Both numbers are correct answers to different questions.\n\nThe literature supports measuring several delays, not one. Engelberth and colleagues showed priming after volatile exposure in corn [3]. Their design separated exposure from later simulated attack [3]. Heil and Silva Bueno likewise separated induction from priming [4]. Ali and colleagues explicitly varied lag up to five days [11]. That lag design revealed memory in maize receivers [11]. Karban and colleagues pooled studies with differing schedules [10]. Their positive average should invite delay-resolved follow-up [10]. Mauch-Mani and colleagues framed priming as a persistent state [12]. Persistence invites decay measurement as a standard endpoint [12]. The present ledger turns those lessons into arithmetic.\n\nFalse alarms add a cost side to the schedule. A receiver primed without later attack gains nothing. It may still pay metabolic or ecological costs. Frost and colleagues showed broad transcriptional priming in poplar [6]. Broad responses are unlikely to be completely free. Heil and Karban noted that eavesdropping can benefit receivers [7]. Benefit depends on attack probability after the cue. If attack is rare, frequent priming may waste resources. If attack is common, readiness may pay repeatedly. Decay is then an economic reset mechanism. It limits both benefit duration and cost duration. Optimal decay should track local attack probability. That prediction is testable across populations and seasons.\n\nRepeated signals could extend the useful window. A second exposure before decay ends may refresh readiness. Refreshing could hold receivers near peak for longer. It could also saturate perception or trigger full induction. Full induction may cost more than priming alone. Volatile dispensers in crops face exactly this trade-off. Release too rarely and readiness fades between pulses. Release too often and cost or habituation may rise. The ledger suggests pulse spacing near the decay scale. In the base case, that scale is several days. Real spacing must come from measured receiver curves. Borrowing the composite seventy-two-hour half-life would be unjustified.\n\nHerbivore behaviour can also move the arrival window. Volatiles may repel ovipositing adults from primed plants. Kessler and Baldwin found reduced oviposition from volatile blends [9]. Delayed oviposition could push attack toward peak readiness. Alternatively, it could push attack beyond the useful window. Predators attracted by volatiles may kill early herbivores. Dicke and Baldwin stressed these multiple volatile functions [8]. A complete field model needs herbivore and predator clocks. Receiver readiness is only one of three clocks. The audit isolates that clock for clarity. Isolation is a strength for diagnosis, not a claim of completeness.\n\nSpecies identity may change every parameter in the ledger. Baldwin and Schultz worked with poplar and sugar maple seedlings [1]. Arimura and colleagues worked with lima bean and spider mites [2]. Kalske and colleagues worked with tall goldenrod populations [13]. Selection history altered communication in that system [13]. Tree species differ in leaf lifespan and defence chemistry. Long-lived leaves may justify longer readiness persistence. Short-lived leaves may favour faster, cheaper responses. Evergreen and deciduous receivers may therefore differ. The framework travels across species; parameters should not. Each new system needs its own delay-resolved measurements.\n\nSeveral limitations bound the conclusions of this audit. Readiness is compressed into one dimensionless fraction. Real priming involves many pathways with different clocks. Jasmonate signalling may rise faster than protein accumulation. Extrafloral nectar may follow yet another schedule. Damage is compressed into one linear index. Real damage depends on herbivore number, size and feeding rate. The peak is fixed at twenty-four hours by construction. Real peaks may occur earlier or later. Exposure is treated as sufficient and instantaneous at time zero. Real plumes fluctuate with wind and canopy structure. These simplifications are declared, not hidden. They limit prediction but preserve the scheduling lesson.\n\nThe audit nevertheless yields concrete experimental recommendations. Challenge receivers at several delays after exposure. Include delays before, near and after the expected peak. Report exposure duration and dose beside every delay. Separate direct induction from primed response after challenge. Measure at least one defence endpoint and one damage endpoint. Add herbivore performance where ethical and practical. Fit build and decay parameters to the delay series. Report threshold windows with uncertainty intervals. Compare peak benefit with arrival-averaged benefit. Such reporting would make studies comparable across systems. It would also prevent schedule-free claims of warning.\n\nFor teaching, the ledger offers a clean numerical story. A signal arrives, readiness builds, then readiness fades. Damage falls and rises in mirror image. Students can recompute each entry from two half-times. They can then challenge every invented parameter. Changing parameters teaches sensitivity better than memorising values. The biology lesson is that mechanism needs timing. The mathematics lesson is that curves have windows. Both lessons fit the dynamics of life in the curriculum. Chemical signalling between trees becomes a checkable claim. That checkability is the main result of this article.\n\nThe arrival distribution deserves as much attention as the curve. Herbivores may arrive in a single seasonal pulse. If that pulse follows emitter damage by one day, priming shines. If the pulse precedes emitter damage, priming cannot help. Neighbour damage is then a lagging indicator, not a forecast. Herbivores may also spread gradually from tree to tree. Gradual spread creates a moving front of attack times. Trees just ahead of the front receive useful warning. Trees far ahead receive warning too early to keep. Trees behind the front receive warning too late entirely. The useful band is therefore spatial as well as temporal. Its width depends on spread speed and decay speed. Fast spread compresses arrival delays into the build phase. Slow spread stretches arrival delays into the decay phase. Either extreme can waste a real priming mechanism. Matching spread speed to readiness windows is a testable prediction. It also explains patchy field results without denying priming. Some neighbours benefit, others arrive outside the window. Averaging all neighbours can hide that structure. Delay-resolved sampling reveals it directly.\n\nMeasurement error can imitate a timing effect. Sampling transcripts too early may miss the primed response. Sampling damage too late may miss early protection. Herbivore growth integrates feeding over the whole assay. A short assay weights early readiness more heavily. A long assay weights persistence more heavily. Two studies can therefore disagree while both are correct. They may simply weight different parts of the curve. Reporting assay duration beside challenge delay prevents confusion. The same applies to predator observations after volatile release. Kessler and Baldwin measured predation and oviposition endpoints [9]. Those endpoints have their own observation windows [9]. Comparing them with transcript endpoints needs explicit clocks. Timing discipline is thus a general reporting standard. It applies to emitters, receivers, herbivores and predators alike."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Volatile priming between neighbouring trees is a timing phenomenon. The signal can arrive long before readiness is complete. Readiness can fade long before a herbivore arrives. In the declared composite, damage falls from 100.0 to 60.6. That minimum occurs at the twenty-four-hour peak. By ninety-six hours, damage has risen to 80.3. By one week, damage has risen to 90.2. Moderate readiness lasts from about four to ninety-four hours. Near-peak readiness lasts only about thirty-six hours. Those windows are consequences of stated assumptions. They are not measurements of any real forest.\n\nBuild speed controls protection against early herbivore arrival. Decay speed controls protection against late herbivore arrival. Maximum protection controls the best possible peak outcome. Average benefit is always weaker than peak benefit. Uniform weekly arrival gives mean damage near 77.4 units. Peak damage is 60.6 units in the same composite. Reporting only the peak would overstate expected protection. Reporting only the average would hide the useful window. Honest claims need both numbers and the schedule. They also need the delay between signal and attack.\n\nThe literature supports priming, memory and receiver eavesdropping [3][7][11]. It does not support schedule-free warning language. Future studies should challenge receivers at several delays. They should fit build and decay curves to those challenges. Managers should compare readiness windows with herbivore phenology. Dispenser programmes should space pulses by measured decay. Teachers can use the ledger as a checkable model. Students can replace parameters and defend new windows. The central conclusion is simple and durable. A chemical warning is only as good as its clock.\n\nThree practical rules follow from the audit. First, state the delay between exposure and attack. Second, state how readiness builds and how it decays. Third, report peak and arrival-averaged benefit together. A claim missing any rule is incomplete. It may still describe a real mechanism. It cannot yet predict protection in the field. Researchers can complete the claim with delay series. Managers can complete it with phenology and pulse spacing. Teachers can complete it with the composite ledger. Students can test how windows move with parameters. Each audience gains a different use from the same curve. That shared curve is the contribution of this article. It replaces a metaphor with a schedule. It keeps wonder while removing exaggeration. Trees do exchange chemical information through the air [7][13]. Receivers can prime defences before attack arrives [3][4]. Memory can carry that readiness for days [11]. None of those facts makes readiness instant or permanent. Timing decides whether information becomes protection.\n\nThis article offers a new framework for that discipline. The framework is deliberately small enough to check by hand. It needs one build half-time and one decay half-life. It needs one maximum protection value for the receiver. It then produces readiness, damage and threshold windows. Sensitivity rows show which parameter controls each delay. Arrival averages show what unscheduled attack does to benefit. No parameter is borrowed silently from another species. No composite value is dressed as a field measurement. That restraint is part of the contribution. A small honest model beats a large opaque one. It tells the next researcher what to measure first. It tells the next manager what schedule to demand. It tells the next student what claim to question. Priming remains a fascinating plant defence strategy [12]. Its value, however, is decided by timing. Early, peak and late arrivals are different biological events. Treating them as one event hides the mechanism. Separating them makes the mechanism visible and testable. That separation should become standard practice in every future priming study and field claim."
+    }
+  ],
+  "slug": "volatile-priming-induction-lag-herbivore-arrival-window-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite timing ledger for a volatile-primed receiver tree. Readiness builds with a four-hour half-time to a twenty-four-hour peak, then decays with a seventy-two-hour half-life. Damage index starts at 100 unprimed and falls by at most forty percent at full readiness. Values are teaching calculations, not measurements of any real tree, herbivore or forest.",
+      "rows": [
+        [
+          "Herbivore arrival delay (h)",
+          "Readiness (fraction)",
+          "Damage index",
+          "Damage saved (units)"
+        ],
+        [
+          "0",
+          "0.000",
+          "100.0",
+          "0.0"
+        ],
+        [
+          "2",
+          "0.293",
+          "88.3",
+          "11.7"
+        ],
+        [
+          "6",
+          "0.646",
+          "74.1",
+          "25.9"
+        ],
+        [
+          "12",
+          "0.875",
+          "65.0",
+          "35.0"
+        ],
+        [
+          "24",
+          "0.984",
+          "60.6",
+          "39.4"
+        ],
+        [
+          "48",
+          "0.781",
+          "68.8",
+          "31.2"
+        ],
+        [
+          "96",
+          "0.492",
+          "80.3",
+          "19.7"
+        ],
+        [
+          "168",
+          "0.246",
+          "90.2",
+          "9.8"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger. One assumption changes at a time from the base case. Damage index is read at early, peak and late herbivore arrival. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Case",
+          "Damage at 6 h",
+          "Damage at 24 h",
+          "Damage at 96 h"
+        ],
+        [
+          "Base case",
+          "74.1",
+          "60.6",
+          "80.3"
+        ],
+        [
+          "Fast build, half-time 2 h",
+          "65.0",
+          "60.0",
+          "80.0"
+        ],
+        [
+          "Slow build, half-time 8 h",
+          "83.8",
+          "65.0",
+          "82.5"
+        ],
+        [
+          "Fast decay, half-life 36 h",
+          "74.1",
+          "60.6",
+          "90.2"
+        ],
+        [
+          "Slow decay, half-life 144 h",
+          "74.1",
+          "60.6",
+          "72.2"
+        ],
+        [
+          "Weak protection, maximum 20 percent",
+          "87.1",
+          "80.3",
+          "90.2"
+        ],
+        [
+          "Strong protection, maximum 60 percent",
+          "61.2",
+          "40.9",
+          "70.5"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Too Early, Too Late: Volatile Priming Lag, Readiness Decay and the Herbivore Arrival Window Between Neighbouring Trees"
+}
