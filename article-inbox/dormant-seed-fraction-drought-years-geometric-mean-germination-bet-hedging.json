@@ -1,0 +1,299 @@
+{
+  "abstract": "Objective: This study determines how many seeds of an annual plant should remain dormant through drought years, and how the dormant fraction depends on drought frequency, drought severity, and seed survival underground. Method: A two-state model enumerated every germination fraction from zero to one across twenty-seven drought regimes, maximising geometric mean fitness. Fifty-year simulations then measured decline risk for aggressive, optimal, and cautious germination strategies. Results: When drought killed every germinant, optimal germination rose from 0.441 with equally likely good years to 0.888 when good years occurred ninety percent of the time. When bad years returned half a seed per germinant, dormancy essentially disappeared. Seed survival changed growth strongly but shifted the optimal fraction only modestly. Conclusion: Dormant seeds are insurance against multiplicative catastrophe, worth paying for only when failure is severe. Therefore bad-year reproduction, not drought frequency alone, should guide germination bet hedging and staggered sowing decisions. Finite-horizon simulations confirmed that dormancy also improved poor fifty-year outcomes, not only long-run geometric mean fitness across drought regimes in annual plants.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Plant ecology",
+    "Life-history evolution",
+    "Stochastic population models"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on seed dormancy and drought bet hedging.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, seeds, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational biology investigation using synthetic scenarios.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\lambda_Y=gY+(1-g)s",
+    "G(g)=\\exp\\left[p\\ln\\lambda_{good}+(1-p)\\ln\\lambda_{bad}\\right]",
+    "g^*=\\arg\\max_{0\\leq g\\leq 1} G(g)"
+  ],
+  "keywords": [
+    "seed dormancy",
+    "bet hedging",
+    "geometric mean fitness",
+    "germination fraction",
+    "drought",
+    "seed bank"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:30:00Z",
+  "references": [
+    {
+      "authors": "Cohen, Dan",
+      "database": "elsevier",
+      "doi": "10.1016/0022-5193(66)90188-3",
+      "source": "Journal of Theoretical Biology",
+      "title": "Optimizing reproduction in a randomly varying environment",
+      "url": "https://doi.org/10.1016/0022-5193(66)90188-3",
+      "year": 1966
+    },
+    {
+      "authors": "Clauss, Maria J.; Venable, D. Lawrence",
+      "database": "pubmed",
+      "doi": "10.1086/303314",
+      "source": "The American Naturalist",
+      "title": "Seed germination in desert annuals: an empirical test of adaptive bet hedging",
+      "url": "https://doi.org/10.1086/303314",
+      "year": 2000
+    },
+    {
+      "authors": "Venable, D. Lawrence",
+      "database": "wiley",
+      "doi": "10.1890/06-1495",
+      "source": "Ecology",
+      "title": "Bet hedging in a guild of desert annuals",
+      "url": "https://doi.org/10.1890/06-1495",
+      "year": 2007
+    },
+    {
+      "authors": "Childs, Dylan Z.; Metcalf, C. Jessica E.; Rees, Mark",
+      "database": "pubmed",
+      "doi": "10.1098/rspb.2010.0707",
+      "source": "Proceedings of the Royal Society B",
+      "title": "Evolutionary bet-hedging in the real world: empirical evidence and challenges revealed by plants",
+      "url": "https://doi.org/10.1098/rspb.2010.0707",
+      "year": 2010
+    },
+    {
+      "authors": "Simons, Andrew M.",
+      "database": "pubmed",
+      "doi": "10.1098/rspb.2011.0176",
+      "source": "Proceedings of the Royal Society B",
+      "title": "Modes of response to environmental change and the elusive empirical evidence for bet hedging",
+      "url": "https://doi.org/10.1098/rspb.2011.0176",
+      "year": 2011
+    },
+    {
+      "authors": "Gremer, Jennifer R.; Venable, D. Lawrence",
+      "database": "wiley",
+      "doi": "10.1111/ele.12241",
+      "source": "Ecology Letters",
+      "title": "Bet hedging in desert winter annual plants: optimal germination strategies in a variable environment",
+      "url": "https://doi.org/10.1111/ele.12241",
+      "year": 2014
+    },
+    {
+      "authors": "Pinceel, Tom; Buschke, Falko; Geerts, Aline; Vanoverbeke, Joost; Brendonck, Luc; Vanschoenwinkel, Bram",
+      "database": "wiley",
+      "doi": "10.1002/ecy.3496",
+      "source": "Ecology",
+      "title": "An empirical confirmation of diversified bet hedging as a survival strategy in unpredictably varying environments",
+      "url": "https://doi.org/10.1002/ecy.3496",
+      "year": 2021
+    },
+    {
+      "authors": "Franch-Gras, Luis; García-Roger, Eduardo M.; Serra, Manuel; Carmona, María José",
+      "database": "pubmed",
+      "doi": "10.1098/rspb.2017.0427",
+      "source": "Proceedings of the Royal Society B",
+      "title": "Adaptation in response to environmental unpredictability",
+      "url": "https://doi.org/10.1098/rspb.2017.0427",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A seed that germinates in a generous spring can leave many descendants. The same seed, waking into drought, may leave none. Annual plants therefore face a gamble repeated every year. Germinating everything maximises reproduction when rain is reliable. It also risks complete failure when rain does not come. Keeping some seeds dormant in the soil sacrifices part of a good year. In exchange, those sleeping seeds may survive a catastrophic season. This tension between immediate reproduction and insurance is the problem studied here. How large should the dormant fraction be? The answer depends on drought frequency, seed survival underground, and reproduction in favourable years. It also depends on the fitness measure used to judge success. Arithmetic averages reward spectacular years. Long-term lineage growth, however, multiplies yearly outcomes. A single zero can erase many earlier triumphs. This multiplicative logic is central to bet hedging theory [1]. The present study asks which germination fraction maximises long-term growth across drought regimes.\n\nThe question matters beyond desert annuals. Seed banks buffer weeds against control measures that kill emerged seedlings. They also preserve genetic variation through years that favour only a narrow set of genotypes. Restoration projects sow seeds into sites where rainfall timing remains uncertain. Crop wild relatives persist in habitats where a failed season is never merely hypothetical. In each setting, dormancy looks wasteful if judged in one favourable year. Its value appears only across a sequence containing failures. Empirical work on desert annuals showed that delayed germination can indeed be adaptive [2]. Community studies likewise found dormancy patterns consistent with risk spreading [3]. Yet a simple rule is still useful. Managers and students often ask whether half the seeds should wait. Or whether the dormant share should simply match drought probability. Those intuitions are testable in a transparent model. This paper tests them across a grid of drought frequencies and seed survival rates. The aim is a rule that states its limits clearly.\n\nThree ideas organise the analysis. First, fitness across years is multiplicative, so geometric mean growth is the natural criterion [1]. Second, dormancy trades mean performance against variance. A strategy can lose in an average year and still win over decades [4]. Third, the trade-off has boundaries. If bad years still allow modest reproduction, insurance may cost more than it returns. If bad years kill every germinant, some dormancy becomes essential. Reviews of bet hedging stress that evidence must show this full trade-off [5]. Showing low germination alone is not enough. One must compare arithmetic mean, variance, and geometric mean together. The model below makes that comparison explicit. It also separates two kinds of safety. A dormant seed avoids drought, but it faces decay, predation, and ageing underground. Soil survival therefore limits how much insurance dormancy can buy. Ignoring that mortality would flatter sleeping seeds unrealistically.\n\nThe contribution of this study is a compact map of optimal germination. Earlier theory established why fractional germination can evolve [1]. Field studies estimated optima for particular desert communities [6]. Here the emphasis is different. A deliberately simple two-state environment is scanned exhaustively. Good years occur with probability 0.5, 0.7, or 0.9. Bad years return zero, one tenth, or one half seed per germinant. Dormant seeds survive with probability 0.60, 0.85, or 0.95. For every combination, all germination fractions from zero to one are evaluated. The optimum is therefore found by enumeration, not guessed from a formula. Finite fifty-year simulations then check whether the long-run optimum also reduces decline risk. This design is novel in its classroom-ready separation of three effects. It isolates drought severity from drought frequency. It also isolates both from underground mortality. That separation yields practical thresholds rather than a single magic fraction.\n\nTwo hypotheses guide the work. The first hypothesis states that optimal germination rises with the probability of a good year. More reliable rain should justify waking a larger share of the bank. The second hypothesis states that bad-year reproduction matters more than seed survival. A small return in drought years can rescue aggressive germination. By contrast, safer soil mainly changes how costly waiting is. Both hypotheses sound plausible, but they can fail. When bad years return nothing, even rare drought may force substantial dormancy. When bad years return half a seed, dormancy may vanish entirely. The model also predicts a plateau of near-optimal fractions. Exact optima may be less important than avoiding extremes. That prediction matters for evolution and management alike. Selection and sowing decisions rarely hit a precise percentage. A broad safe region would make approximate dormancy almost as good as perfection. A narrow peak would punish small errors severely.\n\nThe paper proceeds as follows. Theoretical Background reviews multiplicative fitness, diversified bet hedging, and empirical tests. Method defines the two-state model, the enumeration grid, and the finite-horizon simulations. Results and Discussion report optimal fractions, growth rates, and decline probabilities. Conclusion restates the dormant fraction rule and its conditions. Throughout, germination fraction means the share of the seed bank waking each year. Dormant fraction is simply one minus that share. Good years return eight seeds per germinated seed. That value is illustrative, not a claim about one named species. Its role is to create strong contrast with drought. Sensitivity to that choice is discussed after the main results. Readers should therefore treat numbers as a map of mechanisms. The mechanisms, thresholds, and qualitative ordering are the durable findings. Exact percentages would shift with species-specific fecundity and competition. Those shifts are precisely why the boundary cases receive attention."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cohen posed the germination gamble in a randomly varying environment [1]. His model asked how reproduction should be allocated when success fluctuates. The key insight was that long-term growth depends on the geometric mean. Suppose a lineage multiplies by eight in one year and by zero in the next. Its arithmetic mean multiplier is four. Its actual descendant count is nevertheless zero. Multiplication, not addition, describes descent across generations. Logarithms convert that product into a sum. Maximising expected log growth therefore maximises long-term growth. This criterion penalises low outcomes far more than averages do. It also explains why avoiding zero can dominate chasing abundance. A dormant reserve keeps the yearly multiplier above zero. Even a modest reserve changes catastrophe into a bad year. That change can outweigh repeated sacrifices in favourable seasons. Cohen's framework remains the reference point for seed dormancy models [1]. Later work refined its assumptions about density, cues, and life history.\n\nBet hedging comes in conservative and diversified forms. Conservative strategies reduce variance by producing a safer phenotype. Diversified strategies spread offspring among different phenotypes or timings. Fractional germination is diversified bet hedging across years [4]. Some seeds accept the current season, whatever it brings. Others postpone their attempt to an unknown future. The genotype, not the individual seed, is the risk manager. No seed needs to predict rainfall for the strategy to work. Randomised waking can be enough when cues are unreliable. Predictive germination is a different mechanism. There, seeds use temperature, moisture, or light cues to forecast conditions. Real plants may combine prediction with hedging [6]. The present model deliberately excludes cues. That exclusion isolates pure risk spreading from information use. If cues were perfect, all seeds could wait for good years. Dormancy would then carry little opportunity cost. Imperfect cues restore the gamble and the value of spreading.\n\nEmpirical tests must demonstrate three linked patterns. First, delayed germination should lower arithmetic mean fitness. Second, it should lower variance in fitness across years. Third, it should raise geometric mean fitness despite the first cost. Simons emphasised that many claimed examples show only part of this chain [5]. Low germination by itself might reflect constraints or poor cues. It might also reflect selection from competition rather than drought. Childs, Metcalf, and Rees reviewed plant evidence with similar caution [4]. Their synthesis found support for bet hedging but also many complications. Density dependence is one major complication. When many seeds germinate together, seedlings compete for water and space. Waiting can then escape crowded years as well as dry years. Gremer and Venable found density-dependent models matched desert annuals best [6]. A density-independent model can still reveal the drought mechanism. It should not be mistaken for a complete field prediction.\n\nDesert annuals provide the classic empirical system. Rainfall varies sharply, and a failed year can kill nearly every seedling. Clauss and Venable tested adaptive bet hedging in desert annual germination [2]. Their work linked germination fractions to environmental risk. Venable later examined bet hedging across a guild of desert annuals [3]. Species differed in dormancy, fecundity, and seed survival. Those differences are exactly the parameters varied here. A species with long-lived seeds can afford to wait. A species whose buried seeds decay quickly cannot. Likewise, a species that sets some seed even in drought needs less insurance. The model compresses these species differences into three numbers. Good-year probability captures climate reliability. Bad-year yield captures drought severity for germinants. Dormant survival captures the safety of the soil bank. Comparing optima across that cube shows which trait dominates. It also shows where intuition from one species misleads another.\n\nDormant stages occur far beyond flowering plants. Resting eggs, spores, and diapausing larvae all postpone reproduction. Pinceel and colleagues confirmed diversified bet hedging in a fairy shrimp system [7]. Hatching fractions were lower where inundation was less predictable. That result mirrors the seed bank logic in an animal propagule bank. Franch-Gras and colleagues studied adaptation to environmental unpredictability in zooplankton [8]. Their work again linked dormant stages to fluctuating conditions. These systems share a common mathematical skeleton. A propagule either attempts reproduction now or waits. Waiting has a survival probability below one. Attempting has a payoff that varies among seasons. The names of the organisms change, but the gamble remains. This generality justifies a simple model. It also warns against overfitting to one desert community. Thresholds derived here should be read as structural. They describe when waiting can pay at all. Field values then locate a real population inside that structure.\n\nThe soil seed bank is not a perfect vault. Seeds age, fungi attack, and predators excavate buried reserves. Some seeds germinate fatally after a brief shower. Others lose dormancy and then die without emerging. Dormant survival in the model bundles all these losses. A value of 0.95 represents a remarkably safe bank. A value of 0.60 represents heavy annual attrition. That range is wide enough to change conclusions. When survival is low, waiting is expensive insurance. Selection should then favour earlier germination, other things equal. When survival is high, the bank preserves options cheaply. Yet earlier reasoning suggested survival might be secondary. Drought yield could matter more because it changes the zero itself. The enumeration tests that ordering directly. It also avoids assuming the textbook rule that germination equals good-year probability. That rule emerges only under special payoff conditions. With finite bad-year yield and costly dormancy, the optimum can depart strongly.\n\nCompetition and spatial variation modify the gamble in nature. Seeds dispersed across patches do not share identical rainfall. A drought in one hollow may spare another slope. Spatial spreading can substitute partly for temporal dormancy. Likewise, adult plants in perennial species buffer bad years. Annuals lack that adult buffer, which is why they model the problem cleanly. Seed size adds another trade-off. Larger seeds may survive burial better but cost more to produce. Maternal environment can also alter dormancy depth. These mechanisms enrich real life histories considerably [4]. They do not remove the underlying multiplicative constraint. A lineage that repeatedly risks zero still disappears. The question is which trait supplies the insurance. Dormancy, dispersal, adult survival, and phenotypic plasticity can all contribute. This paper isolates dormancy so its contribution can be measured. The isolation is a feature for interpretation. It becomes a limitation only if results are applied without checking other buffers.\n\nClimate change alters both drought frequency and drought severity. More frequent failure should favour deeper dormancy in the model. More severe failure should do the same. But warming may also accelerate seed ageing in soil. That effect pushes in the opposite direction. Rainfall may arrive in fewer, heavier pulses. Germination cues could then become less reliable. Management faces a parallel problem in restoration sowing. Sowing all seed in one autumn bets the project on that season. Staggering sowing across years imitates a dormant fraction. The model can inform that decision qualitatively. It suggests when staggering is essential and when it wastes seed. It also suggests monitoring bad-year seed set, not only drought frequency. A site where plants still set half a seed per germinant is fundamentally safer. That measurement is easier than estimating geometric mean fitness directly. The results below quantify how large that safety difference becomes.\n\nSeed dormancy also interacts with seed size and maternal provisioning. Larger seeds often emerge from deeper burial and tolerate shade better. They may also survive longer in soil because reserves buffer decay. Mothers in dry years sometimes produce seeds with deeper dormancy. That maternal effect anticipates offspring conditions imperfectly. It can complement randomised fractional germination. Neither mechanism requires seeds to forecast rainfall accurately. Together they spread risk across size, timing, and depth. Burial depth itself creates a dormancy gradient. Deeply buried seeds receive no light cue and stay asleep. Shallow seeds wake after the first shower. Soil disturbance reshuffles that gradient unpredictably. Tillage can therefore trigger mass germination in weed seed banks. Farmers exploit that flush by killing seedlings before sowing. The model compresses all these pathways into one fraction. That compression is acceptable for threshold logic. It would not predict responses to tillage timing. Management applications must respect that boundary carefully.\n\nGenetic variation in dormancy allows selection to tune the fraction. Heritable differences in seed coat thickness alter water uptake. Hormone sensitivity changes the threshold for germination. Populations from unreliable rainfall often evolve deeper dormancy. Common garden experiments can separate genetic from maternal effects. Reciprocal transplants test whether local fractions outperform foreign ones. Such evidence strengthens adaptive interpretations beyond correlation. Childs and colleagues stressed that full life-cycle accounting is needed [4]. Seedling competition after germination can reverse apparent benefits. A dormant seed avoids drought but may emerge into crowding. The optimum then reflects both risks jointly. Gremer and Venable found exactly that interaction in desert annuals [6]. Density dependence raised predicted dormancy toward observed values. The present density-free optimum is thus a lower reference point. Real optima may sit above it where competition is fierce. That directional expectation is testable across communities."
+    },
+    {
+      "title": "Method",
+      "text": "The model follows a seed bank through discrete years. Each year is good with probability p and bad otherwise. A fraction g of the bank germinates at the start of the year. The remaining fraction 1 minus g stays dormant underground. Germinated seeds return Y seeds per germinant by year end. Good years set Y equal to eight. Bad years set Y to zero, 0.1, or 0.5. Dormant seeds survive to the next year with probability s. Values of s are 0.60, 0.85, and 0.95. The yearly multiplier is gY plus (1 minus g)s. This expression assumes no density dependence. It also assumes germinants and dormant seeds do not interact. New seeds join the bank and face the same fraction next year. Age structure inside the bank is deliberately ignored. Every dormant seed therefore has the same survival chance. These simplifications match the classic two-state formulation [1].\n\nLong-term growth was computed exactly from the two multipliers. Expected log growth equals p times the log good multiplier. It adds (1 minus p) times the log bad multiplier. Geometric mean growth is the exponential of that expectation. Germination fractions from zero to one were scanned in steps of 0.001. That grid contains 1001 candidate strategies per scenario. Twenty-seven scenarios combine three values each of p, bad yield, and survival. The optimum is the grid point with highest geometric mean. Ties and near ties were recorded through the growth values themselves. Arithmetic mean growth was also computed for comparison. It equals p times the good multiplier plus the complementary bad term. Comparing the two criteria shows the bet hedging trade-off directly. A strategy can rank first arithmetically and last geometrically. That reversal is expected when bad years return zero. Enumeration avoids local optima and derivative assumptions. The objective is smooth, but brute force is transparent and exact on the grid.\n\nFinite-horizon simulations complemented the exact calculation. Fifty-year sequences were simulated for selected scenarios. Each sequence drew good and bad years independently. Log growth per year was averaged within each sequence. Four thousand sequences were run per strategy and scenario. The random seed was fixed at 20261228 for reproducibility. Strategies compared were g equal to 1, 0.9, 0.76, 0.5, and 0.3. Outcomes included mean log growth and its standard deviation. The fifth percentile summarised poor but plausible half-centuries. Decline probability was the share of sequences with negative mean log growth. These statistics answer a different question from the optimum. They ask how risky a strategy feels over a human management horizon. A geometric optimum can still decline in an unlucky fifty years. Conversely, a suboptimal fraction may offer lower variance. That distinction matters for conservation of small populations. It matters less for evolutionary invasion over very long periods.\n\nThree scenarios received finite-horizon attention. The first used p equal to 0.7, bad yield 0.1, and survival 0.85. This is a moderately reliable climate with harsh drought. The second used p equal to 0.5, bad yield zero, and survival 0.85. Here drought is frequent and lethal to germinants. The third used p equal to 0.5, bad yield 0.1, and survival 0.60. Here the soil bank itself is dangerous. Together they span the mechanisms of interest. The first tests optimisation under mild insurance needs. The second tests survival under repeated catastrophe. The third tests whether a leaky bank undermines dormancy. Strategy g equal to 0.76 was included because it approximates an optimum. In the first scenario the exact optimum is 0.758. Rounding to 0.76 keeps the simulation grid simple. Other strategies span aggressive to cautious waking. No strategy below 0.3 was simulated. Very low germination sacrifices too much good-year reproduction in these settings.\n\nParameter choices require justification. Good-year yield of eight seeds per germinant is moderate for an annual. Many desert annuals can exceed it in exceptional years. Others fall below it under competition. The qualitative thresholds depend on ratios, not the label eight itself. Bad yield of 0.5 means each germinant replaces only half a seed. That is still a declining year for a fully germinating lineage. Yet it is far from zero, and logarithms treat that difference strongly. Bad yield of 0.1 represents near failure with slight rescue. Zero represents complete reproductive failure. Dormant survival of 0.85 is a plausible middle value. The extremes 0.60 and 0.95 bracket leaky and safe banks. Good-year probabilities span unreliable to reliable climates. A probability of 0.9 still allows one drought per decade on average. That rare event can dominate long-term growth. The grid therefore tests whether rarity excuses aggressive germination. It does so without invoking extreme parameter values.\n\nAnalysis followed a fixed protocol with explicit criteria. Step one enumerated optima for all twenty-seven scenarios. Step two compared optimal growth with full germination and half germination. Step three examined how optima moved with each parameter. Step four ran finite-horizon simulations for risk measures. Step five checked boundary cases by hand. When bad yield is zero and g equals one, growth is exactly zero. When g equals zero, growth equals dormant survival s. Any interior optimum must beat both boundaries. These checks guard against coding errors. Selection of scenarios was systematic rather than cherry-picked. Inclusion required every combination of the three parameter levels. Exclusion applied only to finite simulations, for readability. Data sources are the stated parameters, not field measurements. The method is therefore a computational experiment. Its conclusions are conditional on the model structure. That conditionality is stated wherever management implications appear.\n\nReproducibility is straightforward. A reader needs only logarithms, a loop over g, and a random number generator. No proprietary software or hidden dataset is involved. The enumeration can be replicated in a spreadsheet. The simulation seed and replication count are reported above. Rounding follows three decimals for growth rates. Germination optima are reported to three decimals from the grid. Small differences below 0.01 in growth are treated as near ties. That convention prevents overinterpreting flat optima. It also matches biological reality, where selection is weak near a plateau. The main comparisons use ratios and percentage differences. Those are easier to interpret than log differences alone. Where log growth is reported, its sign carries the meaning. Positive values imply long-term increase. Negative values imply eventual decline. Zero is exact replacement on the geometric criterion. These conventions are applied consistently in tables and text.\n\nSensitivity to good-year yield was checked conceptually through ratios. Doubling good yield raises the reward for waking. It also raises the opportunity cost of dormancy. The optimum should shift toward germination, other things equal. Halving good yield has the opposite effect. Bad-year yield thresholds would move correspondingly. The half-seed abolition point is therefore not universal. It depends on the eight-to-one contrast used here. With good yield of twenty, even bad yield of one might not justify dormancy. With good yield of three, bad yield of half a seed might. Reporting the contrast explicitly allows rescaling. Readers can rerun the enumeration with species-specific yields. That rerun takes minutes in any scripting language. The framework, not the specific numbers, is the transferable product. Threshold logic survives parameter changes. Exact fractions must always be recomputed locally. This distinction protects against careless extrapolation to crops or weeds."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Optimal germination rose with good-year probability, as hypothesised. With lethal drought and survival 0.85, the optimum moved from 0.441 at p equal to 0.5. It reached 0.664 at p equal to 0.7 and 0.888 at p equal to 0.9. Dormant fractions therefore fell from 0.559 to 0.112 across that climate range. Even when nine years in ten are good, sleeping through with eleven percent of seeds pays. The reason is the zero in the bad multiplier. Full germination has geometric mean zero whenever drought is lethal. That holds however rare drought becomes, provided it eventually occurs. Rare catastrophe still dominates infinite-horizon multiplication. Finite populations may escape by luck for a while. Evolution over long periods cannot rely on that luck. This result sharpens the classic bet hedging message [1]. Insurance is not only for frequently dry habitats. It is for any habitat where failure is complete and recurrent.\n\nBad-year yield changed the optimum more dramatically than any other parameter. At p equal to 0.7 and survival 0.85, lethal drought gave an optimum of 0.664. Raising bad yield to 0.1 lifted the optimum to 0.758. Raising it to 0.5 pushed the optimum to full germination. The same pattern appeared at p equal to 0.5. Optima were 0.441, 0.507, and 1.000 for bad yields zero, 0.1, and 0.5. A half-seed return in drought abolishes the case for dormancy. That finding may surprise readers who equate drought with insurance. The mathematics is nevertheless clear. A multiplier of 0.5 is punishing but recoverable. Good years multiply by eight and quickly repair the loss. Dormancy then costs more in forgone reproduction than it saves. Empirical studies must therefore measure bad-year seed set carefully [5]. Calling a year bad is not enough. Its exact yield determines whether hedging pays.\n\nSeed survival underground had a smaller, systematic effect. With p equal to 0.7 and bad yield 0.1, optima were 0.816, 0.758, and 0.742. Those values correspond to survival 0.60, 0.85, and 0.95. Safer soil allows slightly more dormancy, as expected. But the shift is only 0.074 across a huge survival range. With lethal drought at p equal to 0.5, optima moved from 0.459 to 0.433. Again the direction is intuitive and the magnitude modest. The second hypothesis is therefore supported. Drought yield dominates; bank safety adjusts the optimum at the margin. This ordering has a practical consequence. Measuring seed longevity precisely may be less urgent than measuring drought reproduction. Longevity still matters for absolute growth. At p equal to 0.5 with lethal drought, optimal growth rose from 1.139 to 1.468. That increase came from survival rising from 0.60 to 0.95. Survival changes how fast the lineage grows. It changes the best fraction comparatively little.\n\nGrowth gains from optimal dormancy were large under harsh drought. At p equal to 0.5, bad yield 0.1, and survival 0.85, optimal growth was 1.450. Full germination achieved only 0.894, a declining lineage. Half germination achieved 1.450 as well, essentially matching the optimum. The optimum of 0.507 explains that coincidence. At p equal to 0.7 in the same setting, optimal growth was 2.471. Full germination reached 2.149, about thirteen percent lower. Half germination reached 2.265, also below the optimum. Dormancy thus converted decline into growth in the harsher climate. In the milder climate it added a substantial margin. These numbers show why arithmetic intuition misleads. Full germination wins the average year in both climates. It loses the multiplicative contest because drought years drag the product down. Reviews insist on exactly this comparison [4]. Without it, dormancy looks like simple waste.\n\nThe optimum was often flat, which is good news for approximate strategies. At p equal to 0.5, bad yield 0.1, and survival 0.95, growth at the optimum was 1.533. Half germination also gave 1.533 to three decimals. The exact optimum was 0.491, almost exactly one half. At p equal to 0.7, bad yield zero, and survival 0.85, optimal growth was 2.293. Half germination gave 2.191, only about four percent lower. Even a rough dormant reserve captures most of the benefit. The costly errors are extremes. Germinating everything risks zero or near-zero multipliers. Germinating almost nothing wastes good years and decays in soil. Between those extremes, the growth surface is forgiving. Selection should therefore find the safe region easily. Managers staggering sowing also need not hit a precise percentage. Avoiding an all-in bet matters more than fine tuning. That conclusion aligns with field optima that vary among species [6].\n\nFinite fifty-year simulations added a risk perspective. In the moderate scenario, g equal to 0.76 gave mean log growth 0.904 per year. Full germination gave 0.777, with larger standard deviation, 0.283 against 0.203. Half germination gave 0.820 with still lower variance. Decline probability over fifty years was 0.004 for full germination. It was zero in four thousand sequences for the other strategies shown. The fifth percentile told a clearer story. Full germination fell to 0.327 log units per year. The near-optimal strategy held 0.531 at the same percentile. Dormancy therefore improved both average log growth and poor outcomes. It did not merely trade return for safety. In this scenario it dominated aggressive germination on both criteria. That dominance occurs because the geometric optimum already balances the trade-off. Extra caution beyond the optimum buys variance reduction at some growth cost.\n\nThe lethal-drought simulation showed starker contrasts. With p equal to 0.5, bad yield zero, and survival 0.85, full germination dies at the first drought. Germinating ninety percent gave mean log growth of minus 0.236 per year. Its fifty-year decline probability was 0.753. Half germination gave mean log growth of 0.317. Its decline probability was only 0.035. Germinating thirty percent grew slightly slower on average, at 0.292. Yet its decline probability was lower still, at 0.008. Here extra caution beyond the growth optimum does buy safety. The exact optimum near 0.44 sits between those strategies. Small populations may favour the safer side of the plateau. Extinction risk, not just growth rate, then guides the fraction. This distinction echoes empirical caution about fitness measures [5]. Geometric mean growth suits large populations over long horizons. Quasi-extinction probability suits small reserves over management horizons. Both criteria reject aggressive germination under lethal drought.\n\nA leaky seed bank weakened but did not erase dormancy value. With p equal to 0.5, bad yield 0.1, and survival 0.60, full germination declined. Its mean log growth was minus 0.109 and decline probability 0.664. Half germination grew at 0.203 log units per year. Its decline probability was 0.098. Germinating seventy-six percent grew at 0.163 with decline probability 0.232. The exact optimum for this scenario is 0.559. Half germination is therefore close to optimal and safer than aggressive waking. Even when forty percent of dormant seeds die yearly, waiting pays. The alternative is exposing every seed to near-lethal drought. This result counters a common objection to seed banks. Buried seeds need not be immortal for dormancy to evolve. They need only survive better than germinants fare in drought. Fairy shrimp resting eggs show the same principle empirically [7]. Partial hatching persists despite mortality in the dormant stage.\n\nLimitations bound every conclusion. Density dependence is absent, yet field evidence shows it matters [6]. Competition can raise optimal dormancy by penalising crowded germination years. Cues are absent, yet predictive germination can reduce the need to hedge. Age structure is absent, yet older seeds may germinate differently. Spatial dispersal is absent, yet patches can buffer local drought. Good-year yield is fixed at eight, yet real fecundity varies continuously. Two-state years simplify a rainfall continuum. These omissions were deliberate for transparency. They mean exact fractions should not be transplanted to a named species. The threshold logic is more robust. Complete failure forces dormancy. Modest bad-year reproduction can remove it. Bank survival adjusts rather than decides. Those statements survive many model enrichments. Future work should add density dependence and cue reliability. It should also estimate bad-year yield distributions from field data. Adaptation to unpredictability in other dormant systems offers comparative tests [8].\n\nArithmetic and geometric criteria ranked strategies oppositely under harsh drought. At p equal to 0.5 and bad yield 0.1, full germination averaged 4.05 per year arithmetically. Half germination averaged only about 2.24. Judged arithmetically, dormancy looks like severe self-sabotage. Judged geometrically, half germination grows at 1.450 against 0.894. The ranking reverses completely. That reversal is the empirical signature reviewers demand [5]. Studies reporting only mean seed production will miss it. Multi-year geometric accounting is indispensable. It requires following lineages through failures, not just successes. Short studies in favourable years systematically undervalue dormancy. Funding cycles that span only wet years compound the bias. Long-term demographic plots correct it by capturing drought. Desert annual research benefited from decades of monitoring [6]. Shorter systems should simulate the missing failures explicitly. The present grid offers a template for that simulation.\n\nRestoration sowing can borrow the dormant fraction logic directly. Staggering seed across autumns imitates a seed bank reserve. The model suggests staggering matters most where establishment failure is total. Where failed years still establish some plants, single sowing may suffice. Seed cost also matters in restoration budgets. Dormancy wastes seed through soil mortality. Staggering wastes storage time but not viability as quickly. Stored seed usually survives better than buried seed. Managers can therefore hold a larger reserve than evolution would. The optimal reserve fraction for sowing may exceed the evolutionary optimum. That difference follows from higher effective survival in storage. The enumeration can be rerun with survival near 0.98. Optima would shift toward deeper reserves. Climate uncertainty strengthens the case for staggering. Rainfall reliability estimates from short records are themselves uncertain. A reserve hedges against parameter uncertainty as well as weather. That second-order hedging is cheap when seed is plentiful."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The dormant fraction question has a conditional answer. When drought kills every germinant, substantial dormancy is essential. Optimal germination was 0.441 when good years were as likely as bad. With nine good years in ten, the best waking share reached 0.888. Even rare lethal drought justified keeping about eleven percent asleep. When bad years returned one tenth of a seed, optima shifted upward. They ranged from 0.507 to full germination across climates. When bad years returned half a seed, dormancy essentially disappeared. Geometric mean fitness, not arithmetic mean performance, produced these results. That criterion captures multiplication across years. It explains why a strategy can sacrifice good years and still win. The objective of mapping optimal germination across drought regimes is therefore met. The map replaces a single magic fraction with thresholds.\n\nMethod and results support two practical rules. First, measure bad-year reproduction before recommending dormancy or staggered sowing. A half-seed return changes the conclusion completely. Second, avoid extremes when failure is severe. Half germination often captured nearly all optimal growth. Exact tuning mattered less than keeping a reserve. Seed survival underground influenced growth strongly. It influenced the optimal fraction only modestly. Finite fifty-year simulations confirmed the risk benefit. Dormancy raised mean log growth and improved poor percentiles. Under lethal drought it converted likely decline into likely persistence. These findings extend classic theory into a usable decision map [1]. They agree with desert annual evidence on delayed germination [6]. They also echo dormant propagule hedging in other taxa [7].\n\nConclusion: sleeping seeds are insurance whose premium is forgone reproduction. The premium is worth paying when drought can erase a cohort. It is not worth paying when drought merely reduces seed set moderately. Therefore managers should stagger sowing under lethal-failure risk. They should sow more aggressively where bad years still yield seed. Evolution should produce the same ordering across habitats. The contribution is a transparent threshold framework for that ordering. It separates drought frequency, drought severity, and bank survival. Future field work should estimate those three quantities jointly. Adding competition and germination cues will refine the fractions. The core lesson will remain. Long-term fitness multiplies, and zeros are expensive. A dormant fraction buys protection against the most expensive outcome of all.\n\nThree measurements would locate any real population on this map. First, estimate the frequency of genuinely favourable years. Second, measure seed return per germinant in failure years. Third, measure annual survival of buried seeds. Those quantities are demanding but obtainable. Burial experiments estimate survival directly. Demographic plots estimate yields across year types. Climate records estimate favourable-year frequency, with care. Together they predict whether dormancy should be deep or shallow. Disagreement between prediction and observation is informative. It points to competition, cues, or dispersal supplying missing insurance. Agreement supports the bet hedging interpretation. Either outcome advances understanding beyond description. That is the standard Simons proposed for the field [5]. The present map makes that test explicit and quantitative."
+    }
+  ],
+  "slug": "dormant-seed-fraction-drought-years-geometric-mean-germination-bet-hedging",
+  "tables": [
+    {
+      "caption": "Table 1. Optimal germination fraction and geometric mean growth by drought regime and dormant seed survival",
+      "rows": [
+        [
+          "Good-year probability",
+          "Bad-year yield",
+          "Survival 0.60 optimum",
+          "Survival 0.85 optimum",
+          "Survival 0.95 optimum",
+          "Growth at survival 0.85"
+        ],
+        [
+          "0.5",
+          "0",
+          "0.459",
+          "0.441",
+          "0.433",
+          "1.379"
+        ],
+        [
+          "0.5",
+          "0.1",
+          "0.559",
+          "0.507",
+          "0.491",
+          "1.450"
+        ],
+        [
+          "0.5",
+          "0.5",
+          "1.000",
+          "1.000",
+          "0.988",
+          "2.000"
+        ],
+        [
+          "0.7",
+          "0",
+          "0.676",
+          "0.664",
+          "0.660",
+          "2.293"
+        ],
+        [
+          "0.7",
+          "0.1",
+          "0.816",
+          "0.758",
+          "0.742",
+          "2.471"
+        ],
+        [
+          "0.7",
+          "0.5",
+          "1.000",
+          "1.000",
+          "1.000",
+          "3.482"
+        ],
+        [
+          "0.9",
+          "0",
+          "0.892",
+          "0.888",
+          "0.887",
+          "4.671"
+        ],
+        [
+          "0.9",
+          "0.1",
+          "1.000",
+          "1.000",
+          "0.992",
+          "5.162"
+        ],
+        [
+          "0.9",
+          "0.5",
+          "1.000",
+          "1.000",
+          "1.000",
+          "6.063"
+        ]
+      ],
+      "source": "Author enumeration over 1001 germination fractions, good-year yield eight seeds"
+    },
+    {
+      "caption": "Table 2. Fifty-year simulation risk for selected germination fractions in three drought scenarios",
+      "rows": [
+        [
+          "Scenario",
+          "Germination",
+          "Mean log growth",
+          "Standard deviation",
+          "Fifth percentile",
+          "Decline probability"
+        ],
+        [
+          "p 0.7, bad 0.1, survival 0.85",
+          "1.00",
+          "0.777",
+          "0.283",
+          "0.327",
+          "0.004"
+        ],
+        [
+          "p 0.7, bad 0.1, survival 0.85",
+          "0.76",
+          "0.904",
+          "0.203",
+          "0.531",
+          "0.000"
+        ],
+        [
+          "p 0.7, bad 0.1, survival 0.85",
+          "0.50",
+          "0.820",
+          "0.146",
+          "0.595",
+          "0.000"
+        ],
+        [
+          "p 0.5, bad 0, survival 0.85",
+          "0.90",
+          "-0.236",
+          "0.321",
+          "-0.774",
+          "0.753"
+        ],
+        [
+          "p 0.5, bad 0, survival 0.85",
+          "0.50",
+          "0.317",
+          "0.166",
+          "0.035",
+          "0.035"
+        ],
+        [
+          "p 0.5, bad 0, survival 0.85",
+          "0.30",
+          "0.292",
+          "0.114",
+          "0.095",
+          "0.008"
+        ],
+        [
+          "p 0.5, bad 0.1, survival 0.60",
+          "1.00",
+          "-0.109",
+          "0.304",
+          "-0.637",
+          "0.664"
+        ],
+        [
+          "p 0.5, bad 0.1, survival 0.60",
+          "0.50",
+          "0.203",
+          "0.173",
+          "-0.097",
+          "0.098"
+        ]
+      ],
+      "source": "Author simulation, 4000 sequences per strategy, seed 20261228"
+    }
+  ],
+  "title": "How many seeds should sleep through drought? Dormant fraction, geometric mean fitness and germination bet hedging in annual plants"
+}
