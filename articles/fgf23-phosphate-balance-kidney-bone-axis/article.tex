@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 18:09 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT305 · Biology, Physiology, Mechanistic review\par}
+\vspace{3pt}{\small\color{dggray}Biology, Physiology, Mechanistic review\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ This review examines FGF23 hormone control of phosphate excretion and vitamin D 
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-QJEsQj8cZhP6} (\url{https://d-fly.pages.dev/r/Dragonfly-QJEsQj8cZhP6})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-QJEsQj8cZhP6} (\url{https://andradepsa.github.io/dragonfly-biology/articles/fgf23-phosphate-balance-kidney-bone-axis/})\\[3pt]
 \textbf{Published:} 22 December 2026, 18:09 UTC (GMT)\\[3pt]
 \textbf{How to cite:} FGF23 and the Bone-Kidney Axis in Phosphate Balance and Vitamin D Regulation. Dragonfly Journal of Biology. Published 22 December 2026, 18:09 UTC (GMT). \texttt{Dragonfly-QJEsQj8cZhP6}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -194,7 +194,7 @@ Importantly, methodologically, triangulating genetics, biochemistry and physiolo
 
 Mechanistically, such connection is exactly what modern biology demands of mechanistic reviews. At first sight, readers can now predict how changing renal 1-alpha-hydroxylase activating vitamin D alters phosphaturia restoring balance and, in turn, calcitriol and parathyroid hormone levels. Historically, that conclusion reframes bone-kidney axis from a static label into a dynamic control problem. Quantitatively, in conclusion, FGF23 hormone control of phosphate excretion and vitamin D activation is best understood as a regulated circuit in osteocytes in bone and proximal tubules in kidney. Mechanistically, nevertheless, the direction is clear and the experimental path is well defined.
 
-\begin{table}[htbp]\centering\caption{Core components, roles, readouts and perturbations in FGF23 hormone control of phosphate excretion and vitamin D activation. Source: Synthesis of the sources cited in this review.}\begin{tabular}{llll}\toprule Component & Mechanistic role & Readout & Perturbation \\ FGF23 secreted by osteocytes & Phosphate loading stimulating FGF23 release & Serum phosphate and intact FGF23 & FGF23 excess in tumour-induced osteomalacia \\ The Klotho-FGFR1 receptor complex & Receptor signalling reducing transporter abundance & Urinary phosphate excretion fraction & Klotho deficiency causing hyperphosphataemia \\ Sodium-phosphate cotransporters NaPi-IIa and IIc & Phosphaturia restoring balance & Calcitriol and parathyroid hormone levels & Burosumab antibody blocking FGF23 in X-linked hypophosphataemia \\ Renal 1-alpha-hydroxylase activating vitamin D & Suppression of calcitriol synthesis limiting intestinal absorption & Bone mineralisation in chronic kidney disease & Chronic kidney disease raising FGF23 early \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Core components, roles, readouts and perturbations in FGF23 hormone control of phosphate excretion and vitamin D activation. Source: Synthesis of the sources cited in this review.}\begin{tabularx}{\linewidth}{>{\hsize=0.906\hsize\raggedright\arraybackslash}X>{\hsize=1.132\hsize\raggedright\arraybackslash}X>{\hsize=0.866\hsize\raggedright\arraybackslash}X>{\hsize=1.096\hsize\raggedright\arraybackslash}X}\toprule Component & Mechanistic role & Readout & Perturbation \\ FGF23 secreted by osteocytes & Phosphate loading stimulating FGF23 release & Serum phosphate and intact FGF23 & FGF23 excess in tumour-induced osteomalacia \\ The Klotho-FGFR1 receptor complex & Receptor signalling reducing transporter abundance & Urinary phosphate excretion fraction & Klotho deficiency causing hyperphosphataemia \\ Sodium-phosphate cotransporters NaPi-IIa and IIc & Phosphaturia restoring balance & Calcitriol and parathyroid hormone levels & Burosumab antibody blocking FGF23 in X-linked hypophosphataemia \\ Renal 1-alpha-hydroxylase activating vitamin D & Suppression of calcitriol synthesis limiting intestinal absorption & Bone mineralisation in chronic kidney disease & Chronic kidney disease raising FGF23 early \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}\mathrm{FE}_{\mathrm{PO_4}} = \frac{U_{\mathrm{PO_4}} \times P_{\mathrm{Cr}}}{P_{\mathrm{PO_4}} \times U_{\mathrm{Cr}}}\end{equation}
 
 \section*{Declarations}
@@ -212,13 +212,13 @@ Mechanistically, such connection is exactly what modern biology demands of mecha
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Shimada, T. et al. (2001). Cloning and characterization of FGF23 as a causative factor of tumor-induced osteomalacia. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.98.11.6500}{https://doi.org/10.1073/pnas.98.11.6500}
 \bibitem{ref2} Martin, A., David, V. and Quarles, L. D. (2012). Regulation and function of the FGF23/klotho endocrine pathways. \textit{Physiological Reviews}. \href{https://doi.org/10.1152/physrev.00002.2011}{https://doi.org/10.1152/physrev.00002.2011}
-\bibitem{ref3} Hall, J. E. and Hall, M. E. (2021). Guyton and Hall Textbook of Medical Physiology. \textit{Elsevier}. \url{https://www.elsevier.com/}
-\bibitem{ref4} Boron, W. F. and Boulpaep, E. L. (2017). Medical Physiology. \textit{Elsevier}. \url{https://www.elsevier.com/}
-\bibitem{ref5} Nelson, D. L., Cox, M. M. and Hoskins, A. A. (2021). Lehninger Principles of Biochemistry. \textit{Macmillan Learning}. \url{https://www.macmillanlearning.com/}
+\bibitem{ref3} Bergwitz, C.; Jüppner, H. (2010). Regulation of Phosphate Homeostasis by PTH, Vitamin D, and FGF23. \textit{Annual Review of Medicine}. \href{https://doi.org/10.1146/annurev.med.051308.111339}{https://doi.org/10.1146/annurev.med.051308.111339}
+\bibitem{ref4} Brzęczek, M.; Hyla-Klekot, L.; Kokot, F.; Synder, M. (2020). Contribution of Bone Tissue to Regulation of Calcium and Phosphate Metabolism. Role of FGF23 and Klotho Protein. \textit{Ortopedia Traumatologia Rehabilitacja}. \href{https://doi.org/10.5604/01.3001.0014.1153}{https://doi.org/10.5604/01.3001.0014.1153}
+\bibitem{ref5} Fukumoto, S.; Yamashita, T. (2007). FGF23 is a hormone-regulating phosphate metabolism---Unique biological characteristics of FGF23. \textit{Bone}. \href{https://doi.org/10.1016/j.bone.2006.12.062}{https://doi.org/10.1016/j.bone.2006.12.062}
 \bibitem{ref6} Alberts, B. et al. (2022). Molecular Biology of the Cell. \textit{W. W. Norton \& Company}. \url{https://www.ncbi.nlm.nih.gov/books/NBK21054/}
-\bibitem{ref7} Lodish, H. et al. (2021). Molecular Cell Biology. \textit{Macmillan Learning}. \url{https://www.macmillanlearning.com/}
-\bibitem{ref8} Cooper, G. M. and Hausman, R. E. (2019). The Cell: A Molecular Approach. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref9} Karp, G., Iwasa, J. and Marshall, W. (2019). Karp's Cell and Molecular Biology. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref10} Karczewski, K. J. et al. (2020). The mutational constraint spectrum quantified from variation in 141,456 humans. \textit{Nature}. \href{https://doi.org/10.1038/s41586-020-2308-7}{https://doi.org/10.1038/s41586-020-2308-7}
+\bibitem{ref7} Bhargava, R.; Brenchley, P.; Hann, M.; Kalra, P.; et al. (2015). FP432TREATMENT WITH ORAL PHOSPHATE BINDERS TO A LOW TARGET PHOSPHATE DECREASES FGF23 LEVELS IN DIALYSIS PATIENTS. \textit{Nephrology Dialysis Transplantation}. \href{https://doi.org/10.1093/ndt/gfv177.31}{https://doi.org/10.1093/ndt/gfv177.31}
+\bibitem{ref8} Bon, N.; Beck-Cormier, S.; Beck, L. (2019). Interplay Between FGF23, Phosphate, and Molecules Involved in Phosphate Sensing. \textit{Current Molecular Biology Reports}. \href{https://doi.org/10.1007/s40610-019-0109-2}{https://doi.org/10.1007/s40610-019-0109-2}
+\bibitem{ref9} Cabuzu, D.; Ramakrishnan, S.; Bonny, O. (2022). Role of the Phosphate Transport Facilitator XPR1 in Bone Homeostasis and Phosphate‐Dependent FGF23 Secretion. \textit{The FASEB Journal}. \href{https://doi.org/10.1096/fasebj.2022.36.s1.r2332}{https://doi.org/10.1096/fasebj.2022.36.s1.r2332}
+\bibitem{ref10} EMÜR GÜNAY, Y.; GÜNAY, M. (2026). FGF23 AND PHOSPHATE METABOLISM. \textit{CURRENT CONCEPTS IN METABOLIC BONE DISORDERS}. \href{https://doi.org/10.5336/978-625-5439-43-7\_p73}{https://doi.org/10.5336/978-625-5439-43-7\_p73}
 \end{thebibliography}
 \end{document}
