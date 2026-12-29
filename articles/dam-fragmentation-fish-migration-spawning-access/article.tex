@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 21 December 2026, 10:04 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT123 · Biology freshwater and wetlands, UNESCO Open Science, OECD Learning Compass 2030\par}
+\vspace{3pt}{\small\color{dggray}Biology freshwater and wetlands, UNESCO Open Science, OECD Learning Compass 2030\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective is to examine dams fragment rivers blocking migratory fish as a pr
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-jYPaEzHRIrz5} (\url{https://d-fly.pages.dev/r/Dragonfly-jYPaEzHRIrz5})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-jYPaEzHRIrz5} (\url{https://andradepsa.github.io/dragonfly-biology/articles/dam-fragmentation-fish-migration-spawning-access/})\\[3pt]
 \textbf{Published:} 21 December 2026, 10:04 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Dams Fragment Rivers Blocking Migratory Fish from Spawning Grounds. Dragonfly Journal of Biology. Published 21 December 2026, 10:04 UTC (GMT). \texttt{Dragonfly-jYPaEzHRIrz5}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -174,8 +174,8 @@ Sensitivity analysis shows which assessment parameters dominate dam fragmentatio
 
 Examples from Yucatan peninsula illustrate how origin reshapes dam fragmentation outcomes. Host associated systems blur boundaries between organism and environment. Extremes, not averages, often set dam fragmentation limits through mortality events. Island systems magnify abundance effects through isolation and small populations. Physical structure, from thermal stratification to landscape, channels dam fragmentation processes. Sensitivity analysis shows which stress parameters dominate dam fragmentation predictions. Climate variability adds juvenile noise that long records help separate from trends \cite{ref4}. Careful definitions prevent sensitivity debates from talking past each other. Physical structure, from aquifer to landscape, channels dam fragmentation processes \cite{ref9}. Monitoring species richness over time detects longitudinal change before crises become irreversible.
 
-\begin{table}[htbp]\centering\caption{Key contrasts in dam fragmentation and what each pattern signals for fish migration. Source: Synthesis proposed in this article from evidence on Mekong and Danube river basins.}\begin{tabular}{llll}\toprule Contrast & Mechanism & Illustrative system & Signal \\ dam fragmentation & barriers prevent salmon, sturgeon and eels completing life cycles between sea and headwaters & Mekong and Danube river basins & over 60000 large dams worldwide \\ fish migration & stream modulates dam fragmentation through velocity feedback & Arctic tundra & nutrient concentration \\ aquifer & foliage interacts with fish migration under individual conditions & Mekong and Danube river basins & water temperature \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Evidence types used to evaluate dam fragmentation claims and their main limitations. Source: Methodological synthesis in this article.}\begin{tabular}{llll}\toprule Evidence & Strength & Limitation & Use \\ macroinvertebrate kick sampling & Direct measurement & Context specificity & species richness \\ Comparative review & Generality across systems & Heterogeneous reporting & fish migration \\ Long term monitoring & Temporal trends & Cost and continuity & architecture \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Key contrasts in dam fragmentation and what each pattern signals for fish migration. Source: Synthesis proposed in this article from evidence on Mekong and Danube river basins.}\begin{tabularx}{\linewidth}{>{\hsize=0.597\hsize\raggedright\arraybackslash}X>{\hsize=1.769\hsize\raggedright\arraybackslash}X>{\hsize=0.807\hsize\raggedright\arraybackslash}X>{\hsize=0.826\hsize\raggedright\arraybackslash}X}\toprule Contrast & Mechanism & Illustrative system & Signal \\ dam fragmentation & barriers prevent salmon, sturgeon and eels completing life cycles between sea and headwaters & Mekong and Danube river basins & over 60000 large dams worldwide \\ fish migration & stream modulates dam fragmentation through velocity feedback & Arctic tundra & nutrient concentration \\ aquifer & foliage interacts with fish migration under individual conditions & Mekong and Danube river basins & water temperature \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Evidence types used to evaluate dam fragmentation claims and their main limitations. Source: Methodological synthesis in this article.}\begin{tabularx}{\linewidth}{>{\hsize=1.178\hsize\raggedright\arraybackslash}X>{\hsize=1.014\hsize\raggedright\arraybackslash}X>{\hsize=0.956\hsize\raggedright\arraybackslash}X>{\hsize=0.852\hsize\raggedright\arraybackslash}X}\toprule Evidence & Strength & Limitation & Use \\ macroinvertebrate kick sampling & Direct measurement & Context specificity & species richness \\ Comparative review & Generality across systems & Heterogeneous reporting & fish migration \\ Long term monitoring & Temporal trends & Cost and continuity & architecture \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}DamFragmentationOutcome = MechanismStrength \times Context - ConstraintCost\end{equation}
 \begin{equation}EvidenceWeight = Replication + MeasurementPrecision - BiasRisk\end{equation}
 
@@ -192,14 +192,14 @@ Examples from Yucatan peninsula illustrate how origin reshapes dam fragmentation
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Nurk, S.; Koren, S.; Rhie, A.; et al. (2022). The Complete Sequence of a Human Genome. \textit{Science}. \href{https://doi.org/10.1126/science.abj6987}{https://doi.org/10.1126/science.abj6987}
-\bibitem{ref2} Takahashi, K.; Yamanaka, S. (2006). Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors. \textit{Cell}. \href{https://doi.org/10.1016/j.cell.2006.07.024}{https://doi.org/10.1016/j.cell.2006.07.024}
-\bibitem{ref3} Allen, T. et al. (2017). Global Hotspots and Correlates of Emerging Zoonotic Diseases. \textit{Nature Communications}. \url{https://search.crossref.org/search/works?q=Global+Hotspots+and+Correlates+of+Emerging+Zoonotic+Diseases&from_ui=yes}
-\bibitem{ref4} Rozenblatt-Rosen, O. et al. (2021). The Human Tumor Atlas Network: Charting Tumor Transitions Across Space and Time at Single-Cell Resolution. \textit{Cell}. \url{https://search.crossref.org/search/works?q=The+Human+Tumor+Atlas+Network%3A+Charting+Tumor+Transitions+Across+Space+and+Time+at+Single-Cell+Resolution&from_ui=yes}
-\bibitem{ref5} Hector, A. et al. (1999). Plant Diversity and Productivity Experiments in European Grasslands. \textit{Science}. \url{https://search.crossref.org/search/works?q=Plant+Diversity+and+Productivity+Experiments+in+European+Grasslands&from_ui=yes}
-\bibitem{ref6} Fire, A. et al. (1998). Potent and Specific Genetic Interference by Double-Stranded RNA in Caenorhabditis elegans. \textit{Nature}. \href{https://doi.org/10.1038/35888}{https://doi.org/10.1038/35888}
-\bibitem{ref7} Thomson, J. A. et al. (1998). Embryonic Stem Cell Lines Derived from Human Blastocysts. \textit{Science}. \href{https://doi.org/10.1126/science.282.5391.1145}{https://doi.org/10.1126/science.282.5391.1145}
-\bibitem{ref8} Mitchell, P. (1961). Coupling of Phosphorylation to Electron and Hydrogen Transfer by a Chemio-Osmotic Type of Mechanism. \textit{Nature}. \href{https://doi.org/10.1038/191144a0}{https://doi.org/10.1038/191144a0}
-\bibitem{ref9} Mora, C. et al. (2011). How Many Species Are There on Earth and in the Ocean?. \textit{PLOS Biology}. \url{https://search.crossref.org/search/works?q=How+Many+Species+Are+There+on+Earth+and+in+the+Ocean%3F&from_ui=yes}
+\bibitem{ref1} Dunoff, J. (2012). ANew Approach to Regime Interaction. \textit{Regime Interaction in International Law}. \href{https://doi.org/10.1017/cbo9780511862403.008}{https://doi.org/10.1017/cbo9780511862403.008}
+\bibitem{ref2} Barbarossa, V.; Schmitt, R. (2022). Accounting for fish habitat fragmentation in global strategic assessments of future hydropower dam portfolios. \textit{Copernicus GmbH}. \href{https://doi.org/10.5194/egusphere-egu22-5817}{https://doi.org/10.5194/egusphere-egu22-5817}
+\bibitem{ref3} Liao, L.; Sun, L.; Lu, J.; Tang, X.; et al. (2026). Three-dimensional habitat suitability index as an ecological indicator for diagnosing dam-regulated fish migration corridor disruption and guiding turbine-level flow management. \textit{Ecological Indicators}. \href{https://doi.org/10.1016/j.ecolind.2026.115420}{https://doi.org/10.1016/j.ecolind.2026.115420}
+\bibitem{ref4} Vengadesan, P.; Sannasiraj, S.; Murty, B. (2024). Optimal Dam Release Requirements for Tenualosa Ilisha Fish Migration in the Narmada Estuary: A Numerical Modeling Approach. \textit{OCEANS 2024 - Singapore}. \href{https://doi.org/10.1109/oceans51537.2024.10682139}{https://doi.org/10.1109/oceans51537.2024.10682139}
+\bibitem{ref5} Velasco Ortiz, L. (2026). Indigenous Migration in Latin America: Fragmentation, Translocality, and Transnational Ethnicity. \textit{Oxford Research Encyclopedia of Migration Studies}. \href{https://doi.org/10.1093/9780197852699.003.0261}{https://doi.org/10.1093/9780197852699.003.0261}
+\bibitem{ref6} Esguícero, A.; Arcifa, M. (2009). Fragmentation of a Neotropical migratory fish population by a century-old dam. \textit{Hydrobiologia}. \href{https://doi.org/10.1007/s10750-009-0008-2}{https://doi.org/10.1007/s10750-009-0008-2}
+\bibitem{ref7} Duncan, J. (2011). Sensor Fish Characterization of Fish Passage Conditions through John Day Dam Spillbay 20 with a Modified Flow Deflector. \textit{Office of Scientific and Technical Information (OSTI)}. \href{https://doi.org/10.2172/1013935}{https://doi.org/10.2172/1013935}
+\bibitem{ref8} Haworth, M.; Bestgen, K. (2024). Low‐head dam fragmentation, habitat alteration, and invasive predators degrade a Western United States stream fish assemblage. \textit{Ecology of Freshwater Fish}. \href{https://doi.org/10.1111/eff.12773}{https://doi.org/10.1111/eff.12773}
+\bibitem{ref9} Amaral, S.; Branca, R.; Cabral, U.; Pádua, J.; et al. (2026). Tracking Fish Migration over a Decade: Insights from Fish Lift Monitoring at the Touvedo Dam. \textit{SIBIC 2026}. \href{https://doi.org/10.3390/proceedings2026146036}{https://doi.org/10.3390/proceedings2026146036}
 \end{thebibliography}
 \end{document}
