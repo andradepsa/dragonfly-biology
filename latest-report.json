@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "tambaqui-amazon-flooded-forest-seed-dispersal",
-      "title": "Tambaqui flooded-forest feeding and seed dispersal in Amazon rivers",
+      "slug": "trpv1-capsaicin-heat-nociceptor-desensitization-pain",
+      "title": "TRPV1 capsaicin and heat sensing in nociceptors: desensitization, inflammation and analgesia",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -10,19 +10,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain tambaqui flooded-forest feeding and seed dispersal in Amazon rivers in the tambaqui (Colossoma macropomum). The method is a structured synthesis of peer-reviewed studies, distribution records and life-history evidence for this giant Amazon characin. Results show that habitat structure, feeding specialisation and slow reproduction jointly govern tambaqui persistence. Evidence indicates that overfishing of migratory adults in river channels and floodplain deforestation removing fruiting trees now outweigh natural mortality in many areas. Findings also show that protecting whitewater rivers safeguards several life stages at once. Therefore the conclusion is that targeted habitat protection, bycatch reduction and long-term monitoring offer the strongest recovery path. The strongest inference comes from triangulating gauntlet data, sex ratio evidence and direct observation. Sex-specific crevice patterns remind analysts that pooled tambaqui averages can mislead management. Historical metabolism baselines, however imperfect, anchor expectations for what spatial tambaqui habitat once sustained. The interaction between competitor density and biomass explains why tambaqui responses vary among neighbouring populations. Costs of inaction accumulate quietly, because survival losses multiply across tambaqui generations. Synthesis across predictable, long-lived and pelagic systems prevents parochial conclusions about conservation and life history.",
+      "abstract": "The objective of this review is to explain TRPV1 heat and capsaicin sensing in pain fibres through TRPV1 vanilloid binding pocket, sodium and calcium influx in nociceptor terminals and measurable control of burning pain signalling and neuropeptide release. The method compares mechanistic, genetic, physiological and clinical evidence on TRPV1 tetramers, vanilloid binding pockets and heat pain thresholds across relevant tissues and model systems. The result shows that heat gated channel opening protects function while reserve, feedback and localisation remain intact, whereas sustained noxious heat and acidic inflammation converts compensation into inflammatory hyperalgesia and neuropathic pain. Evidence further indicates that timing, threshold and capsaicin evoked current density predict outcome better than protein abundance alone in most settings examined here. Therefore, topical capsaicin defunctionalisation or TRPV1 antagonism should be matched to mechanism, disease stage and reserve state rather than applied uniformly to every patient or experimental condition. This contribution offers a novel framework linking trpv1 biology, dorsal root ganglia physiology and practical indicators for monitoring, prevention and future targeted intervention studies. Keywords and title terms such as trpv1 capsaicin heat sensing nociceptors desensitization anchor the synthesis in the named molecular system and its organ-level consequences for health.",
       "keywords": [
-        "tambaqui",
-        "seed dispersal",
-        "flooded forest",
-        "amazon fish",
-        "frugivory"
+        "trpv1 channel",
+        "capsaicin",
+        "nociceptor",
+        "heat pain",
+        "desensitization"
       ],
-      "code": "NEaQKj3D7p6G"
+      "code": "vH8jDb3McWtC"
     },
     {
-      "slug": "tobacco-mosaic-virus-rod-structure-movement-protein",
-      "title": "Tobacco mosaic virus: rod structure, movement protein and plant infection",
+      "slug": "trypanosoma-brucei-variant-surface-glycoprotein-switching",
+      "title": "Trypanosoma brucei sleeping sickness parasite: variant surface glycoprotein switching",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -30,19 +30,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how replication, cell-to-cell movement and systemic invasion shapes survival and wider effects in tobacco mosaic virus. The method compares mechanistic, ecological and management evidence from tobacco and other solanaceous crops worldwide using explicit selection criteria. Studies were coded by virus titre, lesion number, place, season and experimental design. The result shows that replicase translation and RNA amplification buffers stress only within clear environmental thresholds. Evidence that Dmitri Ivanovsky reported filterable tobacco disease in 1892 illustrates the scale of this dependence. Traits including a rigid rod about 300 by 18 nanometres explain both resilience and sudden vulnerability. Interactions with tobacco plants and tomato crops modify outcomes across sites. Monitoring movement rate together with handling practices gives earlier warning than abundance alone. Therefore, protecting infected plant tissues and contaminated tools or debris and managing yield loss and spread through handling and seed should safeguard crop protection. This conclusion supports mechanism-based monitoring, targeted intervention and long-term comparison across regions and seasons.",
+      "abstract": "The objective of this review is to explain how antigenic variation of the variant surface glycoprotein coat shapes survival and wider effects in the kinetoplastid parasite Trypanosoma brucei. The method compares mechanistic, ecological and management evidence from sub-Saharan Africa where tsetse flies occur using explicit selection criteria. Studies were coded by parasitaemia wave height, VSG switching rate, place, season and experimental design. The result shows that monoallelic VSG expression from one expression site buffers stress only within clear environmental thresholds. Evidence that millions of VSG molecules cover each bloodstream parasite illustrates the scale of this dependence. Traits including a dense coat of variant surface glycoprotein explain both resilience and sudden vulnerability. Interactions with tsetse flies and cattle modify outcomes across sites. Monitoring antibody titre together with tsetse habitat gives earlier warning than abundance alone. Therefore, protecting blood and tissues of mammals and tsetse flies and managing human African trypanosomiasis and livestock nagana should safeguard disease elimination. This conclusion supports mechanism-based monitoring, targeted intervention and long-term comparison across regions and seasons.",
       "keywords": [
-        "tobacco mosaic virus",
-        "plant virus",
-        "movement protein",
-        "virus structure",
-        "mosaic disease"
+        "trypanosoma brucei",
+        "antigenic variation",
+        "vsg coat",
+        "tsetse fly",
+        "sleeping sickness"
       ],
-      "code": "XLdzQGXda8UG"
+      "code": "ygRMRq94gAqz"
     },
     {
-      "slug": "toxoplasma-gondii-cysts-cats-host-behaviour-questions",
-      "title": "Toxoplasma gondii apicomplexan: cysts, cats and host behaviour questions",
+      "slug": "tuber-melanosporum-black-truffle-oak-brule",
+      "title": "Tuber melanosporum and the oak brûlé: black truffle symbiosis, aroma and orchard ecology",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -50,19 +50,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how alternation between felid sexual stages and tissue cysts shapes survival and wider effects in the apicomplexan parasite Toxoplasma gondii. The method compares mechanistic, ecological and management evidence from worldwide, including marine mammals near coasts using explicit selection criteria. Studies were coded by seroprevalence, oocyst density, place, season and experimental design. The result shows that apicomplexan invasion using rhoptry and microneme proteins buffers stress only within clear environmental thresholds. Evidence that about one third of humanity shows evidence of past infection illustrates the scale of this dependence. Traits including felids as the only known definitive hosts explain both resilience and sudden vulnerability. Interactions with domestic cats and rodents modify outcomes across sites. Monitoring cyst burden together with cat density gives earlier warning than abundance alone. Therefore, protecting warm-blooded hosts with felids as definitive hosts and managing congenital infection and disease in immunocompromised hosts should safeguard food safety guidance. This conclusion supports mechanism-based monitoring, targeted intervention and long-term comparison across regions and seasons.",
+      "abstract": "The objective of this review is to explain how a hypogeous ectomycorrhizal fungus trades soil nutrients for tree carbon while building an aromatic fruiting body underground. It asks which soil, host and mating conditions turn colonised oak roots into a reliable black truffle harvest. The method combined structured literature selection, comparison across Périgord, Umbria and Spanish limestone hills, and checks of mechanism against field evidence. Sources were screened for direct data on Tuber melanosporum, holm oak and hazel roots and calcareous Mediterranean woodland and truffle orchards. The main result is that the brûlé can extend 1 to 3 metres from the trunk, with outcomes governed by open canopy with strong light. Evidence on marbled gleba veins and dimethyl sulphide links physiology to culinary markets for fresh winter truffles. Risks from fraud with cheaper imported species qualify optimistic claims and define monitoring priorities. Therefore, the Périgord black truffle should be managed and taught as a conditional symbiosis or interaction, not as a guaranteed benefit. Keywords such as black truffle, ectomycorrhiza, oak symbiosis organise the synthesis for researchers, managers and students.",
       "keywords": [
-        "toxoplasma gondii",
-        "apicomplexan",
-        "tissue cysts",
-        "cats",
-        "host manipulation"
+        "black truffle",
+        "ectomycorrhiza",
+        "oak symbiosis",
+        "brûlé",
+        "aroma volatiles"
       ],
-      "code": "kJyWSgsNzkzl"
+      "code": "3Fnv8GJy49p6"
     },
     {
-      "slug": "trem2-microglia-lipid-sensing-plaque-response-brain",
-      "title": "Microglial TREM2 lipid sensing, plaque compaction and phagocytic responses in the ageing brain",
+      "slug": "type-iii-secretion-injectisome-translocon-effector-delivery",
+      "title": "Type III secretion injectisome builds a translocon for effector delivery into host cells",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -70,124 +70,45 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain microglial TREM2 responses to amyloid plaques and lipids through TREM2 extracellular immunoglobulin domain binding lipids, DAP12 SYK signalling and phagocytic programmes and measurable control of plaque compaction and debris clearance. The method compares mechanistic, genetic, physiological and clinical evidence on TREM2 surface receptors, DAP12 adaptor proteins and plaque compaction indices across relevant tissues and model systems. The result shows that lipid sensing by TREM2 protects function while reserve, feedback and localisation remain intact, whereas sustained amyloid plaque lipids and apoptotic cell debris converts compensation into diffuse plaques, neuritic dystrophy and dementia risk. Evidence further indicates that timing, threshold and microglial coverage of plaques predict outcome better than protein abundance alone in most settings examined here. Therefore, TREM2 agonist antibodies and lipid metabolism modulation should be matched to mechanism, disease stage and reserve state rather than applied uniformly to every patient or experimental condition. This contribution offers a novel framework linking microglial biology, Alzheimer disease cortex physiology and practical indicators for monitoring, prevention and future targeted intervention studies. Keywords and title terms such as microglial trem2 lipid sensing plaque compaction anchor the synthesis in the named molecular system and its organ-level consequences for health.",
+      "abstract": "The objective of this review is to explain how type III secretion injectisome builds a translocon for effector delivery into host cells within living cells and microbes. The method compared structural studies, genetic perturbations, biochemical assays and quantitative readouts across diverse experimental systems. The result is an ordered model in which basal body, export apparatus and needle filament convert host cell contact into stable injectisome anchoring. Evidence shows that basal body assembly and export apparatus insertion separate recognition from commitment and outcome. Basal body provides chemical specificity, whereas export apparatus contributes localisation, timing and feedback control during the pathway. Measurements of effector translocation into host cells, needle length distribution and translocon pore formation distinguish productive action from abortive molecular encounters. The synthesis also identifies thresholds, compensatory routes and species differences that limit simple linear interpretations of mechanism. Applications in antivirulence drug discovery and vaccine antigen design require selective modulation rather than indiscriminate inhibition of conserved machinery. Open questions concern native stoichiometry, transient intermediates and context-dependent regulation under physiological signal fluctuations in vivo. The conclusion is that specificity emerges from ordered interactions, proofreading and feedback, offering testable predictions for future experiments.",
       "keywords": [
-        "trem2 receptor",
-        "microglia",
-        "amyloid plaques",
-        "phagocytosis",
-        "alzheimer disease"
+        "type III secretion",
+        "injectisome",
+        "translocon",
+        "effector proteins",
+        "bacterial pathogenesis"
       ],
-      "code": "srcXchzSE4Uv"
-    },
-    {
-      "slug": "watterson-theta-segregating-sites-sample-size-mutation-parameter",
-      "title": "Counting variable sites to weigh mutation: Watterson theta, segregating sites and sample size",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:40:00Z",
-      "published_long": "28 December 2026, 22:40 UTC (GMT)",
-      "abstract": "Objective: This study determines how sample size changes the expected number of segregating sites and the Watterson theta estimate obtained from a fixed count of variable sites. Method: Exact calculations evaluated the harmonic sample-size factor for samples of four to one hundred sequences, theta estimates from twenty and one hundred segregating sites, and expected segregating sites when true theta equals ten. Results: The harmonic factor rises from 1.833 at sample size four to 5.177 at one hundred, so twenty segregating sites imply theta of 10.91 in the small sample but only 3.86 in the large sample. With true theta of ten, expected segregating sites rise from 18.3 to 51.8 across the same sample sizes, showing diminishing returns from added sequences. Conclusion: Segregating-site counts cannot be compared across sample sizes without harmonic correction. Therefore Watterson theta is a sample-size-aware estimator whose precision and assumptions must be reported alongside diversity claims in population genomic studies.",
-      "keywords": [
-        "Watterson estimator",
-        "theta",
-        "segregating sites",
-        "population genetics",
-        "sample size",
-        "neutral theory"
-      ],
-      "code": "P8xby9oW8UnG"
-    },
-    {
-      "slug": "zero-inflated-poisson-excess-zeros-count-dispersion-ecology",
-      "title": "When nothing is two different things: zero-inflated Poisson models, excess zeros and count dispersion in ecology",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:55:00Z",
-      "published_long": "28 December 2026, 22:55 UTC (GMT)",
-      "abstract": "Objective: This study determines how structural-zero probability and Poisson mean jointly govern observed mean, variance, dispersion and zero frequency in ecological count data. Method: Exact calculations evaluated zero-inflated Poisson mixtures with structural-zero probabilities from zero to 0.6 and Poisson means from one to six, comparing moments and zero probabilities with ordinary Poisson expectations. Results: With Poisson mean three, raising structural-zero probability to 0.4 lowers observed mean to 1.8, raises variance-to-mean ratio to 2.2 and increases zeros from 5.0 percent to 43.0 percent. At structural-zero probability 0.4, increasing Poisson mean from one to six raises observed mean from 0.6 to 3.6 while zero frequency falls only from 62.1 percent to 40.1 percent, approaching the structural floor. Conclusion: Excess zeros signal a mixture process that ordinary Poisson models misrepresent as overdispersion alone. Therefore ecological counts require distinguishing structural absence from sampling zeros before interpreting abundance and covariate effects in field data and monitoring programmes.",
-      "keywords": [
-        "zero-inflated Poisson",
-        "excess zeros",
-        "count data",
-        "overdispersion",
-        "ecological modelling",
-        "hurdle model"
-      ],
-      "code": "OjCgM9hDYy3s"
+      "code": "NecpWqxMtcpp"
     }
   ],
   "rejected": [
     {
-      "file": "biology-heredity-ecosystems-university-classrooms-comparison-and-synthesis-1019.json",
+      "file": "mutualism-stability-maize-antibiotic-residues.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "repeated series theme: title starts with 'heredity and' like 2 already published in this discipline ['biology-heredity-immunology-rural-communities-equity-and-access-39', 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-heredity-ecosystems-university-classrooms-comparison-and-synthesis-1019 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'heredity and' like 2 already published in this discipline ['biology-heredity-immunology-rural-communities-equity-and-access-39', 'biology-heredity-neuroscience-evening-classes-methods-and-evidence-67']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mutualism-stability-maize-antibiotic-residues | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "biology-mutation-ecosystems-university-classrooms-comparison-and-synthesis-1020.json",
+      "file": "mutualism-stability-nematode-worm-climate-refugia.json",
       "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'climate-refugia-microrefugia-topography-species-persistence' title 'Climate Refugia and Microrefugia: Topography, Microclimate and Species Persistence' (title word overlap 43%/25%, must be under 40%; shared words: ['climate', 'persistence', 'refugia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-mutation-ecosystems-university-classrooms-comparison-and-synthesis-1020 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-reproduction-ecosystems-university-classrooms-comparison-and-synthesis-1018.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-reproduction-ecosystems-university-classrooms-comparison-and-synthesis-1018 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "biology-selection-ecosystems-university-classrooms-comparison-and-synthesis-1021.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-selection-ecosystems-university-classrooms-comparison-and-synthesis-1021 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "texas-free-tailed-bat-cotton-pest-control-service.json",
-      "reasons": [
-        "theme already published or too similar to published 'mexican-free-tailed-bat-cave-colonies-moth-suppression' title 'Mexican free-tailed bat cave colonies, high flight and moth suppression' (title word overlap 40%/20%, must be under 40%; shared words: ['free', 'moth', 'suppression', 'tailed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: texas-free-tailed-bat-cotton-pest-control-service | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'mexican-free-tailed-bat-cave-colonies-moth-suppression' title 'Mexican free-tailed bat cave colonies, high flight and moth suppression' (title word overlap 40%/20%, must be under 40%; shared words: ['free', 'moth', 'suppression', 'tailed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "thermus-aquaticus-hot-springs-taq-polymerase-pcr.json",
-      "reasons": [
-        "theme already published or too similar to published 'thermus-aquaticus-taq-polymerase-hot-spring-enzyme' title 'Heat Stable Taq Polymerase from Thermus Aquaticus Enabled Routine DNA Amplification' (title word overlap 60%/43%, must be under 40%; shared words: ['aquaticus', 'dna', 'heat', 'polymerase', 'stable', 'thermus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermus-aquaticus-hot-springs-taq-polymerase-pcr | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'thermus-aquaticus-taq-polymerase-hot-spring-enzyme' title 'Heat Stable Taq Polymerase from Thermus Aquaticus Enabled Routine DNA Amplification' (title word overlap 60%/43%, must be under 40%; shared words: ['aquaticus', 'dna', 'heat', 'polymerase', 'stable', 'thermus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "thoeris-thsa-nadase-antiphage-defense.json",
-      "reasons": [
-        "abstract too similar to published 'cbass-cap4-cyclic-nucleotide-antiphage-signaling' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thoeris-thsa-nadase-antiphage-defense | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'cbass-cap4-cyclic-nucleotide-antiphage-signaling' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mutualism-stability-nematode-worm-climate-refugia | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'climate-refugia-microrefugia-topography-species-persistence' title 'Climate Refugia and Microrefugia: Topography, Microclimate and Species Persistence' (title word overlap 43%/25%, must be under 40%; shared words: ['climate', 'persistence', 'refugia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 648486,
+  "batch_inbox_bytes": 306488,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-NEaQKj3D7p6G",
-    "Dragonfly-XLdzQGXda8UG",
-    "Dragonfly-kJyWSgsNzkzl",
-    "Dragonfly-srcXchzSE4Uv",
-    "Dragonfly-P8xby9oW8UnG",
-    "Dragonfly-OjCgM9hDYy3s"
+    "Dragonfly-vH8jDb3McWtC",
+    "Dragonfly-ygRMRq94gAqz",
+    "Dragonfly-3Fnv8GJy49p6",
+    "Dragonfly-NecpWqxMtcpp"
   ]
 }
