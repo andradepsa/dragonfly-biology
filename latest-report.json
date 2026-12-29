@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "euler-lotka-age-structured-growth-generation-time-delayed-maturity",
-      "title": "Timing is growth: Euler-Lotka equation, generation time and the cost of delayed maturity",
+      "slug": "logistic-growth-carrying-capacity-maximum-sustainable-yield-surplus-production",
+      "title": "Half full is fastest: logistic growth, carrying capacity and maximum sustainable yield",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "research",
@@ -10,62 +10,20 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-29T02:20:00Z",
       "published_long": "29 December 2026, 02:20 UTC (GMT)",
-      "abstract": "Objective: This study determines how the timing of reproduction, not only its total amount, controls population growth in age-structured populations. Method: A five-age survival and fecundity schedule was analysed exactly through net reproductive rate, mean generation time and the Euler-Lotka equation, comparing baseline growth with delayed maturity, halved fecundity and improved survival scenarios. Results: Baseline net reproductive rate was 2.86 offspring per lifetime and generation time was 2.94 years, giving intrinsic growth rate 0.372 per year and annual multiplication 1.45. Delaying maturity by two years left lifetime reproduction unchanged but reduced growth rate to 0.216, while halving fecundity reduced it to 0.123. Conclusion: The contribution is a quantitative separation of how much reproduction occurs from when it occurs. Early reproduction is worth more than late reproduction at equal lifetime total, because offspring produced sooner themselves begin reproducing sooner, compounding growth across generations in conservation, invasion, harvesting and life-history evolution contexts alike today.",
+      "abstract": "Objective: This study determines where logistic population growth and sustainable harvest are maximised, and why the same surplus production arises at two different population sizes with opposite risk. Method: Growth increments were computed exactly for intrinsic rate 0.5 and carrying capacity 1000 across population sizes from 50 to 990, with harvest equilibria, effort implications and recovery rates compared between low and high abundance branches. Results: Maximum growth of 125 individuals per time unit occurred at population 500, half of carrying capacity. The same surplus of about 94 arose at populations 250 and 750, but the smaller population was far more vulnerable to overshoot and environmental shocks. Conclusion: The contribution is a surplus-production account that separates yield from safety. Maximum sustainable yield is a biological ceiling, not a management target, and prudent harvest keeps populations on the high-abundance branch with margin below that ceiling, adjusted for life history, ecosystem role, environmental change and estimation uncertainty in every application.",
       "keywords": [
-        "Euler-Lotka equation",
-        "age-structured population",
-        "generation time",
-        "net reproductive rate",
-        "Leslie matrix",
-        "life history"
+        "logistic growth",
+        "carrying capacity",
+        "maximum sustainable yield",
+        "surplus production",
+        "fisheries management",
+        "density dependence"
       ],
-      "code": "787ABeUT1C06"
+      "code": "49ncf6zBJfBk"
     },
     {
-      "slug": "hill-cooperativity-hemoglobin-oxygen-saturation-p50-unloading",
-      "title": "The sigmoid that breathes: Hill cooperativity, hemoglobin saturation and oxygen unloading",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:20:00Z",
-      "published_long": "29 December 2026, 02:20 UTC (GMT)",
-      "abstract": "Objective: This study quantifies how cooperative oxygen binding shapes hemoglobin saturation between lungs and tissues, and why a sigmoid curve unloads more oxygen than a hyperbolic one at the same P50. Method: Saturation was computed from the Hill equation at P50 equal to 26 mmHg for Hill coefficients from 1 to 4 across oxygen partial pressures from 10 to 100 mmHg, with loading, unloading and the effect of shifting P50 compared exactly. Results: At 100 mmHg, saturation reached 97.8 percent for n equal to 2.8 but only 79.4 percent for n equal to 1. At 40 mmHg the values were 77.0 and 60.6 percent, so unloading between those pressures was 20.8 points with cooperativity against 18.8 without, while arterial loading was far more complete. Conclusion: The contribution is a pressure-by-pressure accounting of what cooperativity buys. It protects loading in the lungs, steepens unloading in tissues, and makes P50 shifts from pH, carbon dioxide and temperature physiologically powerful.",
-      "keywords": [
-        "Hill equation",
-        "hemoglobin",
-        "oxygen saturation",
-        "cooperativity",
-        "P50",
-        "oxygen unloading"
-      ],
-      "code": "k4mzMx15QgNy"
-    },
-    {
-      "slug": "hill-numbers-effective-species-shannon-simpson-evenness-diversity-profile",
-      "title": "Counting diversity fairly: Hill numbers, effective species and the evenness profile",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:20:00Z",
-      "published_long": "29 December 2026, 02:20 UTC (GMT)",
-      "abstract": "Objective: This study determines how Hill numbers convert richness, Shannon entropy and Simpson concentration into effective numbers of species, and why a diversity profile reveals evenness that any single index hides. Method: Effective species at orders q equal to 0, 1 and 2 were computed exactly for even and dominated communities of four and ten species, with Shannon entropy, Simpson diversity and evenness ratios compared across abundance distributions. Results: Four equally abundant species gave effective numbers of 4.00 at every order. A community dominated by one species at ninety-one percent with nine rare species gave richness 10 but effective numbers of only 1.65 at q equal to 1 and 1.21 at q equal to 2. Conclusion: The contribution is a profile-based account of diversity measurement. Richness counts rare species fully, Shannon weights them by abundance, and Simpson emphasises dominants, so reporting the profile prevents single-index rankings from reversing unnoticed in practice.",
-      "keywords": [
-        "Hill numbers",
-        "effective species",
-        "Shannon diversity",
-        "Simpson index",
-        "evenness",
-        "species richness"
-      ],
-      "code": "VPcErJtP4N7i"
-    },
-    {
-      "slug": "paneth-cell-alpha-defensins-crohn-disease-intestinal-barrier",
-      "title": "Paneth cell alpha-defensins, crypt antimicrobial defence and barrier failure in Crohn disease",
+      "slug": "phd2-egln1-andean-highlanders-haemoglobin-ventilation",
+      "title": "EGLN1 PHD2 variants, haemoglobin set points and ventilatory acclimatisation in Andean highlanders",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -73,19 +31,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain Paneth cell defensin defence of intestinal crypts through NOD2 and Toll-like receptor sensing in Paneth cells, alpha-defensin secretion into crypt lumen and measurable control of microbial exclusion from stem cell niches. The method compares mechanistic, genetic, physiological and clinical evidence on Paneth cell granules, HD5 alpha-defensins and faecal HD5 concentrations across relevant tissues and model systems. The result shows that defensin granule exocytosis protects function while reserve, feedback and localisation remain intact, whereas sustained bacterial products reaching the crypt base converts compensation into ileal Crohn disease with dysbiosis and inflammation. Evidence further indicates that timing, threshold and ileal defensin messenger RNA predict outcome better than protein abundance alone in most settings examined here. Therefore, microbiome directed therapy and inflammation control should be matched to mechanism, disease stage and reserve state rather than applied uniformly to every patient or experimental condition. This contribution offers a novel framework linking paneth biology, terminal ileum crypts physiology and practical indicators for monitoring, prevention and future targeted intervention studies. Keywords and title terms such as paneth cell alpha-defensins crypt antimicrobial defence anchor the synthesis in the named molecular system and its organ-level consequences for health.",
+      "abstract": "The objective of this review is to explain PHD2 oxygen sensing and altitude acclimatisation in Andean populations through PHD2 iron and oxygen dependent hydroxylase activity, HIF alpha stabilisation and erythropoietin transcription and measurable control of haemoglobin concentration and ventilatory drive. The method compares mechanistic, genetic, physiological and clinical evidence on PHD2 hydroxylase enzymes, HIF1 alpha subunits and haemoglobin concentration across relevant tissues and model systems. The result shows that prolyl hydroxylation of HIF alpha protects function while reserve, feedback and localisation remain intact, whereas sustained chronic hypobaric hypoxia converts compensation into chronic mountain sickness and excessive erythrocytosis. Evidence further indicates that timing, threshold and arterial oxygen saturation predict outcome better than protein abundance alone in most settings examined here. Therefore, acetazolamide, descent, or HIF prolyl hydroxylase inhibition should be matched to mechanism, disease stage and reserve state rather than applied uniformly to every patient or experimental condition. This contribution offers a novel framework linking egln1 biology, Andean high altitude cities physiology and practical indicators for monitoring, prevention and future targeted intervention studies. Keywords and title terms such as egln1 phd2 variants haemoglobin points ventilatory anchor the synthesis in the named molecular system and its organ-level consequences for health.",
       "keywords": [
-        "paneth cells",
-        "alpha-defensins",
-        "crohn disease",
-        "intestinal barrier",
-        "antimicrobial peptides"
+        "egln1 phd2",
+        "altitude adaptation",
+        "haemoglobin",
+        "hif signalling",
+        "andean highlanders"
       ],
-      "code": "YW8bQj6XXPz6"
+      "code": "5VbNchOYKW9h"
     },
     {
-      "slug": "paphiopedilum-rothschildianum-slipper-orchid-kinabalu-pouch-trap",
-      "title": "Paphiopedilum rothschildianum slipper orchids trap insects in pouches on Kinabalu slopes",
+      "slug": "philippine-colugo-kagwang-mindanao-canopy-glides",
+      "title": "Philippine colugo, or kagwang, and Mindanao canopy glides",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -93,66 +51,57 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how a pouch flower converts insect escape behaviour into precise pollination in Paphiopedilum rothschildianum, the Rothschild slipper orchid. The method compares morphology, physiology, ecology, reproduction and conservation evidence from ultramafic slopes of Mount Kinabalu in Sabah, Borneo. It weighs a pouch labellum that forces insects past stigma and pollen masses against habitat limits, partner dependence and measurable thresholds. The main result is that persistence depends on linked processes rather than one celebrated trait. Evidence on flower width (about 12 to 15 centimetres across side petals) and spike height (roughly 40 to 60 centimetres above leaves) anchors the comparison. Threats from illegal collection, habitat disturbance and extremely restricted wild range act by breaking those links at different life stages. Therefore protection should secure habitat processes, partners and recruitment together, not isolated specimens. The contribution is a testable framework using pouch pollination, collection pressure and fungal recruitment as indicators. This matters for horticultural breeding, conservation flagship and pollination mechanics study and for wider plant conservation under rapid environmental change. Seasonal timing, fodder and bird modify every threshold discussed in this synthesis.",
+      "abstract": "The objective of this review is to explain how the Philippine colugo (Cynocephalus volans) persists in lowland and montane forest, coconut groves and secondary growth across Mindanao, Bohol, Samar, Leyte and nearby islands, and which actions most improve survival and recruitment. The method compares evidence on diet and leaves, shelter in trunk surfaces, hollows and palm crowns, movement, reproduction, hunting for food, deforestation, spotlight counts and hunter interviews. The result shows that food, safe shelter, low adult mortality and connected habitat must coincide, because one young clinging to the mother's belly membrane limits recovery speed. Evidence further indicates that community forest agreements works best when combined with hunting management and honest monitoring. Therefore, this article contributes a novel framework linking forward-facing eyes and a membrane edged with fur to measurable indicators for a species that is least concern, but hunted and losing forest locally. Protecting this a canopy herbivore and prey base for Philippine eagles also safeguards the wider mammal community and its seasonal food webs.",
       "keywords": [
-        "paphiopedilum rothschildianum",
-        "slipper orchid",
-        "pouch trap",
-        "mount kinabalu",
-        "orchid conservation"
+        "philippine colugo",
+        "cynocephalus volans",
+        "kagwang",
+        "mindanao",
+        "gliding mammal"
       ],
-      "code": "Z8dvZSnwelu5"
+      "code": "oltRhbz9xbWw"
     }
   ],
   "rejected": [
     {
-      "file": "hardy-weinberg-inbreeding-coefficient-heterozygote-deficit-genotype-proportions.json",
+      "file": "lotka-volterra-predator-prey-cycles-period-equilibrium-neutral-stability.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+        "theme already published or too similar to published 'predator-prey-cycles-lotka-volterra' title 'Predator Prey Cycles and Lotka Volterra Dynamics' (title word overlap 83%/42%, must be under 40%; shared words: ['cycles', 'lotka', 'predator', 'prey', 'volterra']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hardy-weinberg-inbreeding-coefficient-heterozygote-deficit-genotype-proportions | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lotka-volterra-predator-prey-cycles-period-equilibrium-neutral-stability | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'predator-prey-cycles-lotka-volterra' title 'Predator Prey Cycles and Lotka Volterra Dynamics' (title word overlap 83%/42%, must be under 40%; shared words: ['cycles', 'lotka', 'predator', 'prey', 'volterra']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "kimura-two-parameter-distance-transition-transversion-saturation-molecular-clock.json",
+      "file": "michaelis-menten-enzyme-saturation-km-competitive-inhibition-apparent-affinity.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 175.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 175.\n\n[6]\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 192.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 196.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: kimura-two-parameter-distance-transition-transversion-saturation-molecular-clock | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: michaelis-menten-enzyme-saturation-km-competitive-inhibition-apparent-affinity | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 175.\n\n\nLaTeX Warning: Citation `ref5' on page 6 undefined on input line 175.\n\n[6]\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 192.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 196.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "linkage-disequilibrium-decay-recombination-haplotype-blocks-gwas-tagging.json",
-      "reasons": [
-        "theme already published or too similar to published 'linkage-recombination-genetic-mapping-distance' title 'Linkage Recombination and Genetic Map Distance' (title word overlap 60%/25%, must be under 40%; shared words: ['distance', 'linkage', 'recombination']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: linkage-disequilibrium-decay-recombination-haplotype-blocks-gwas-tagging | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'linkage-recombination-genetic-mapping-distance' title 'Linkage Recombination and Genetic Map Distance' (title word overlap 60%/25%, must be under 40%; shared words: ['distance', 'linkage', 'recombination']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "orbicella-faveolata-stony-coral-tissue-loss-disease.json",
-      "reasons": [
-        "theme already published or too similar to published 'stony-coral-tissue-loss-disease-reef-outbreak-management' title 'Stony coral tissue loss disease outbreaks and reef management responses' (title word overlap 56%/38%, must be under 40%; shared words: ['coral', 'disease', 'loss', 'stony', 'tissue']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: orbicella-faveolata-stony-coral-tissue-loss-disease | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'stony-coral-tissue-loss-disease-reef-outbreak-management' title 'Stony coral tissue loss disease outbreaks and reef management responses' (title word overlap 56%/38%, must be under 40%; shared words: ['coral', 'disease', 'loss', 'stony', 'tissue']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "pandinus-imperator-emperor-scorpion-burrows-maternal-care.json",
+      "file": "papilio-machaon-old-world-swallowtail-host-plant-defence.json",
       "reasons": [
         "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pandinus-imperator-emperor-scorpion-burrows-maternal-care | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: papilio-machaon-old-world-swallowtail-host-plant-defence | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "pgc1alpha-mitochondrial-biogenesis-endurance-trained-muscle.json",
+      "reasons": [
+        "theme already published or too similar to published 'insulin-signalling-glucose-uptake-muscle-biology-review' title 'Insulin signalling and glucose uptake in skeletal muscle fibres' (title word overlap 43%/21%, must be under 40%; shared words: ['fibres', 'muscle', 'skeletal']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pgc1alpha-mitochondrial-biogenesis-endurance-trained-muscle | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'insulin-signalling-glucose-uptake-muscle-biology-review' title 'Insulin signalling and glucose uptake in skeletal muscle fibres' (title word overlap 43%/21%, must be under 40%; shared words: ['fibres', 'muscle', 'skeletal']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 470308,
+  "batch_inbox_bytes": 334370,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-787ABeUT1C06",
-    "Dragonfly-k4mzMx15QgNy",
-    "Dragonfly-VPcErJtP4N7i",
-    "Dragonfly-YW8bQj6XXPz6",
-    "Dragonfly-Z8dvZSnwelu5"
+    "Dragonfly-49ncf6zBJfBk",
+    "Dragonfly-5VbNchOYKW9h",
+    "Dragonfly-oltRhbz9xbWw"
   ]
 }
