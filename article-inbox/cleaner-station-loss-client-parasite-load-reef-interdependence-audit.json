@@ -1,0 +1,280 @@
+{
+  "abstract": "The objective of this article is to audit how cleaner station loss changes client parasite load within reef interdependence. The method is a theoretical ledger for a declared invented composite patch reef. One hundred resident client fish receive six new ectoparasites per fish each day. Cleaning stations serve forty client visits daily and remove two and a half parasites per visit. Natural parasite drop-off removes one quarter of the standing load each day. The results show an equilibrium load of twenty-four parasites per client without cleaners. One, two and four stations lower that load to twenty, sixteen and eight parasites. The same stations therefore cut the load by about seventeen, thirty-three and sixty-seven percent. Sensitivity cases show that doubled parasite arrival weakens the proportional benefit of cleaning. Halved service quality also erodes protection, even when stations remain physically present. The conclusion is that reef interdependence depends on service capacity, not merely cleaner presence. Counting stations without visits, removal rates and parasite arrival can badly misstate client protection. A transparent ledger helps separate proven ecological mechanisms from invented teaching numbers.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real reef, species or cleaning station.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Total parasite arrival = 100 clients x 6 parasites per client per day = 600 parasites per day",
+    "Removal per station = 40 visits per day x 2.5 parasites per visit = 100 parasites per day",
+    "Removal per client = stations x 100 / 100 clients = stations x 1.0 parasite per client per day",
+    "Equilibrium load L = (arrival - cleaner removal) / drop-off fraction = (6 - stations) / 0.25",
+    "Four-station case: L = (6 - 4) / 0.25 = 8 parasites per client",
+    "Percentage reduction = (24 - L) / 24 x 100; four stations: (24 - 8) / 24 x 100 = 66.7%",
+    "Doubled-arrival case with four stations: L = (12 - 4) / 0.25 = 32 parasites per client"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "cleaner fish",
+    "cleaning station",
+    "ectoparasite load",
+    "coral reef",
+    "mutualism",
+    "gnathiid isopods"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:44:10Z",
+  "references": [
+    {
+      "authors": "Vaughan, David Brendan; Grutter, Alexandra Sara; Costello, Mark John; Hutson, Kate Suzanne",
+      "database": "wiley",
+      "source": "Fish and Fisheries",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Cleaner fishes and shrimp diversity and a re-evaluation of cleaning symbioses",
+      "url": "https://doi.org/10.1111/faf.12198",
+      "year": 2017
+    },
+    {
+      "authors": "Grutter, Alexandra S.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Cleaner fish really do clean",
+      "url": "https://doi.org/10.1038/19443",
+      "year": 1999
+    },
+    {
+      "authors": "Waldie, Peter A.; Blomberg, Simon P.; Cheney, Karen L.; Goldizen, Anne W.; Grutter, Alexandra S.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Long-term effects of the cleaner fish Labroides dimidiatus on coral reef fish communities",
+      "url": "https://doi.org/10.1371/journal.pone.0021201",
+      "year": 2011
+    },
+    {
+      "authors": "Grutter, Alexandra S.; Murphy, Jan M.; Choat, J. Howard",
+      "database": "current biology",
+      "source": "Current Biology",
+      "source_site": "cell.com",
+      "title": "Cleaner fish drives local fish diversity on coral reefs",
+      "url": "https://doi.org/10.1016/S0960-9822(02)01393-3",
+      "year": 2003
+    },
+    {
+      "authors": "Côté, Isabelle M.",
+      "database": "taylor francis",
+      "source": "Oceanography and Marine Biology",
+      "source_site": "tandfonline.com",
+      "title": "Evolution and ecology of cleaning symbioses in the sea",
+      "url": "https://advance.science.sfu.ca/biology/publications/browserecord.php?-action=browse&-recid=2503",
+      "year": 2000
+    },
+    {
+      "authors": "Bshary, Redouan",
+      "database": "wiley",
+      "source": "Journal of Animal Ecology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The cleaner wrasse, Labroides dimidiatus, is a key organism for reef fish diversity at Ras Mohammed National Park, Egypt",
+      "url": "https://doi.org/10.1046/j.1365-2656.2003.00683.x",
+      "year": 2003
+    },
+    {
+      "authors": "Bshary, Redouan; Grutter, Alexandra S.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Image scoring and cooperation in a cleaner fish mutualism",
+      "url": "https://doi.org/10.1038/nature04755",
+      "year": 2006
+    },
+    {
+      "authors": "Becker, Justine H. A.; Grutter, Alexandra S.",
+      "database": "springer",
+      "source": "Coral Reefs",
+      "source_site": "link.springer.com",
+      "title": "Cleaner shrimp do clean",
+      "url": "https://doi.org/10.1007/s00338-004-0429-3",
+      "year": 2004
+    },
+    {
+      "authors": "Rose, Amelia; Titus, Benjamin M.; Romain, Joseph; Vondriska, Clayton; Exton, Dan A.",
+      "database": "pubmed",
+      "source": "Biology Letters",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Multiple cleaner species provide simultaneous services to coral reef fish clients",
+      "url": "https://doi.org/10.1098/rsbl.2020.0723",
+      "year": 2020
+    },
+    {
+      "authors": "Grutter, Alexandra S.; De Brauwer, Maarten; Bshary, Redouan; Cheney, Karen L.; Cribb, Thomas H.; Madin, Elizabeth M. P.; McClure, Emily C.; Meekan, Mark G.; Sun, Derek; Warner, Robert R.; Werminghausen, Johanna; Sikkel, Paul C.",
+      "database": "springer",
+      "source": "Coral Reefs",
+      "source_site": "link.springer.com",
+      "title": "Parasite infestation increases on coral reefs without cleaner fish",
+      "url": "https://doi.org/10.1007/s00338-017-1628-z",
+      "year": 2018
+    },
+    {
+      "authors": "Grutter, Alexandra S.; Blomberg, Simon P.; Box, S.; Bshary, Redouan; Ho, O.; Madin, Elizabeth M. P.; McClure, Emily C.; Meekan, Mark G.; Murphy, Jan M.; Richardson, Anthony J.; Sikkel, Paul C.; Sims, C. A.; Sun, Derek; Warner, Robert R.",
+      "database": "springer",
+      "source": "Oecologia",
+      "source_site": "link.springer.com",
+      "title": "Changes in local free-living parasite populations in response to cleaner manipulation over 12 years",
+      "url": "https://doi.org/10.1007/s00442-019-04451-8",
+      "year": 2019
+    },
+    {
+      "authors": "Artim, John M.; Sikkel, Paul C.",
+      "database": "springer",
+      "source": "Coral Reefs",
+      "source_site": "link.springer.com",
+      "title": "Live coral repels a common reef fish ectoparasite",
+      "url": "https://doi.org/10.1007/s00338-012-0995-8",
+      "year": 2013
+    },
+    {
+      "authors": "Binning, Sandra A.; Roche, Dominique G.; Grutter, Alexandra S.; Colosio, Simona; Sun, Derek; Miest, Joanna; Bshary, Redouan",
+      "database": "pubmed",
+      "source": "Proceedings of the Royal Society B",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Cleaner wrasse indirectly affect the cognitive performance of a damselfish through ectoparasite removal",
+      "url": "https://doi.org/10.1098/rspb.2017.2447",
+      "year": 2018
+    },
+    {
+      "authors": "Paula, José Ricardo; Repolho, Tiago; Grutter, Alexandra S.; Rosa, Rui",
+      "database": "frontiers",
+      "source": "Frontiers in Physiology",
+      "source_site": "frontiersin.org",
+      "title": "Access to cleaning services alters fish physiology under parasite infection and ocean acidification",
+      "url": "https://doi.org/10.3389/fphys.2022.859556",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A coral reef is often pictured as scenery. Coral heads rise from sand and rubble. Fish move among branches, ledges and shadows. That picture hides a busy service economy. Small cleaner fish wait at known places. Larger client fish arrive, pose and open their mouths. The cleaners inspect skin, fins and gills. They pick off ectoparasites and damaged tissue. The client receives relief from blood-feeding parasites. The cleaner receives a meal. This exchange is called a cleaning symbiosis. Vaughan and colleagues estimated hundreds of cleaner fish and shrimp species worldwide [1]. Their review also warned that definitions and observations vary greatly. A reef therefore contains links, not only species lists. Removing one small link may alter many larger lives.\n\nThe bluestreak cleaner wrasse is the best-known example. Its scientific name is Labroides dimidiatus. It holds a station on a patch reef. Clients visit that station repeatedly during daylight. Some clients travel between neighbouring reefs. Others live close to one station. Grutter showed that cleaners really reduce parasite abundance on clients [2]. In that experiment, loads differed about four and a half fold within twelve hours. Such a rapid change makes the service visible. It also raises a harder quantitative question. How much protection does one station provide? How does protection change when stations disappear? Presence alone cannot answer either question.\n\nLong experiments show why the question matters. Waldie and colleagues removed cleaner wrasse from patch reefs for eight and a half years [3]. Resident fish on removal reefs were smaller than controls. They were also less abundant and less species rich. Visiting juveniles and herbivores declined especially strongly. Those results reveal effects far beyond a single cleaning bout. Yet abundance and richness are delayed outcomes. Parasite load is a nearer mechanism. It can change within hours or days. A ledger of arrivals and removals can expose that mechanism. It can also show where intuition fails.\n\nEarlier exclusion work found a strong visitor response. Grutter and colleagues excluded cleaners from small reefs for eighteen months [4]. Those reefs held about half the fish species diversity. They also held about one quarter of the individual abundance. Resident fish distribution changed much less. Mobile fish apparently chose reefs with cleaning service. This distinction between residents and visitors is crucial. A resident may endure a closed station. A visitor can simply go elsewhere. Reef interdependence therefore has behavioural and physiological layers. Parasite relief may attract clients before it improves survival. Attraction can then change grazing, predation and recruitment nearby.\n\nThe problem addressed here is a measurement gap. Managers and students often count cleaner fish. They may record that a station exists. They rarely state visits per client per day. They also omit parasites removed during each visit. Parasite arrival from the surrounding reef is omitted too. Without those three rates, protection cannot be calculated. A reef with two busy stations may outperform four idle stations. A reef with intense parasite arrival may need more service. A cheating cleaner may occupy a station yet deliver little. The unknown is therefore not whether cleaning matters. The unknown is how service capacity scales against parasite pressure.\n\nThis article makes an original contribution through a transparent audit ledger. It is a new model in a deliberately simple form. Every invented input is declared before calculation. Every output can be checked with elementary arithmetic. The aim is not to imitate a particular reef. The aim is to separate mechanisms from slogans. Four station densities are compared on one composite reef. Sensitivity cases then double parasite arrival. Other cases halve effective service quality. A final case raises arrival after live coral loss. These comparisons reveal when extra stations help most. They also reveal when presence gives false reassurance.\n\nThree research questions guide the analysis. First, what equilibrium parasite load follows from stated rates? Second, how large is the marginal gain from each added station? Third, which failures erase protection fastest? The answers are conditional on the declared composite. They should not be read as field measurements. Their value lies in disciplined comparison. A reader can replace any input with local evidence. The equations then produce a new, auditable estimate. That replaceability is the practical contribution. It turns a qualitative mutualism story into a testable account. It also respects the complexity documented by field researchers.\n\nPatch reefs make this interdependence unusually visible. Their boundaries are small enough to survey. A diver can map coral heads and sand channels. The same diver can watch clients queue at a station. Visitors arrive from surrounding water and depart again. Residents defend small territories near shelter. This spatial clarity explains the experimental tradition. Researchers can remove cleaners from whole patch reefs. They can compare those reefs with untouched controls. They can follow size, abundance and species richness. Waldie and colleagues used exactly that long-term design [3]. Their results would be invisible in a one-day survey. Time reveals whether service changes demography.\n\nThe educational value is equally clear. Students often memorise mutualism as a label. They say both species benefit and stop there. Cleaning stations demand a more precise account. Who visits, how often, and at what cost? Which parasites are removed, and which remain? What happens when the provider cheats? What happens when coral shelter disappears? These questions connect behaviour, physiology and community ecology. They also connect organism, population and ecosystem levels. That connection matches the catalogue theme of life organisation. A reef is not a bag of independent species. It is a network of feeding, shelter and information. Removing a node tests the network. Counting the node does not measure its work."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cleaning symbiosis is an interspecific interaction with communication. The client signals willingness to be inspected. It may pose, tilt or remain still. The cleaner approaches and begins picking. Côté reviewed the evolution and ecology of these symbioses across the sea [5]. She found cleaning in many fish and crustacean lineages. Most cleaners were facultative rather than fully committed. Dedicated cleaners obtained most food from clients. Ectoparasites formed a major part of that food. This diversity warns against one universal cleaning rate. Species, size, hunger and local parasite supply all matter. A ledger must therefore name its assumptions plainly.\n\nThe cleaner gains food, but the client gain was debated. Early removal studies sometimes found no quick community effect. Short experiments may miss slow growth and recruitment changes. Parasite counts also fluctuate during the day. Gnathiid isopods emerge from the substratum and attach to fish. They feed, drop off and digest the blood meal. A count at dawn differs from a count at dusk. Grutter's dawn-to-sunset comparison addressed that timing problem [2]. It showed a large difference attributable to cleaner access. Later long-term work connected access with size and abundance [3]. The mechanism is plausible, although not exclusive. Stress reduction, attraction and habitat choice may also contribute.\n\nBshary studied cleaner presence in a Red Sea national park [6]. Cleaner disappearance or removal preceded diversity decline. The decline appeared after months, not immediately. Cleaner immigration or addition raised diversity within weeks. Visiting clients responded more strongly than residents. This asymmetry matches the visitor pattern in exclusion reefs [4]. It suggests that mobile fish assess service availability. Their movement redistributes species among patch reefs. Local diversity can therefore change without immediate mortality. A parasite ledger alone cannot capture that redistribution. It must be read beside movement and habitat choice. Interdependence includes information as well as food and parasites.\n\nCleaning is mutualistic, but it is not automatically honest. Cleaners may prefer client mucus to ectoparasites. Eating mucus gives food while imposing a cost. Clients may jolt, chase or leave after cheating. Bshary and Grutter showed image scoring in this mutualism [7]. Eavesdropping clients preferred cleaners seen behaving cooperatively. Cleaners also behaved more cooperatively before an audience. Reputation and partner choice thus police service quality. A station count ignores this behavioural regulation. Two stations with cheating cleaners may deliver weak protection. One honest station may deliver stronger protection. Service quality belongs inside any serious audit.\n\nShrimp also operate cleaning stations on reefs. Becker and Grutter demonstrated that cleaner shrimp do clean clients [8]. Their work countered doubts based only on observations. Shrimp may remove parasites and other material from fish. They often advertise with antennae or body movements. Clients visit anemones or other station landmarks. The provider need not be a fish. Functional capacity matters more than taxonomic identity. A composite station can therefore represent fish or shrimp. Its visit rate and removal rate define the service. That abstraction is useful for teaching. It must not erase species-specific behaviour in field work.\n\nMultiple providers can even serve one client simultaneously. Rose and colleagues filmed Pederson's cleaner shrimp with cleaner gobies [9]. Both cleaned the same reef fish clients in Honduras. Simultaneous service complicates simple station arithmetic. Visits may overlap rather than add independently. Providers may specialise on different body regions. They may also compete or interfere. The ledger below assumes additive capacity for clarity. That assumption becomes less safe at high station density. Saturation should be expected when clients are already clean. Extra visits then remove fewer parasites per visit. The model flags this limit instead of hiding it.\n\nParasites are not passive items in a queue. Gnathiids have benthic stages between blood meals. Their emergence depends on habitat and time of day. Live coral, dead coral, sponge and rubble differ as shelter. Client species differ in attractiveness and surface area. Larger fish can carry more parasites. Some fish sleep in mucus cocoons that reduce attack. Others rest exposed near the substratum. Arrival rate is therefore an ecological outcome. It is not a fixed property of seawater. Coral loss can change the parasite supply itself. Cleaner loss and coral loss may then compound each other.\n\nLevels of organisation connect these details. A parasite feeds on one client. A cleaner eats many parasites from many clients. Clients choose among stations and reefs. Their grazing or predation affects algae and prey. Coral structure shelters both clients and parasite stages. Feedback runs upward and downward through the system. This is the biological meaning of interdependence. No single arrow explains the whole reef. Nevertheless, one arrow can be audited at a time. Parasite arrival minus removal is such an arrow. Its clarity helps locate missing evidence. It also prevents a poetic claim from replacing measurement.\n\nPartner choice adds a market-like structure to the reef. Choosy clients have home ranges covering several stations. They can leave a cheating cleaner and visit another. Resident clients may have access to only one station. They must tolerate poorer service or go uncleaned. Bshary and Grutter's image-scoring results fit this structure [7]. Bystanders used observed behaviour to choose cleaners. Cleaners adjusted behaviour when watched by potential clients. Reputation therefore travels beyond a single interaction. A station's value depends on its social neighbourhood. Isolation can weaken quality control. Dense stations can strengthen client choice. The ledger's halved-quality case represents that failure. It shows why behaviour belongs in capacity estimates.\n\nTaxonomic breadth also matters for resilience. Vaughan and colleagues counted cleaner fishes and shrimps across many families [1]. Some species clean only as juveniles. Others clean throughout adult life. Facultative cleaners switch between cleaning and other feeding. Dedicated cleaners depend heavily on client-derived food. This variety creates possible substitutes after one species declines. Substitution is not guaranteed, however. A juvenile cleaner may serve different clients. A shrimp may occupy an anemone rather than coral. Body size limits which parasites can be handled. Rose and colleagues showed simultaneous service by different providers [9]. Complementarity may matter more than replacement. Resilience depends on matching provider traits to client needs.\n\nParasite life history creates the opposing pressure. Gnathiids feed briefly, then hide in the substratum. They moult between blood meals and emerge again. Emergence peaks differ among species and habitats. A client sleeping near rubble faces repeated attack. A client resting over live coral may face less. That habitat contrast is examined later in this audit. Their result links coral condition to parasite supply. It also complicates cleaner-removal interpretations. Reefs losing coral may gain parasite refuge. Reefs losing cleaners lose removal capacity. Both changes push client load upward. Separating them requires habitat data beside station data."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not a field experiment. Its composite reef is declared invented from the start. No real reef, species population or station was measured. The purpose is comparison under explicit rates. Literature supplies mechanisms and plausible orders of magnitude. Arithmetic supplies the scenario outcomes. This separation follows the evidence in removal studies. Grutter and colleagues found higher infestation without cleaner fish [10]. Their design used attractive and less attractive host species. It linked long-term cleaner absence with parasite exposure. The present ledger asks how such exposure could accumulate. It does not borrow their numerical result as an input.\n\nThe composite patch reef holds one hundred resident clients. Each client receives six new ectoparasites daily. Total arrival is therefore six hundred parasites per day. A cleaning station serves forty client visits daily. Each visit removes two and a half parasites on average. One station consequently removes one hundred parasites daily. Spread across one hundred clients, removal equals one per client. Two stations remove two parasites per client daily. Four stations remove four per client daily. These are capacity rates before saturation. They assume clients distribute visits evenly. Real dominance and territory would create unequal access.\n\nNatural drop-off completes the balance. Each day, one quarter of the standing load leaves. Some parasites finish feeding and detach. Others die, are groomed off or are eaten elsewhere. At equilibrium, daily gains equal daily losses. Gains are six arrivals per client. Losses are cleaner removal plus one quarter of load. Rearranging gives load equals arrivals minus removal, divided by one quarter. Without cleaners, the result is twenty-four parasites. With one station, it is twenty. With two stations, it is sixteen. With four stations, it is eight. The calculation is intentionally elementary.\n\nFour criteria govern interpretation. First, invented values must never masquerade as observations. Second, every table value must follow from stated inputs. Third, sensitivity cases must change one factor at a time. Fourth, biological limits must qualify the arithmetic. Saturation, cheating and unequal access are explicit limits. The selection of station densities is also deliberate. Zero represents complete station loss. One represents a single remaining provider. Two represents modest redundancy. Four represents dense service on a small reef. The comparison shows diminishing or accelerating returns clearly.\n\nA second table tests robustness. Doubled arrival raises input to twelve parasites daily. Halved quality lowers removal per visit to one and a quarter. Coral-loss pressure raises arrival to nine parasites daily. Each scenario keeps one hundred clients. Each keeps forty visits per station daily. Each keeps drop-off at one quarter. Only the named factor changes. This protocol isolates cause within the model. It cannot isolate cause on a real reef. Field causality needs controls, replication and time. The distinction is stated to prevent overclaiming.\n\nFree-living parasite supply deserves special caution. Grutter and colleagues manipulated cleaners over twelve years [11]. They sampled emerging gnathiids on eighteen patch reefs. Effects were inconsistent across sites and sampling times. Local gnathiid numbers rarely mirrored fish responses. That result challenges a simple supply story. Cleaners may protect clients without regulating the whole parasite pool. Immigration from surrounding habitat may replenish gnathiids. Benthic refuges may buffer predation by cleaners. The ledger therefore treats arrival as external. It does not assume cleaners reduce future arrival. This is a conservative and transparent choice.\n\nData sources were selected for mechanism, not decoration. Reviews establish diversity and definitions [1][5]. Experiments establish parasite reduction and community effects [2][3][4]. Behavioural work establishes cheating and reputation [7]. Shrimp studies broaden the provider category [8][9]. Long-term parasite work tests infestation and supply [10][11]. Each source answers a different audit question. No source is asked to prove the invented numbers. The analysis compares scenarios, then returns to literature. Agreement in direction is meaningful. Agreement in exact magnitude would be accidental. Readers should replace inputs before local decisions.\n\nThe procedure has five steps. Step one defines the client population and arrival rate. Step two defines station visits and removal per visit. Step three solves the equilibrium balance. Step four calculates percentage protection against zero stations. Step five stresses arrival and service quality separately. Inclusion criteria favour peer-reviewed cleaner studies. Exclusion criteria remove anecdotes without identifiable methods. The search was thematic rather than exhaustive. That limitation suits a theoretical audit. It would not suit a systematic review. Naming the limit protects the conclusion.\n\nA worked example clarifies the equilibrium logic. Suppose a client begins the day with twenty parasites. Six new parasites arrive during the day. Two stations remove two parasites from that client. Drop-off removes one quarter of twenty, namely five. The net change is six minus two minus five. The load falls by one parasite that day. At sixteen parasites, drop-off removes four. Arrival six then balances removal two plus drop-off four. The load stops changing at sixteen. This dynamic view prevents a common misunderstanding. Equilibrium does not mean parasites stop arriving. It means gains and losses have become equal. Turnover continues beneath a stable average.\n\nUncertainty should be reported as ranges, not false exactness. Arrival might plausibly range from three to twelve. Removal per visit might range from one to four. Visit rate might vary with weather and predator presence. A field audit could calculate low, central and high cases. It could then compare observed loads with predictions. Mismatch would reveal missing behaviour or habitat effects. Agreement would support the simple balance. Either outcome improves understanding. The present scenarios use round values for transparency. Round values are easier for readers to audit. They are not claims about natural constants. Sensitivity tables show how conclusions move when inputs change.\n\nThe audit also distinguishes stocks from flows. Standing load is a stock on the client. Arrival and removal are flows per day. Drop-off is a proportional flow from the stock. Confusing stocks with flows causes many ecological errors. A cleaner removing one hundred parasites daily sounds enormous. Spread over one hundred clients, it is one each. Six arrivals per client still exceed that removal. Drop-off must close the remaining gap. Equilibrium load therefore stays substantial. This is why impressive daily totals can mislead. Denominators decide the meaning of every rate. The ledger keeps denominators visible throughout."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base result is stark but orderly. Without a station, each client carries twenty-four parasites at equilibrium. One station lowers the standing load to twenty. The reduction is four parasites, or about seventeen percent. Two stations lower the load to sixteen. That is eight fewer parasites, or about thirty-three percent. Four stations lower the load to eight. That is sixteen fewer, or about sixty-seven percent. Each station adds the same removal capacity. Each therefore subtracts four parasites from equilibrium load. The percentage gain grows because the remaining load shrinks. This distinction between absolute and relative change matters.\n\nMarginal value depends on the chosen metric. In absolute terms, every station is equal here. One hundred extra removals daily always cut load by four per client. In relative terms, later stations look stronger. Moving from two to four stations halves the remaining load. Moving from zero to one cuts it by only one sixth. A manager using percentages may favour dense service. A manager counting parasites prevented may value each station equally. Neither metric captures client diversity or recruitment. Field studies show those outcomes can respond strongly [3][4]. The ledger is a mechanism screen, not a valuation. It should sit beside demographic evidence.\n\nStation loss is the reverse journey. Losing all four stations triples equilibrium load. It rises from eight to twenty-four parasites per client. Losing two of four stations doubles the load. It rises from eight to sixteen. Losing the only station raises load from twenty to twenty-four. That final loss is twenty percent relative to the one-station state. The asymmetry comes from the denominator. Reports must state the baseline every time. Otherwise, identical arithmetic can sound contradictory. Clear baselines are part of scientific honesty. They also help non-specialists compare claims.\n\nDoubled parasite arrival weakens proportional protection. Arrival rises from six to twelve per client daily. Loads become forty-eight without cleaners. One station gives forty-four parasites. Two stations give forty. Four stations give thirty-two. The absolute benefit per station remains four parasites. Yet four stations now cut load by only one third. The same service is overwhelmed by greater pressure. This finding warns against fixed station targets. A target suitable for one reef may fail elsewhere. Parasite supply must be measured or bounded. Otherwise, station density is an incomplete standard.\n\nHalved service quality produces a quieter failure. Stations remain present and clients still visit. Removal falls from two and a half to one and a quarter per visit. Loads become twenty-four, twenty-two, twenty and sixteen. Four low-quality stations match two honest stations. One low-quality station gives only about eight percent protection. A survey counting stations would miss the failure. Behavioural observation would be needed to detect cheating. Image scoring shows why audience and choice matter [7]. Clients with alternatives can punish poor service. Residents without alternatives may tolerate it. Quality is therefore social as well as physiological.\n\nCoral loss can raise pressure before cleaners disappear. Artim and Sikkel found that live coral repelled a common ectoparasite [12]. Emergence traps over live coral caught fewer gnathiids. Laboratory gnathiids preferred dead coral and sponge. Fewer survived contact with live coral. Dead framework may thus expand parasite refuge habitat. In the sensitivity case, arrival rises by half. With two stations, load becomes twenty-eight parasites. That exceeds the no-cleaner base case of twenty-four. Habitat degradation can overwhelm modest cleaning capacity. Protecting coral structure and cleaners is complementary. Either action alone may disappoint.\n\nThe model also exposes unequal access. It spreads forty visits evenly across clients. Real clients differ in size, dominance and territory. A large visitor may monopolise a station. A small resident may wait or be chased. Parasites may concentrate on poorly served individuals. Mean load could look acceptable while some fish suffer. Binning and colleagues linked cleaner access with damselfish cognition [13]. Fish from reefs without cleaners performed worse in visual discrimination. Experimental gnathiid infection also impaired performance. Unequal parasite burden may therefore have functional costs. Averages should not hide vulnerable clients.\n\nPhysiology adds another layer beyond parasite counts. Paula and colleagues studied damselfish with different cleaning access [14]. Access altered metabolic responses to infection and ocean acidification. Fish without cleaners showed the lowest aerobic scope under high carbon dioxide. The authors suggested selection for parasite tolerance. Such tolerance may carry costs under other stressors. A ledger counting parasites cannot capture acclimation. Nor can it capture immune investment or stress hormones. Its equilibrium is a snapshot of exposure. Fitness depends on how bodies handle that exposure. Interdependence extends inside the client.\n\nSeveral assumptions require challenge. Removal per visit is fixed at two and a half. In reality, a heavily parasitised client offers more prey. A nearly clean client offers little. Removal should decline as load falls. The four-station result may therefore be optimistic. Visit rate is also fixed at forty daily. Cleaners need rest, shelter and predator avoidance. Clients may queue, fight or abandon stations. Predators may use stations as ambush points. These processes create saturation and risk. A refined model would make removal load-dependent. It would also model waiting time and client choice.\n\nArrival is treated as independent of cleaner density. Long-term gnathiid sampling supports caution here [11]. Cleaner presence did not consistently suppress free-living numbers. Yet local effects appeared at some times and sites. A coupled model could allow partial supply reduction. It would need emergence data by habitat and hour. It would also need immigration from neighbouring reefs. Without those data, coupling would add false precision. The external-arrival assumption is simpler and conservative. It may understate cleaner benefits where supply control occurs. It may overstate benefits where clients import parasites. Both directions should be reported.\n\nThe evidence supports direction more than exact magnitude. Cleaners reduce loads on clients [2]. Infestation rises where cleaners are absent [10]. Diversity and abundance respond over longer periods [3][4][6]. Cognition and physiology respond to access and infection [13][14]. These findings converge on meaningful interdependence. They do not validate twenty-four as a universal load. They do not validate forty visits for every station. The invented ledger translates mechanisms into comparable scenarios. Its numbers are teaching instruments. Its structure is the transferable result. Replace the rates, and the audit remains usable.\n\nPractical monitoring should record five quantities. Observers should count active stations and provider identity. They should record client visits per station per hour. They should estimate parasites removed or client jolts. Jolts can indicate mucus eating and poor service. They should sample parasite arrival with emergence traps. They should record live coral cover and dead framework. Client identity, size and residency should accompany each visit. These data would populate the ledger honestly. They would also reveal inequality among clients. A single station count would no longer suffice.\n\nEducation can use the same ledger without deception. Students can change arrival from six to nine. They can halve removal quality and recalculate. They can ask why percentages change with baselines. They can compare resident and visitor behaviour. They can debate whether shrimp count as stations. The exercise teaches levels of organisation concretely. It also teaches model limits. Declared invention becomes a virtue, not a flaw. Students learn that numbers need provenance. That lesson transfers far beyond coral reefs.\n\nRedundancy has a second meaning beyond average load. If one of four stations closes, three remain. The model load rises from eight to twelve. That is a fifty percent increase from the four-station state. If the only station closes, load rises from twenty to twenty-four. That is a twenty percent increase, but from a worse baseline. Redundancy protects against complete service collapse. It also preserves client choice among providers. Choice helps punish cheating and reward honesty [7]. A single station is therefore fragile in two ways. Its loss removes all capacity. Its monopoly weakens quality control before loss. Conservation should value backup stations, not only total capacity.\n\nVisitor behaviour can amplify or mask these effects. Mobile clients may abandon reefs without cleaners [4][6]. Their departure lowers local abundance quickly. It may also lower parasite arrival on remaining residents. Fewer hosts could mean fewer successful blood meals. Alternatively, parasites may concentrate on residents who stay. The ledger holds client number fixed at one hundred. Real reefs violate that assumption after station loss. Abundance change then feeds back into exposure. This feedback could soften or intensify resident burden. Field designs must track both movement and infestation. Counting fish without parasites misses mechanism. Counting parasites without movement misses redistribution.\n\nHerbivory is one downstream pathway worth attention. Waldie and colleagues found far fewer visiting herbivores without cleaners [3]. Surgeonfishes and similar grazers crop algae from reef surfaces. Their absence could favour algal growth over coral recruitment. Algae can occupy space needed by coral larvae. Dead framework and algae may shelter more gnathiids. A feedback loop becomes plausible. Cleaner loss reduces herbivore visits. Algal cover rises and coral recovery slows. Parasite refuge expands while cleaning capacity stays low. Each step needs separate evidence. The loop is a hypothesis, not a demonstrated chain. Naming it guides measurements that could test it.\n\nPredation pathways may run in the opposite direction. Stations attract many clients to predictable places. Predators could learn those locations and ambush visitors. Cleaners themselves face predation risk while exposed. Clients posing motionless may be vulnerable. Yet predation on cleaners is generally reported as low. Côté's review emphasised that surprising safety [5]. Recognition signals may protect cleaners from client predators. A station can thus be both service point and risk point. Net benefit depends on local predator community. The ledger counts parasite benefit only. A complete fitness account would subtract predation risk. It would add growth, reproduction and survival effects."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit cleaner station loss through client parasite load. The method used a declared invented composite reef and transparent rates. One hundred clients received six new ectoparasites per fish daily. Each station served forty visits and removed two and a half parasites per visit. The results gave equilibrium loads of twenty-four without cleaners. One, two and four stations produced twenty, sixteen and eight parasites. Those values represent reductions of about seventeen, thirty-three and sixty-seven percent. Doubled arrival weakened proportional protection from the same stations. Halved service quality made four stations equal two honest stations. Raised arrival after coral loss overwhelmed two stations completely.\n\nThe conclusion is that reef interdependence is a capacity relationship. Cleaner presence alone does not guarantee client protection. Visits, removal quality, parasite arrival and coral habitat jointly decide exposure. Literature shows that cleaners reduce infestation and influence diversity. It also shows cheating, reputation, cognition and physiological costs. The ledger connects those mechanisms without pretending to measure a reef. Its contribution is a replaceable audit structure for students and managers. Count stations, but also count service. Measure arrival, but also inspect habitat. Report baselines, percentages and absolute loads together. A reef stays interdependent only while its links actually work.\n\nThree practical rules follow from the audit. First, never report cleaner presence without service rates. Visits per client and removal per visit define capacity. Second, never report percentage protection without the baseline load. Identical absolute gains produce different percentages at different baselines. Third, never separate station loss from habitat condition. Live coral, dead framework and parasite refuge shape arrival pressure. These rules are simple enough for field sheets. They are also strict enough to expose weak claims. A project claiming reef protection should state all three. Otherwise, its evidence remains incomplete.\n\nThe broader lesson concerns levels of organisation. A parasite, a cleaner, a client and a coral head seem separate. Their rates bind them into one functioning system. Evolution shaped the signals and choices among them. Ecology sets the daily balance of arrival and removal. Behaviour decides whether service stays honest. Physiology decides what exposure costs the client. Community change follows when visitors stay or leave. Interdependence is therefore measurable without being simple. The ledger offers one disciplined window into that system. Used with field evidence, it can guide protection. Used alone, it remains a declared teaching model.\n\nFuture work should replace every invented rate with local measurement. Emergence traps can estimate parasite arrival by habitat and hour. Focal watches can measure visits, waiting time and jolts. Client sampling can estimate standing load by species and size. Coral surveys can map live cover, dead framework and rubble. Repeating those measures across seasons would test stability. Comparing reefs with different station densities would test scaling. Such evidence could confirm, revise or reject the ledger. That openness is the point of the exercise. A model earns trust by exposing its assumptions. A reef earns protection when its working links are understood. Cleaner stations are small places with system-wide consequences. Their loss should be counted in parasites, behaviour and diversity together. Protecting those stations protects the clients, the visitors and the reef relationships that depend on reliable daily cleaning service. Every day."
+    }
+  ],
+  "slug": "cleaner-station-loss-client-parasite-load-reef-interdependence-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for one hundred resident client fish, six new ectoparasites per client daily, forty visits per station daily, two and a half parasites removed per visit, and daily drop-off of one quarter of standing load. Values are teaching calculations, not measurements of any real reef, station or species population.",
+      "rows": [
+        [
+          "Active stations",
+          "Visits per client daily",
+          "Removal per client daily",
+          "Equilibrium load",
+          "Reduction from no station"
+        ],
+        [
+          "0",
+          "0.0",
+          "0.0",
+          "24",
+          "0.0%"
+        ],
+        [
+          "1",
+          "0.4",
+          "1.0",
+          "20",
+          "16.7%"
+        ],
+        [
+          "2",
+          "0.8",
+          "2.0",
+          "16",
+          "33.3%"
+        ],
+        [
+          "4",
+          "1.6",
+          "4.0",
+          "8",
+          "66.7%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger. Doubled arrival uses twelve new ectoparasites per client daily, halved quality removes one and a quarter parasites per visit, and coral-loss pressure uses nine arrivals per client daily. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Scenario",
+          "0 stations",
+          "1 station",
+          "2 stations",
+          "4 stations",
+          "Reading"
+        ],
+        [
+          "Base case",
+          "24",
+          "20",
+          "16",
+          "8",
+          "Capacity exceeds half of arrival at four stations"
+        ],
+        [
+          "Doubled parasite arrival",
+          "48",
+          "44",
+          "40",
+          "32",
+          "Same service, weaker proportional protection"
+        ],
+        [
+          "Halved service quality",
+          "24",
+          "22",
+          "20",
+          "16",
+          "Four weak stations equal two honest stations"
+        ],
+        [
+          "Coral-loss arrival pressure",
+          "36",
+          "32",
+          "28",
+          "20",
+          "Two stations cannot restore the base load"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "When the Cleaning Station Closes: Cleaner Loss, Client Parasite Load and Reef Interdependence"
+}
