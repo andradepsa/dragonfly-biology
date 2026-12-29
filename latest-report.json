@@ -1,50 +1,8 @@
 {
   "approved": [
     {
-      "slug": "genetic-drift-effective-population-size-heterozygosity-bottleneck-decay",
-      "title": "Small on the inside: genetic drift, effective population size and the rate of heterozygosity loss",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:58:00Z",
-      "published_long": "29 December 2026, 01:58 UTC (GMT)",
-      "abstract": "Objective: This study quantifies how fast genetic drift erodes heterozygosity as a function of effective population size, and how bottlenecks, skewed sex ratios, and fluctuating census size change that rate. Method: The Wright-Fisher decay equation was evaluated analytically for effective sizes from 10 to 1000 over 10, 50, and 100 generations, and combined with the standard formulas for sex-ratio and harmonic-mean effective size. Results: A population with effective size 50 retains 90.4 percent of heterozygosity after 10 generations but only 36.6 percent after 100, whereas effective size 500 retains 90.5 percent after 100 generations. One generation at size 10 inside four generations at 1000 drags the five-generation effective size down to 48. A breeding group of 5 males and 95 females behaves genetically like 19 ideal breeders. Conclusion: Census size is a poor guide to genetic security, because the smallest generations and the rarer sex dominate the rate of loss. Conservation targets should therefore be set on effective size, with the familiar benchmarks of 50 and 500 understood as rates of erosion rather than magic numbers.",
-      "keywords": [
-        "genetic drift",
-        "effective population size",
-        "heterozygosity",
-        "bottleneck",
-        "inbreeding",
-        "conservation genetics"
-      ],
-      "code": "A5XiIl4m8OIx"
-    },
-    {
-      "slug": "kleiber-allometric-scaling-metabolic-rate-three-quarter-power-mass",
-      "title": "Bigger is cheaper per gram: Kleiber scaling, metabolic rate and the two-thirds dispute",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:58:00Z",
-      "published_long": "29 December 2026, 01:58 UTC (GMT)",
-      "abstract": "Objective: This study examines what the three-quarter power law of metabolic rate implies across the mammalian size range, and how much the competing two-thirds exponent changes those implications. Method: Kleiber's equation, basal metabolic rate equals 70 times body mass in kilograms to the power 0.75 kilocalories per day, was evaluated from a 20 gram mouse to a 4000 kilogram elephant, and compared with a two-thirds law normalised at one kilogram. Results: Predicted basal rate rises from 3.7 kilocalories per day in the mouse to about 35,200 in the elephant, a factor near 9,457 while mass rises 200,000 fold. Mass-specific rate therefore falls about 21 fold across the range. The two-thirds law predicts only about half the elephant's rate and about 39 percent more than the three-quarter law for the mouse, so exponent choice matters most at the extremes. Conclusion: The exponent is not a statistical decoration; it sets food requirements, heat production, and the pace of life across sizes, and disputes between two-thirds and three-quarters are disputes about mechanism, surface loss against distribution networks.",
-      "keywords": [
-        "allometric scaling",
-        "basal metabolic rate",
-        "Kleiber law",
-        "body mass",
-        "quarter-power scaling",
-        "surface law"
-      ],
-      "code": "bysKhLDBAlli"
-    },
-    {
-      "slug": "napoleon-wrasse-reef-protogyny-aggregation",
-      "title": "Napoleon wrasse protogyny, spawning aggregations and reef longevity",
+      "slug": "nepenthes-rajah-giant-pitchers-kinabalu-mammal-nitrogen",
+      "title": "Nepenthes rajah giant pitchers on Kinabalu and nitrogen from visiting mammals",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -52,19 +10,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain napoleon wrasse protogyny, spawning aggregations and reef longevity in the Napoleon wrasse (Cheilinus undulatus). The method is a structured synthesis of peer-reviewed studies, distribution records and life-history evidence for this giant reef wrasse. Results show that habitat structure, feeding specialisation and slow reproduction jointly govern Napoleon wrasse persistence. Evidence indicates that live reef food fish trade targeting aggregations and spearfishing of large resident males now outweigh natural mortality in many areas. Findings also show that protecting steep reef slopes safeguards several life stages at once. Therefore the conclusion is that targeted habitat protection, bycatch reduction and long-term monitoring offer the strongest recovery path. Costs of inaction accumulate quietly, because feeding success losses multiply across Napoleon wrasse generations. Body condition, tracked through occupancy, integrates food supply exposure over weeks rather than days. Market signals can delays tourism value faster than ecological monitoring can register the change. Interdisciplinary work joining speciation, bottleneck and social science gives the fullest account of conservation and life history. Juvenile barrier reef and adult floodplain may respond oppositely to predator density, complicating any single conservation status target.",
+      "abstract": "The objective of this review is to explain how a giant pitfall trap gains enough nitrogen on mineral poor ultramafic soil in Nepenthes rajah, the Rajash pitcher plant. The method compares morphology, physiology, ecology, reproduction and conservation evidence from Mount Kinabalu and Mount Tambuyukon in Sabah, Borneo. It weighs a passive pitfall trap with slippery wax, downward hairs, digestive fluid and a nectar rim against habitat limits, partner dependence and measurable thresholds. The main result is that persistence depends on linked processes rather than one celebrated trait. Evidence on lower pitcher volume (often two to three litres in mature traps) and pitcher height (about 35 to 41 centimetres in exceptional lower traps) anchors the comparison. Threats from poaching, trampling by visitors, drought on exposed ridges and a very small wild range act by breaking those links at different life stages. Therefore protection should secure habitat processes, partners and recruitment together, not isolated specimens. The contribution is a testable framework using insect capture, mammal nitrogen and rain dilution as indicators. This matters for a flagship for protected montane flora and a model for nutrient capture without roots alone and for wider plant conservation under rapid environmental change.",
       "keywords": [
-        "napoleon wrasse",
-        "protogyny",
-        "spawning aggregation",
-        "reef fish",
-        "live fish trade"
+        "nepenthes rajah",
+        "pitcher plant",
+        "mount kinabalu",
+        "nitrogen mutualism",
+        "carnivorous plants"
       ],
-      "code": "gCjJvawzglWT"
+      "code": "iQsAjaLBUupb"
     },
     {
-      "slug": "nbr1-pexophagy-ubiquitinated-peroxisome-clearance",
-      "title": "NBR1-mediated pexophagy selects ubiquitinated peroxisomes for lysosomal clearance",
+      "slug": "new-caledonian-owlet-nightjar-enigma",
+      "title": "New Caledonian owlet-nightjar enigma and island nocturnal rarity",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -72,65 +30,74 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how nBR1-mediated pexophagy selects ubiquitinated peroxisomes for lysosomal clearance within living cells and microbes. The method compared structural studies, genetic perturbations, biochemical assays and quantitative readouts across diverse experimental systems. The result is an ordered model in which NBR1, p62 SQSTM1 and ubiquitin chains convert peroxisomal ubiquitination into selective cargo recognition. Evidence shows that damage marking and receptor recruitment separate recognition from commitment and outcome. NBR1 provides chemical specificity, whereas p62 SQSTM1 contributes localisation, timing and feedback control during the pathway. Measurements of peroxisome number per cell, PMP70 degradation and LC3 colocalisation with peroxisomes distinguish productive action from abortive molecular encounters. The synthesis also identifies thresholds, compensatory routes and species differences that limit simple linear interpretations of mechanism. Applications in peroxisome biogenesis disorders and ageing research require selective modulation rather than indiscriminate inhibition of conserved machinery. Open questions concern native stoichiometry, transient intermediates and context-dependent regulation under physiological signal fluctuations in vivo. Key terms including pexophagy, NBR1 and p62 SQSTM1 are defined through their mechanistic roles. The conclusion is that specificity emerges from ordered interactions, proofreading and feedback, offering testable predictions for future experiments.",
+      "abstract": "The objective of this review is to clarify the biology of the New Caledonian owlet-nightjar (Aegotheles savesi) in the forests of New Caledonia. The method is a structured review of specimen, photographic, acoustic and observational evidence, with explicit inclusion criteria. Results show a bird of about 28 centimetres bound to humid forest and forest edge, feeding mainly on moths and beetles. Evidence highlights large size for an owlet-nightjar and behaviour such as hunting insects at night as defining features. Breeding centres on sites such as Grande Terre forests, with a usual clutch of unknown. The main threats are introduced rats and cats and forest clearing and mining, acting on already restricted habitat. Population size remains imprecise, and detection failure inflates apparent absence across the range. The conclusion is that protecting humid forest and forest edge, reducing those threats and measuring detection honestly offer the strongest route to persistence for this critically endangered species of Aegothelidae. Keywords from the title, including caledonian owlet-nightjar enigma island, frame the synthesis that follows. Comparisons with the Australian owlet-nightjar sharpen interpretation of its distinctive traits. Survey design, not only habitat area, determines what managers can know.",
       "keywords": [
-        "pexophagy",
-        "NBR1",
-        "peroxisome",
-        "selective autophagy",
-        "ubiquitin"
+        "owlet-nightjar",
+        "New Caledonia",
+        "nocturnal birds",
+        "possible extinction",
+        "island endemism"
       ],
-      "code": "qopa2gMpreBo"
+      "code": "GjrpRdr1NwRq"
+    },
+    {
+      "slug": "sir-reproduction-number-herd-threshold-final-size-overshoot-peak",
+      "title": "The threshold is not the end: reproduction number, herd immunity, final size and epidemic peak",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T01:58:00Z",
+      "published_long": "29 December 2026, 01:58 UTC (GMT)",
+      "abstract": "Objective: This study determines how the basic reproduction number governs three distinct quantities in a closed epidemic: the herd immunity threshold, the final attack size, and the peak prevalence. Method: The homogeneous susceptible-infectious-recovered model was analysed analytically, and the final-size equation was solved numerically for reproduction numbers between 1.5 and 15, with peak prevalence obtained from the invariant of the system. Results: The herd threshold rose from 33.3 percent at a reproduction number of 1.5 to 93.3 percent at 15, while the final size rose much faster, from 58.3 to essentially 100 percent. The overshoot beyond the threshold peaked near a reproduction number of 2, at 29.7 percentage points. Peak prevalence reached 23.4 percent at a reproduction number of 2.5 and 47.8 percent at 5. Conclusion: The threshold marks where growth turns, not where infection stops, and therefore a population that merely reaches the threshold during an uncontrolled epidemic will still accumulate many further infections. Planning that confuses these quantities underestimates both total burden and hospital peak.",
+      "keywords": [
+        "basic reproduction number",
+        "herd immunity threshold",
+        "final size",
+        "epidemic overshoot",
+        "peak prevalence",
+        "SIR model"
+      ],
+      "code": "et4CM1FXEmcU"
     }
   ],
   "rejected": [
     {
-      "file": "biology-enzymes-selection-university-classrooms-ethics-and-responsibility-971.json",
+      "file": "marginal-value-theorem-patch-leaving-travel-time-optimal-foraging.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'optimal-foraging-marginal-value-patch-leaving' title 'Marginal Value Theorem Predicts When Foragers Should Leave Depleting Patches' (title word overlap 50%/33%, must be under 40%; shared words: ['leave', 'marginal', 'theorem', 'value', 'when']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-enzymes-selection-university-classrooms-ethics-and-responsibility-971 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marginal-value-theorem-patch-leaving-travel-time-optimal-foraging | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'optimal-foraging-marginal-value-patch-leaving' title 'Marginal Value Theorem Predicts When Foragers Should Leave Depleting Patches' (title word overlap 50%/33%, must be under 40%; shared words: ['leave', 'marginal', 'theorem', 'value', 'when']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "biology-proteins-selection-university-classrooms-ethics-and-responsibility-972.json",
+      "file": "nk-cell-kir-missing-self-education-cytotoxicity.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'natural-killer-cells-detecting-missing-self-signals-on-tumour-cells' title 'Natural killer cells detecting missing self signals on tumour cells' (title word overlap 50%/29%, must be under 40%; shared words: ['killer', 'missing', 'natural', 'self']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "repeated series theme: title starts with 'natural killer' like 2 already published in this discipline ['natural-killer-cell-missing-self-tumour-surveillance', 'natural-killer-cells-detecting-missing-self-signals-on-tumour-cells']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-proteins-selection-university-classrooms-ethics-and-responsibility-972 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nk-cell-kir-missing-self-education-cytotoxicity | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'natural-killer-cells-detecting-missing-self-signals-on-tumour-cells' title 'Natural killer cells detecting missing self signals on tumour cells' (title word overlap 50%/29%, must be under 40%; shared words: ['killer', 'missing', 'natural', 'self']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. repeated series theme: title starts with 'natural killer' like 2 already published in this discipline ['natural-killer-cell-missing-self-tumour-surveillance', 'natural-killer-cells-detecting-missing-self-signals-on-tumour-cells']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "biology-respiration-selection-university-classrooms-ethics-and-responsibility-970.json",
+      "file": "tilman-rstar-resource-competition-equilibrium-requirement-exclusion.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'niche-partitioning-resource-competition' title 'Niche Partitioning and Resource Competition' (title word overlap 50%/17%, must be under 40%; shared words: ['competition', 'resource']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-respiration-selection-university-classrooms-ethics-and-responsibility-970 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "breeders-equation-heritability-selection-differential-response-intensity.json",
-      "reasons": [
-        "PDF missing title: expected text \"Response equals heritability times selection: breeder's equation, intensity and \" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: breeders-equation-heritability-selection-differential-response-intensity | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Response equals heritability times selection: breeder's equation, intensity and \" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "neottia-nidus-avis-sebacina-birds-nest-orchid.json",
-      "reasons": [
-        "PDF missing title: expected text \"Neottia nidus-avis: the bird's-nest orchid cheating Sebacina fungi\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neottia-nidus-avis-sebacina-birds-nest-orchid | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Neottia nidus-avis: the bird's-nest orchid cheating Sebacina fungi\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tilman-rstar-resource-competition-equilibrium-requirement-exclusion | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'niche-partitioning-resource-competition' title 'Niche Partitioning and Resource Competition' (title word overlap 50%/17%, must be under 40%; shared words: ['competition', 'resource']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 425359,
+  "batch_inbox_bytes": 272557,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-A5XiIl4m8OIx",
-    "Dragonfly-bysKhLDBAlli",
-    "Dragonfly-gCjJvawzglWT",
-    "Dragonfly-qopa2gMpreBo"
+    "Dragonfly-iQsAjaLBUupb",
+    "Dragonfly-GjrpRdr1NwRq",
+    "Dragonfly-et4CM1FXEmcU"
   ]
 }
