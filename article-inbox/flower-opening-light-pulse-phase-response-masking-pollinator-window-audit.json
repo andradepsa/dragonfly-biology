@@ -1,0 +1,284 @@
+{
+  "abstract": "The objective of this article is to audit how a single light pulse at night changes flower opening through two different routes. The method is a theoretical ledger for a declared invented composite flower with a free-running circadian period of 24.6 hours, a five-hour opening window, and a four-hour pollinator window. Five pulse times are compared, and the apparent shift on the first cycle is separated from the lasting phase shift on the third cycle. The results show that masking can imitate a phase advance where the clock barely moved, while an early-night pulse delays opening by 1.8 hours and cuts pollinator overlap by 45 percent. A late-night pulse advances opening, yet part of its first-cycle effect is only masking. The conclusion is that flower opening after a light pulse should be judged by third-cycle phase and pollinator overlap, not by the first movement seen. This novel audit contributes a simple separation of masking, phase response, and pollinator window loss. A flower that opens in darkness is not merely reacting to darkness. Its circadian clock predicts dawn, and a stray light pulse can move that prediction or only bend the petals for a while.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real flower, lamp, or pollinator community.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Daily drift (h) = free-running period - 24 = 24.6 - 24 = +0.6 h per cycle",
+    "Required daily correction (h) = 24 - free-running period = 24 - 24.6 = -0.6 h",
+    "Apparent first shift (h) = phase shift + masking transient; CT22 case: -1.5 + (-0.8) = -2.3 h",
+    "Masking transient (h) = first-cycle shift - third-cycle shift; CT2 case: -0.8 - (+0.1) = -0.9 h",
+    "Pollinator overlap (h) = max(0, min(flower closing, 11.0) - max(flower opening, 7.0))",
+    "CT14 overlap (h) = min(13.8, 11.0) - max(8.8, 7.0) = 11.0 - 8.8 = 2.2 h",
+    "Overlap loss (%) = (baseline overlap - new overlap) / baseline overlap x 100; CT14 case: (4.0 - 2.2) / 4.0 x 100 = 45%",
+    "Phase shift in degrees = shift (h) / period (h) x 360; CT14 case: 1.8 / 24.6 x 360 = 26.3 degrees"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "flower opening",
+    "circadian clock",
+    "phase response curve",
+    "masking",
+    "light pulse",
+    "pollinator window"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:16:33Z",
+  "references": [
+    {
+      "authors": "van Doorn, Wouter G.; Kamdee, Chanattika",
+      "database": "pubmed",
+      "source": "Journal of Experimental Botany",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Flower opening and closure: an update",
+      "url": "https://doi.org/10.1093/jxb/eru327",
+      "year": 2014
+    },
+    {
+      "authors": "Marshall, Carine M.; Thompson, Veronica L.; Creux, Nicky M.; Harmer, Stacey L.",
+      "database": "pubmed",
+      "source": "eLife",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "The circadian clock controls temporal and spatial patterns of floral development in sunflower",
+      "url": "https://doi.org/10.7554/eLife.80984",
+      "year": 2023
+    },
+    {
+      "authors": "Yon, Felipe; Kessler, Danny; Joo, Youngsung; Kim, Sang-Gyu; Baldwin, Ian T.",
+      "database": "wiley",
+      "source": "Journal of Integrative Plant Biology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Fitness consequences of a clock pollinator filter in Nicotiana attenuata flowers in nature",
+      "url": "https://doi.org/10.1111/jipb.12579",
+      "year": 2017
+    },
+    {
+      "authors": "Bonnot, Titouan; Blair, Emily J.; Cordingley, Samantha J.; Nagel, Dawn H.",
+      "database": "elsevier",
+      "source": "Current Opinion in Plant Biology",
+      "source_site": "sciencedirect.com",
+      "title": "Circadian coordination of cellular processes and abiotic stress responses",
+      "url": "https://doi.org/10.1016/j.pbi.2021.102133",
+      "year": 2021
+    },
+    {
+      "authors": "Sanchez, Sabrina E.; Rugnone, Matias L.; Kay, Steve A.",
+      "database": "elsevier",
+      "source": "Molecular Plant",
+      "source_site": "sciencedirect.com",
+      "title": "Light Perception: A Matter of Time",
+      "url": "https://doi.org/10.1016/j.molp.2020.02.006",
+      "year": 2020
+    },
+    {
+      "authors": "Masuda, Kosaku; Tokuda, Isao T.; Nakamichi, Norihito; Fukuda, Hirokazu",
+      "database": "nature",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "The singularity response reveals entrainment properties of the plant circadian clock",
+      "url": "https://doi.org/10.1038/s41467-021-21167-7",
+      "year": 2021
+    },
+    {
+      "authors": "Huang, Ting; Shui, Yao; Wu, Yue; Hou, Xilin; You, Xiong",
+      "database": "pubmed",
+      "source": "Biology",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Red Light Resets the Expression Pattern, Phase, and Period of the Circadian Clock in Plants: A Computational Approach",
+      "url": "https://doi.org/10.3390/biology11101479",
+      "year": 2022
+    },
+    {
+      "authors": "Vetter, Céline",
+      "database": "wiley",
+      "source": "European Journal of Neuroscience",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Circadian disruption: What do we actually mean?",
+      "url": "https://doi.org/10.1111/ejn.14255",
+      "year": 2020
+    },
+    {
+      "authors": "Shinozaki, Y.; Tanaka, R.; Ono, H.; Ogiwara, I.; Kanekatsu, M.; van Doorn, W. G.; Yamada, T.",
+      "database": "springer",
+      "source": "Plant Cell Reports",
+      "source_site": "link.springer.com",
+      "title": "Length of the dark period affects flower opening and the expression of circadian-clock associated genes as well as xyloglucan endotransglucosylase/hydrolase genes in petals of morning glory (Ipomoea nil)",
+      "url": "https://doi.org/10.1007/s00299-014-1601-z",
+      "year": 2014
+    },
+    {
+      "authors": "Fenske, Myles P.; Hewett Hazelton, Kristen D.; Hempton, Andrew K.; Shim, Jae Sung; Yamamoto, Breanne M.; Riffell, Jeffrey A.; Imaizumi, Takato",
+      "database": "pubmed",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Circadian clock gene LATE ELONGATED HYPOCOTYL directly regulates the timing of floral scent emission in Petunia",
+      "url": "https://doi.org/10.1073/pnas.1422875112",
+      "year": 2015
+    },
+    {
+      "authors": "Giavi, Simone; Fontaine, Colin; Knop, Eva",
+      "database": "nature",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "Impact of artificial light at night on diurnal plant-pollinator interactions",
+      "url": "https://doi.org/10.1038/s41467-021-22011-8",
+      "year": 2021
+    },
+    {
+      "authors": "Passos, Jéssica M. O.; Gimenes, Miriam",
+      "database": "scielo",
+      "source": "Iheringia, Série Zoologia",
+      "source_site": "scielo.br",
+      "title": "Pollination of Turnera subulata: exotic or native bees?",
+      "url": "https://doi.org/10.1590/1678-4766e2022006",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A flower that opens before sunrise looks like a small act of prediction. No dawn has arrived, yet the petals unfold on schedule. In total darkness, some flowers still keep that appointment for several cycles. The appointment is kept by an internal circadian clock, not by the missing sunrise. Flower opening and closure join internal timing with light, temperature, hormones, and petal mechanics [1]. This article asks a narrow question about that partnership. When one brief light pulse interrupts the night, what exactly has changed?\n\nThe problem is that two different changes can look identical on the first morning. The pulse may reset the circadian clock, shifting every later opening. Or it may only bend the petals directly, a short-lived masking effect. Both routes move the observed opening time. Only one route moves the clock itself. Confusing them leads to a wrong verdict about entrainment. It also leads to a wrong estimate of pollinator loss.\n\nThe distinction matters because opening time is a rendezvous, not a decoration. Pollen, nectar, scent, and receptive stigmas are offered during a limited window. Bees, moths, and other visitors keep their own schedules. A flower that opens too early may waste rewards before visitors arrive. A flower that opens too late may miss the busiest foraging hours. Timing errors therefore become reproductive errors, even when petal shape is perfect.\n\nSunflower florets show how tightly this rendezvous can be organised. Their circadian clock coordinates late floret development, called anthesis, across hundreds of florets each day. Delayed anthesis delayed morning pollinator visits in field experiments. Disrupted rhythms also reduced those visits sharply [2]. The sunflower case proves that phase is not an abstract laboratory variable. Phase decides whether rewards and visitors meet.\n\nA contrasting case comes from wild tobacco, Nicotiana attenuata. Its flowers open by day, release scent, and change posture for different pollinators. Plants with silenced clock genes produced phase-shifted or arrhythmic flowers. In nature, that change helped hummingbird pollination but hurt hawkmoth pollination [3]. The lesson is subtle. A shifted flower is not automatically a failed flower. It may simply trade one visitor guild for another.\n\nThat trade-off is exactly why a ledger is useful. A single opening time cannot tell us who gained and who lost. We need the direction of the shift, its size, and its persistence. We also need the pollinator window against which the shift is judged. A one-hour delay can be harmless, costly, or even helpful. The answer depends on where the flower window sat before the pulse.\n\nThe gap addressed here is methodological rather than botanical. Phase response curves are well known in circadian research. Masking is also well known. Pollinator windows are familiar to field ecologists. Yet the three ideas are rarely placed in one auditable account for flower opening. This article joins them with declared invented numbers. Every number can be checked with subtraction, multiplication, and one overlap rule.\n\nThe objective is therefore an audit, not a claim about a real species. The composite flower is invented, and its values are stated openly. Its period, opening duration, and pollinator window are teaching assumptions. The audit tests reasoning, not a particular garden population. That honesty matters because real species differ in photoreceptors, petal mechanics, and visitor fauna. The arithmetic structure, however, travels well across species.\n\nThree questions organise the audit. First, how large is the lasting phase shift after a pulse at each night hour? Second, how much of the first observed shift is only masking? Third, how much pollinator overlap remains once the lasting shift is known? A fourth question follows naturally. Which errors would a one-morning observer make, and in which direction?\n\nThe novel contribution is the separation itself, made quantitative. Apparent shift, masking transient, and third-cycle phase are kept in separate columns. Pollinator overlap is then computed from the lasting phase, not from the first impression. This prevents a dramatic first morning from dominating the verdict. It also prevents a quiet first morning from hiding a real delay. Both mistakes are common when only one cycle is watched.\n\nArtificial light at night makes the question practical. Street lamps, greenhouse leaks, and security lights can deliver pulses at odd hours. The pulse need not last all night to matter. Its circadian time may matter more than its duration. An early-night pulse and a late-night pulse can push the clock in opposite directions. The same lamp can therefore delay one flower and advance another, depending on phase.\n\nThe article proceeds in a deliberate order. The theoretical background explains the oscillator, light input, phase response, and masking. The approach then states the composite flower and every rule used. Development and discussion present the ledger, sensitivity checks, and ecological reading. The conclusion returns to the rendezvous between flower opening and pollinator window. Throughout, citations support mechanisms, while invented values support only arithmetic.\n\nSign conventions deserve emphasis because circadian literature is not uniform. Some authors plot advances as positive values on phase response curves. Others describe the same event as a negative time shift. This article chooses the clock-time convention throughout every calculation. Later opening is positive, and earlier opening is negative. That choice matches the pollinator overlap arithmetic that follows. A reader who prefers the opposite convention can flip every sign. The overlap results remain unchanged after that translation.\n\nOne warning belongs at the start. A phase shift is not a fitness measurement. Seed set also depends on pollen quality, weather, competitors, and visitor behaviour. Overlap hours are a transparent proxy, not a complete reproductive account. The audit uses that proxy because it can be checked exactly. Where the proxy could mislead, the text says so explicitly. Good arithmetic should clarify judgement, never replace it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The plant circadian clock is a network of interlocking feedback loops. Morning components include CCA1 and LHY, two related transcription factors. Pseudo-response regulators act in sequence through the day. Evening components include TOC1 and the evening complex of ELF3, ELF4, and LUX. These parts repress and release one another in a daily order [4]. The result is a self-sustaining rhythm of roughly twenty-four hours. It persists in constant darkness, although amplitude may gradually damp.\n\nPersistence in darkness is the first clue that a clock exists. A purely reactive flower would wait for light or warmth. A clock-driven flower anticipates dawn before either cue arrives. Anticipation allows enzymes, transporters, and petal cells to prepare early. Preparation is cheaper than a hurried response after sunrise. It also synchronises many cells that would otherwise drift apart.\n\nThe free-running period is the clock period without daily correction. It is rarely exactly twenty-four hours in every individual. A period of 24.6 hours drifts later by 0.6 hours each cycle. A period of 23.8 hours drifts earlier by 0.2 hours each cycle. Entrainment is the daily correction that prevents that drift from accumulating. Light and temperature cycles supply most of that correction outdoors.\n\nTemperature compensation protects the period from ordinary warmth changes. Biochemical rates usually rise quickly with temperature. Clock period changes far less across the physiological range. Without compensation, a warm night would shorten the cycle badly. A cool night would stretch it in the opposite direction. Compensation is imperfect, but it keeps phase errors modest [4].\n\nLight reaches the clock through several photoreceptor families. Phytochromes sense red and far-red light. Cryptochromes and phototropins respond mainly to blue light. These receptors feed signals into clock gene expression and protein stability. The same photons can also affect growth and petal movement directly. Light perception is therefore both a time cue and a physiological stimulus [5].\n\nThat dual role creates the central ambiguity of this audit. A pulse can inform the oscillator about external time. It can also push downstream tissues immediately. Petal cells may gain or lose turgor within minutes or hours. Cell walls may loosen, and the corolla may crack open early. Such movement does not prove that the oscillator changed phase.\n\nPhase response curves describe the oscillator part of the story. A phase response curve plots shift size against the circadian time of stimulation. Early subjective night often produces delays in many systems. Late subjective night often produces advances. Subjective day may show a dead zone with little response. The exact shape varies by species, tissue, stimulus, and strength [6].\n\nRecent work shows that this curve can be recovered with elegant methods. Masuda and colleagues used a singularity response in Arabidopsis to reconstruct entrainment properties. Their results confirm that identical stimuli have phase-dependent effects [6]. A pulse is therefore not a fixed instruction. It is a question asked at a particular internal hour. The answer depends on where the oscillator sits in its cycle.\n\nRed light provides a concrete plant example of phase resetting. Computational modelling fitted to Arabidopsis data shows phase shifts after red-light pulses. Shift size depended on pulse length and timing. A minimum pulse length was needed for an observable shift [7]. Weak or very brief light may therefore do almost nothing. Stronger light can move phase, amplitude, and period together.\n\nMasking names the direct route that bypasses the oscillator. In circadian terminology, masking is an acute effect on an output rhythm. It does not require a change in the underlying pacemaker. Light can suppress or enhance activity immediately, depending on the organism [8]. For a flower, masking might advance petal opening or delay closure. The effect fades when the stimulus and its short aftermath end.\n\nMasking is not a measurement error in a simple sense. The petals really moved, and visitors really encountered a changed flower. The error lies in attributing that movement to the clock. A first-cycle observation mixes output bending with oscillator resetting. Later cycles separate them because masking decays faster. This is why chronobiologists watch several cycles after a pulse.\n\nFlower opening itself is mechanically diverse. Some corollas unfold once and then senesce within a day. Others open and close repeatedly for several days. Differential growth, turgor changes, and cell-wall loosening can all contribute. Hormones such as ethylene, auxin, and gibberellins modulate the process [1]. A clock signal must pass through this machinery before visitors see anything.\n\nMorning glory illustrates the link between darkness, clock genes, and petals. In Ipomoea nil, the length of the dark period affected flower opening. It also affected expression of circadian-clock associated genes in petals. Cell-wall related genes changed alongside the opening behaviour [9]. Darkness is thus not merely the absence of a stimulus. Its duration carries timing information for the flower.\n\nScent adds another timed signal to the rendezvous. In petunia, the clock gene LHY directly regulates floral scent emission timing. Morning LHY activity represses evening scent pathways. Reducing that repression advanced scent release by several hours [10]. A flower may therefore open on time but advertise at the wrong hour. Opening, scent, nectar, and pollen should ideally share one phase.\n\nPollinator activity has its own circadian and environmental control. Bees learn profitable hours and places with impressive fidelity. Temperature, wind, and rain can compress their foraging window. A shifted flower may meet fewer bees but more flies or moths. The tobacco case shows that visitor identity can change with phase [3]. Overlap hours alone cannot capture that substitution.\n\nEntrainment also has limits. A clock cannot follow every arbitrary light schedule. If the external cycle is too short or too long, stable entrainment fails. The required daily correction must lie within the phase response range. A flower with period 24.6 hours needs a daily advance of 0.6 hours. A pulse that advances by only 0.2 hours cannot fully correct it. Drift then continues, more slowly but still relentlessly.\n\nAmplitude matters alongside phase. A strong oscillator resists small disturbances and keeps outputs synchronised. A weak or damped oscillator shifts more easily and desynchronises sooner. Individual flowers in a population may also differ in period. Their opening times then spread across the morning. Mean phase can look correct while many individuals miss the pollinator peak.\n\nThese ideas set up three audit rules. First, never infer clock phase from one post-pulse opening alone. Second, always state the sign convention for advances and delays. Third, judge ecological cost against a named pollinator window. The next section turns those rules into explicit numbers. The numbers are invented, but the rules are general."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger with declared invented composite values. No plant was grown, pulsed, photographed, or visited for this article. The composite flower represents a morning-opening species with one main opening each day. Its baseline opening begins at 07:00 under a stable entrained schedule. Petals remain functionally open for five hours, until 12:00. Pollinators are active from 07:00 to 11:00, a four-hour window.\n\nBaseline overlap is therefore four hours. The flower window runs from hour 7 to hour 12. The pollinator window runs from hour 7 to hour 11. Their intersection runs from hour 7 to hour 11. That simple baseline leaves one spare hour after pollinators stop. The spare hour buffers small advances but not delays. This asymmetry is intentional and will matter later.\n\nThe free-running period is set at 24.6 hours in constant darkness. Without entrainment, opening drifts later by 0.6 hours per cycle. After five cycles, the accumulated drift is 3.0 hours. Stable entrainment must supply an advance of 0.6 hours every day. This requirement frames the phase response values used below. A pulse weaker than the daily drift cannot hold phase indefinitely.\n\nFive one-hour light pulses are compared at different circadian times. Circadian time CT0 marks subjective dawn, near the entrained opening phase. CT2 is subjective morning, and CT8 is subjective afternoon. CT14 is early subjective night, shortly after subjective dusk. CT18 is the middle of subjective night. CT22 is late subjective night, shortly before subjective dawn.\n\nThe sign convention is stated before any result. A positive shift means delay, so opening happens later. A negative shift means advance, so opening happens earlier. Phase shift means the lasting oscillator shift seen by the third cycle. Masking transient means the extra first-cycle displacement that later disappears. Apparent first shift equals phase shift plus masking transient.\n\nThe invented phase response values follow the usual qualitative pattern. CT14 gives a delay of 1.8 hours, the largest delay in the ledger. CT18 gives a smaller delay of 0.9 hours. CT22 gives an advance of 1.5 hours, written as minus 1.5. CT2 gives almost no phase shift, only plus 0.1 hours. CT8 gives zero phase shift in the subjective afternoon dead zone.\n\nMasking values are also invented, but they are kept plausible and separate. Early-night and late-night pulses cause premature petal movement. Their masking transients are minus 0.6, minus 0.4, and minus 0.8 hours. A subjective-morning pulse causes a stronger direct advance of minus 0.9 hours. An afternoon pulse temporarily delays visible opening by plus 0.5 hours. These values test interpretation, not a measured dose response.\n\nThe first-cycle apparent shift is computed by simple addition. For CT22, minus 1.5 plus minus 0.8 equals minus 2.3 hours. For CT2, plus 0.1 plus minus 0.9 equals minus 0.8 hours. The third-cycle shift is taken as the phase shift alone. Masking is then recovered by subtracting third-cycle from first-cycle shift. This subtraction is the core diagnostic of the audit.\n\nPollinator overlap uses one transparent rule for every case. Overlap equals the later start subtracted from the earlier end. In symbols, overlap is the minimum closing time minus the maximum opening time. Negative results are replaced by zero. The flower closes five hours after it opens in the base case. The pollinator window stays fixed from 07:00 to 11:00.\n\nLoss is expressed against the four-hour baseline overlap. A fall to 2.2 hours is a loss of 1.8 hours. Dividing 1.8 by 4.0 gives 0.45, or 45 percent. A fall to 3.5 hours is a loss of 0.5 hours, or 12.5 percent. Percentages are reported only after the hour values are shown. This order prevents dramatic percentages from hiding small absolute changes.\n\nSensitivity checks vary one assumption at a time. Flower duration is shortened to three hours and lengthened to eight hours. The pollinator window is moved later, from 09:00 to 13:00. Free-running drift is followed for five cycles without entrainment. Each check asks whether the base verdict survives a changed window. A result that flips sign under a plausible window is labelled fragile.\n\nSource selection followed explicit criteria. References had to address flower opening, plant clocks, phase response, masking, or pollinator timing. Preference went to peer-reviewed articles with digital object identifiers. Recent sources were included alongside established reviews. Each reference is cited where its mechanism is used. No reference is asked to support the invented composite numbers.\n\nThe analysis protocol can be repeated by any reader. Step one is to state period, opening duration, and pollinator window. Step two is to apply the phase response value for the pulse hour. Step three is to add masking only for the first cycle. Step four is to compute overlap from the third-cycle phase. Step five is to compare that overlap with the stated baseline.\n\nTwo quality criteria guard the interpretation of every shift. First, a phase claim requires the third cycle, not the first morning. This follows the steady-state logic behind phase response measurement [6]. Second, a masking claim requires a fading transient between cycles. That fading pattern matches the definition of masking as an output effect [8]. A shift that persists unchanged is treated as phase. A shift that vanishes is treated as masking. A shift that partly fades is split by subtraction, as shown above.\n\nExclusion rules are equally explicit. Weather, nectar volume, pollen viability, and visitor learning are excluded. Competition from neighbouring flowers is also excluded. These exclusions keep the arithmetic auditable in a few lines. They also limit the ecological claim to timing overlap alone. The discussion returns to those limits before drawing conclusions."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the early-night pulse, the most costly case. At CT14, the lasting phase shift is a delay of 1.8 hours. Opening moves from 07:00 to 08:48 on the third cycle. Closing moves from 12:00 to 13:48, assuming the same five-hour duration. Pollinators still stop at 11:00 in the base window. Overlap is therefore 11.0 minus 8.8, which equals 2.2 hours.\n\nThat result is a loss of 1.8 overlap hours from the baseline of 4.0. The percentage loss is 45 percent, as the approach section showed. The flower has not lost petal area, nectar, or pollen. It has simply arrived after much of the visitor shift ended. A delay of this size also pushes rewards into hotter midday conditions. Evaporation and visitor heat avoidance could deepen the real cost.\n\nThe first cycle after the CT14 pulse tells a softer story. Masking contributes minus 0.6 hours of premature petal movement. The apparent shift is 1.8 minus 0.6, which equals plus 1.2 hours. Opening appears at 08:12 rather than 08:48. Apparent overlap is 2.8 hours, not the lasting 2.2 hours. A one-morning observer would underestimate the delay by 0.6 hours.\n\nThe mid-night pulse at CT18 is milder but still costly. Its lasting delay is 0.9 hours, moving opening to 07:54. Closing moves to 12:54, beyond the pollinator window. Overlap is 11.0 minus 7.9, which equals 3.1 hours. The loss is 0.9 hours, or 22.5 percent of baseline. Half the phase delay of CT14 produces half the overlap loss here.\n\nMasking again hides part of that delay on the first cycle. The transient is minus 0.4 hours, so the apparent shift is plus 0.5. Opening appears at 07:30 instead of 07:54. Apparent overlap is 3.5 hours, while lasting overlap is 3.1 hours. The direction of error is the same as at CT14. Premature petal movement makes a delayed clock look less delayed.\n\nThe late-night pulse reverses the sign of the clock shift. At CT22, the phase response is an advance of 1.5 hours. Opening moves earlier, from 07:00 to 05:30. Closing moves from 12:00 to 10:30. Pollinators begin at 07:00 and find the flower already open. Overlap runs from 07:00 to 10:30, which equals 3.5 hours.\n\nThe advance therefore costs 0.5 overlap hours, or 12.5 percent. The cost appears at the end of the window, not the beginning. One spare hour after 11:00 in the baseline absorbs part of the advance. Without that spare hour, the same advance would cost more. Buffer position matters as much as buffer size. A flower opening exactly at visitor start has no delay buffer at all.\n\nMasking exaggerates the CT22 advance on the first cycle. The transient adds minus 0.8 hours to the phase advance. Apparent shift becomes minus 2.3 hours, with opening at 04:42. Closing would fall at 09:42 under the five-hour rule. Apparent overlap is only 2.7 hours, a 32.5 percent loss. By the third cycle, overlap recovers to 3.5 hours without any new stimulus.\n\nThat recovery is the clearest evidence that masking was present. No second pulse is needed to explain the change between cycles. The oscillator kept its advanced phase, while the direct petal effect faded. An observer watching only the first morning would overstate the advance. The same observer would also overstate pollinator loss. Patience across cycles is therefore a measurement instrument in itself.\n\nThe subjective-morning pulse at CT2 is the purest masking trap. Its lasting phase shift is only plus 0.1 hours. Third-cycle opening is 07:06, almost identical to baseline. Overlap is 3.9 hours, a negligible loss of 2.5 percent. Yet the first cycle shows an apparent advance of 0.8 hours. Opening appears at 06:12 because masking contributes minus 0.9 hours.\n\nA researcher could easily publish that first advance as clock resetting. The third cycle refutes that interpretation completely. The clock barely moved, while the petals responded directly to light. This case mirrors the definition of masking as an output effect [8]. It also shows why phase response curves need steady-state measurement. Immediate movement is not a phase response curve.\n\nThe afternoon pulse at CT8 completes the dead-zone picture. Phase shift is zero, so third-cycle opening stays at 07:00. Overlap remains the full baseline of 4.0 hours. Masking temporarily delays visible opening by 0.5 hours. First-cycle opening appears at 07:30, with apparent overlap of 3.5 hours. By the third cycle, both opening and overlap return to baseline.\n\nTogether, the five cases form a coherent phase response pattern. Early night delays, late night advances, and subjective day barely responds. That pattern matches the qualitative logic of circadian entrainment [6]. It also matches the expectation that pulse timing can reverse effect sign. The invented magnitudes are less important than that sign structure. Any real audit should first establish the sign pattern for its species.\n\nEntrainment arithmetic adds a second layer to the ledger. The composite period is 24.6 hours, so daily drift is plus 0.6 hours. A daily CT22-like advance of 1.5 hours would overcorrect that drift. The clock would then need a smaller advance or a balancing delay. Stable entrainment requires correction equal and opposite to drift. Overshoot is not stability, even when the direction is helpful.\n\nConversely, a daily early-night delay would worsen the drift. Adding 1.8 hours of delay to 0.6 hours of natural drift is untenable. Opening would move later every cycle until the pulse hit a different phase. As phase moves, the same clock-time pulse reaches a new circadian time. The system may then find a new stable phase or fail to entrain. Fixed lamp schedules interact with moving internal phase.\n\nFree-running drift shows the cost of losing entrainment entirely. After five cycles at plus 0.6 hours each, opening reaches 10:00. Closing reaches 15:00 under the five-hour duration rule. Pollinator overlap shrinks to one hour, from 10:00 to 11:00. That is a 75 percent loss from the four-hour baseline. Darkness alone does not preserve the rendezvous for long.\n\nSensitivity checks show which verdicts are robust. Shortening flower duration to three hours changes the advance cost sharply. Baseline overlap becomes 3.0 hours, from 07:00 to 10:00. The CT22 advance moves opening to 05:30 and closing to 08:30. Overlap falls to 1.5 hours, a 50 percent loss. Short-lived flowers have little temporal slack to spend.\n\nLengthening duration to eight hours protects against advances, not delays. Baseline overlap remains 4.0 hours because pollinators still stop at 11:00. The CT22 advance gives opening at 05:30 and closing at 13:30. Overlap stays at the full 4.0 hours. The CT14 delay still gives only 2.2 hours of overlap. Extra duration after the visitor window cannot rescue a late start.\n\nMoving the pollinator window later flips the ranking entirely. Suppose visitors forage from 09:00 to 13:00 instead. Baseline overlap is then 3.0 hours, from 09:00 to 12:00. The CT14 delay opens at 08:48 and closes at 13:48. Overlap rises to the full 4.0 hours of the visitor window. The supposed worst pulse becomes the best alignment.\n\nUnder that later window, the CT22 advance becomes costly. Opening at 05:30 and closing at 10:30 leaves overlap of 1.5 hours. The loss is 50 percent against the new three-hour baseline. Nothing about the flower or pulse changed in this check. Only the visitor schedule changed, yet the verdict reversed. Phase has no ecological sign until a partner window is named.\n\nReal visitor windows are rarely fixed rectangles. Bee activity rises, peaks, and falls with temperature and reward learning. A triangular activity curve would soften every sharp edge in this ledger. Losses would then depend on where the peak sits, not only on window ends. The rectangle is retained because it makes errors visible and checkable. A smoother curve can be added once the audit logic is accepted.\n\nArtificial light at night gives these abstractions a field setting. Giavi and colleagues found that night lighting altered daytime plant-pollinator interactions. The direction of change depended on the plant species studied [11]. That species dependence fits the phase logic developed here. Different opening phases place the same lamp at different circadian times. Opposite shifts across species are therefore plausible, not paradoxical.\n\nThe Turnera subulata case adds a tropical morning-flower example. Its flowers lasted about six hours, with foraging peaking in the morning. Peak fruit and seed formation coincided with the most open flowers [12]. A delay that moved opening past that peak would matter quickly. The study did not test light pulses, so it cannot supply phase values. It does show how narrow a real rendezvous can be.\n\nScent timing could amplify or offset opening shifts. If scent advances while opening delays, visitors may arrive at closed petals. If both shift together, the whole advertisement moves as one signal. Petunia work shows that clock genes can set scent timing directly [10]. A complete audit would track opening, scent, nectar, and pollen separately. Each output may have its own masking transient and phase response.\n\nPopulation variation adds another layer of caution. Individual flowers differ in period, phase, and light sensitivity. A pulse may synchronise some individuals and scatter others. Mean opening time could stay stable while variance grows. Pollinators encountering a scattered display may learn less reliably. The ledger uses one composite flower, so it cannot show that spread.\n\nThe evidence therefore supports a disciplined interpretation. First-cycle movement mixes masking with phase resetting. Third-cycle phase predicts the lasting rendezvous shift. Pollinator overlap converts that shift into an ecological proxy. Sensitivity checks reveal whether the proxy verdict is robust or fragile. These findings follow from the stated rules and cited mechanisms together."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that a light pulse at night must be read twice. The first reading records petal movement, which mixes masking with phase response. The second reading, by the third cycle, records the circadian clock itself. Only the second reading should enter the pollinator window ledger. Flower opening after a pulse is therefore a two-cycle measurement problem. One morning is an anecdote, while three cycles form an audit.\n\nThe objective was to separate those readings with transparent arithmetic. The method used a declared invented composite flower and five pulse times. Its period was 24.6 hours, its opening lasted five hours, and pollinators visited for four. The results showed delays in early night, an advance in late night, and a dead zone by day. Masking imitated an advance at CT2 and exaggerated the advance at CT22. It also hid part of the early-night delay.\n\nPollinator overlap turned phase into an ecological consequence. The early-night delay of 1.8 hours cut overlap by 45 percent. The late-night advance of 1.5 hours cut overlap by only 12.5 percent. That asymmetry came from the spare hour after the visitor window. Moving the visitor window later reversed the ranking completely. Phase alone never decides benefit or harm.\n\nThis novel audit contributes a reusable separation of three quantities. Apparent first shift, masking transient, and third-cycle phase belong in separate columns. Overlap should be computed from lasting phase, not first impressions. Sensitivity checks should then test duration and visitor timing. Together, those steps advance interpretation beyond a single opening observation. They also make disagreement productive, because each assumption is visible.\n\nFor field work, the practical recommendation is modest and clear. Record opening for at least three cycles after any night-light event. Note pulse time in circadian terms, not only clock time. Record visitor activity on the same days, with weather noted. Track scent or nectar timing where those signals matter. Report advances and delays with an explicit sign convention.\n\nFor teaching, the composite flower offers a safe numerical exercise. Students can change period, duration, or visitor window and recompute overlap. They can discover why a delay sometimes helps and sometimes harms. They can also see masking create a convincing false advance. The arithmetic is simple, but the reasoning is genuinely biological. Prediction, entrainment, and rendezvous meet in one small ledger.\n\nThe audit also clarifies what a lamp manager should ask. The useful question is not whether light at night is good or bad. The useful question is which circadian phase the light reaches. A lamp shining before midnight may delay morning flowers nearby. The same lamp after midnight may advance them instead. Shielding, dimming, and curfew timing therefore have phase-specific effects. Management by clock time alone misses that internal distinction.\n\nFor growers under protected cultivation, the same logic applies indoors. A brief inspection light during the night is not automatically harmless. Its effect depends on crop phase, spectrum, intensity, and duration. Recording opening across three cycles is cheaper than guessing. That record separates a bent corolla from a reset clock. It also protects harvest timing decisions from first-morning illusions.\n\nThe limits remain important. Invented values cannot describe any real species or lamp. Overlap hours cannot replace seed set, pollen transfer, or visitor identity. Real phase response curves must be measured species by species. Real masking transients must be separated with repeated cycles. The audit supplies the questions and the bookkeeping, not the field answers.\n\nA flower opening in darkness is keeping an appointment with dawn. A stray light pulse can move that appointment or merely shake the petals. Telling those apart protects both chronobiology and pollination ecology from error. The clock, the corolla, and the pollinator window must be judged together. When they are, a single pulse at night becomes readable. Its phase response, masking transient, and overlap cost can each be named."
+    }
+  ],
+  "slug": "flower-opening-light-pulse-phase-response-masking-pollinator-window-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for a morning flower opening at 07:00 for five hours, with pollinators active from 07:00 to 11:00 and baseline overlap of 4.0 hours. Positive shift means delay and negative shift means advance. Values are teaching calculations, not measurements of any real species, lamp, or pollinator community.",
+      "rows": [
+        [
+          "Pulse time",
+          "Phase shift (h)",
+          "Masking (h)",
+          "First shift (h)",
+          "Third-cycle opening",
+          "Overlap (h)",
+          "Overlap loss"
+        ],
+        [
+          "CT14 early night",
+          "+1.8",
+          "-0.6",
+          "+1.2",
+          "08:48",
+          "2.2",
+          "45.0%"
+        ],
+        [
+          "CT18 mid-night",
+          "+0.9",
+          "-0.4",
+          "+0.5",
+          "07:54",
+          "3.1",
+          "22.5%"
+        ],
+        [
+          "CT22 late night",
+          "-1.5",
+          "-0.8",
+          "-2.3",
+          "05:30",
+          "3.5",
+          "12.5%"
+        ],
+        [
+          "CT2 subjective morning",
+          "+0.1",
+          "-0.9",
+          "-0.8",
+          "07:06",
+          "3.9",
+          "2.5%"
+        ],
+        [
+          "CT8 subjective afternoon",
+          "0.0",
+          "+0.5",
+          "+0.5",
+          "07:00",
+          "4.0",
+          "0.0%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger. Each row changes one assumption from the base case and recomputes pollinator overlap for the early-night delay and the late-night advance. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Changed assumption",
+          "Baseline overlap (h)",
+          "CT14 overlap (h)",
+          "CT22 overlap (h)",
+          "Reading"
+        ],
+        [
+          "Base case, 5 h flower, visitors 07:00-11:00",
+          "4.0",
+          "2.2",
+          "3.5",
+          "Delay costs more"
+        ],
+        [
+          "Short flower, 3 h duration",
+          "3.0",
+          "2.2",
+          "1.5",
+          "Advance costs more"
+        ],
+        [
+          "Long flower, 8 h duration",
+          "4.0",
+          "2.2",
+          "4.0",
+          "Duration buffers advance only"
+        ],
+        [
+          "Later visitors, 09:00-13:00",
+          "3.0",
+          "4.0",
+          "1.5",
+          "Ranking reverses"
+        ],
+        [
+          "No entrainment, 5 cycles at 24.6 h period",
+          "4.0",
+          "not applicable",
+          "not applicable",
+          "Drift alone leaves 1.0 h overlap"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "A Light Pulse at Night: Phase Response, Masking and the Pollinator Window of Flower Opening"
+}

@@ -1,0 +1,299 @@
+{
+  "abstract": "The objective of this article is to audit receiver identification of a plant volatile blend whose ratio changes during atmospheric transport. The method is a theoretical ledger for a declared invented composite blend with a fast component halving every 10 minutes and a slow component halving every 60 minutes, combined with equal dilution of both components. The receiver must obtain a diluted dose of at least 5 units and a blend ratio between 2 and 6. The results show that differential decay gives the ratio its own half-life of 12 minutes, so identification fails by ratio at 12 minutes while dose remains acceptable at 5.22 units. Clean air doubles the identification window, ozone-rich air halves it, and equal decay extends it to 30 minutes. Emitter compensation and wider receiver tolerance each fail the joint dose and ratio criterion alone. The conclusion is that volatile communication should be judged by the received blend ratio and dose together, not by emitted composition, concentration, or distance alone.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Fast component F(t) = 80 x 2^(-t/10), with parcel age t in minutes",
+    "Slow component S(t) = 20 x 2^(-t/60), with parcel age t in minutes",
+    "Blend ratio R(t) = F(t)/S(t) = 4 x 2^(-t/12), because 1/10 - 1/60 = 1/12",
+    "Ratio crossing time = 12 x log2(4/2) = 12 minutes",
+    "Diluted dose D(t) = 0.1 x (F(t) + S(t)); D(12) = 0.1 x 52.23 = 5.22 units",
+    "Identification holds only when 2 <= R(t) <= 6 and D(t) >= 5 units",
+    "Log-ratio path: log2 R(t) = 2 - t/12"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "plant volatiles",
+    "volatile blend ratio",
+    "differential decay",
+    "receiver identification",
+    "herbivore-induced volatiles",
+    "ozone degradation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:24:38Z",
+  "references": [
+    {
+      "authors": "Karban, Richard",
+      "database": "annual reviews",
+      "source": "Annual Review of Ecology, Evolution, and Systematics",
+      "source_site": "annualreviews.org",
+      "title": "Plant Communication",
+      "url": "https://doi.org/10.1146/annurev-ecolsys-010421-020045",
+      "year": 2021
+    },
+    {
+      "authors": "Ninkovic, Velemir; Markovic, Dimitrije; Rensing, Merlin",
+      "database": "wiley",
+      "source": "Plant, Cell & Environment",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Plant volatiles as cues and signals in plant communication",
+      "url": "https://doi.org/10.1111/pce.13910",
+      "year": 2021
+    },
+    {
+      "authors": "Heil, Martin; Karban, Richard",
+      "database": "elsevier",
+      "source": "Trends in Ecology & Evolution",
+      "source_site": "sciencedirect.com",
+      "title": "Explaining evolution of plant communication by airborne signals",
+      "url": "https://doi.org/10.1016/j.tree.2009.09.010",
+      "year": 2010
+    },
+    {
+      "authors": "Kessler, André; Baldwin, Ian T.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Defensive function of herbivore-induced plant volatile emissions in nature",
+      "url": "https://doi.org/10.1126/science.291.5511.2141",
+      "year": 2001
+    },
+    {
+      "authors": "Dicke, Marcel; Baldwin, Ian T.",
+      "database": "elsevier",
+      "source": "Trends in Plant Science",
+      "source_site": "sciencedirect.com",
+      "title": "The evolutionary context for herbivore-induced plant volatiles: beyond the 'cry for help'",
+      "url": "https://doi.org/10.1016/j.tplants.2009.12.002",
+      "year": 2010
+    },
+    {
+      "authors": "Bruce, Toby J. A.; Wadhams, Lester J.; Woodcock, Christine M.",
+      "database": "elsevier",
+      "source": "Trends in Plant Science",
+      "source_site": "sciencedirect.com",
+      "title": "Insect host location: a volatile situation",
+      "url": "https://doi.org/10.1016/j.tplants.2005.04.003",
+      "year": 2005
+    },
+    {
+      "authors": "Arab, Alberto; Bento, José M. S.",
+      "database": "scielo",
+      "source": "Neotropical Entomology",
+      "source_site": "scielo.br",
+      "title": "Plant volatiles: new perspectives for research in Brazil",
+      "url": "https://doi.org/10.1590/S1519-566X2006000200001",
+      "year": 2006
+    },
+    {
+      "authors": "Blande, James D.; Holopainen, Jarmo K.; Li, Tao",
+      "database": "wiley",
+      "source": "Ecology Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Air pollution impedes plant-to-plant communication by volatiles",
+      "url": "https://doi.org/10.1111/j.1461-0248.2010.01510.x",
+      "year": 2010
+    },
+    {
+      "authors": "Pinto, Delia M.; Blande, James D.; Souza, Silvia R.; Nerg, Anne-Marja; Holopainen, Jarmo K.",
+      "database": "springer",
+      "source": "Journal of Chemical Ecology",
+      "source_site": "link.springer.com",
+      "title": "Plant volatile organic compounds (VOCs) in ozone (O3) polluted atmospheres: the ecological effects",
+      "url": "https://doi.org/10.1007/s10886-009-9732-3",
+      "year": 2010
+    },
+    {
+      "authors": "Blande, James D.; Holopainen, Jarmo K.; Niinemets, Ülo",
+      "database": "wiley",
+      "source": "Plant, Cell & Environment",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Plant volatiles in polluted atmospheres: stress responses and signal degradation",
+      "url": "https://doi.org/10.1111/pce.12352",
+      "year": 2014
+    },
+    {
+      "authors": "Giron-Calva, P. S.; Li, Tao; Blande, James D.",
+      "database": "springer",
+      "source": "Journal of Chemical Ecology",
+      "source_site": "link.springer.com",
+      "title": "Volatile-mediated interactions between cabbage plants in the field and the impact of ozone pollution",
+      "url": "https://doi.org/10.1007/s10886-017-0836-x",
+      "year": 2017
+    },
+    {
+      "authors": "Li, Tao; Blande, James D.; Holopainen, Jarmo K.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "nature.com",
+      "title": "Atmospheric transformation of plant volatiles disrupts host plant finding",
+      "url": "https://doi.org/10.1038/srep33851",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tree attacked by insects does not stay chemically silent. Its leaves release a volatile blend into the surrounding air. Neighbouring plants can perceive that blend and adjust their defences. Predators and parasitoids can also follow the same airborne information. Plant communication therefore begins with emission, but it does not end there. The blend must travel, survive dilution, and still mean something on arrival [1]. Reviews describe receivers changing behaviour after perceiving volatile cues from damaged neighbours [2]. The evolutionary interpretation remains debated, because emitters may not benefit directly [3]. That debate usually asks why the signal exists at all. This article asks a narrower and more mechanical question instead. What happens to the identity of a volatile blend while it travels?\n\nThe question matters because receivers rarely read one compound alone. A volatile blend carries information in the proportions among its components. Two plants can emit the same compounds in different ratios. Those ratios can separate species, damage states, or herbivore identity. Field work showed that herbivore-induced volatiles can reduce herbivore load in nature [4]. Such effects depend on receivers recognising the arriving mixture correctly. If transport changes the proportions, recognition can fail quietly. The total amount may still look respectable at the receiver. Yet the ratio may already resemble a different biological message. A dose-only audit would call that signal successful. A ratio audit can reach the opposite verdict.\n\nAir is not a neutral pipe for volatile molecules. Sunlight, ozone, hydroxyl radicals, and surfaces remove compounds at different rates. A reactive green-leaf volatile can vanish faster than a stable terpene. Dilution, by contrast, lowers every component by the same factor. Pure dilution therefore preserves the blend ratio exactly. Differential decay does something more dangerous to identification. It edits the recipe while the message is in transit. The receiver then samples a blend that the emitter never produced. This distinction between dilution and differential decay is the problem examined here. It is simple, quantitative, and often hidden inside distance claims.\n\nConsider a declared invented composite blend with two components. The fast component starts at 80 units and halves every 10 minutes. The slow component starts at 20 units and halves every 60 minutes. The emitted ratio is therefore 4 to 1 at the leaf surface. A receiver is assumed to identify the blend between ratios 2 and 6. It also needs a diluted dose of at least 5 units. These numbers are teaching values, not measurements from any species. Their purpose is to expose the arithmetic of ratio drift clearly. Every result below can be recalculated from the stated half-lives. No hidden parameter decides the conclusion in advance.\n\nThe central result is that ratio drift has its own half-life. In the composite case, that ratio half-life is exactly 12 minutes. The ratio falls from 4 to 2 after 12 minutes of parcel age. At that moment the diluted dose is still 5.22 units. Identification therefore fails by ratio before it fails by dose. Waiting longer only makes both criteria worse for the receiver. Cleaner air stretches the same failure to 24 minutes. Ozone-rich air compresses it to 6 minutes. Emitting a richer initial ratio buys time but sacrifices dose. The audit thus separates three different ways for communication to break.\n\nThe familiar image of talking trees can mislead in one specific way. Speech suggests that a message either arrives or does not. Chemical messages instead arrive continuously transformed by their medium. Every second in oxidising air removes some molecules selectively. The blend that reaches a neighbour is a survivor distribution. Its proportions record the chemistry of the journey. A receiver reading proportions therefore reads history as well as identity. That history can be useful if it reliably indicates distance. It becomes harmful when it mimics another damage state. The audit must distinguish informative ageing from misleading distortion.\n\nThree receivers illustrate why one verdict cannot fit every listener. A neighbouring plant may prime defences after volatile exposure [2]. A parasitoid may search for the herbivore that caused emission. The herbivore itself may avoid an already occupied host plant. Each receiver evolved under different costs of mistaken identification. A plant that primes unnecessarily wastes resources on defence. A parasitoid that follows a stale ratio wastes search time. A herbivore that misreads occupancy may face competition or enemies. Ratio drift shifts these error rates in different directions. Communication success is thus receiver-relative, not a property of emission alone.\n\nThis article makes a novel contribution by joining two criteria explicitly. Dose thresholds and ratio windows are usually discussed in separate literatures. Atmospheric chemistry tracks component loss and transformation products. Chemical ecology tracks recognition, attraction, and defence priming. The ledger connects them through one parcel-age variable. It shows exactly when each criterion becomes binding. It also shows why single-criterion fixes disappoint in predictable ways. The framework is deliberately small enough to check by hand. Smallness is a feature for teaching and experimental design. Larger blend models can inherit the same joint-criterion logic.\n\nA simple analogy clarifies the distinction without replacing the chemistry. Dilution is like hearing a chord played more quietly. Every note fades together, so the chord remains recognisable. Differential decay is like losing the highest notes first. The remaining sound may stay loud enough to hear clearly. Yet it no longer forms the chord that was played. A listener identifying chords by interval would name it wrongly. Plant receivers and insect receivers face the chemical version. Volume is dose, interval is ratio, and air edits intervals. The rest of this article prices that editing exactly.\n\nOne further distinction protects the argument from a common objection. Receivers might not need ratios at all in some systems. A single key compound could trigger priming by itself. In that case differential decay still matters through that compound. Its half-life would set the signalling window directly. The ratio audit then collapses to a dose audit for one channel. Nothing in the ledger forbids that simpler receiver design. The claim is conditional on ratio-based identification being used. Where ratios carry identity, transport editing must be audited. Where they do not, component survival remains the relevant clock."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Herbivore attack changes both the amount and the bouquet of plant volatiles. Induced blends can attract enemies of the herbivore to damaged plants. They can also prime or induce defences in neighbouring receivers. The evolutionary context includes direct defence, within-plant signalling, and eavesdropping [5]. A volatile blend is therefore never only a private letter. It is a public chemical announcement in a crowded neighbourhood. Herbivores, predators, parasitoids, pathogens, and plants may all listen. Each listener may value a different component of the same blend. Each listener may also apply a different recognition rule. Ratio drift can consequently help one receiver and mislead another.\n\nRatio recognition has strong support from insect host-location research. Many insects identify hosts by specific ratios of ubiquitous compounds [6]. The compounds themselves may occur in numerous unrelated plants. Their proportions create the taxonomic fingerprint that the insect reads. Central neural processing compares channels rather than merely detecting presence. This makes ratio a genuine information-bearing variable, not a statistical decoration. Plant receivers may use different mechanisms from insect antennae. Still, any receiver comparing components inherits the same transport problem. If one channel decays faster, the fingerprint changes with parcel age. Distance then becomes confounded with chemical identity itself.\n\nBrazilian research on plant volatiles emphasises tritrophic interactions and pest management. Volatile blends can be specific to particular plant and herbivore combinations [7]. Plant species, tissue, leaf age, and herbivore identity alter blend composition. That specificity is exactly what makes induced volatiles useful in biological control. It also makes blend fidelity during transport worth auditing carefully. A lure or dispenser designed from leaf-surface ratios may mislead receivers. The ratio at the dispenser is not automatically the ratio downwind. Field deployment adds sunlight, oxidants, turbulence, and background odours. Each factor can move the received blend away from the design. The audit framework below gives that movement a simple ledger.\n\nAtmospheric degradation of plant volatiles is experimentally established. Ozone pollution reduced the distance of plant-to-plant signalling in lima bean [8]. The likely mechanism was degradation of herbivore-induced volatiles during transit. Ozone also activates plant defence responses and changes emissions themselves [9]. Polluted air therefore acts at both ends of the communication channel. It can alter what the emitter releases into the atmosphere. It can also destroy part of the blend before reception. Reviews describe signal strength and composition changing together in polluted air [10]. Breakdown products may themselves become informative or repellent cues. The received blend is thus a transformed object, not a faded copy.\n\nTwo kinds of loss must be kept conceptually separate. Dilution spreads the same molecules through a larger air volume. Every component concentration falls by a common dilution factor. The ratio between components remains mathematically unchanged under pure dilution. Chemical decay removes molecules selectively according to each reaction rate. Adsorption to leaves, soil, and particles can also be selective. Photolysis and oxidation likewise discriminate among molecular structures. Only the selective processes rewrite the blend ratio during transport. This is why concentration measurements alone cannot certify signal identity. A receiver needs enough dose and a recognisable proportion simultaneously.\n\nParcel age is the natural clock for this audit. Straight-line distance is a poor substitute in a turbulent canopy. Air can recirculate among leaves before reaching a neighbour. It can rise, stall, descend, and return with oxidants mixed in. Two receivers at equal distance can sample parcels of different ages. Their received ratios can therefore differ without any emitter change. Reporting distance without an age estimate hides this chemical editing. The composite model uses parcel age in minutes for that reason. Wind speed can convert age to distance only under stated assumptions. The ratio equations themselves need no assumption about canopy geometry.\n\nWithin-plant signalling faces a milder version of the same problem. Volatiles from a damaged branch can reach undamaged branches nearby. Parcel ages inside one canopy are usually short. Ratio drift over seconds is negligible for minute-scale half-lives. Neighbour-to-neighbour signalling adds turbulent transport between crowns. Recirculation can keep parcels inside vegetation for much longer. The same blend may therefore work within a tree yet fail between trees. This scale dependence helps explain inconsistent replication across study designs. Chamber experiments often minimise parcel age and oxidant exposure. Field experiments expose blends to the full atmospheric editor [11].\n\nBreakdown products complicate the receiver's task beyond simple loss. Ozonolysis of terpenes creates oxygenated compounds with their own activity. Some products may repel herbivores or attract natural enemies. Others may mask the remaining original blend components. A receiver could respond to products rather than surviving parents. That response would not prove that the original ratio survived. It would show that transformation created a second signal. Distinguishing parent-ratio recognition from product recognition needs chemical analysis. Behaviour alone cannot separate those two communication channels. The ledger therefore claims only what parent-compound arithmetic supports.\n\nBackground odours add a third distortion besides dilution and decay. Neighbouring vegetation emits its own volatile compounds continuously. If background resembles the slow component, the ratio falls faster. Adding 5 slow-like units makes the base ratio cross at 7.8 minutes. That is more than 4 minutes earlier than the clean-background case. If background resembles the fast component, drift partly reverses. At 20 minutes, 5 fast-like units lift the ratio to 1.58. Even then the ratio remains below the identification window. Background composition can thus create false negatives and false reassurance. Clean-air laboratory ratios rarely survive contact with a real canopy unchanged.\n\nOxidant chemistry explains why half-lives differ so sharply among components. Ozone attacks carbon-carbon double bonds in many terpenes rapidly. Hydroxyl radicals react broadly but at compound-specific rates. Green-leaf volatiles and sesquiterpenes often react faster than simpler compounds. Saturated or oxygenated components can persist comparatively longer. Sunlight regenerates radicals and sustains daytime oxidation. Night air usually edits blends more slowly than midday air. The same emitter-receiver pair may communicate at dawn and fail at noon. Time of day therefore belongs in volatile-signalling methods sections. Seasonal ozone episodes can compress signalling range across whole landscapes [9][10]. Climate and pollution trends thus reach into plant defence networks. The receiver's chemical world is partly an atmospheric policy outcome.\n\nSignal reliability theory adds a final theoretical layer here. Reliable signals should correlate with the state they indicate. Ratio drift weakens that correlation as parcel age grows. An old blend may indicate a different herbivore or damage level. Receivers discounting old blends would behave adaptively. Discounting requires some cue of parcel age itself. The ratio could serve as that age cue when background is stable. Drift then becomes information about travel time, not only noise. Ambiguity arises because emitter variation also changes initial ratios. Separating age from emitter identity needs at least two independent ratios. Three-component blends offer that possibility in principle."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger for a declared invented composite blend. The selection criteria are transparency, recalculability, and separation of loss mechanisms. Two components represent the fast and slow ends of a real blend. The fast component starts at 80 arbitrary concentration units. Its half-life in the base atmosphere is 10 minutes. The slow component starts at 20 arbitrary concentration units. Its half-life in the same atmosphere is 60 minutes. The emitted ratio is 80 divided by 20, namely 4. The total emitted concentration is exactly 100 units. These round values make every later step auditable by hand.\n\nThe receiver rule has two independent identification criteria. First, the received ratio must lie between 2 and 6 inclusive. Second, the diluted total dose must reach at least 5 units. Dilution is represented by a single factor of 0.1. That factor applies equally to both volatile components. It therefore changes dose without changing the blend ratio. The analysis compares parcel ages of 0, 10, 12, 20, 30, and 60 minutes. The 12-minute case is included because the ratio equation predicts it. Each row reports both components, total, ratio, dose, and verdict. The procedure is a calculation protocol, not a field sampling design.\n\nExponential decay supplies the governing equations for both components. The fast component follows 80 times 2 raised to minus age over 10. The slow component follows 20 times 2 raised to minus age over 60. Dividing the first expression by the second gives the ratio path. The exponent difference is one tenth minus one sixtieth per minute. That difference simplifies to one twelfth per minute exactly. The ratio therefore follows 4 times 2 raised to minus age over 12. Its half-life is 12 minutes, shorter than either naive guess. This algebraic simplification is the analytical core of the audit.\n\nSensitivity cases test which assumption controls receiver identification. Clean air doubles both half-lives to 20 and 120 minutes. Ozone-rich air halves both half-lives to 5 and 30 minutes. Equal decay gives both components a 30-minute half-life. An emitter-compensation case starts with a ratio of 8 instead. A wide-window case lets the receiver accept ratios down to 1. Each case keeps the same total emission of 100 units. Each case also keeps the same dilution factor of 0.1. The comparison therefore isolates ratio drift from emission effort. Atmospheric transformation experiments motivate the ozone-rich sensitivity case [12]. Field cabbage work shows ozone can impair volatile-mediated interactions outdoors [11].\n\nInclusion and exclusion rules keep the ledger honest and bounded. Background odours are excluded from the base calculation. Breakdown products are excluded because their activity varies by receiver. Adsorption and re-emission from leaf surfaces are also excluded. Temperature dependence of emission is outside the stated protocol. The receiver window is a declared teaching threshold, not a measured tuning curve. Real receivers may integrate exposure over time rather than sample instantly. Those exclusions limit biological realism in known directions. They do not affect the arithmetic claim about differential decay. The review of sources supplies mechanisms, while the composite supplies numbers.\n\nUncertainty in half-lives translates directly into uncertainty in crossing time. If the fast half-life is 8 minutes instead of 10, drift accelerates. The ratio half-life becomes 9.23 minutes in that case. Ratio crossing then occurs at 9.23 minutes of parcel age. If the fast half-life is 12 minutes, drift slows instead. The ratio half-life becomes exactly 15 minutes then. Crossing moves to 15 minutes, three minutes later than base. A 20 percent error in one half-life matters operationally. Field application therefore needs half-lives measured under local oxidant conditions. Borrowed laboratory half-lives can misplace the identification window badly.\n\nA three-component extension checks that the logic survives added realism. Let components start at 60, 25, and 15 units respectively. Their half-lives are 10, 30, and 60 minutes. At emission the blend total is again 100 units. After 12 minutes the components are 26.12, 18.95, and 13.06 units. The fastest component no longer dominates the received blend. After 24 minutes they are 11.37, 14.36, and 11.37 units. The middle component has become the largest fraction by then. Each pairwise ratio drifts at its own characteristic rate. A receiver reading several ratios faces a moving multidimensional fingerprint.\n\nThe measurement protocol implied by the audit has four steps. First, characterise the emitted blend at the leaf surface. Second, estimate parcel age and oxidant exposure during transport. Third, sample the received blend at the receiver position. Fourth, compare received ratios against the receiver's response window. Skipping the third step assumes atmospheric transport is faithful. That assumption is precisely what the ledger rejects. Gas chromatography can resolve the component ratios directly. Behavioural assays can map the acceptance window for each receiver. Combining both measurements closes the communication loop empirically. The composite numbers show which quantities deserve that measurement effort.\n\nThe source selection for the theoretical base followed the same discipline. Priority went to reviews and experiments on volatile communication itself. Atmospheric degradation studies supplied the transport mechanisms. Ratio-recognition research supplied the receiver-side justification. Brazilian tritrophic research grounded the blend-specificity claims. Recent reviews were included alongside the classic field demonstration. Every reference is cited where its mechanism enters the argument. No reference is asked to support the invented composite numbers. Those numbers stand or fall by the stated equations alone. Separating literature mechanisms from teaching arithmetic prevents false authority. It also lets readers replace composite values with measured ones directly.\n\nRounding rules were fixed before the sensitivity cases were compared. Component values are reported to two decimal places throughout. Ratios are reported to three decimal places in the main table. Doses follow from the rounded totals within one hundredth. Crossing times are exact where the algebra gives whole minutes. The dose crossing near 12.9 minutes is reported as approximate. Background crossing near 7.8 minutes is likewise approximate. These conventions prevent false precision in a teaching ledger. They also make discrepancies between text and tables easy to spot."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show ratio drift outrunning dose loss in the base case. At emission, the blend contains 80 fast and 20 slow units. The ratio is 4.00 and the diluted dose is 10.00 units. After 10 minutes, the fast component falls to 40.00 units. The slow component still holds 17.82 units at that age. Their ratio is 2.245, inside the receiver identification window. The diluted dose is 5.78 units, above the threshold. Identification still succeeds, but the safety margin is already thin. Both criteria are approaching their limits at different speeds.\n\nAt 12 minutes the ratio reaches exactly 2.00. The fast component is 34.82 units at that parcel age. The slow component is 17.41 units, precisely half as much. The total is 52.23 units before dilution is applied. The diluted dose is 5.22 units, still above threshold. This is the last instant at which both criteria hold. One minute later the ratio drops below the accepted window. The dose remains acceptable for roughly one additional minute. A dose-only monitor would therefore overstate the communication range. The binding constraint is blend identity, not blend quantity.\n\nBy 20 minutes the received blend is chemically a different message. The fast component has fallen to 20.00 units. The slow component remains comparatively high at 15.87 units. The ratio is 1.26, far below the identification window. The diluted dose is 3.59 units, also below threshold. Both criteria now fail, so the verdict is unambiguous. At 30 minutes the ratio reaches 0.707, below equality. The slow component finally dominates the received volatile blend. At 60 minutes the ratio is only 0.125. The fast component contributes just 1.25 of 11.25 total units. An observer sampling only then would misread the original emission badly.\n\nClean air stretches the identification window without changing its shape. Doubling both half-lives doubles the ratio half-life to 24 minutes. The ratio reaches 2.00 after 24 minutes of parcel age. At that crossing the components are again 34.82 and 17.41 units. The diluted dose at crossing is again 5.22 units. This invariance is a useful check on the whole ledger. Scaling every half-life by one factor scales time only. The sequence of received blends remains exactly the same. Only the clock speed of chemical editing changes. Ozone-rich air shows the mirror image of this result. Halving both half-lives compresses the crossing to 6 minutes. The same blend states occur, but twice as fast.\n\nEqual decay removes ratio drift while leaving dose loss intact. With both half-lives at 30 minutes, the ratio stays 4.00 forever. The receiver then fails only when dilution and decay cut dose. Total concentration halves every 30 minutes in that scenario. The diluted dose reaches 5 units after exactly 30 minutes. Identification lasts two and a half times longer than base. Nothing about emission strength changed between these scenarios. Only the selectivity of atmospheric loss changed. This comparison proves that differential decay is the active ingredient. Uniform loss is a volume knob, while selective loss is an editor.\n\nEmitter compensation looks attractive until the dose ledger is checked. Starting at a ratio of 8 delays ratio crossing to 24 minutes. The fast component begins at 88.89 of the 100 total units. The slow component begins at only 11.11 units. At 24 minutes they stand at 16.84 and 8.42 units. The ratio is acceptable at exactly 2.00 then. Yet the diluted dose is only 2.53 units. The receiver cannot use a correctly proportioned whisper. Compensation by ratio alone therefore fails the joint criterion. A real emitter would also need greater total emission. That extra emission carries metabolic and ecological costs of its own.\n\nWidening receiver tolerance also fails to rescue identification by itself. Accepting ratios down to 1 delays ratio crossing to 24 minutes. At that age both components equal 15.16 units. The diluted dose is only 3.03 units then. Dose becomes the binding constraint long before ratio tolerance helps. The dose threshold is crossed at about 12.9 minutes. So a tolerant receiver gains less than one extra minute. Receiver flexibility cannot repeal atmospheric chemistry. It can only choose which failure arrives first. The joint criterion is what makes the audit informative.\n\nThese findings reinterpret apparently conflicting field observations about volatile signalling. A neighbour may fail to respond despite measurable volatile concentrations. The missing variable may be ratio drift during parcel ageing. Conversely, a distant receiver may respond under clean, fast airflow. Short parcel age preserves the ratio even over longer distance. Distance alone is therefore a weak predictor of communication success. Parcel age, oxidant load, and component half-lives predict better. Experiments should report received ratios, not only emitted blends. They should also report oxidant conditions during volatile exposure. Without those data, negative results remain chemically ambiguous [8][11].\n\nThe logarithmic view makes ratio drift especially easy to audit. The base-two logarithm of the ratio starts at exactly 2. It then falls linearly with slope minus one twelfth per minute. Every 12 minutes subtract one full unit from that logarithm. At 24 minutes the logarithm reaches zero, meaning equal components. At 36 minutes it reaches minus one, meaning a ratio of one half. Linear log-ratio decay is a testable fingerprint of differential loss. Curvature in measured log-ratios would signal changing oxidant conditions. A plateau would suggest background input or surface re-emission. The equation thus doubles as a diagnostic for field data.\n\nReceiver integration time adds another layer to identification. Plants do not sample air in instantaneous snapshots only. Defence priming integrates exposure over minutes to hours. A receiver exposed from minute 0 to minute 20 sees changing ratios. Early exposure carries the correct ratio at high dose. Late exposure carries a distorted ratio at lower dose. The integrated response may reflect the early, faithful portion. Experiments that pre-expose receivers near emitters may therefore succeed. Experiments that introduce receivers after transport may fail. Timing of receiver introduction becomes an experimental variable. Reporting it is essential for comparing volatile-signalling studies.\n\nDispenser design for biological control inherits the same arithmetic. A synthetic lure releasing the leaf-surface ratio will drift downwind. Parasitoids far from the dispenser meet an edited blend. They may ignore it despite adequate total concentration. Designers could over-release the fast component to compensate. The compensation case shows the cost of that strategy. Ratio fidelity improves while slow-component dose collapses. Raising total release restores dose but increases cost and non-target exposure. Placing dispensers closer to target plants reduces parcel age instead. Geometry can solve what chemistry makes expensive. The ledger ranks these options before field trials begin.\n\nEcological costs follow when receivers act on distorted ratios. A plant priming against the wrong herbivore wastes defence resources. It may also trade off growth or reproduction unnecessarily. A parasitoid searching the wrong plant loses limited lifetime. A herbivore avoiding a suitable host loses feeding opportunity. Conversely, a herbivore misreading damage may settle on defended tissue. Ratio drift therefore redistributes fitness among all listeners. Selection may favour receivers that weight stable components more heavily. It may also favour emitters using chemically robust signal components. Blend composition itself may partly reflect atmospheric survivorship. That hypothesis connects signal evolution to transport chemistry directly [3][5].\n\nTestable predictions separate this audit from a mere cautionary tale. First, received log-ratios should decline linearly with parcel age. Second, ozone enrichment should steepen that decline predictably. Third, receiver response should track received ratio better than distance. Fourth, equal-decay synthetic blends should retain activity longer downwind. Fifth, background slow-component odour should shorten effective signalling range. Each prediction can fail cleanly in a designed experiment. Failure would locate the missing mechanism, such as product activity. Success would convert the teaching ledger into a predictive tool. Either outcome improves on reporting emission and response alone.\n\nSensitivity ordering reveals which interventions deserve priority in practice. Halving oxidant-driven decay doubles the identification window immediately. Equalising component stability extends it two and a half times. Emitter ratio compensation fails unless total emission also rises. Receiver tolerance widening gains less than one minute alone. Background control matters more than receiver tolerance in this ledger. Removing 5 slow-like background units restores over 4 minutes. The ranking is therefore atmosphere first, blend design second, tolerance last. Managers cannot control regional ozone from one field plot. They can control dispenser placement, release ratio, and release rate. Researchers can control parcel age in chamber and wind-tunnel designs. Both groups benefit from knowing which lever actually binds.\n\nA final check guards against arithmetic theatre in the composite. At 12 minutes, 34.82 divided by 17.41 equals 2.00 exactly. Their sum is 52.23, and one tenth is 5.22. At 24 minutes in clean air, the same pair reappears. That repetition is required by the scaling argument, not coincidence. In the compensation case, 16.84 divided by 8.42 also equals 2.00. Their sum is 25.26, giving a dose of 2.53. Ratio success with dose failure is visible in one line. In the wide-window case, equality at 15.16 units each is exact. These internal consistencies let any reader verify the tables quickly. A ledger that cannot be checked cannot discipline a claim.\n\nConsider a concrete canopy scenario using the base numbers. A damaged tree emits the composite blend at midday. Oxidant-rich air gives the fast component its 10-minute half-life. A neighbouring crown sits only a few metres away. Straight-line travel would take seconds in a light breeze. Recirculation inside the canopy instead ages parcels for minutes. Receivers on the sheltered side sample older, edited air. Receivers on the exposed side sample younger, faithful air. The same neighbour tree could therefore respond unevenly across its crown. Patchy priming within one receiver becomes a prediction, not an anomaly. Mapping response against received ratio would test it directly.\n\nThe scenario also warns against averaging away the mechanism. A whole-crown average ratio could sit inside the window. Individual branches might still receive ratios outside it. Defence priming is local to tissues that perceived the blend. Averaged chemistry can certify a signal that no branch received. Sampling design should match the spatial scale of response. That principle applies to insect receivers moving through plumes too. A parasitoid samples filaments, not a well-mixed average. Filament age varies along any real odour plume. Ratio identification in filaments is stricter than in averaged air. The ledger's single parcel is thus a conservative simplification."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit receiver identification of a travelling volatile blend. The method separated dilution from differential decay in a declared composite ledger. The results show that blend ratio can fail before dose fails. In the base case the ratio half-life is 12 minutes. Identification ends at 12 minutes with dose still acceptable. Clean air doubles that window, and ozone-rich air halves it. Equal decay preserves ratio and extends identification to 30 minutes. Emitter compensation and receiver tolerance each fail the joint criterion alone.\n\nThe conclusion is that volatile communication should be audited by received ratio. Emitted blend composition is only the opening state of the signal. Atmospheric chemistry edits that composition during parcel ageing. Receivers identify the edited blend, not the emitter's intention. Studies that report only concentration risk certifying false communication. Studies that report only distance hide the chemical clock entirely. Reporting parcel age, oxidants, and received ratios would repair both gaps. That reporting standard follows directly from the ratio equations [2][6].\n\nA neighbouring tree may indeed warn its neighbours chemically. Whether the warning remains recognisable depends on the air between them. Differential decay turns travel time into message distortion. The distortion is predictable, calculable, and experimentally testable. Measuring component half-lives under realistic oxidant loads is the next step. Mapping receiver ratio windows is the complementary step. Together they would convert this teaching ledger into field prediction. Until then, the safe claim is narrower and stronger. A volatile blend arrives changed, and identification must be judged on arrival.\n\nThe practical recommendation is modest but consequential for volatile research. Report the blend at emission and the blend at reception. Report oxidant conditions and an estimate of parcel age. State the receiver criterion as dose plus ratio, not dose alone. Those four habits make negative and positive results comparable. They also reveal when atmospheric editing explains a failed replication. Chemical ecology already owns the instruments for this reporting. What has been missing is the joint-criterion habit of mind.\n\nFor the neighbouring tree in the original catalogue image, the lesson is clear. Chemical warning is real, but it is not teleportation. The warning ages, thins, and changes its proportions en route. A neighbour close in space may still be far in parcel age. A neighbour far in space may receive a young, faithful blend. Biology and atmospheric chemistry meet inside that distinction. Auditing both is how plant communication claims become trustworthy.\n\nNone of this denies that plants communicate through volatile blends. The evidence for receiver responses is broad and growing [1][2]. The audit instead specifies when that communication should break. It breaks when selective decay edits the ratio past recognition. It also breaks when dilution and decay starve the dose. Knowing the breaking point protects the field from overclaiming. It turns a poetic image of talking trees into measurable chemistry. That conversion is the contribution this article set out to make.\n\nThe audit also leaves a clear agenda for empirical work. Measure component half-lives under realistic oxidant and sunlight regimes. Map receiver acceptance windows for ratios, not only thresholds for dose. Sample received blends at the receiver during behavioural assays. Report parcel age or a defensible proxy for it. Test whether log-ratios decline linearly as differential decay predicts. Each step is feasible with existing chemical ecology methods. Together they would show how often ratio drift binds in nature. The composite ledger predicts the pattern those measurements should reveal. Until they exist, received-ratio reporting is the minimum honest standard."
+    }
+  ],
+  "slug": "volatile-blend-ratio-drift-differential-decay-receiver-identification-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for a two-component plant volatile blend. The fast component starts at 80 units with a 10-minute half-life, the slow component starts at 20 units with a 60-minute half-life, dilution is 0.1, and the receiver needs a ratio between 2 and 6 plus a diluted dose of at least 5 units. Values are teaching calculations, not measurements.",
+      "rows": [
+        [
+          "Parcel age (min)",
+          "Fast component",
+          "Slow component",
+          "Total",
+          "Blend ratio",
+          "Diluted dose",
+          "Identification"
+        ],
+        [
+          "0",
+          "80.00",
+          "20.00",
+          "100.00",
+          "4.000",
+          "10.00",
+          "Passes both criteria"
+        ],
+        [
+          "10",
+          "40.00",
+          "17.82",
+          "57.82",
+          "2.245",
+          "5.78",
+          "Passes both criteria"
+        ],
+        [
+          "12",
+          "34.82",
+          "17.41",
+          "52.23",
+          "2.000",
+          "5.22",
+          "Last passing instant"
+        ],
+        [
+          "20",
+          "20.00",
+          "15.87",
+          "35.87",
+          "1.260",
+          "3.59",
+          "Fails ratio and dose"
+        ],
+        [
+          "30",
+          "10.00",
+          "14.14",
+          "24.14",
+          "0.707",
+          "2.41",
+          "Fails ratio and dose"
+        ],
+        [
+          "60",
+          "1.25",
+          "10.00",
+          "11.25",
+          "0.125",
+          "1.12",
+          "Fails ratio and dose"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger. Every case emits 100 total units with dilution 0.1 and a dose threshold of 5 units. Ratio crossing is the parcel age at which the blend ratio reaches the receiver lower bound.",
+      "rows": [
+        [
+          "Case",
+          "Half-lives fast/slow (min)",
+          "Ratio crossing (min)",
+          "Dose at crossing",
+          "Binding constraint"
+        ],
+        [
+          "Base atmosphere",
+          "10 / 60",
+          "12.00",
+          "5.22",
+          "Ratio"
+        ],
+        [
+          "Clean air, half-lives doubled",
+          "20 / 120",
+          "24.00",
+          "5.22",
+          "Ratio"
+        ],
+        [
+          "Ozone-rich air, half-lives halved",
+          "5 / 30",
+          "6.00",
+          "5.22",
+          "Ratio"
+        ],
+        [
+          "Equal decay",
+          "30 / 30",
+          "Never, ratio stays 4.00",
+          "5.00 at 30 min",
+          "Dose"
+        ],
+        [
+          "Emitter compensation, initial ratio 8",
+          "10 / 60",
+          "24.00",
+          "2.53",
+          "Dose"
+        ],
+        [
+          "Wide receiver window, lower bound 1",
+          "10 / 60",
+          "24.00",
+          "3.03",
+          "Dose"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Ratio Arrives Changed: Differential Decay of Plant Volatile Blends and Receiver Identification"
+}
