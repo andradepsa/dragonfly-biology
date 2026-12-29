@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit safety claims based on mean annual groundwater recharge when recharge actually arrives episodically. The method is a theoretical ledger for a declared invented composite aquifer, comparing uniform, moderately episodic and extreme recharge regimes that share the same ten-year mean, with constant pumping and environmental discharge. The results show identical decade endpoints but very different minima: the extreme regime lowers the water table by 5.6 metres, crosses an invented three-metre ecological threshold for four year-ends, and would need 112 years to recover at mean recharge without wet pulses, whereas halving pumping protects the threshold. The conclusion is that sustainable pumping claims must report the mean, the dry-sequence minimum and the recovery time together, because equal means do not imply equal ecological safety. The audit also shows that sequence order alone can remove or create the crisis, and it offers a reusable ledger template in which local recharge sequences, specific yield, pumping, environmental discharge and ecological thresholds can replace the declared composite values without changing the logic of the test.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Mean recharge = total recharge over 10 years / 10 = 1000 / 10 = 100 mm per year in every regime",
+    "Annual storage change (mm) = recharge (mm) - pumping (mm) - environmental discharge (mm)",
+    "Extreme dry year: 25 - 65 - 30 = -70 mm; eight dry years give cumulative storage of -560 mm",
+    "Water-level change (m) = cumulative storage change (mm) / 1000 / specific yield; -560 / 1000 / 0.10 = -5.60 m",
+    "Threshold storage (mm) = 3.00 m x 0.10 x 1000 = 300 mm; crossing year = ceiling(300 / 70) = year 5",
+    "Recovery time at mean recharge = deficit / annual surplus = 560 / (100 - 95) = 112 years",
+    "Outflow protecting the threshold = 25 + 300 / 8 = 62.5 mm per year, so pumping = 62.5 - 30 = 32.5 mm per year"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "groundwater recharge",
+    "episodic rainfall",
+    "water table",
+    "aquifer storage",
+    "pumping",
+    "ecological threshold"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T07:02:29Z",
+  "references": [
+    {
+      "authors": "Taylor, Richard G.; Todd, Martin C.; Kongola, Lister; Maurice, Louise; Nahozya, Emmanuel; Sanga, Hosea; MacDonald, Alan M.",
+      "database": "nature",
+      "source": "Nature Climate Change",
+      "source_site": "nature.com",
+      "title": "Evidence of the dependence of groundwater resources on extreme rainfall in East Africa",
+      "url": "https://doi.org/10.1038/nclimate1731",
+      "year": 2013
+    },
+    {
+      "authors": "Gleeson, Tom; Wada, Yoshihide; Bierkens, Marc F. P.; van Beek, Ludovicus P. H.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Water balance of global aquifers revealed by groundwater footprint",
+      "url": "https://doi.org/10.1038/nature11295",
+      "year": 2012
+    },
+    {
+      "authors": "Wada, Yoshihide; van Beek, Ludovicus P. H.; van Kempen, Cheryl M.; Reckman, Josef W. T. M.; Vasak, Slavek; Bierkens, Marc F. P.",
+      "database": "wiley",
+      "source": "Geophysical Research Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Global depletion of groundwater resources",
+      "url": "https://doi.org/10.1029/2010GL044571",
+      "year": 2010
+    },
+    {
+      "authors": "Scanlon, Bridget R.; Faunt, Claudia C.; Longuevergne, Laurent; Reedy, Robert C.; Alley, William M.; McGuire, Virginia L.; McMahon, Peter B.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Groundwater depletion and sustainability of irrigation in the US High Plains and Central Valley",
+      "url": "https://doi.org/10.1073/pnas.1200311109",
+      "year": 2012
+    },
+    {
+      "authors": "de Graaf, Inge E. M.; Gleeson, Tom; van Beek, L. P. H. Rens; Sutanudjaja, Edwin H.; Bierkens, Marc F. P.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Environmental flow limits to global groundwater pumping",
+      "url": "https://doi.org/10.1038/s41586-019-1594-4",
+      "year": 2019
+    },
+    {
+      "authors": "Jasechko, Scott; Seybold, Hansjörg; Perrone, Debra; Fan, Ying; Shamsudduha, Mohammad; Taylor, Richard G.; Fallatah, Othman; Kirchner, James W.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Rapid groundwater decline and some cases of recovery in aquifers globally",
+      "url": "https://doi.org/10.1038/s41586-023-06879-8",
+      "year": 2024
+    },
+    {
+      "authors": "Bierkens, Marc F. P.; Wada, Yoshihide",
+      "database": "iop publishing",
+      "source": "Environmental Research Letters",
+      "source_site": "iopscience.iop.org",
+      "title": "Non-renewable groundwater use and groundwater depletion: a review",
+      "url": "https://doi.org/10.1088/1748-9326/ab1a5f",
+      "year": 2019
+    },
+    {
+      "authors": "Healy, Richard W.; Cook, Peter G.",
+      "database": "springer",
+      "source": "Hydrogeology Journal",
+      "source_site": "link.springer.com",
+      "title": "Using groundwater levels to estimate recharge",
+      "url": "https://doi.org/10.1007/s10040-001-0178-0",
+      "year": 2002
+    },
+    {
+      "authors": "Scanlon, Bridget R.; Healy, Richard W.; Cook, Peter G.",
+      "database": "springer",
+      "source": "Hydrogeology Journal",
+      "source_site": "link.springer.com",
+      "title": "Choosing appropriate techniques for quantifying groundwater recharge",
+      "url": "https://doi.org/10.1007/s10040-001-0176-2",
+      "year": 2002
+    },
+    {
+      "authors": "Famiglietti, James S.",
+      "database": "nature",
+      "source": "Nature Climate Change",
+      "source_site": "nature.com",
+      "title": "The global groundwater crisis",
+      "url": "https://doi.org/10.1038/nclimate2425",
+      "year": 2014
+    },
+    {
+      "authors": "Rodell, Matthew; Famiglietti, James S.; Wiese, David N.; Reager, John T.; Beaudoing, Hiroko K.; Landerer, Felix W.; Lo, Min-Hui",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Emerging trends in global freshwater availability",
+      "url": "https://doi.org/10.1038/s41586-018-0123-1",
+      "year": 2018
+    },
+    {
+      "authors": "Konikow, Leonard F.",
+      "database": "wiley",
+      "source": "Geophysical Research Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Contribution of global groundwater depletion since 1900 to sea-level rise",
+      "url": "https://doi.org/10.1029/2011GL048604",
+      "year": 2011
+    },
+    {
+      "authors": "Taylor, Richard G.; Scanlon, Bridget R.; Döll, Petra; Rodell, Matthew; van Beek, Rens; Wada, Yoshihide; et al.",
+      "database": "nature",
+      "source": "Nature Climate Change",
+      "source_site": "nature.com",
+      "title": "Ground water and climate change",
+      "url": "https://doi.org/10.1038/nclimate1744",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A water table is often described by one reassuring number. That number is mean annual recharge. A manager may compare it with mean annual pumping. If pumping looks smaller, the aquifer is called safe. The comparison hides the order in which water actually arrives. Rain does not deliver the average year on schedule. In many dry landscapes, recharge is episodic rather than smooth. Long dry sequences can be interrupted by rare intense rainfall. Evidence from East Africa shows recharge concentrated in anomalously intense seasonal rainfall [1]. That evidence matters far beyond one region.\n\nIt exposes a weakness in average-based safety claims everywhere. A well, a spring or a wetland does not experience an average. Each one experiences the lowest level reached during the wait. Roots reach only as deep as roots can grow. A pump intake sits at one fixed depth. A stream receives baseflow only while groundwater head stays high enough. Therefore the minimum level can decide survival. The final balance after a wet pulse may arrive too late. This article audits that gap between mean balance and lived minimum. The audit uses a declared invented composite aquifer.\n\nNo real aquifer, well, farm or community is described. Every invented value is stated openly in the Approach section. The arithmetic can be checked with a pencil. Three recharge regimes share exactly the same ten-year mean. They differ only in how recharge is distributed among years. One regime is uniform, one is moderately episodic, and one is extreme. Pumping and environmental discharge stay constant in the base case. The question is whether equal means produce equal safety. They do not, and the size of the difference is instructive. Global assessments already warn that abstraction can exceed renewal for long periods [2].\n\nDepletion defined as abstraction beyond recharge has grown in many dry regions [3]. Regional studies show that low recharge zones accumulate focused depletion [4]. Environmental flow limits can be reached before storage losses look dramatic [5]. Recent well records show rapid declines, alongside some genuine recoveries [6]. Those findings frame the present audit, but they do not replace it. The specific claim tested here is narrower. It asks what a mean conceals when recharge arrives in pulses. It also asks how much pumping must fall to protect a threshold. The threshold used here is a three-metre fall in water level. That value is an invented teaching threshold, not a universal standard.\n\nReal thresholds depend on roots, wells, springs and stream beds. The method transfers even when the threshold changes. Readers can substitute their own local threshold into the same equations. The biological stakes are direct, not decorative. Groundwater sustains wetlands, riparian trees and dry-season stream refuges. Aquatic invertebrates and fish survive drought in those refuges. If the water table falls below the refuge bed, habitat disconnects. Recovery of water level does not instantly restore lost populations. Recolonisation needs surviving sources and connected pathways. A late wet pulse can refill storage after local extinction.\n\nThat asymmetry is the heart of the audit. Hydrological recovery and biological recovery run on different clocks. The article therefore separates three different questions. First, does the decade end with storage intact? Second, how low does storage fall before the pulse arrives? Third, how long would recovery take if the pulse failed? A claim that answers only the first question is incomplete. It may be arithmetically correct and ecologically misleading at once. The sections that follow build the ledger step by step. Theoretical background comes first, then the declared composite method.\n\nDevelopment and discussion then test sensitivity, order and recovery time. The conclusion states a practical audit rule for recharge claims. That rule can be applied to school exercises and management reports alike. It requires reporting the mean, the minimum and the waiting time together. Consider a farming district that pumps through every dry season. Its annual report compares average recharge with average pumping. The report concludes that extraction stays within renewal. Meanwhile, shallow wells need deepening every few years. A wetland at the district edge shrinks during long droughts. Those observations seem contradictory only under average thinking.\n\nUnder episodic thinking, they fit together naturally. Wet pulses refill storage after damage has accumulated. Dry sequences spend the buffer that pulses created. The original contribution of this article is a compact audit framework. It joins mean balance, threshold minimum and recovery time in one ledger. That new framework is deliberately simple enough for classroom use. Simplicity is a feature, because hidden assumptions cause the error. Every term can be challenged, replaced or locally calibrated. The framework also separates income from savings. Recharge is income, however irregular its arrival.\n\nStored groundwater is savings accumulated over past years. Pumping beyond recharge spends savings, even if savings are large [7]. A large balance can conceal an unsustainable spending rate. Fossil aquifers make that concealment especially tempting [4]. Their storage accumulated under climates that no longer exist [4]. Spending it may be a policy choice, but it is not renewal. Honest language should name it as depletion [3]. Ecosystem discharge belongs on the spending side too. It is not waste left over after human use. It is the water that keeps streams and wetlands alive [5].\n\nRemoving it from the ledger inflates the apparent surplus. Many average-based claims make exactly that omission. The audit therefore charges environmental discharge before declaring safety. That ordering reflects ecological priority, not accounting taste. A stream cannot negotiate during the eighth dry year. Its organisms either find refuge water or they do not. The question is empirical, local and threshold based. Global studies establish that the problem is widespread [6]. Local ledgers establish whether a particular claim survives scrutiny. Both scales are needed, and neither replaces the other."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Groundwater recharge is water that reaches the saturated zone. It is not simply rainfall minus evaporation on paper. Soil moisture must first be replenished after dry periods. Water must then move through the unsaturated zone. Fractures and macropores can shortcut that journey in some settings. Thick dry soil can delay or absorb the pulse in others. Episodic recharge is therefore a physical outcome, not a statistical quirk. Intense rain can exceed the soil moisture deficit quickly. Gentle rain spread over months may never pass the root zone. Taylor and colleagues documented this nonlinearity over a fifty-five-year record [1].\n\nTheir aquifer responded to intense seasonal rainfall after multiannual recessions [1]. The lesson is that timing can dominate totals. A global water balance still needs means for comparison. Gleeson and colleagues compared abstraction, recharge and ecosystem requirements by aquifer [2]. Their groundwater footprint exposed overexploitation in several large aquifers [2]. Wada and colleagues estimated depletion as abstraction exceeding recharge [3]. That definition is useful, but it compresses time into an annual rate [3]. Scanlon and colleagues showed strong spatial contrasts within two major aquifers [4]. Northern High Plains recharge supported pumpage better than southern recharge [4]. Fossil groundwater there had accumulated over thousands of years [4].\n\nSpace, like time, can hide inside an average. De Graaf and colleagues added an ecological limit to pumping [5]. Streamflow can fall below environmental needs before storage is exhausted [5]. That ordering matters for living systems dependent on baseflow [5]. Jasechko and colleagues analysed about one hundred seventy thousand monitoring wells [6]. Rapid declines were widespread, especially under dry croplands [6]. Some aquifers nevertheless reversed decline after deliberate intervention [6]. Recovery is possible, but it was linked to changed management [6]. Reviews of non-renewable use separate mining from renewable throughflow [7]. That distinction prevents old storage from masquerading as annual income [7].\n\nWater-table fluctuation methods infer recharge from level rises [8]. Those methods require specific yield and careful correction for pumping [8]. Choosing a recharge technique depends on scale, climate and data [9]. No single technique fits every aquifer or every question [9]. Satellite gravity observations track total water storage change from space [10]. They reveal regional losses that sparse wells might miss [10]. Emerging freshwater trends combine climate variability and human withdrawal [11]. Attribution therefore needs both observations and a water-balance ledger [11]. Cumulative depletion also transfers land water toward the oceans [12]. Konikow estimated that transfer over more than a century [12].\n\nClimate change acts on recharge and on demand simultaneously [13]. Hotter dry periods can raise pumping while recharge becomes less reliable [13]. Storage is the buffer between those two moving terms. Specific yield converts storage change into water-level change. A small specific yield means a large level swing. Clay-rich sediments can show dramatic falls from modest storage loss. Coarse gravels can hide the same loss in a smaller fall. Level alone is therefore not a volume. Volume alone is not an ecological threshold either. Both conversions must appear in an honest audit.\n\nDischarge to streams also responds to falling head. As levels fall, springs weaken and baseflow declines. That feedback can slow further storage loss. It does so by sacrificing the ecosystem discharge first. A stabilising water table is not automatically good news. It may stabilise because the stream has been disconnected. The same caution applies to groundwater-fed wetlands. Their water source can be captured by nearby pumping. Vegetation then shifts toward drought-tolerant species. That shift may persist after levels recover.\n\nSeed banks and animal refuges may already be gone. Thresholds in ecology are often crossed quietly. They rarely announce themselves in annual mean tables. Sequence dependence is another neglected property. A wet pulse arriving early builds a protective buffer. The same pulse arriving late cannot protect the intervening years. Order is invisible in a ten-year mean. Order is decisive for organisms waiting through drought. Recovery time completes the theoretical picture. After a deep drawdown, small annual surpluses refill storage slowly.\n\nA deficit created in eight years can need decades to erase. That is the sense in which recharge can take decades. The water itself may arrive in one dramatic season. The debt repayment still depends on the annual surplus. Confusing arrival speed with debt repayment is a common error. This article keeps those two ideas separate throughout. Unsaturated-zone memory adds another delay to the system. Dry sediment can absorb the first part of a wet pulse. Only water exceeding that deficit reaches the water table. The next pulse may then travel through already wetted pathways.\n\nRecharge efficiency can therefore rise during wet sequences. It can collapse during the first storm after drought. Rainfall totals alone cannot capture that state dependence. Focused recharge through streambeds follows different rules again. Ephemeral streams can leak large volumes during brief flows. Those losses may recharge aquifers far from the rain gauge. Spatial averaging can miss such concentrated pathways. Point measurements can miss them just as easily. Technique selection must match the dominant pathway [9]. Water-table fluctuation analysis sees the arrival, not the pathway [8].\n\nTracer and modelling approaches see other parts of the journey. Combining methods reduces the chance of a confident error. Storage properties vary vertically as well as horizontally. A falling water table may enter finer sediment layers. Specific yield can then change during the drought itself. Level falls accelerate even if storage loss stays constant. Threshold crossing can arrive earlier than a fixed-property ledger predicts. Confined and semi-confined systems behave differently again. Pressure changes propagate farther and faster than water movement. Wells can interfere across distances that surprise non-specialists.\n\nThe present ledger assumes an unconfined composite aquifer. That assumption is stated so readers can reject it locally. Rejecting it means rebuilding the ledger, not abandoning auditing. Ecological thresholds also vary through the year. Breeding seasons and germination windows create sensitive periods. A minimum reached in the wrong month can matter most. Annual ledgers smooth that seasonal timing away. Monthly ledgers would sharpen the test considerably. The annual version is a first screen, not a final verdict. Failing the annual screen is already decisive evidence.\n\nPassing it merely earns a closer seasonal examination. That asymmetry makes the simple ledger useful. It can falsify complacent claims with minimal data. It cannot certify safety on its own. Certification would need local thresholds, monitoring and governance. Monitoring wells reveal whether predicted minima actually occur [6]. Satellite storage records reveal whether regional trends agree [10]. Climate projections indicate whether dry sequences may lengthen [13]. Together they turn a teaching ledger into an evidence system. The theory therefore ends with a division of labour.\n\nMeans describe the climate of the ledger. Minima describe the experience of living systems. Recovery time describes the debt left behind."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field study. All numerical scenarios are declared invented composites for teaching. No site was visited and no well was measured. The composite aquifer covers one hundred square kilometres. Its specific yield is fixed at zero point one zero. One millimetre of storage over that area equals one hundred thousand cubic metres. Pumping removes sixty-five millimetres per year in equivalent depth. Environmental discharge removes another thirty millimetres per year. Total outflow is therefore ninety-five millimetres per year. Mean recharge is one hundred millimetres per year in every regime.\n\nThe mean annual surplus is thus five millimetres. Over ten years, every regime gains fifty millimetres of storage. Converted by specific yield, that gain equals half a metre of level rise. The regimes differ only in annual distribution. The uniform regime delivers one hundred millimetres every year. The moderate regime delivers forty millimetres in five dry years. It then delivers one hundred sixty millimetres in five wet years. The extreme regime delivers twenty-five millimetres in eight dry years. It then delivers four hundred millimetres in two wet years. Dry years are placed first to test the waiting period.\n\nA reversed-order check is reported later in the discussion. Standard deviation summarises the spread of each regime. It is zero for the uniform regime. It is sixty millimetres for the moderate regime. It is one hundred fifty millimetres for the extreme regime. Coefficients of variation are therefore zero, zero point six, and one point five. Annual storage change equals recharge minus total outflow. Cumulative storage is the running sum of annual changes. Water-level change equals cumulative storage divided by specific yield. The audit records the lowest cumulative value reached.\n\nIt also records how many year-ends fall below the threshold. The invented threshold is three metres below the starting level. In storage terms, that threshold equals three hundred millimetres. Sensitivity analysis then reduces total outflow in steps. Outflow values tested are ninety-five, eighty-five, and seventy-five millimetres. A fourth value, sixty-two point five millimetres, is solved from the threshold. Environmental discharge is held at thirty millimetres throughout. Pumping therefore falls from sixty-five to thirty-two point five millimetres. That final case is exactly a halving of pumping. Recovery analysis asks a separate question after the drought.\n\nIt assumes recharge returns to the mean of one hundred millimetres. It then divides the drought deficit by the annual surplus. Three outflow cases show how recovery time stretches or shrinks. The ledger deliberately omits several real processes. It omits lateral flow from neighbouring aquifers. It omits recharge lag through the unsaturated zone. It omits declining environmental discharge as head falls. It omits pumping growth during drought, although that is common. Each omission is discussed as a limitation, not hidden. Some omissions make the result conservative.\n\nDrought pumping growth would deepen the minimum further. Declining discharge would soften storage loss but harm streams. Recharge lag would delay relief after intense rain. The base case is therefore a transparent middle scenario. Citations support the mechanisms, not the invented numbers. Invented numbers must never be quoted as measurements. Their purpose is to reveal the structure of the claim. Any reader can rerun the ledger with local values. The equations section states each formula in plain form. Tables collect the results for direct comparison.\n\nRounding is kept to two decimals where needed. Exact integer millimetres are used wherever possible. The audit standard is simple and strict. A safety claim must report mean, minimum and recovery time. Missing any one of the three makes the claim incomplete. The procedure follows five explicit steps. Step one defines the composite aquifer and its properties. Step two sets pumping and environmental discharge as fixed outflows. Step three constructs three recharge sequences with equal means. Step four accumulates storage and converts it to level change.\n\nStep five tests threshold crossing, sensitivity and recovery time. Selection criteria for the sequences were transparency and contrast. Each sequence uses round numbers that readers can verify mentally. Inclusion required identical ten-year recharge totals across regimes. Exclusion removed any sequence needing hidden parameters. The protocol treats dry-first ordering as the stress case. A wet-first ordering is analysed as a comparison case. Data in this article are of two distinct kinds. Published evidence supplies mechanisms and context through cited sources. Invented composite values supply the arithmetic scenarios.\n\nThose two kinds must never be confused in quotation. Source selection favoured peer-reviewed groundwater literature. Review papers were used for definitions and method limits [7] [9]. Observational studies were used for decline and recovery patterns [6]. Global assessments were used for scale and context [2] [3]. The analysis compares regimes rather than estimating a real aquifer. Comparison is the correct design for testing a logical claim. The claim says equal means imply equal safety. One valid counterexample is enough to refute that implication. Three regimes show how the failure grows with episodicity.\n\nSensitivity analysis then asks how much management must change. That question converts refutation into practical guidance. The method also reports every intermediate quantity. Readers can locate exactly where a different local value belongs. Substituting local recharge changes the sequence totals. Substituting local specific yield changes level conversion. Substituting a local threshold changes crossing time. Substituting local pumping changes the surplus and recovery rate. The ledger is therefore a reusable audit template. Its invented numbers are placeholders with declared values.\n\nNothing in the conclusions depends on those exact placeholders. The qualitative result survives any episodic sequence. Only the size of the minimum changes with parameters. That robustness is why a composite can teach a real lesson."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that all three regimes end identically. Each gains fifty millimetres of storage over the decade. Each ends half a metre above the starting level. A report showing only endpoints would call them equally safe. The paths toward that endpoint are radically different. In the uniform regime, storage rises by five millimetres yearly. The level never falls below its starting point. In the moderate regime, each dry year loses fifty-five millimetres. Five dry years accumulate a deficit of two hundred seventy-five millimetres. The water level falls two point seven five metres.\n\nThat minimum stays just above the three-metre threshold. The margin is only twenty-five centimetres of level. A slightly deeper threshold definition would change the verdict. A slightly longer drought would also change it. In the extreme regime, each dry year loses seventy millimetres. Eight dry years accumulate a deficit of five hundred sixty millimetres. The water level falls five point six metres. That is nearly double the invented ecological threshold. The threshold is crossed at the end of year five. Cumulative storage then equals minus three hundred fifty millimetres.\n\nFour consecutive year-ends remain below the threshold. Relief arrives only when the first wet pulse lands. That pulse adds three hundred five millimetres in one year. Storage jumps from minus five hundred sixty to minus two hundred fifty-five. The second pulse completes the recovery to plus fifty. The decade therefore contains both crisis and apparent abundance. Averaging erases the crisis from the record. This is the central audit finding. Equal means do not imply equal ecological safety. The minimum, not the mean, governs threshold crossing.\n\nVolume conversion makes the deficit tangible. Five hundred sixty millimetres over one hundred square kilometres equals fifty-six million cubic metres. That volume must be repaid before the starting level returns. The wet pulses repay it quickly in this constructed case. Without those pulses, repayment would be painfully slow. Suppose recharge merely returns to its mean after the drought. With outflow at ninety-five millimetres, the surplus is five millimetres yearly. Repaying five hundred sixty millimetres would take one hundred twelve years. That calculation explains decades-long recovery in plain arithmetic. Halving pumping changes the story materially.\n\nTotal outflow falls to sixty-two point five millimetres. The annual surplus becomes thirty-seven point five millimetres. Recovery then takes about fourteen point nine years. Stopping pumping entirely leaves only environmental discharge. The surplus becomes seventy millimetres per year. Recovery then takes exactly eight years. Management therefore controls recovery time through the surplus term. Climate controls the pulse, but policy controls the debt rate. Jasechko and colleagues found recoveries following deliberate intervention [6]. The ledger shows one mechanism behind that pattern [6].\n\nSensitivity analysis sharpens the management message. Reducing outflow from ninety-five to eighty-five millimetres helps. The extreme-regime minimum improves from minus five point six to minus four point eight metres. Three year-ends still fall below the threshold. Reducing outflow to seventy-five millimetres helps further. The minimum improves to minus four point zero metres. Two year-ends still fall below the threshold. Only outflow at sixty-two point five millimetres protects the threshold fully. The minimum then touches exactly minus three metres. No year-end falls below it.\n\nThat requires halving pumping while protecting environmental discharge. A ten percent pumping cut is not enough in this scenario. Even a thirty percent pumping cut is not enough. Threshold protection can demand surprisingly large reductions. The reason is the length of the dry sequence. Small annual savings must accumulate across eight dry years. Each millimetre saved yearly protects eight millimetres of storage. Conversely, each extra millimetre pumped deepens the minimum eightfold. Drought duration multiplies management errors and virtues alike. Order reversal provides another revealing check.\n\nPlace the two wet years first in the extreme regime. Storage first rises by six hundred ten millimetres. Eight dry years then subtract five hundred sixty millimetres. The decade still ends at plus fifty millimetres. Yet the level never falls below its starting point. The same years, reordered, produce no crisis at all. Sequence is therefore a risk variable in its own right. Forecasts that ignore sequence ignore the crisis mechanism. Real climates cluster dry years through persistent circulation patterns. Taylor and colleagues linked recharge pulses to ocean climate modes [1].\n\nClustering is thus expected, not a pathological assumption [1]. Feedbacks complicate the ledger in instructive ways. As head falls, discharge to streams usually declines. Storage loss then slows, because one outflow weakens. The aquifer appears to stabilise at a lower level. That stabilisation is purchased with baseflow and wetland water. De Graaf and colleagues warned that flow limits precede storage exhaustion [5]. The ledger holding discharge constant is ecologically protective by design [5]. It refuses to count a dried stream as a saving. Recharge lag pushes in the opposite direction.\n\nIntense rain may need months to cross thick unsaturated sediment. The water table can keep falling after rain returns. Wells may therefore fail during the apparent recovery season. Water-table fluctuation methods must handle such timing carefully [8]. Specific yield uncertainty adds another layer. If specific yield were zero point zero five instead, level falls would double. The extreme minimum would reach eleven point two metres. If specific yield were zero point two zero, falls would halve. The extreme minimum would be two point eight metres. That value would stay above the threshold.\n\nGeology therefore decides whether the same deficit is a crisis. Recharge technique choice must match that geological context [9]. Satellite storage trends cannot see a single wetland threshold [10]. Well networks cannot see regional storage without spatial integration [11]. The audit ledger sits between those two scales. It translates regional fluxes into a local threshold test. Global depletion estimates show why such tests matter [3]. Aquifer footprint analysis shows where use exceeds renewal plus ecosystems [2]. Regional contrasts warn against transferring parameters between aquifers [4]. Non-renewable use reviews warn against spending old storage as income [7].\n\nCumulative depletion warns that local debts aggregate globally [12]. Climate reviews warn that both recharge and demand are moving [13]. Famiglietti framed those pressures as a global groundwater crisis [10]. The present contribution is a classroom-scale audit rule. Report the mean recharge and the pumping rate. Report the driest plausible sequence and its minimum level. Report the threshold that living systems require. Report recovery time if the pulse does not arrive. A claim missing those items should not be called sustainable. It should be called unexamined.\n\nManaged recharge could change the extreme regime favourably. Capturing wet-pulse runoff for infiltration would raise effective recharge. It would also reduce flood peaks in some settings. Yet capture works only if pulses actually occur. It cannot protect against a drought that precedes any pulse. Demand reduction protects in every sequence. That asymmetry favours pumping limits as the primary safeguard. Insurance logic applies here with unusual clarity. The premium is forgone pumping in normal years. The payout is a water table that stays above the threshold.\n\nEcosystems collect that payout during the drought. Farmers collect it as wells that keep yielding. The ledger prices that insurance in millimetres and years. Few sustainability claims state their price so explicitly. They should. A classroom version of the ledger fits on one page. Students can plot cumulative storage for the three regimes. The three lines end at the same point. Their lowest points tell three different stories. That single graph teaches more than a mean comparison.\n\nIt also teaches why graphs should show paths, not endpoints. Managers face the same visual temptation in annual reports. Endpoint reporting rewards waiting for a wet year. It can make a damaging drought vanish retrospectively. Minimum reporting prevents that retrospective erasure. Regulators could require both statistics in pumping permits. The driest sequence on record could define the stress test. Climate projections could extend that sequence for safety [13]. Permit conditions could then trigger pumping reductions automatically. Trigger levels would act before thresholds are crossed.\n\nWaiting for threshold crossing wastes the remaining buffer. Early small reductions protect more storage than late large ones. The arithmetic of accumulation explains why. Each millimetre saved early protects storage in every later year. Delay converts a modest adjustment into an emergency cut. Emergency cuts also fall hardest on small users. Planned reductions can be shared more fairly. Equity therefore joins ecology in favouring early triggers. Managed aquifer recharge deserves a careful place in this picture. It can store wet-pulse water that would otherwise run off.\n\nIt can raise the buffer before the next drought. It cannot help if the drought arrives before any pulse. It also needs suitable geology and water quality control. Treating it as a substitute for pumping limits is risky. Treating it as a complement is more defensible. Surface-water substitution played a role in observed recoveries [6]. Policy change and managed recharge also contributed [6]. Those cases show recovery is achievable with deliberate action [6]. They do not show that recovery happens by itself. The ledger quantifies the action needed in one scenario.\n\nHalving pumping is a large social and economic change. That scale should be stated plainly, not softened. Smaller cuts still reduce harm, even if thresholds still cross. Four year-ends below threshold became three, then two. Harm reduction has value before full protection is reached. Partial progress should not be dismissed as failure. Nor should it be marketed as sustainability achieved. Precise language keeps both truths visible at once. The same precision applies to the word recharge. Rain is not recharge until it reaches the saturated zone.\n\nInfiltration is not recharge until it passes the root zone. Runoff capture is not recharge until storage actually rises. Each distinction protects the ledger from inflated income. Water-table records provide the final check on income claims [8]. If levels keep falling, claimed recharge is not arriving. If streams keep shrinking, discharge is being captured [5]. If storage trends keep declining regionally, debts are growing [11]. Evidence at three scales can thus audit one claim. That triangulation is the practical legacy of the exercise."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit mean-based recharge safety claims. The method compared three invented regimes with identical means. The results show identical endpoints and very different minima. Uniform recharge never lowered the water table. Moderate episodicity lowered it by two point seven five metres. Extreme episodicity lowered it by five point six metres. Four year-ends crossed the invented three-metre threshold. Recovery without wet pulses could take one hundred twelve years. Halving pumping protected the threshold in the extreme regime. It also shortened mean-recharge recovery to about fifteen years.\n\nSequence reversal removed the crisis without changing the mean. The conclusion is that means alone cannot certify safety. Episodic recharge demands minimum and recovery reporting [1]. Aquifer balances must include ecosystem discharge explicitly [2]. Depletion accounting must respect dry sequences, not just annual rates [3]. Spatial contrasts forbid borrowing parameters without local checking [4]. Environmental flow limits can bind before storage runs out [5]. Observed recoveries show that intervention can work [6]. Non-renewable storage must not be spent as annual income [7]. Level-based recharge estimates need specific yield honesty [8].\n\nTechnique choice must fit climate, scale and geology [9]. Satellite and well evidence should be read together [10] [11]. Local debts aggregate into cumulative global depletion [12]. Climate change moves both recharge and demand [13]. A sustainable pumping claim should therefore pass three tests. It should balance on average over a stated period. It should keep levels above ecological thresholds through dry sequences. It should state recovery time if expected pulses fail. Passing only the first test is not sustainability. It is arithmetic with the crisis averaged away.\n\nThe water table remembers the order of years. Living systems remember it even longer. Audits should remember it too. Three practical recommendations follow from the audit. First, every recharge claim should state its time distribution. A mean without a dry sequence is an incomplete statistic. Second, every pumping claim should state its ecological threshold. A balance without a minimum level ignores living systems. Third, every recovery claim should state its repayment rate. A promise without a surplus is only a hope.\n\nThose recommendations cost little to implement. They require reporting numbers that managers already approximate. They make disagreement focus on explicit assumptions. A critic can dispute the threshold or the sequence. That dispute is productive, because values become visible. Hidden assumptions, by contrast, cannot be debated. The original contribution here is joining those reports together. The new framework treats them as one indivisible audit. Separating them recreates the averaging error. Keeping them together prevents endpoint storytelling.\n\nIt also prevents threshold claims without recovery arithmetic. Students can apply the framework to any local aquifer. They need recharge sequences, pumping, discharge and specific yield. They must declare invented values when real data are missing. That declaration habit is itself scientific training. It separates evidence from illustration without apology. Published literature supplies the mechanisms and the warnings [1] [2]. The ledger supplies a transparent way to test claims. Neither part is sufficient alone. Together they support decisions that respect dry years.\n\nAquifers are patient, but their ecosystems are not infinitely patient. Wells, roots and refuges all have finite reach. Respecting that reach is the essence of sustainable pumping. The average year never arrives to save anyone. Real years arrive in sequence, and the sequence decides.\n\nFuture work should test monthly sequences against monitored wells. It should also compare thresholds for wetlands, springs and shallow wells separately. Those extensions would sharpen the audit without changing its central warning about episodic recharge [1]."
+    }
+  ],
+  "slug": "episodic-recharge-intense-rainfall-constant-pumping-storage-buffer-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite recharge ledger. All regimes share mean recharge of 100 mm per year, total outflow of 95 mm per year and specific yield of 0.10, with dry years first. Values are teaching calculations, not measurements of any real aquifer.",
+      "rows": [
+        [
+          "Regime",
+          "Sequence",
+          "Mean recharge (mm/yr)",
+          "Dry-year net (mm)",
+          "Wet-year net (mm)",
+          "Minimum storage (mm)",
+          "Minimum level (m)",
+          "End storage (mm)"
+        ],
+        [
+          "Uniform",
+          "100 mm x 10 years",
+          "100",
+          "+5",
+          "+5",
+          "0 (start)",
+          "0.00",
+          "+50"
+        ],
+        [
+          "Moderate episodic",
+          "40 mm x 5, then 160 mm x 5",
+          "100",
+          "-55",
+          "+65",
+          "-275",
+          "-2.75",
+          "+50"
+        ],
+        [
+          "Extreme episodic",
+          "25 mm x 8, then 400 mm x 2",
+          "100",
+          "-70",
+          "+305",
+          "-560",
+          "-5.60",
+          "+50"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity ledger for the extreme regime, holding environmental discharge at 30 mm per year. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Total outflow (mm/yr)",
+          "Pumping (mm/yr)",
+          "Dry-year net (mm)",
+          "Minimum storage (mm)",
+          "Minimum level (m)",
+          "Year-ends below -3 m",
+          "End storage (mm)"
+        ],
+        [
+          "95",
+          "65",
+          "-70",
+          "-560",
+          "-5.60",
+          "4",
+          "+50"
+        ],
+        [
+          "85",
+          "55",
+          "-60",
+          "-480",
+          "-4.80",
+          "3",
+          "+150"
+        ],
+        [
+          "75",
+          "45",
+          "-50",
+          "-400",
+          "-4.00",
+          "2",
+          "+250"
+        ],
+        [
+          "62.5",
+          "32.5",
+          "-37.5",
+          "-300",
+          "-3.00",
+          "0",
+          "+375"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "The Average Year Never Recharges: Episodic Rainfall, Constant Pumping and the Storage Buffer of a Water Table"
+}
