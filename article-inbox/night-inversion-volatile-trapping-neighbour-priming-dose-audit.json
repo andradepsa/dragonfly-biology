@@ -1,0 +1,313 @@
+{
+  "abstract": "The objective of this article is to audit whether a night temperature inversion helps an insect-attacked tree warn neighbouring trees through volatile chemicals. The method is a theoretical one-box dose ledger for a declared invented composite pair of trees five metres apart. Emission rate, wind speed, mixing height, receiver openness and exposure time are stated for daytime, afternoon, calm night, windy night and dawn scenarios. The results show that calm night trapping raises airborne concentration twelvefold over daytime, from fifty to six hundred nanograms per cubic metre. Lower night emission and lower receiver openness reduce the uptake advantage to about two point four times. The two-hour night uptake dose reaches two hundred forty units, below the declared priming threshold of three hundred. A one-hour dawn window, with recovered emission and openness but still shallow mixing, reaches six hundred twenty-five units. The conclusion is that midnight stillness alone does not deliver an effective warning in this composite. Dawn alignment of trapped air with reopened receivers does, provided wind and mixing cooperate.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real tree, species or site.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Airflow (m3/s) = wind speed (m/s) x plume width (m) x mixing height (m); daytime: 2 x 10 x 50 = 1000 m3/s",
+    "Concentration (ng/m3) = emission (ng/s) / airflow (m3/s); calm night: 15000 / 25 = 600 ng/m3",
+    "Uptake dose = concentration x openness x hours; calm night: 600 x 0.2 x 2 = 240 units",
+    "Dawn concentration = 50000 / (0.8 x 10 x 8) = 50000 / 64 = 781.25 ng/m3; dawn dose = 781.25 x 0.8 x 1 = 625 units",
+    "Night-to-day concentration ratio = 600 / 50 = 12; night-to-day uptake ratio = 240 / 100 = 2.4",
+    "Decay check: travel time over 5 m at 0.5 m/s = 10 s, far below the declared night half-life of 3 hours, so transit decay is negligible",
+    "Combined adverse dawn: airflow = 1.6 x 10 x 16 = 256 m3/s; concentration = 25000 / 256 = 97.7 ng/m3; dose = 97.7 x 0.4 x 1 = 39.1 units"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "plant volatile signalling",
+    "temperature inversion",
+    "defence priming",
+    "herbivore-induced volatiles",
+    "receiver uptake dose",
+    "dawn transition"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:12:57Z",
+  "references": [
+    {
+      "authors": "Baldwin, Ian T.; Schultz, Jack C.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rapid changes in tree leaf chemistry induced by damage: evidence for communication between plants",
+      "url": "https://doi.org/10.1126/science.221.4607.277",
+      "year": 1983
+    },
+    {
+      "authors": "Arimura, Gen-ichiro; Ozawa, Rika; Shimoda, Takeshi; Nishioka, Takaaki; Boland, Wilhelm; Takabayashi, Junji",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Herbivory-induced volatiles elicit defence genes in lima bean leaves",
+      "url": "https://doi.org/10.1038/35020072",
+      "year": 2000
+    },
+    {
+      "authors": "Engelberth, Juergen; Alborn, Hans T.; Schmelz, Eric A.; Tumlinson, James H.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Airborne signals prime plants against insect herbivore attack",
+      "url": "https://doi.org/10.1073/pnas.0308037100",
+      "year": 2004
+    },
+    {
+      "authors": "Heil, Martin; Silva Bueno, Juan Carlos",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Within-plant signaling by volatiles leads to induction and priming of an indirect plant defense in nature",
+      "url": "https://doi.org/10.1073/pnas.0610266104",
+      "year": 2007
+    },
+    {
+      "authors": "Frost, Christopher J.; Mescher, Mark C.; Carlson, John E.; De Moraes, Consuelo M.",
+      "database": "oxford academic",
+      "source": "Plant Physiology",
+      "source_site": "academic.oup.com",
+      "title": "Plant defense priming against herbivores: getting ready for a different battle",
+      "url": "https://doi.org/10.1104/pp.107.113027",
+      "year": 2008
+    },
+    {
+      "authors": "Campos, Wellington G.; Faria, Ana P.; Oliveira, Maria Goreti A.; Santos, Herica L.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Plant Physiology",
+      "source_site": "scielo.br",
+      "title": "Induced response against herbivory by chemical information transfer between plants",
+      "url": "https://doi.org/10.1590/S1677-04202008000400001",
+      "year": 2008
+    },
+    {
+      "authors": "Heil, Martin; Karban, Richard",
+      "database": "elsevier",
+      "source": "Trends in Ecology and Evolution",
+      "source_site": "sciencedirect.com",
+      "title": "Explaining evolution of plant communication by airborne signals",
+      "url": "https://doi.org/10.1016/j.tree.2009.09.010",
+      "year": 2010
+    },
+    {
+      "authors": "Holopainen, Jarmo K.; Blande, James D.",
+      "database": "frontiers",
+      "source": "Frontiers in Plant Science",
+      "source_site": "frontiersin.org",
+      "title": "Where do herbivore-induced plant volatiles go?",
+      "url": "https://doi.org/10.3389/fpls.2013.00185",
+      "year": 2013
+    },
+    {
+      "authors": "Blande, James D.; Holopainen, Jarmo K.; Li, Tao",
+      "database": "wiley",
+      "source": "Ecology Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Air pollution impedes plant-to-plant communication by volatiles",
+      "url": "https://doi.org/10.1111/j.1461-0248.2010.01510.x",
+      "year": 2010
+    },
+    {
+      "authors": "Karban, Richard; Yang, Louie H.; Edwards, Kyle F.",
+      "database": "wiley",
+      "source": "Ecology Letters",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Volatile communication between plants that affects herbivory: a meta-analysis",
+      "url": "https://doi.org/10.1111/ele.12205",
+      "year": 2014
+    },
+    {
+      "authors": "Wang, Lei; Jaggi, Simon; Cofer, Tristan M.; Waterman, Jamie M.; Walthert, Mario; Glauser, Gaetan; Erb, Matthias",
+      "database": "current biology",
+      "source": "Current Biology",
+      "source_site": "cell.com",
+      "title": "Immature leaves are the dominant volatile-sensing organs of maize",
+      "url": "https://doi.org/10.1016/j.cub.2023.07.045",
+      "year": 2023
+    },
+    {
+      "authors": "Waterman, Jamie Mitchel; Cofer, Tristan Michael; Wang, Lei; Glauser, Gaetan; Erb, Matthias",
+      "database": "elife",
+      "source": "eLife",
+      "source_site": "elifesciences.org",
+      "title": "High-resolution kinetics of herbivore-induced plant volatile transfer reveal clocked response patterns in neighboring plants",
+      "url": "https://doi.org/10.7554/eLife.89855",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tree chewed by insects does not keep the news to itself. Damaged leaves release volatile organic compounds into the moving air. A neighbouring tree can receive part of that chemical plume. Its defences may then rise before any insect arrives. Early shared-air experiments found rapid chemical change in undamaged tree seedlings [1]. That result made the talking-tree idea famous. It also invited decades of justified scepticism. A sealed enclosure is not a forest canopy. Wind, dilution, oxidation and receiver physiology all intervene outdoors.\n\nThe catalogue scene behind this article is simple. One tree exchanges chemical signals with neighbours attacked by insects. The audit question is narrower than the popular slogan. Does a calm night, with a temperature inversion near the canopy, truly help the warning arrive? Trapped air should concentrate volatiles near receiver leaves. Yet night also changes the receiver. Stomata often close in darkness. Emission from the attacked tree may fall as temperature drops. Concentration alone therefore cannot settle the claim.\n\nReceiver responses are real in controlled systems. Lima bean leaves exposed to volatiles from mite-infested leaves activated defence genes [2]. Maize seedlings exposed to green leaf volatiles later produced more jasmonic acid after damage [3]. Those findings establish perception and priming as biological possibilities. They do not establish that every neighbour in a field receives an effective dose. Dose depends on emission rate, air volume, wind speed and exposure time. It also depends on how much volatile the receiver actually takes up.\n\nThis article separates three quantities that popular accounts often merge. The first quantity is airborne concentration beside the receiver. The second is exposure dose, meaning concentration multiplied by time. The third is effective uptake dose, which also weights receiver openness. A night inversion can raise the first quantity sharply. It may raise the third quantity only modestly. Dawn may matter more than midnight. At dawn, trapped air can persist while stomata reopen and emission recovers.\n\nThe method is a declared invented composite ledger. No real tree, species, forest or night is measured here. Every input is stated before it is used. Every output can be recalculated with ordinary arithmetic. The composite is deliberately transparent rather than realistic in detail. Its purpose is to test which assumptions carry the conclusion. If a claim collapses under modest changes, the claim needs field evidence. If it survives several adverse changes, it deserves targeted measurement.\n\nThree findings emerge from the ledger. First, night trapping raises concentration twelvefold over the daytime case. Second, lower night emission and lower receiver openness cut the uptake advantage to about twofold. Third, a one-hour dawn window produces the largest effective dose. The dawn case passes the declared priming threshold. The night case alone does not. That ordering is the central audit result. Timing, not merely stillness, decides whether the warning is received.\n\nCanopy geometry makes the problem harder than a greenhouse bench. Leaves occupy a three-dimensional volume, not a flat surface. Plumes thread through gaps and stall inside dense crowns. A receiver leaf may sit in moving air while its neighbour leaf sits in still air. Whole-tree averages hide that patchiness. The box model used here is therefore a first filter. It asks whether the average dose can plausibly cross a threshold. Patchiness can create local hotspots above the average. It can equally create sheltered leaves that receive almost nothing.\n\nSchool-level treatments often stop at the slogan stage. A textbook may state that attacked plants warn their neighbours. Students then imagine intention, language and guaranteed delivery. The evidence supports none of those additions. Baldwin and Schultz reported chemistry changes, not messages with intent [1]. Later work added priming, field responses and meta-analytic support. Each addition narrowed the claim while strengthening it. Teaching the narrowed claim is more honest. It also shows how science audits its own attractive metaphors."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Plant volatile signalling begins with damage chemistry. Chewing ruptures cells and mixes enzymes with membrane lipids. Green leaf volatiles can appear within minutes of wounding. Slower terpenoid emissions may follow herbivore-specific elicitors. The blend therefore carries timing information as well as presence information. A receiver exposed early meets a different mixture from a receiver exposed later. Any dose ledger that treats the plume as one substance is a simplification. The simplification is useful only when its limits stay visible.\n\nPriming differs from full induction. A primed plant does not necessarily pay the full defence cost immediately. Instead, its later response becomes faster or stronger. Engelberth and colleagues showed this pattern in maize seedlings [3]. Prior exposure to green leaf volatiles increased later jasmonic acid production. It also increased volatile sesquiterpene emission after simulated attack. Priming is thus a state of readiness. Measuring only immediate defence chemistry can miss it entirely.\n\nField evidence strengthened the case beyond laboratory chambers. Heil and Silva Bueno exposed lima bean plants at a natural growing site [4]. Volatiles from beetle-damaged shoots increased extrafloral nectar secretion in receivers. Extrafloral nectar attracts predatory arthropods. The same volatiles also primed a stronger nectar response to later damage. Removing volatiles from the system removed the effect. That design addressed a major criticism of early work. Airborne transfer, not shared roots, carried the response.\n\nFrost and colleagues placed priming in an ecological cost framework [5]. Reliable cues let plants prepare before attack begins. Unreliable cues waste resources on false alarms. The value of priming therefore depends on attack probability. It also depends on how long readiness persists. A warning received too early may fade before herbivores arrive. A warning received too late may not change damage. Dose and timing must be judged together. Neither one is sufficient alone.\n\nBrazilian reviewers Campos and colleagues summarised the controversy at twenty-five years [6]. They noted that sceptical scientists had only recently been convinced. Their review stressed indirect defence through natural enemies. It also stressed that interplant transfer had been shown in few systems. That caution remains relevant. A mechanism demonstrated in lima bean or maize is not automatically strong in every tree species. Tree canopies add height, turbulence and long-lived leaves. Those features change both transport and reception.\n\nEvolutionary explanations need not invoke altruistic warning. Heil and Karban reviewed four non-exclusive explanations for airborne signalling [7]. Volatiles may defend the emitter directly. They may coordinate defence within the same plant. They may interact synergistically with other defences. They may also act as cues among kin. A neighbour can eavesdrop on a signal selected for another function. Eavesdropping avoids the puzzle of helping a competitor. It also predicts imperfect, conditional reception.\n\nThe atmosphere edits the message during transit. Holopainen and Blande emphasised that many herbivore-induced volatiles react quickly with oxidants [8]. Their atmospheric lifetimes can be only minutes for reactive compounds. Oxidation products may differ in biological activity from parent compounds. A receiver therefore samples a chemically aged plume. Distance matters partly because travel time allows ageing. At five metres, travel takes seconds in a gentle wind. At fifty metres, ageing and dilution both become serious.\n\nAir pollution provides a natural test of signal degradation. Blande, Holopainen and Li found that ozone reduced plant-to-plant signalling distance in lima bean [9]. An ozone concentration of eighty parts per billion significantly shortened effective communication. The likely mechanism was volatile degradation during transit. That result matters for the night question. Night air usually holds less ozone near the ground. Lower oxidant load could preserve reactive compounds longer. Preservation, however, cannot compensate for a receiver that barely absorbs them.\n\nA meta-analysis later weighed the accumulated evidence. Karban, Yang and Edwards collected forty-eight well-replicated studies [10]. Resistance generally increased in plants with damaged neighbours. Effects were stronger in laboratory and greenhouse studies. Field studies on undomesticated species showed weaker effects. Agricultural crops also showed stronger induced resistance. That pattern fits a dose interpretation. Controlled settings reduce dilution and background variation. Open canopies restore both obstacles at full strength.\n\nReceiver identity also matters. Wang and colleagues found that immature maize leaves are the dominant volatile-sensing organs [11]. Young leaves responded strongly to a green leaf volatile. Mature leaves responded far less to the same cue. A tree crown contains leaves of many ages and exposures. Averaging uptake over the whole crown may overstate sensing. The relevant receiver surface may be young, sunlit and peripheral. Night trapping near shaded lower leaves may therefore miss the best sensors.\n\nTemporal dynamics add another layer. Waterman and colleagues tracked volatile transfer between maize plants at high resolution [12]. Continuous exposure produced clocked response patterns in receivers. An induced terpene burst appeared at the onset of the second day. Priming and direct induction occurred in sequence. A single concentration snapshot cannot capture that behaviour. Exposure history shapes the response. The ledger below therefore compares defined windows rather than instants.\n\nA temperature inversion changes the transport side of the system. After sunset, the ground and canopy lose heat by radiation. Air near the surface becomes cooler and denser than air above. Vertical mixing weakens under that stable stratification. Emitted volatiles accumulate in a shallower layer. Concentration rises if emission continues. Wind speed often falls at the same time. Both changes push concentration upward in a simple box model. Biology pushes back through emission and uptake changes.\n\nJasmonic acid sits near the centre of receiver physiology. Engelberth and colleagues measured increased jasmonic acid after priming exposure [3]. Arimura and colleagues found gene-expression patterns resembling jasmonic acid treatment [2]. The hormone pathway converts an airborne cue into internal readiness. That conversion takes time and metabolic resources. A brief dawn pulse may start the pathway before herbivores move. A midnight pulse may start it while downstream processes run slowly. Temperature affects enzyme rates throughout the chain. Cold night tissue may register the cue without completing the response.\n\nWithin-plant signalling offers a useful comparison. Heil and Silva Bueno showed volatiles coordinating defence inside one lima bean plant [4]. Airborne transfer can outrun vascular transport between distant leaves. The same physics applies between neighbouring trees. Distance, however, grows from centimetres to metres. Dilution grows with distance far faster than travel time. Evolution may have tuned sensing for the within-plant scale. Neighbour eavesdropping then operates at the edge of sensitivity. Edge operation predicts exactly the conditional pattern found here.\n\nOxidant chemistry also follows a daily clock. Ozone forms in sunlight and declines near the ground at night. Blande, Holopainen and Li showed ozone shortening signalling distance [9]. Night air should preserve reactive volatiles better than afternoon air. Holopainen and Blande described lifetimes of minutes for some compounds [8]. Preservation lengthens the effective path a molecule can survive. That benefit partly offsets low night uptake. The ledger credits preservation only through negligible transit decay. A compound-specific model might credit it more.\n\nReceiver memory determines how long a dawn pulse remains useful. Priming that decays within hours must meet herbivores the same morning. Priming that persists for days can cover later attack waves. Waterman and colleagues observed responses unfolding into a second day [12]. That persistence widens the value of a brief exposure window. It also complicates attribution in field studies. A receiver assayed on day two may reflect day one dawn air. Sampling only the assay day would misdate the cause. Exposure history must be logged continuously."
+    },
+    {
+      "title": "Approach",
+      "text": "The composite scene contains two neighbouring trees. The emitter is under insect attack throughout the compared windows. The receiver stands five metres away. A plume cross-section ten metres wide passes the receiver crown. The ground footprint of the air box is ten metres by ten metres. Mixing height varies by scenario. Daytime mixing reaches fifty metres. The night inversion caps mixing at five metres. Dawn mixing is set at eight metres. These heights are declared assumptions, not measurements.\n\nEmission rate is expressed in nanograms per second. The daytime composite emitter releases fifty thousand nanograms per second. Night emission falls to thirty percent of that value. The night rate is therefore fifteen thousand nanograms per second. Dawn emission returns to the daytime rate. That recovery assumes warming and renewed herbivore activity. A sensitivity case later halves dawn emission. Another case doubles it. The conclusion must not depend on one exact emission guess.\n\nWind speed completes the transport inputs. Daytime wind is two metres per second. A breezy afternoon case uses four metres per second. Calm night wind is half a metre per second. A windy night control uses two metres per second. Dawn wind is eight tenths of a metre per second. A delayed-mixing dawn control uses two metres per second. Each scenario pairs wind with a mixing height. Still air and shallow mixing are tested separately in sensitivity cases.\n\nSteady concentration follows a one-box balance. Concentration equals emission divided by volumetric airflow. Airflow equals wind speed multiplied by plume width and mixing height. The formula ignores plume meandering and canopy drag. It also ignores deposition onto leaves and bark. Those omissions favour the warning claim. A model biased toward the claim is useful for auditing. If the claim still fails in a scenario, real losses would not rescue it. If it passes, field losses remain to be checked.\n\nReceiver openness is represented by a relative uptake factor. Daytime openness equals one by definition. Night openness equals two tenths. Dawn openness equals eight tenths. These factors bundle stomatal conductance and sensing-leaf availability. They are not presented as universal constants. Wang and colleagues showed that leaf age strongly affects sensing [11]. A crown dominated by mature leaves would deserve a lower factor. A crown flushing young leaves would deserve a higher one.\n\nEffective uptake dose multiplies concentration, openness and hours. Its unit is nanogram-hours per cubic metre, weighted by openness. The declared priming threshold is three hundred such units. That threshold is an audit device, not a measured constant. Sensitivity cases test thresholds of one hundred fifty and six hundred. A conclusion that flips between those values is fragile. A conclusion stable across them is stronger. The threshold lets scenarios be compared on one scale.\n\nExposure windows also differ by scenario. Day, afternoon and night windows last two hours each. Dawn windows last one hour. The shorter dawn window reflects inversion breakup after sunrise. Waterman and colleagues showed that response timing can be clocked [12]. A one-hour dawn pulse may therefore have effects beyond its dose. The ledger does not claim that extra effect. It counts only concentration, openness and time. Any circadian bonus would strengthen the dawn case further.\n\nChemical decay is checked rather than assumed away. A daytime half-life of thirty minutes is declared for a reactive volatile. A night half-life of three hours is declared. Travel across five metres takes seconds at the stated wind speeds. Decay during transit is therefore negligible in this scene. Decay inside the whole air box is also small beside airflow removal. The arithmetic appears in the equations. Oxidation would matter more at longer distances. Blande and colleagues showed that ozone can shorten signalling range [9].\n\nThree controls guard against storytelling. The windy night control removes calm air while keeping night biology. The breezy afternoon control removes trapping while keeping daytime biology. The delayed-mixing dawn control removes the shallow layer at sunrise. Each control changes the transport conditions in a stated way. Together they show which ingredient does the work. A claim about inversions must beat the windy night control. A claim about dawn must beat delayed mixing. Otherwise the named mechanism is decorative.\n\nAll composite values are invented for teaching and auditing. They are not measurements of any real tree or forest. The literature values cited are separate from the composite inputs. Baldwin and Schultz reported seedling responses within thirty-six to fifty-two hours [1]. Arimura and colleagues reported defence-gene activation in lima bean [2]. Those studies justify asking the dose question. They do not supply the numbers in the tables. Keeping that boundary explicit prevents borrowed authority.\n\nUnits deserve explicit attention because dose errors often hide there. Emission uses nanograms per second, a mass flow. Airflow uses cubic metres per second, a volume flow. Their ratio gives nanograms per cubic metre, a concentration. Multiplying by hours gives an exposure integral. Weighting by openness gives the effective uptake dose. Every table entry follows that chain. No hidden conversion factor enters between rows. Readers can audit each row with the same three operations. Arithmetic transparency is part of the method, not decoration.\n\nScenario pairing is another deliberate choice. Calm wind and shallow mixing arrive together in the night case. That pairing reflects how inversions usually develop. The windy night control then breaks the pairing. Dawn pairs shallow mixing with recovered biology. Delayed mixing breaks that pairing in turn. Controls that break natural pairings identify causal ingredients. They need not be common weather states. Their job is attribution, not forecasting. Frequency of each state is a separate climatological question.\n\nThe procedure follows five explicit steps. First, scenario selection fixes emission, wind, mixing height and openness before any calculation. Second, the same protocol computes airflow, concentration and uptake dose for every scenario. Third, control scenarios compare calm and windy transport under matched biology. Fourth, sensitivity analysis varies one input at a time, then combines adverse changes. Fifth, inclusion criteria for literature required verified references with resolvable identifiers. Exclusion removed sources that could not be verified. This method keeps data, source and analysis separate throughout."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The daytime case sets the baseline. Airflow equals two times ten times fifty. That product is one thousand cubic metres per second. Emission of fifty thousand nanograms per second gives fifty nanograms per cubic metre. Two hours at full openness give an uptake dose of one hundred. The dose reaches one third of the declared threshold. Daytime warning at five metres is therefore weak in this composite. Stronger emission or closer spacing would be needed.\n\nThe breezy afternoon case is weaker still. Wind of four metres per second meets an eighty-metre mixing height. Airflow rises to three thousand two hundred cubic metres per second. Concentration falls to about fifteen point six nanograms per cubic metre. The two-hour uptake dose is about thirty-one units. That is roughly one tenth of the threshold. Afternoon turbulence is an efficient eraser. A receiver relying on afternoon plumes would need a very sensitive nose.\n\nThe calm night case transforms concentration. Airflow equals half a metre per second times ten times five. That product is only twenty-five cubic metres per second. Night emission of fifteen thousand nanograms per second gives six hundred nanograms per cubic metre. Concentration is twelve times the daytime value. A concentration-only report would call the night a triumph. The uptake ledger tells a different story. Openness of two tenths over two hours gives two hundred forty units.\n\nTwo hundred forty units fall short of the three hundred threshold. The night advantage in uptake is only two point four times the daytime dose. Trapping helped, but biology taxed the gain twice. Emission fell to thirty percent before transport began. Receiver openness fell to twenty percent during reception. Multiplying those penalties explains the result. Twelvefold concentration became a modest dose advantage. Popular claims that still air must help neighbours skip both penalties.\n\nThe windy night control isolates the inversion contribution. Wind rises to two metres per second and mixing to twenty metres. Airflow becomes four hundred cubic metres per second. Concentration falls to thirty-seven point five nanograms per cubic metre. Uptake dose over two hours is only fifteen units. Calm trapping therefore multiplies night uptake by sixteen. The inversion effect is real inside the model. It is simply not large enough, alone, to cross the threshold.\n\nThe dawn case combines the favourable halves of day and night. Emission has recovered to fifty thousand nanograms per second. Openness has recovered to eight tenths. Yet mixing remains shallow at eight metres. Wind remains light at eight tenths of a metre per second. Airflow is sixty-four cubic metres per second. Concentration reaches about seven hundred eighty-one nanograms per cubic metre. One hour gives an uptake dose of six hundred twenty-five units.\n\nSix hundred twenty-five units exceed the threshold by more than twofold. The dawn dose also exceeds the two-hour night dose by about two point six times. Half the exposure time produced the larger effective dose. That result identifies the true audit target. Experiments should sample the sunrise transition, not only midnight. A study that averages the whole night may dilute the decisive hour. A study that starts after mixing deepens may miss it entirely.\n\nThe delayed-mixing dawn control tests that interpretation. Wind rises to two metres per second and mixing to thirty metres. Airflow becomes six hundred cubic metres per second. Concentration falls to about eighty-three nanograms per cubic metre. One hour at eight tenths openness gives about sixty-seven units. Dawn biology alone does not pass the threshold. Shallow trapped air alone at night does not pass either. The conjunction of both is what passes.\n\nSensitivity analysis asks how fragile the dawn result is. Halving dawn emission gives a dose of about three hundred thirteen units. That still passes, but barely. Doubling mixing height to sixteen metres gives the same dose. Halving openness to four tenths also gives about three hundred thirteen. Each single adverse change leaves the conclusion standing. The margin, however, shrinks from twofold to almost nothing. Dawn priming is plausible, not guaranteed.\n\nCombined adverse changes break the dawn case. Halved emission, halved openness, doubled mixing height and doubled wind act together. Airflow rises to two hundred fifty-six cubic metres per second. Concentration falls to about ninety-eight nanograms per cubic metre. Uptake dose falls to about thirty-nine units. That is far below threshold. Real dawns vary in cloud cover, wind and herbivore activity. Some dawns will deliver the warning. Others will erase it before reception.\n\nThreshold choice also changes verdicts. At a threshold of one hundred fifty units, the night case passes. Daytime still fails at one hundred units. At a threshold of six hundred units, dawn passes barely with six hundred twenty-five. Night fails by a wide margin. The ranking of scenarios never changes. Dawn leads, calm night follows, daytime trails. Threshold uncertainty affects labels, not ordering. Ordering is the robust result of this audit.\n\nDistance would change the ledger through plume widening. The present box fixes plume width at ten metres. A receiver twenty metres away would meet a wider, more diluted plume. Travel time would also allow more oxidation. Holopainen and Blande warned that reactive volatiles can live only minutes [8]. At five metres, that warning barely binds. At fifty metres, it binds strongly. Night trapping cannot repeal chemistry over long paths. It can only slow dilution while reactions proceed.\n\nReceiver leaf age could shift every dose downward. Wang and colleagues found sensing concentrated in immature maize leaves [11]. A mature tree crown may sense through a small leaf fraction. The openness factor would then fall in every scenario. Dawn would retain its relative advantage. Its absolute dose might drop below threshold. Young flushing crowns are the best candidates for volatile eavesdropping. Old crowns may rely more on internal vascular signals. That prediction is testable without new theory.\n\nEmitter behaviour could also shift the ledger. Many herbivores feed more at particular hours. Emission may peak when feeding peaks, not at dawn. If emission stays at night levels through sunrise, dawn dose falls. Thirty percent emission at dawn gives about one hundred eighty-eight units. That fails the threshold. The dawn advantage needs emission recovery. Measuring emission across the night-to-dawn transition is therefore essential. Assuming constant emission hides the decisive variable.\n\nNatural enemies complicate the value of the signal. Volatiles that prime neighbours may also attract predators and parasitoids. Heil and Silva Bueno linked receiver nectar secretion to predatory arthropods [4]. A primed neighbour may gain protection before direct defences rise. The emitter may gain if enemies reduce herbivore pressure locally. Heil and Karban discussed such indirect benefits [7]. Dose thresholds for enemy attraction may differ from priming thresholds. One plume can pass one threshold and fail another.\n\nFalse alarms carry costs that the ledger does not price. Frost and colleagues framed priming as preparation for a probable attack [5]. A neighbour primed every calm night may waste resources. Readiness that decays quickly limits that waste. Readiness that persists may distort growth. The meta-analysis found weaker field effects than laboratory effects [10]. Part of that gap may reflect dose. Part may reflect selection against overreacting receivers. Both explanations point to conditional, modest responses.\n\nCampos and colleagues urged caution after twenty-five years of debate [6]. Their caution maps cleanly onto the present result. The mechanism is real, but the effective window is narrow. Night trapping helps concentration more than uptake. Dawn alignment helps uptake most. Wind, mixing, emission recovery and leaf age must coincide. A slogan about trees warning each other omits every condition. The audit replaces the slogan with a checklist. Each item on the checklist can be measured.\n\nA field test follows directly from the ledger. Measure emission from attacked trees across night and dawn. Measure mixing height and wind at crown level. Measure receiver openness through stomatal conductance. Sample young and mature receiver leaves separately. Assay priming by later challenge, following Engelberth and colleagues [3]. Compare calm dawns with windy dawns at matched distances. The model predicts a dawn peak in priming. It also predicts weak midnight priming despite high concentration.\n\nSeveral outcomes would falsify the audit. Strong midnight priming with closed stomata would challenge the uptake factor. Equal priming on windy and calm dawns would challenge trapping. Priming independent of leaf age would challenge the sensing factor. Arimura and colleagues showed gene activation by specific terpenoids [2]. Compound-specific sensing may bypass bulk uptake limits. A receiver might detect one potent molecule at very low dose. Bulk dose would then be the wrong currency.\n\nThat possibility defines the limit of box-model auditing. The ledger treats the plume as one averaged substance. Real blends contain compounds with different potency and lifetime. Green leaf volatiles act quickly and fade quickly. Terpenoids may persist and signal herbivore identity. Blande and colleagues showed ozone degrading the signal in transit [9]. Night preservation of one potent compound could matter disproportionately. The audit therefore ranks scenarios, not species. Species-level claims need compound-level measurement.\n\nHerbivore identity could reorder the scenarios. Nocturnal caterpillars may feed hardest before dawn. Their feeding could sustain emission through the sunrise window. Diurnal herbivores may start feeding after mixing deepens. Their emission peak would miss the trapped-air window. The same forest could therefore show opposite results for two pests. Frost and colleagues emphasised cue reliability for priming value [5]. Reliability includes the herbivore schedule. A warning system tuned to one attacker may fail against another. Species lists alone cannot predict signalling success.\n\nBackground volatile noise adds a further filter. Undamaged vegetation emits its own compounds continuously. Receivers must detect herbivore-induced blends against that background. Karban, Yang and Edwards found weaker effects in field settings [10]. Background variation is one plausible reason. Night trapping concentrates background compounds as well as signal. Signal-to-noise ratio may improve less than concentration. Dawn emission of specific induced compounds could improve the ratio. Blend composition, not total mass, may carry the information. The ledger cannot resolve that distinction.\n\nRain and dew could remove volatiles from night air. Wet leaf surfaces absorb soluble compounds. Dew formation peaks under the same clear, calm conditions as inversions. The conditions that trap the plume also wet the receiver. Absorption into surface water might help or hinder sensing. It could concentrate compounds at the leaf surface. It could also sequester them away from sensing tissue. Campos and colleagues noted how few systems had been tested [6]. Wet-canopy reception remains one of the untested corners.\n\nForest edges and gaps create their own microclimates. Cold air drains into hollows and pools there overnight. Trees in hollows experience stronger, longer inversions. Ridge trees experience drainage outflow and earlier mixing. Heil and Karban discussed kin cues among possible explanations [7]. Related trees often cluster in the same hollow. Shared microclimate and shared ancestry would then coincide. Apparent kin effects could partly reflect shared dawn air. Field designs should record topography alongside relatedness. Otherwise mechanism and ancestry remain confounded.\n\nManagement implications should stay modest until field doses are measured. Growers might one day time volatile dispensers for dawn release. Wang and colleagues identified young leaves as prime sensors [11]. Dispensers aimed at flushing growth could exploit that sensitivity. Calm dawn application would mimic the natural window. Windy application would waste compound and money. Yet crop canopies differ from tree crowns in height and density. Extrapolation needs trials, not enthusiasm. The ledger suggests when to test, not what to sell."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a specific claim about night air. The claim held that inversion trapping helps a tree warn its neighbours. Concentration supports the claim strongly. Effective uptake supports it only weakly. Lower night emission and lower receiver openness consume most of the trapping gain. The calm night dose reaches two hundred forty units. That remains below the declared three hundred threshold. Midnight stillness alone is not enough in this composite.\n\nDawn emerges as the decisive window. Emission and openness recover while trapped air persists. The one-hour dawn dose reaches six hundred twenty-five units. It passes the threshold and beats every other scenario. Delayed mixing destroys that advantage. Combined adverse changes also destroy it. The dawn effect is therefore conditional, not automatic. Its conditions are explicit and measurable.\n\nThe literature supports the mechanism behind the ledger. Shared-air seedlings changed chemistry in early experiments [1]. Defence genes responded to herbivore-induced volatiles in lima bean [2]. Priming strengthened later responses in maize [3]. Field receivers responded under natural conditions [4]. Meta-analysis found a general resistance increase with damaged neighbours [10]. None of those results guarantees an effective dose on a given night. Dose remains the missing middle term.\n\nFuture work should measure the sunrise transition directly. Emission, mixing height, wind and stomatal conductance belong in one dataset. Young and mature receiver leaves should be assayed separately [11]. Priming should be tested by later challenge, not only by immediate chemistry. Waterman and colleagues showed that response timing is clocked [12]. Sampling design must respect that clock. A well-timed field study could confirm or refute the dawn peak.\n\nThe conclusion is a narrower, stronger statement. Trees can exchange chemical information through air. Night inversions concentrate that information near crowns. Receivers, however, absorb it poorly in darkness. Dawn aligns concentrated air with reopened receivers. That alignment, when wind and mixing cooperate, delivers the effective dose. The warning is real, local and timed. It is not a conversation carried on all night.\n\nFor teaching, the audit offers a reusable template. State the slogan in its strongest popular form. Split it into concentration, exposure and uptake. Declare every input before calculating. Test controls that remove one ingredient at a time. Report which ingredient actually carries the result. That template transfers to many ecological claims. It also respects the evidence instead of dismissing it. The mechanism survived the audit in narrowed form. Narrowing is progress, not debunking.\n\nThe final verdict can be stated in one sentence. A calm night concentrates the chemical warning, but the neighbour hears it best at dawn. That sentence keeps the wonder and adds the timing. It invites measurement rather than belief. It also predicts where to look next. Sunrise, young leaves and shallow trapped air define the search. If priming peaks there, the ledger earns its keep. If it does not, the ledger shows which assumption to revise first.\n\nOne limitation deserves repetition in plain terms. Every composite number here is invented and declared. The ranking of scenarios is the result, not the exact doses. Real thresholds, emissions and openness values will differ by species. Measuring them may move the threshold crossing to another hour. It is unlikely to restore the simple slogan. Concentration, uptake and timing will still need separate accounting. That accounting is the contribution of this audit.\n\nThe novel contribution of this article is the separation of concentration from uptake. That new framework extends earlier dose discussions by adding receiver openness and dawn timing. It fills the gap between laboratory priming evidence and canopy-scale transport. Future field studies can adopt the same ledger with measured inputs."
+    }
+  ],
+  "slug": "night-inversion-volatile-trapping-neighbour-priming-dose-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite dose ledger for two neighbouring trees five metres apart, plume width ten metres, priming threshold three hundred openness-weighted units. Day, afternoon and night windows last two hours; dawn windows last one hour. Teaching calculations only, not measurements of any real tree, species or forest.",
+      "rows": [
+        [
+          "Scenario",
+          "Emission (ng/s)",
+          "Wind (m/s)",
+          "Mixing height (m)",
+          "Airflow (m3/s)",
+          "Concentration (ng/m3)",
+          "Openness",
+          "Uptake dose"
+        ],
+        [
+          "Daytime",
+          "50000",
+          "2",
+          "50",
+          "1000",
+          "50",
+          "1.0",
+          "100"
+        ],
+        [
+          "Breezy afternoon",
+          "50000",
+          "4",
+          "80",
+          "3200",
+          "15.6",
+          "1.0",
+          "31.2"
+        ],
+        [
+          "Calm night inversion",
+          "15000",
+          "0.5",
+          "5",
+          "25",
+          "600",
+          "0.2",
+          "240"
+        ],
+        [
+          "Windy night control",
+          "15000",
+          "2",
+          "20",
+          "400",
+          "37.5",
+          "0.2",
+          "15"
+        ],
+        [
+          "Dawn trapped air",
+          "50000",
+          "0.8",
+          "8",
+          "64",
+          "781.25",
+          "0.8",
+          "625"
+        ],
+        [
+          "Dawn delayed mixing",
+          "50000",
+          "2",
+          "30",
+          "600",
+          "83.3",
+          "0.8",
+          "66.7"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity cases for the one-hour dawn window against the three hundred unit threshold, plus threshold variants for the calm night and dawn doses. Each adverse change is applied singly unless the combined row states otherwise. Teaching calculations only.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Concentration (ng/m3)",
+          "Openness",
+          "Uptake dose",
+          "Verdict at threshold 300"
+        ],
+        [
+          "Dawn base case",
+          "781.25",
+          "0.8",
+          "625",
+          "Passes"
+        ],
+        [
+          "Dawn emission halved",
+          "390.6",
+          "0.8",
+          "312.5",
+          "Passes barely"
+        ],
+        [
+          "Dawn mixing height doubled",
+          "390.6",
+          "0.8",
+          "312.5",
+          "Passes barely"
+        ],
+        [
+          "Dawn openness halved",
+          "781.25",
+          "0.4",
+          "312.5",
+          "Passes barely"
+        ],
+        [
+          "Dawn combined adverse changes",
+          "97.7",
+          "0.4",
+          "39.1",
+          "Fails"
+        ],
+        [
+          "Calm night at threshold 150",
+          "600",
+          "0.2",
+          "240 over two hours",
+          "Passes"
+        ],
+        [
+          "Dawn base at threshold 600",
+          "781.25",
+          "0.8",
+          "625",
+          "Passes barely"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Trapped at Midnight, Heard at Dawn: Night Inversion and Volatile Priming Between Neighbouring Trees"
+}

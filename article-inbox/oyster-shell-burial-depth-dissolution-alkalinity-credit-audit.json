@@ -1,0 +1,255 @@
+{
+  "abstract": "The objective of this article is to audit a simple claim about oyster shells accumulating calcium on a bay bottom. The method is a theoretical ledger for a declared invented composite of 1,000 kilograms of dry shell containing 900 kilograms of calcium carbonate. Three burial positions are compared over ten years, using stated annual dissolution fractions for exposed, shallow and deep shell. The results show that exposed shell keeps only 96.6 kilograms of carbonate after a decade, while deep shell keeps 735.4 kilograms. Dissolved carbonate reaches 803.4 kilograms at the surface but only 164.6 kilograms in the deep position. Alkalinity released therefore falls from about 16,067 equivalents to about 3,293 equivalents as burial deepens. The conclusion is that burial depth trades storage against alkalinity release, so the same kilogram cannot earn both credits in full. A defensible oyster shell claim must state depth, time horizon, dissolution fraction and the fate assigned to every kilogram. Counting buried carbonate and dissolved alkalinity from one unchanged stock double counts the bay bottom reserve.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real bay, reef, oyster population or shell layer.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Remaining carbonate after t years = 900 x (1 - annual dissolution fraction)^t kilograms",
+    "Dissolved carbonate = 900 - remaining carbonate, in kilograms",
+    "Alkalinity equivalents = dissolved carbonate in kilograms x 10 moles per kilogram x 2 equivalents per mole",
+    "Exposed case: 900 x 0.80^10 = 96.6 kilograms remaining; 900 - 96.6 = 803.4 kilograms dissolved",
+    "Deep case: 900 x 0.98^10 = 735.4 kilograms remaining; 900 - 735.4 = 164.6 kilograms dissolved",
+    "Deep alkalinity: 164.6 x 10 x 2 = 3292 equivalents, rounded to 3293 from unrounded mass",
+    "Mass check: remaining carbonate + dissolved carbonate = 900 kilograms at every endpoint",
+    "Double-count excess = 735.4 stored + 900 dissolved - 900 initial = 735.4 kilograms"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "oyster shell",
+    "burial depth",
+    "calcium carbonate dissolution",
+    "alkalinity credit",
+    "shell budget",
+    "bay bottom"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:59:06Z",
+  "references": [
+    {
+      "authors": "Silva, Denyo; Debacher, Nito Angelo; Castilhos Junior, Armando Borges de; Rohers, Fabio",
+      "database": "scielo",
+      "source": "Química Nova",
+      "source_site": "scielo.br",
+      "title": "Physical chemistry and micro structural characterization of shells of bivalve mollusks from sea farmer around the Santa Catarina island",
+      "url": "https://www.scielo.br/j/qn/a/9d7nsFchbjprQxCDCW3WyHc/?lang=pt",
+      "year": 2010
+    },
+    {
+      "authors": "Waldbusser, George G.; Steenson, Ryan A.; Green, Mark A.",
+      "database": "bioone",
+      "source": "Journal of Shellfish Research",
+      "source_site": "bioone.org",
+      "title": "Oyster shell dissolution rates in estuarine waters: effects of pH and shell legacy",
+      "url": "https://doi.org/10.2983/035.030.0308",
+      "year": 2011
+    },
+    {
+      "authors": "Waldbusser, George G.; Powell, Eric N.; Mann, Roger",
+      "database": "wiley",
+      "source": "Ecology",
+      "source_site": "esajournals.onlinelibrary.wiley.com",
+      "title": "Ecosystem effects of shell aggregations and cycling in coastal waters: an example of Chesapeake Bay oyster reefs",
+      "url": "https://doi.org/10.1890/12-1179.1",
+      "year": 2013
+    },
+    {
+      "authors": "Powell, Eric N.; Kraeuter, John N.; Ashton-Alcox, Kathryn A.",
+      "database": "elsevier",
+      "source": "Estuarine, Coastal and Shelf Science",
+      "source_site": "sciencedirect.com",
+      "title": "How long does oyster shell last on an oyster reef?",
+      "url": "https://doi.org/10.1016/j.ecss.2006.05.014",
+      "year": 2006
+    },
+    {
+      "authors": "Powell, Eric N.; Klinck, John M.; Ashton-Alcox, Kathryn; Hofmann, Eileen E.; Morson, Jason",
+      "database": "yale elischolar",
+      "source": "Journal of Marine Research",
+      "source_site": "elischolar.library.yale.edu",
+      "title": "The rise and fall of Crassostrea virginica oyster reefs: the role of disease and fishing in their demise and a vignette on their management",
+      "url": "https://elischolar.library.yale.edu/journal_of_marine_research/350/",
+      "year": 2012
+    },
+    {
+      "authors": "Powell, Eric N.; Klinck, John M.",
+      "database": "bioone",
+      "source": "Journal of Shellfish Research",
+      "source_site": "digitalcommons.odu.edu",
+      "title": "Is oyster shell a sustainable estuarine resource?",
+      "url": "https://doi.org/10.2983/0730-8000(2007)26[181:iosase]2.0.co;2",
+      "year": 2007
+    },
+    {
+      "authors": "Mann, Roger; Southworth, Melissa; Wesson, James; Thomas, John; Tarnowski, Mitchell; Homer, Mark",
+      "database": "bioone",
+      "source": "Journal of Shellfish Research",
+      "source_site": "bioone.org",
+      "title": "Oyster shell production and loss in the Chesapeake Bay",
+      "url": "https://doi.org/10.2983/035.040.0302",
+      "year": 2022
+    },
+    {
+      "authors": "Fodrie, F. Joel; Rodriguez, Antonio B.; Gittman, Rachel K.; Grabowski, Jonathan H.; Lindquist, Niels L.; Peterson, Charles H.; Piehler, Michael F.; Ridge, Justin T.",
+      "database": "pubmed central",
+      "source": "Proceedings of the Royal Society B",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "title": "Oyster reefs as carbon sources and sinks",
+      "url": "https://doi.org/10.1098/rspb.2017.0891",
+      "year": 2017
+    },
+    {
+      "authors": "Cai, Wei-Jun; Huang, Wei-Jen; Luther, George W. III; Pierrot, Denis; Li, Ming; Testa, Jeremy; Xue, Ming; Joesoef, Andrew; Mann, Roger; Brodeur, Jean; Xu, Yuan-Yuan; Chen, Baoshan; Hussain, Najid; Waldbusser, George G.; Cornwell, Jeffrey; Kemp, W. Michael",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "Redox reactions and weak buffering capacity lead to acidification in the Chesapeake Bay",
+      "url": "https://doi.org/10.1038/s41467-017-00417-7",
+      "year": 2017
+    },
+    {
+      "authors": "Chambers, Lisa G.; Gaspar, Stephanie A.; Pilato, Christian J.; Steinmuller, Havalend E.; McCarthy, Kevin J.",
+      "database": "springer",
+      "source": "Estuaries and Coasts",
+      "source_site": "link.springer.com",
+      "title": "How well do restored intertidal oyster reefs support key biogeochemical properties in a coastal lagoon?",
+      "url": "https://doi.org/10.1007/s12237-017-0311-5",
+      "year": 2018
+    },
+    {
+      "authors": "Kimbro, David L.; Stallings, Christopher D.; White, James W.",
+      "database": "wiley",
+      "source": "Restoration Ecology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Diminishing returns in habitat restoration by adding biogenic materials: a test using estuarine oysters and recycled oyster shell",
+      "url": "https://doi.org/10.1111/rec.13227",
+      "year": 2020
+    },
+    {
+      "authors": "Miller, Cale A.; Pernet, Fabrice",
+      "database": "iop publishing",
+      "source": "Environmental Research Communications",
+      "source_site": "iopscience.iop.org",
+      "title": "The alkalinity generation potential of olivine and oyster shell for laboratory experiments: testing the effects of ocean alkalinity enhancement",
+      "url": "https://doi.org/10.1088/2515-7620/adf0cd",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An oyster shell resting on a bay bottom looks like a permanent mineral deposit. Its pale valves suggest that calcium taken from the water has been locked away for good. That visual impression hides a fork in the fate of every shell fragment. A fragment may remain buried as solid calcium carbonate within the sediment. Another fragment may dissolve and return calcium and alkalinity to the surrounding water. Both outcomes are real, yet they compete for exactly the same material. The problem addressed here is the habit of praising both outcomes as if one stock delivered each benefit completely. This article asks how burial depth changes the balance between storage and dissolution over a stated decade.\n\nShell composition gives the question a firm material starting point. Analyses of farmed oyster shells from the Santa Catarina coast found calcite as the crystalline form in oyster shell. Calcium represented roughly one third of shell mass in those samples [1]. Such measurements remind readers that a shell is not pure carbonate from edge to edge. Organic matrix, pores, adhering sediment and minor elements also occupy part of the dry mass. Any ledger that begins with shell tonnage must therefore declare its carbonate fraction openly. Without that declaration, a tonne of shell can quietly become a tonne of calcium carbonate. The invented composite used later avoids that silent upgrade by stating both masses separately.\n\nDissolution is equally concrete once shell meets estuarine water. Laboratory work with eastern oyster shell showed faster mass loss at lower pH values. Fresh shell dissolved more rapidly than weathered or dredged shell in that experiment [2]. Even comparatively favourable water did not reduce mass loss to absolute zero. Those findings weaken any picture of exposed shell as an inert stone pavement. Exposure brings contact with undersaturated water, boring organisms, abrasion and repeated wetting by pore water. Burial can reduce several of those contacts, although burial does not erase chemistry. Depth thus becomes an accounting variable rather than a decorative detail in a restoration claim.\n\nAt reef scale, shell aggregations join population dynamics to inorganic carbon cycling. Healthy long-lived oysters add large shells when they die, while losses remove shell from the exposed pool. The balance between burial and metabolic acid production helps decide whether alkalinity is regenerated or carbonate stays stored [3]. That sentence contains the central tension examined in this audit. Acid production can dissolve shell and generate alkalinity near the reef surface. Rapid burial can instead isolate shell from the most corrosive zone. Neither pathway should be credited without naming the conditions that favour it. A bay bottom claim lacking depth and duration is therefore incomplete in a measurable way.\n\nThe objective is not to estimate the fate of shell in any named estuary. No field site, species population or restoration project is measured in this theoretical article. Instead, a transparent composite isolates one logical error that can appear in many settings. The error is double counting a single carbonate stock as fully buried and fully dissolved. A novel contribution is the explicit depth ledger that forces each kilogram into one fate at a time. This new framework also converts dissolved carbonate into alkalinity equivalents with checkable arithmetic. Readers can replace the assumed fractions and repeat every calculation by hand. The audit succeeds if its accounting rule survives even when its illustrative numbers are changed.\n\nThree questions organise the argument that follows. First, how much carbonate remains after ten years at three invented burial positions? Second, how much alkalinity accompanies the carbonate that disappears through dissolution? Third, how large is the overstatement when storage and alkalinity credits are both claimed from the initial stock? These questions keep the discussion tied to mass conservation rather than slogans. They also separate a stock, measured in kilograms at one moment, from a flux over time. Confusing stocks with fluxes is a recurring source of inflated environmental claims. The sections below define the shell budget, state the method, then test the ledger against sensitivity cases.\n\nA familiar shoreline scene can make the accounting error feel harmless. Broken valves accumulate along a mudflat, half buried after the last tide. A visitor sees calcium-rich material returning to the bay and calls the pile a natural buffer. Another observer sees the same pile as long-term mineral storage beneath the sediment. Both descriptions may fit different fragments, depths or moments in time. They cannot both describe the complete fate of every fragment at one endpoint. The audit therefore begins with a modest discipline: follow the mass. Shell composition [1], dissolution behaviour [2] and reef-scale alkalinity cycling [3] each constrain one part of that journey. Together they show why a photograph of shell cover is not a carbon or alkalinity ledger."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A shell budget begins with additions and losses rather than with a static pile. Living oysters precipitate carbonate, die, and contribute valves to the reef framework. Harvest removes shell, while fragmentation converts whole valves into smaller and more reactive pieces. Dissolution, bioerosion and burial then redistribute or destroy the remaining carbonate. Powell and colleagues reconstructed such additions and losses on Delaware Bay oyster beds [4]. Their estimates gave shell half-lives ranging from about two years to about ten years. Intermediate salinities produced the shortest half-lives in that reconstruction. A decade is therefore long enough for exposed shell losses to become substantial.\n\nThe taphonomically active zone names the layer where destruction proceeds most readily. Shell within that zone faces oxygenated water, borers, grazers, currents and physical breakage. Below it, burial can protect shell inside the reef framework or surrounding sediment. Models of eastern oyster reefs treat the thickness and carbonate content of this zone as key parameters [5]. The physical distinction matters more than the label attached to any single layer. Exposed shell participates in surface exchange, whereas deeply buried shell is partly withdrawn from exchange. That withdrawal is precisely why storage and alkalinity release pull in opposite directions.\n\nWhether shell can sustain itself as a renewable habitat material is another budget question. Powell and Klinck modelled oyster abundance together with surficial shell quantity [6]. Their simulations found steady shell contents under some recruitment and mortality combinations. Fishing, however, tended to undermine the shell resource over the long term. The lesson for this audit is that shell supply cannot be assumed endless. If a project dissolves shell for alkalinity, replacement shell must come from growth, recycling or import. If a project buries shell for storage, that shell is unavailable as exposed settlement substrate. Every allocation carries an opportunity cost for reef habitat.\n\nRecent Chesapeake Bay accounting reinforces the speed of shell turnover. Mann and coauthors estimated shell standing stock, production and loss across Virginia and Maryland waters [7]. Individual longevity in fished populations was commonly five years or less. Shell productivity peaked early in the life of a year class. Turnover of the exposed shell pool reached at least thirty percent per year in their account. Reef accretion generally lagged behind sedimentation combined with relative sea level rise. Such numbers caution against treating one shell placement as a permanent reef foundation. They also show why the time horizon must accompany any storage percentage.\n\nCarbonate chemistry explains why dissolution and alkalinity belong in one equation. Solid calcium carbonate reacts with dissolved carbon dioxide and water to form calcium ions and bicarbonate. Each mole of carbonate dissolved can contribute two equivalents of total alkalinity. Precipitation runs the accounting in reverse by removing alkalinity from the water. Waldbusser, Powell and Mann placed this exchange inside the wider Chesapeake Bay alkalinity budget [3]. Their work linked dense filter-feeding populations, organic waste production and carbonate precipitation. Metabolic acids near the bottom can then dissolve part of the accumulated shell. The reef is therefore both a carbonate factory and a slow alkaline reservoir.\n\nWater chemistry decides how quickly that reservoir is tapped. Waldbusser, Steenson and Green exposed intact eastern oyster shells to four pH treatments [2]. Lower pH increased dissolution, and shell legacy changed the rate as well. Fresh shell lost mass fastest, followed by weathered and then dredged material. This ordering matters because newly dead shell is not chemically identical to old buried shell. Surface coatings, organic content and prior leaching alter reactive surface area. A single dissolution fraction for every shell age is thus a simplification. The composite below declares that simplification instead of disguising it as a measurement.\n\nCarbon accounting adds a further distinction between organic and inorganic burial. Fodrie and colleagues compared experimental and natural eastern oyster reefs in North Carolina [8]. Some reef settings behaved as net carbon sources because carbonate deposition dominated the balance. Other settings functioned as sinks when organic-rich sediment burial prevailed. Shell formation itself releases carbon dioxide through the carbonate equilibrium. Consequently, burying shell carbonate is not automatically equivalent to removing atmospheric carbon. This article therefore speaks of carbonate storage, not of a proven climate credit. That narrower language prevents the ledger from claiming more than its equations support.\n\nEstuarine acidification can arise from processes inside the bay as well as from the atmosphere. Cai and colleagues showed how hydrogen sulfide oxidation creates a pH minimum in Chesapeake Bay [9]. Respiration and redox reactions weakened buffering capacity and promoted carbonate mineral dissolution. A shell layer near an oxic and anoxic boundary may meet especially corrosive water. Deeper burial below that boundary could reduce contact with the acid-generating zone. Yet pore water can remain acidic where organic matter decomposes within sediment. Depth alone is not a guarantee of preservation in every muddy bottom. The audit treats depth as a proxy for reduced exchange, subject to local verification.\n\nBiogeochemical measurements in restored reefs show that sediments change quickly after shell placement. Chambers and coauthors found several sediment properties rising within one year of restoration [10]. Carbon, nitrogen, phosphorus and enzyme activity differed between dead and restored reefs. Those results warn against imagining buried shell inside an chemically silent box. Microbes colonise surfaces, decompose organic matter and modify pore-water acidity. Burial may slow dissolution while stimulating other nutrient transformations. A complete environmental claim would need those coupled effects measured together. Here they define the boundary of the simplified carbonate ledger.\n\nMineral form adds another layer to the fate of buried shell. Oyster shell carbonate is commonly calcite, while some other bivalves build aragonitic layers [1]. Calcite and aragonite share the same chemical formula but differ in crystal structure and solubility. Magnesium substitution, organic inclusions and microboring can further change reactive behaviour. Two shells with equal carbonate mass may therefore dissolve at different rates. Grain size matters as well because fragmentation multiplies the surface exposed to pore water. A whole valve buried intact presents less reactive area than the same mass crushed into sand-sized pieces. Restoration projects that crush shell for placement should not borrow dissolution rates from intact reef shell. Conversely, intact shell should not claim the rapid alkalinity delivery promised by fine powder. Material form belongs in the audit beside depth, age and saturation state.\n\nThe distinction between a stock and a flux also runs through shell budget theory. Standing stock describes how much shell is present when a survey occurs. Production and loss rates describe how quickly that stock is renewed or depleted [7]. A large stock with rapid turnover may deliver substantial dissolution each year. A smaller stock isolated by burial may change very slowly. Reporting only the stock hides the speed at which benefits or losses arrive. Reporting only an annual flux hides how long the reserve can sustain it. The composite reports both because its endpoint remainder and dissolved total are linked. That linkage is the minimum grammar of a credible shell claim."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite, not a field measurement or a meta-analysis. It begins with 1,000 kilograms of dry oyster shell placed on a hypothetical bay bottom. Exactly 900 kilograms of that mass are assumed to be calcium carbonate. The remaining 100 kilograms represent organic matrix, other minerals, pores and adhering material. This round composition was chosen for transparent arithmetic rather than as a universal shell assay. Silva and colleagues reported calcium near one third of farmed shell mass [1]. Pure calcium carbonate contains about forty percent calcium by mass. A ninety percent carbonate shell would therefore contain about thirty-six percent calcium, close to that reported range.\n\nThree burial positions receive the same initial carbonate stock. Exposed shell lies at the sediment surface inside the taphonomically active zone. Shallow shell rests five centimetres below the surface, still within active exchange. Deep shell rests thirty centimetres below the surface, largely isolated from bottom water. These depths are labels for three exchange regimes, not surveyed layers from a real core. Annual dissolution fractions are set at twenty, eight and two percent respectively. Each fraction applies to the carbonate remaining at the start of that year. Compounding therefore slows absolute loss as the stock shrinks.\n\nThe selection criteria for assumptions were simplicity, separation and falsifiability. Simplicity means a reader needs only multiplication, subtraction and one molar conversion. Separation means buried carbonate and dissolved carbonate are never added as independent stocks. Falsifiability means each assumption can be replaced by a measured local value. The protocol compares positions after one, five and ten years of identical starting mass. It excludes new shell production, harvest, storms, dredging and lateral transport. Those exclusions are deliberate because the target is the double-counting error itself. Adding every reef process at once would hide the arithmetic mistake under ecological complexity.\n\nMolar conversion uses a rounded molar mass of 100 grams per mole for calcium carbonate. One kilogram therefore contains ten moles of carbonate in this teaching ledger. Complete dissolution of that kilogram yields twenty equivalents of alkalinity. The factor follows from two bicarbonate ions formed per carbonate unit dissolved. No claim is made that all alkalinity remains in the bay or reaches the open ocean. Export, precipitation and mixing would redistribute the signal after release. The ledger counts alkalinity generated at the shell surface during the decade. That boundary is stated so later transport losses are not silently ignored.\n\nRestoration literature supplies context for why shell placement depth and volume deserve scrutiny. Kimbro, Stallings and White manipulated recycled shell volume on an Apalachicola Bay reef [11]. Moderate shell addition performed about as well as a higher volume for several outcomes. Their experiment concerned habitat structure, predation and recruitment rather than carbonate credits. Still, it shows that more shell does not automatically mean proportionally more benefit. Placement geometry can matter as much as total tonnage in restoration design. The present audit extends that caution from habitat volume to burial position. Equal masses can produce unequal fates when their contact with water differs.\n\nRecent alkalinity research also separates potential from realised dissolution. Miller and Pernet modelled alkalinity generation from olivine and crushed oyster shell [12]. Crushed shell reached high alkalinity only under strongly undersaturated laboratory conditions. Grinding increases surface area far beyond that of intact valves on a reef. Their framework therefore supports the distinction between chemical potential and field rate. A shell stock contains a maximum alkalinity potential if every carbonate unit dissolves. Realised alkalinity depends on saturation state, surface area, flow and time. Crediting the maximum potential on day one would confuse capacity with delivery.\n\nThe analysis proceeds in four steps. First, remaining carbonate is calculated by compounding the annual survival fraction for ten years. Second, dissolved carbonate is obtained by subtracting the remainder from 900 kilograms. Third, dissolved mass is converted into alkalinity equivalents. Fourth, an erroneous combined claim is constructed by adding deep storage to full-stock alkalinity. Sensitivity cases then halve or double selected dissolution fractions. This procedure is an audit of internal consistency, not a prediction for a named bay. Its value lies in showing which quantities a credible claim must report.\n\nUncertainty is handled by sensitivity cases rather than by false precision. The base fractions are round teaching values, so their outputs are reported to one decimal place only for checking. That decimal does not imply that a real bay could be predicted so neatly. Halving and doubling selected rates shows how strongly the endpoint depends on exchange conditions. It also prevents the conclusion from resting on one fortunate parameter choice. If measured rates later replace the invented fractions, the same equations remain usable. Only the inputs change, while the mass-balance rule stays intact. This separation between durable accounting and provisional parameters is central to the design.\n\nThe audit also excludes alkalinity generated by other sediment reactions. Sulfate reduction, iron cycling and nutrient burial can all modify pore-water alkalinity. Those processes may add to or subtract from the shell signal in a real estuary. Including them without measurements would blur the specific claim being tested. The ledger therefore credits only carbonate that leaves the declared shell stock. Any additional alkalinity would need its own source term and evidence. Likewise, carbonate precipitated elsewhere is not subtracted from shell dissolution here. A full bay budget would need that term, but the double-counting test does not.\n\nRounding is kept visible throughout the calculations. Intermediate masses are carried unrounded, then displayed to one decimal place in tables. Alkalinity equivalents are rounded to whole numbers because fractional equivalents would imply spurious precision. Small differences between hand multiplication and table values therefore come from rounding alone. The equations state the unrounded route so any reader can reproduce the displayed totals."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the strong separation of remaining carbonate by burial position. Exposed shell retains 720.0 kilograms after one year and 294.9 kilograms after five years. By year ten only 96.6 kilograms of the original carbonate remain at the surface. Shallow burial retains 828.0 kilograms after one year and 592.7 kilograms after five. Its ten-year remainder is 390.9 kilograms, roughly four times the exposed remainder. Deep burial retains 882.0 kilograms after one year and 813.5 kilograms after five. After ten years the deep position still holds 735.4 kilograms of carbonate. Equal starting masses thus end the decade with very different storage outcomes.\n\nDissolved carbonate shows the mirror image of those remainders. The exposed position dissolves 803.4 kilograms during the decade. Shallow burial dissolves 509.1 kilograms over the same period. Deep burial dissolves only 164.6 kilograms, about one fifth of the exposed amount. These differences arise from compounding, not from any change in initial composition. A high annual fraction acts repeatedly on a shrinking stock. Even so, the surface stock is mostly consumed before the decade ends. The result illustrates why shell half-life language is more informative than a single placement tonnage.\n\nAlkalinity generation follows dissolved mass with a fixed conversion in this ledger. Exposed shell generates about 16,067 equivalents over ten years. Shallow shell generates about 10,181 equivalents during the same interval. Deep shell generates about 3,293 equivalents, despite storing the most carbonate. The ranking for alkalinity is therefore exactly opposite to the ranking for storage. No position wins both contests under the stated fractions. A project must decide which service it is claiming, or else partition the stock explicitly. Partitioning could assign some shell to exposed dissolution and some to deep storage. What it cannot do is assign the same kilogram to both services simultaneously.\n\nThe double-counting error becomes visible when full credits are added together. Suppose a claim reports the deep remainder of 735.4 kilograms as stored carbonate. Suppose the same claim also credits alkalinity from dissolving all 900 kilograms initially present. That alkalinity would equal 18,000 equivalents under the conversion used here. Converting it back gives 900 kilograms of dissolved carbonate. Adding stored and dissolved carbonate then implies 1,635.4 kilograms from a 900 kilogram stock. The excess is 735.4 kilograms, exactly the amount counted twice. This is not a subtle modelling disagreement but a violation of mass conservation.\n\nA subtler error uses the correct dissolved amount but the wrong time boundary. Deep shell dissolves 164.6 kilograms in ten years, leaving 735.4 kilograms stored. Those two quantities sum correctly to the initial 900 kilograms. Trouble begins if the remaining stock is promised as future alkalinity as well. Future dissolution may indeed occur after year ten, but it would reduce later storage. A claim covering fifty years must choose a new endpoint and recalculate both fates. It cannot keep the ten-year storage figure while spending the same carbonate later. Time boundaries are therefore part of the identity of every credit.\n\nSensitivity analysis shows that the qualitative trade-off survives changed fractions. If exposed dissolution is halved to ten percent per year, the remainder rises to 313.8 kilograms. Dissolved carbonate then falls to 586.2 kilograms over the decade. If deep dissolution doubles to four percent per year, only 598.3 kilograms remain. Dissolved carbonate rises to 301.7 kilograms in that harsher deep case. If deep dissolution halves to one percent, the remainder reaches 813.9 kilograms. Each change moves storage and alkalinity in opposite directions. The exact ranking could narrow, but mass conservation still forbids full double credit.\n\nShell legacy could shift a real reef between these illustrative regimes. Fresh shell dissolved faster than weathered or dredged shell in controlled estuarine water [2]. A newly placed layer of fresh recycled shell may therefore behave closer to the exposed case. Old shell already leached and coated may dissolve more slowly at the same depth. Fragment size adds another control because crushed shell exposes far more surface. Miller and Pernet required strong undersaturation for large alkalinity generation from crushed shell [12]. Intact valves on a muddy bottom should not inherit laboratory powder rates without correction. Surface area belongs beside depth in any serious dissolution claim.\n\nBiological activity can either protect or attack buried shell. Boring sponges and polychaetes weaken exposed valves and create new reactive surfaces. Sediment microbes generate carbon dioxide while decomposing organic matter around buried fragments. Restored reef sediments rapidly gain carbon, nutrients and enzyme activity after shell placement [10]. That activity may acidify pore water even where bottom water looks benign. Conversely, anoxic burial can exclude many borers and slow physical breakdown. Powell and colleagues emphasised that shell preservation below the active zone shapes reef accretion [5]. Local pore-water chemistry decides whether depth truly protects a given layer.\n\nHabitat value complicates any attempt to optimise only chemistry. Exposed shell provides settlement substrate for oyster larvae and shelter for small animals. Deep burial removes that surface from the living reef community. Kimbro and colleagues found diminishing returns when shell volume increased beyond a moderate level [11]. Their result suggests that placement should match ecological function rather than maximise tonnage. A dissolution project that buries shell deeply may gain storage but lose habitat. An alkalinity project that exposes shell may gain buffering but shorten substrate life. Management therefore faces a three-way allocation among storage, alkalinity and habitat. The ledger makes that allocation visible instead of hiding it inside one benefit label.\n\nCarbon claims require still more caution than carbonate storage claims. Fodrie and colleagues showed that reef carbon balance depends on landscape setting and sediment type [8]. Carbonate burial can coincide with carbon dioxide release during shell formation. Organic carbon burial may offset that release in some marsh-fringing or subtidal settings. In other settings the reef remains a net carbon source. Consequently, 735.4 kilograms of stored calcium carbonate is not a carbon removal certificate. It contains about 88.2 kilograms of inorganic carbon by simple stoichiometry. Whether that carbon represents atmospheric benefit depends on the full reef and watershed budget.\n\nAcidification context also changes the value of each alkalinity equivalent. Cai and colleagues linked weak buffering and redox acid production to carbonate dissolution in Chesapeake Bay [9]. Alkalinity released beside an acid-generating bottom layer may neutralise local acidity. The same release in well-buffered water may have little ecological effect. Timing matters because seasonal hypoxia can concentrate acid production in summer. A decade total hides whether alkalinity arrived when organisms needed it. Credible claims should therefore report rate and season, not only cumulative equivalents. The composite intentionally exposes that missing information by giving a bare total.\n\nThe audit rule emerging from these cases is short enough for project reporting. State initial shell mass and carbonate fraction before any benefit is calculated. State burial depth, exposed surface condition and time horizon beside the result. Report remaining carbonate and dissolved carbonate so their sum can be checked. Convert only the dissolved portion into alkalinity equivalents. Never add full-stock alkalinity to a positive storage remainder. If future dissolution is claimed, move the endpoint and reduce storage accordingly. These requirements follow from conservation of mass, not from a preferred restoration philosophy.\n\nPartitioning offers a constructive alternative to double counting. A project could place part of its shell where larvae can settle on exposed surfaces. Another part could be buried deeply where storage is the explicit goal. A third part could be crushed or exposed in corrosive water to generate alkalinity. Each portion would carry its own mass, depth, rate and endpoint. The combined report could then claim habitat, storage and alkalinity without overlap. Such partitioning also reveals trade-offs that a single blended benefit would conceal. Managers could compare the cost of moving shell between fates before choosing a design. The arithmetic remains simple because every portion still obeys the same conservation rule.\n\nMonitoring should follow the same partition logic after placement. Surface surveys can map exposed shell cover and recruitment on settlement substrate. Cores can measure how much carbonate remains at each burial depth. Pore-water sampling can test whether alkalinity is actually leaving the shell layer. Repeated measurements would show whether the assumed dissolution fraction was too high or too low. They would also detect storm transport that moves shell between depth categories. Without that follow-up, a project knows only what it placed, not what fate followed. Placement tonnage is an input, whereas storage and alkalinity are outcomes. Crediting outcomes requires evidence that the intended fate occurred.\n\nEquity between present and future benefits deserves explicit mention as well. Dissolving shell now may buffer acidity for organisms alive this season. Burying shell preserves substrate and carbonate for later reef growth. Neither timing is automatically superior in every bay. The choice depends on whether acid stress, habitat loss or sediment instability is the pressing problem. A transparent ledger lets communities debate that choice with numbers attached. It also prevents a project from promising immediate buffering and permanent storage from one unchanged pile. Honest timing is part of honest accounting.\n\nA final check concerns the language used in public summaries of shell projects. Words such as permanent, offset and credit carry obligations that a simple placement report cannot meet. Permanent storage needs a horizon and a disturbance regime. An offset needs a full carbon budget, including shell formation and transport emissions. A credit needs ownership, additionality and protection against double counting. The composite cannot supply those institutional guarantees. It can only show the physical mass balance that any such claim must respect. Using narrower words, such as stored carbonate or generated alkalinity, keeps the promise aligned with evidence. That linguistic care is not pedantry; it prevents a useful restoration practice from being oversold.\n\nThe same care applies when shell is moved from restaurants or shucking houses back to water. Recycling diverts shell from landfill and returns substrate to depleted reefs. Those benefits are real even before carbonate fate is calculated. Yet transport, cleaning, storage time and placement depth still shape the final outcome. A recycling programme should therefore report fate alongside tonnage collected. Otherwise the public hears only the largest number in the chain. The audit rule travels well because it asks the same question at every scale: where is each kilogram now, and what has it become?"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether oyster shell on a bay bottom can deliver full carbonate storage and full alkalinity credit from the same stock. The method used a declared invented composite of 1,000 kilograms of dry shell and 900 kilograms of calcium carbonate. Exposed, shallow and deep burial positions were compared across a ten-year horizon. The results show a clear trade-off between remaining carbonate and dissolved carbonate. Deep burial stored 735.4 kilograms but generated only about 3,293 alkalinity equivalents. Exposed shell stored 96.6 kilograms while generating about 16,067 equivalents. Burial depth therefore changes which benefit the shell actually delivers.\n\nThe conclusion is that a kilogram of oyster shell cannot be both buried and dissolved at the same endpoint. Adding deep storage to alkalinity from the full initial stock double counts 735.4 kilograms in this composite. That error is avoidable with a simple mass-balance table in every claim. Shell budget research already treats addition, loss, burial and dissolution as connected terms [3]. Alkalinity research likewise separates chemical potential from realised dissolution under stated conditions [12]. A credible bay bottom claim should honour both lessons at once.\n\nFuture work should replace the invented fractions with measured local dissolution rates. Cores could establish burial depth, shell age, fragment size and remaining carbonate mass. Pore-water alkalinity, pH and saturation state would test whether depth truly reduces exchange. Such evidence would turn this theoretical audit into a site-specific shell budget. Until then, the safe statement is narrower and stronger. Oyster shells accumulating calcium on a bay bottom form a finite carbonate reserve. Spending that reserve through dissolution creates alkalinity, while preserving it through burial maintains storage. Honest accounting chooses, partitions and dates each fate before announcing the benefit.\n\nThe practical recommendation is to publish the fate table before publishing the benefit claim. That table should list initial shell mass, carbonate fraction, burial depth and time horizon. It should show remaining carbonate, dissolved carbonate and alkalinity equivalents in adjacent columns. Readers can then verify that remaining and dissolved carbonate sum to the initial stock. They can also see whether habitat shell was separated from storage or dissolution shell. Such a table is short, inexpensive and difficult to misread. It would improve claims made by restoration projects, shell recycling programmes and alkalinity proposals alike.\n\nThis audit does not argue against returning oyster shell to bays. Shell return can rebuild substrate, support recruitment and restore part of a depleted carbonate reserve. Dissolution of some shell can also contribute alkalinity where acidity threatens calcifying organisms. The argument is only against counting one reserve twice. Buried shell and dissolved shell are both valuable, but they are different endings to the same material story. Naming the ending for each kilogram protects the credibility of every genuine benefit.\n\nReaders who replace the invented fractions with local measurements will change the numbers but not the verdict. Faster dissolution will always raise alkalinity while lowering storage at a fixed endpoint. Slower dissolution will always preserve carbonate while delaying alkalinity release. That inverse movement is the signature of a finite reserve being spent or saved. Recognising the signature early can improve project design before shell is placed. It can also protect public trust when benefits are reported years later.\n\nIn short, burial depth is not a footnote to an oyster shell claim. Depth helps decide whether calcium remains locked in bay sediment or returns to the water as alkalinity. The honest claim states the depth, dates the endpoint and counts each kilogram once."
+    }
+  ],
+  "slug": "oyster-shell-burial-depth-dissolution-alkalinity-credit-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for 900 kilograms of calcium carbonate in 1,000 kilograms of dry oyster shell over ten years. Annual dissolution fractions are teaching assumptions, not measurements of any real bay, reef, species or shell layer.",
+      "rows": [
+        [
+          "Burial position",
+          "Annual dissolution",
+          "Carbonate remaining kg",
+          "Carbonate dissolved kg",
+          "Alkalinity equivalents",
+          "Storage share percent"
+        ],
+        [
+          "Exposed surface",
+          "0.20",
+          "96.6",
+          "803.4",
+          "16067",
+          "10.7"
+        ],
+        [
+          "Shallow burial 5 cm",
+          "0.08",
+          "390.9",
+          "509.1",
+          "10181",
+          "43.4"
+        ],
+        [
+          "Deep burial 30 cm",
+          "0.02",
+          "735.4",
+          "164.6",
+          "3293",
+          "81.7"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite sensitivity and double-counting check. Each sensitivity row changes one annual dissolution fraction, while the final row shows the mass implied by claiming deep storage plus full-stock alkalinity.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Annual dissolution",
+          "Carbonate remaining kg",
+          "Carbonate dissolved kg",
+          "Reading"
+        ],
+        [
+          "Exposed rate halved",
+          "0.10",
+          "313.8",
+          "586.2",
+          "Storage rises as alkalinity falls"
+        ],
+        [
+          "Deep rate doubled",
+          "0.04",
+          "598.3",
+          "301.7",
+          "Harsher burial still trades fates"
+        ],
+        [
+          "Deep rate halved",
+          "0.01",
+          "813.9",
+          "86.1",
+          "Protection preserves the reserve"
+        ],
+        [
+          "Erroneous combined claim",
+          "not applicable",
+          "735.4 stored plus 900 dissolved",
+          "1635.4 implied",
+          "Excess equals double counted stock"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Buried or Dissolved, Not Both: Oyster Shell Depth, Calcium Carbonate Loss and Alkalinity Credit in a Bay"
+}
