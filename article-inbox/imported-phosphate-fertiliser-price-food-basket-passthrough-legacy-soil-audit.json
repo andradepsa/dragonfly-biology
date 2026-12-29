@@ -1,0 +1,292 @@
+{
+  "abstract": "The objective of this article is to audit a common claim about imported phosphate fertiliser and the food basket. The claim says that when imported phosphate doubles in price, food must soon double too. The method is a theoretical ledger for one declared invented composite hectare. It separates import exposure, fertiliser cost share, farmgate price, retail basket share, crop phosphorus removal and legacy soil phosphorus. The results show a much smaller pass-through than the claim implies. With full exposure and no dose change, doubling fertiliser price required a 6.0 percent farmgate rise in the ledger. Because farmgate value was one quarter of basket value, the basket rise was 1.5 percent. With 60 percent import exposure, the basket rise fell to 0.9 percent. On legacy-rich soil, a 30 percent dose cut removed the phosphorus surplus and limited the basket rise to 0.6 percent. On phosphorus-poor soil, the same cut reduced yield and raised the basket by 2.8 percent. The conclusion is that imported phosphate price shocks matter, but soil legacy and cost shares decide how much reaches the food basket.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real farm, soil, market or food basket.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Fertiliser cost = dose (kg/ha) x product price (units/kg); baseline: 100 x 0.60 = 60 units/ha",
+    "Effective price rise = import exposure x imported price rise; 0.60 x 100% = 60%",
+    "Required farmgate price = (total cost + baseline margin) / yield; Case B: (820 + 240) / 4000 = 0.265 units/kg",
+    "Basket rise = farmgate rise x farmgate share of basket; Case B: 6.0% x 0.25 = 1.5%",
+    "Phosphorus balance = P input - crop P removal; baseline: 20 - 14 = +6 kg P/ha",
+    "Crop P removal = yield x grain P fraction; 4000 x 0.0035 = 14 kg P/ha",
+    "Accessible legacy years = accessible legacy stock / annual deficit; 30 / 3.9 = about 7.7 years"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "phosphorus",
+    "phosphate fertiliser",
+    "food basket",
+    "legacy soil phosphorus",
+    "price pass-through",
+    "Brazilian agriculture"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T03:55:07Z",
+  "references": [
+    {
+      "authors": "Cordell, Dana; Drangert, Jan-Olof; White, Stuart",
+      "database": "elsevier",
+      "source": "Global Environmental Change",
+      "source_site": "sciencedirect.com",
+      "title": "The story of phosphorus: Global food security and food for thought",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2008.10.009",
+      "year": 2009
+    },
+    {
+      "authors": "Elser, James; Bennett, Elena",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Phosphorus cycle: A broken biogeochemical cycle",
+      "url": "https://doi.org/10.1038/478029a",
+      "year": 2011
+    },
+    {
+      "authors": "Withers, Paul J. A.; Rodrigues, Marcos; Soltangheisi, Amin; Carvalho, Teotonio S. de; Guilherme, Luiz R. G.; Benites, Vinicius de M.; Gatiboni, Luciano C.; Sousa, Djalma M. G. de; Nunes, Rafael de S.; Rosolem, Ciro A.; Andreote, Fernando D.; Oliveira Junior, Adilson de; Coutinho, Edson L. M.; Pavinato, Paulo S.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "nature.com",
+      "title": "Transitions to sustainable management of phosphorus in Brazilian agriculture",
+      "url": "https://doi.org/10.1038/s41598-018-20887-z",
+      "year": 2018
+    },
+    {
+      "authors": "Elser, James J.; Elser, Timothy J.; Carpenter, Stephen R.; Brock, William A.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Regime shift in fertilizer commodities indicates more turbulence ahead for food security",
+      "url": "https://doi.org/10.1371/journal.pone.0093998",
+      "year": 2014
+    },
+    {
+      "authors": "Olagunju, Kehinde Oluseyi; Feng, Siyi; Patton, Myles",
+      "database": "elsevier",
+      "source": "Resources Policy",
+      "source_site": "sciencedirect.com",
+      "title": "Dynamic relationships among phosphate rock, fertilisers and agricultural commodity markets: Evidence from a vector error correction model and Directed Acyclic Graphs",
+      "url": "https://doi.org/10.1016/j.resourpol.2021.102301",
+      "year": 2021
+    },
+    {
+      "authors": "MacDonald, Graham K.; Bennett, Elena M.; Potter, Philip A.; Ramankutty, Navin",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Agronomic phosphorus imbalances across the world's croplands",
+      "url": "https://doi.org/10.1073/pnas.1010808108",
+      "year": 2011
+    },
+    {
+      "authors": "Sattari, Sheida Z.; Bouwman, Alexander F.; Giller, Ken E.; van Ittersum, Martin K.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Residual soil phosphorus as the missing piece in the global phosphorus crisis puzzle",
+      "url": "https://doi.org/10.1073/pnas.1113675109",
+      "year": 2012
+    },
+    {
+      "authors": "Johnston, A. E.; Poulton, P. R.",
+      "database": "wiley",
+      "source": "Journal of Environmental Quality",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Phosphorus in agriculture: A review of results from 175 years of research at Rothamsted, UK",
+      "url": "https://doi.org/10.2134/jeq2019.02.0078",
+      "year": 2019
+    },
+    {
+      "authors": "Pavinato, Paulo S.; Cherubin, Mauricio R.; Soltangheisi, Amin; Rocha, Gustavo C.; Chadwick, Dave R.; Jones, Davey L.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "nature.com",
+      "title": "Revealing soil legacy phosphorus to promote sustainable agriculture in Brazil",
+      "url": "https://doi.org/10.1038/s41598-020-72302-1",
+      "year": 2020
+    },
+    {
+      "authors": "Neset, Tina-Simone S.; Cordell, Dana",
+      "database": "wiley",
+      "source": "Journal of the Science of Food and Agriculture",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Global phosphorus scarcity: Identifying synergies for a sustainable future",
+      "url": "https://doi.org/10.1002/jsfa.4650",
+      "year": 2012
+    },
+    {
+      "authors": "Powers, Stephen M.; Chowdhury, R. B.; MacDonald, Graham K.; Metson, Genevieve S.; Beusen, Arthur H. W.; Bouwman, Alexander F.; Hampton, Stephanie E.; Mayer, Brooke K.; McCrackin, Michelle L.; Vaccari, David A.",
+      "database": "wiley",
+      "source": "Earth's Future",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Global opportunities to increase agricultural independence through phosphorus recycling",
+      "url": "https://doi.org/10.1029/2018EF001097",
+      "year": 2019
+    },
+    {
+      "authors": "Alewell, Christine; Ringeval, Bruno; Ballabio, Cristiano; Robinson, David A.; Panagos, Panos; Borrelli, Pasquale",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "nature.com",
+      "title": "Global phosphorus shortage will be aggravated by soil erosion",
+      "url": "https://doi.org/10.1038/s41467-020-18326-7",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bag of phosphate fertiliser can become expensive very quickly. News reports then often jump straight to the price of food. The jump sounds logical because crops need phosphorus. No plant can build DNA, membranes or energy carriers without it. Phosphorus also has no substitute in food production [1]. Yet a price shock at the port is not the same thing. It must pass through several smaller doors before reaching a shopping basket. Each door can shrink, delay or amplify the shock. This article audits those doors one by one. The problem is a missing chain of proportions. The central question is simple to state. How much of a doubling in imported phosphate price should reach the food basket? A second question follows from soil biology. How does legacy soil phosphorus change that answer over one season? These questions matter in countries that import much of their phosphate. They matter even more where soils differ sharply between farms. One farm may sit on decades of accumulated phosphorus. Its neighbour may farm a depleted soil with almost no reserve. The same import price therefore creates two different risks. Treating both farms as identical hides the real problem.\n\nPhosphorus scarcity is not only a question of rocks in the ground. Cordell and colleagues framed it as a food security issue [1]. Elser and Bennett described a broken biogeochemical cycle [2]. Too much phosphorus leaks into water in some places. Too little reaches crops in other places at the same time [2]. That paradox is central to this audit. A field can be overloaded while a country imports fertiliser. National import dependence and field-level surplus can coexist. Brazil illustrates this tension well. Withers and colleagues reported high dependence on inorganic phosphorus fertiliser [3]. They also identified large legacy stores in Brazilian soils [3]. Those stores could buffer sudden price fluctuations, they argued [3]. The buffer is real, but it is not evenly spread. Nor is every stored kilogram equally available to roots. An honest audit must therefore separate national exposure from field condition. It must also separate total soil phosphorus from plant-available phosphorus. Without those separations, policy advice becomes crude. Farmers may be told to cut doses where cutting is dangerous. Or they may keep buying phosphorus that their soil already holds.\n\nPrice history explains why the public fears phosphate shocks. Elser and colleagues examined three decades of fertiliser commodity prices [4]. Phosphate rock showed strong turbulence around 2007 to 2009 [4]. Its price rose sharply and then fell back partly [4]. The authors inferred a new, higher price regime afterwards [4]. Such episodes make affordability a genuine food security concern [4]. Olagunju and colleagues later modelled phosphate and wheat price links [5]. They found that phosphate rock shocks raised fertiliser prices [5]. The effect on wheat prices was smaller in their analysis [5]. That ordering matches the ledger logic developed here. Input prices move first and move most. Crop prices respond later and usually by less. Retail food prices respond through an even narrower channel. The retail basket contains transport, labour, energy and processing. It also contains foods with very different fertiliser exposure. A single percentage for the whole basket is therefore suspect. The audit contribution is to make each narrowing step visible. It gives readers arithmetic they can check with a pencil. It also shows where the arithmetic can break.\n\nThe claim under audit can be stated in its strongest form. Imported phosphate fertiliser doubles in price this year. Therefore, the food basket should roughly double soon after. That statement confuses a cost component with a final price. It also confuses a national import share with farm exposure. It further assumes that dose and yield cannot change. Those assumptions may hold for a particular farm in a particular season. They cannot hold for every farm at once. Some farmers hold fertiliser stocks bought earlier. Some use manure or other secondary phosphorus sources. Some soils release enough legacy phosphorus for one crop. Others face a hard yield penalty if dose falls. The objective here is not to minimise the shock. A doubling of an essential input is serious. It can squeeze margins, delay planting and reduce future soil fertility. The objective is to measure the shock correctly. Correct measurement protects both consumers and farmers. It prevents panic about basket prices that arithmetic does not support. It also prevents complacency about farms with no soil reserve.\n\nThis article is theoretical and uses declared invented composite data. No real farm, market or country price is measured here. The composite hectare is a teaching device with explicit values. Its purpose is to expose proportions, not to forecast prices. Readers can replace every value with local data. The equations remain valid when the numbers change. That replaceability is the main methodological contribution. It turns a slogan into a testable calculation. It also identifies which local datum matters most. In the ledger, fertiliser cost share matters greatly. Import exposure matters next. Soil phosphorus status then decides whether dose can fall safely. Retail farmgate share finally scales the basket effect. Each factor is a proportion between zero and one. Multiplying several proportions cannot produce a doubling. Unless another mechanism enters, such as yield collapse or speculation. Those mechanisms are discussed as limits, not hidden inside the ledger. The distinction keeps the audit honest. It also shows critics exactly where to challenge it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Phosphorus begins its farm journey in phosphate rock. Mining and processing convert rock into soluble fertiliser products. Those products move through ports, blenders, distributors and retailers. Each step adds cost, margin, credit and risk. The imported share of national supply is only one exposure measure. A farmer may buy a domestic product priced against imports. Another may buy imported product through a cooperative contract. Contract timing can delay or advance the shock. Currency movement can enlarge or soften it further. The ledger therefore uses effective exposure, not import share alone. Effective exposure means the fraction of fertiliser cost that reprices. If 60 percent reprices and 40 percent does not, exposure is 0.60. This definition is clearer than a headline import percentage. It also matches how a farm account actually changes. Withers and colleagues noted that about 60 percent was imported [3]. That figure described Brazilian inorganic phosphorus fertiliser at that time [3]. It should not be copied mechanically into every later year. Nor should it be treated as every farmer's exposure. The audit uses 60 percent only as a declared scenario. Readers must substitute current, local exposure for real decisions.\n\nGlobal phosphorus flows are deeply uneven between regions. MacDonald and colleagues mapped agronomic phosphorus balances across croplands [6]. Fertiliser and manure inputs exceeded crop removal globally [6]. Yet phosphorus deficits covered almost 30 percent of cropland area [6]. Surplus and deficit therefore existed side by side [6]. This finding warns against averages in both directions. A global surplus does not feed a deficient field. A national import bill does not prove every field is deficient. Soil testing remains necessary at field scale. Balance accounting also remains necessary at farm scale. Inputs, removals, erosion and recycling must be counted together. Otherwise legacy phosphorus becomes a vague excuse. It can excuse over-application on rich soils. It can also excuse under-application on poor soils. Both errors carry costs. Over-application wastes money and raises loss risk to water. Under-application mines the soil and cuts yield. The correct dose depends on soil status and crop removal. Price shocks make that dependence more important, not less.\n\nResidual soil phosphorus changes long-term fertiliser requirements. Sattari and colleagues modelled residual phosphorus in global projections [7]. Ignoring residual phosphorus overstated future fertiliser needs [7]. Their estimates were up to 50 percent lower with residual effects [7]. The mechanism is straightforward mass balance. Past inputs exceeded crop uptake in many regions [7]. Part of the surplus remained in soil pools [7]. Later crops can draw on part of that store. The drawdown is gradual and incomplete, however. Soil chemistry controls how fast phosphorus returns to solution. Iron and aluminium oxides can bind phosphorus strongly. Clay content, pH and organic matter also matter. Roots, microbes and mycorrhizal fungi modify access further. Legacy phosphorus is therefore a bank with withdrawal rules. It is not cash under the mattress. Some deposits are locked for years. Some can support the next crop directly. Johnston and Poulton reviewed long-term Rothamsted evidence on this point [8]. They described a critical level of plant-available phosphorus [8]. Near that level, yield response becomes small [8]. Above it, extra phosphorus mainly builds reserves or loss risk [8]. Below it, yield falls as availability declines [8].\n\nBrazilian soils show why legacy accounting needs local calibration. Pavinato and colleagues estimated large legacy accumulation in Brazil [9]. They reported that much surplus phosphorus remained in soil [9]. A large share was not readily available to crops [9]. Highly weathered tropical soils fix phosphorus strongly [3]. Large corrective doses have often been used to overcome fixation [3]. Those doses built reserves over decades of cultivation [9]. The reserves now offer a strategic buffer [9]. But the buffer varies by region, soil and management history. Cerrado fields with long fertilisation differ from new fields. Pastures differ from intensive grain rotations. Manure-receiving fields differ from fields without livestock. A national legacy total cannot guide a single dose decision. Soil analysis and removal records must do that work. The ledger uses a simple usable legacy stock for teaching. It assumes only one quarter of surplus stock is accessible. That fraction is declared and replaceable. It is not presented as a Brazilian average. Its role is to prevent a common exaggeration. Total legacy stock divided by annual deficit overstates safe years. Accessible stock divided by annual deficit is the honest ratio.\n\nScarcity also has social and geopolitical dimensions. Neset and Cordell argued against focusing only on peak timing [10]. They urged attention to linked sustainability challenges [10]. Diet, waste, recycling and efficiency all change phosphorus demand [10]. A price shock can therefore trigger several responses at once. Farmers may improve placement and timing of fertiliser. They may use soil tests more carefully. They may recover phosphorus from manure and residues. Consumers may waste less food when prices rise. Governments may subsidise fertiliser or release stocks. Each response changes pass-through over time. Short-run pass-through can exceed long-run pass-through. It can also fall short if margins absorb the shock. Retailers may protect basket prices to keep customers. Processors may reformulate or shrink packages instead. Those commercial responses hide or shift the burden. They do not abolish the underlying cost. An audit must state its time horizon clearly. This article examines one season first. It then asks how many seasons legacy drawdown can continue. That separation avoids mixing immediate prices with long-run adaptation.\n\nYield response is the biological hinge of the whole audit. When soil phosphorus is above the critical level, response is flat [8]. Cutting dose then saves money with little yield risk. When soil phosphorus is below critical, response is steep [8]. Cutting dose then trades fertiliser savings for lost harvest. The lost harvest can cost more than the saved fertiliser. It also spreads fixed costs over fewer kilograms. Unit cost rises from both directions at once. That is why the phosphorus-poor case performs worst in the ledger. It is also why blanket dose-cut advice is unsafe. The same percentage cut has opposite meanings on different soils. On rich soil it removes surplus. On poor soil it removes yield. Extension advice must therefore start with soil status. Price advice without soil status is incomplete. Food price forecasts without yield response are also incomplete. The theoretical background thus sets three audit rules. First, multiply proportions instead of copying percentages. Second, separate total legacy from accessible legacy. Third, condition every dose change on critical soil level. The Approach section turns those rules into arithmetic."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite ledger. It is not a survey, trial or market forecast. Every input value is stated before results are discussed. Readers can reproduce each result from the equations. The composite unit is one hectare of a staple crop. Baseline yield is 4,000 kilograms per hectare. Baseline farmgate price is 0.25 currency units per kilogram. Baseline revenue is therefore 1,000 units per hectare. Other production costs are 700 units per hectare. Those costs include seed, fuel, labour and machinery in aggregate. They are held constant to isolate the phosphate shock. Baseline fertiliser dose is 100 kilograms of product per hectare. Baseline product price is 0.60 units per kilogram. Baseline fertiliser cost is therefore 60 units per hectare. Total baseline cost is 760 units per hectare. Baseline margin is 240 units per hectare. Baseline unit cost is 0.190 units per kilogram. These round values are chosen for transparent arithmetic. They are not claimed as averages for any real crop.\n\nThe product contains 20 percent elemental phosphorus by mass. Baseline phosphorus input is therefore 20 kilograms per hectare. Grain phosphorus concentration is 0.35 percent by mass. Crop removal at baseline yield is 14 kilograms per hectare. The baseline phosphorus balance is plus 6 kilograms per hectare. That surplus would add to legacy stock over time. A 30 percent dose cut gives 70 kilograms of product. Phosphorus input then falls to 14 kilograms per hectare. Input exactly matches baseline crop removal. The balance becomes zero before erosion losses. A 50 percent dose cut gives 50 kilograms of product. Phosphorus input then falls to 10 kilograms per hectare. The balance becomes minus 4 kilograms per hectare. That deficit must be supplied by legacy stock. The declared surplus legacy stock is 120 kilograms per hectare. Only 25 percent is assumed accessible over the planning horizon. Accessible legacy stock is therefore 30 kilograms per hectare. At a 4 kilogram annual deficit, it lasts 7.5 years. Erosion and runoff would shorten that period. The calculation deliberately shows its own fragility.\n\nSix cases structure the comparison and analysis. Case A is the baseline before any price shock. Case B doubles fertiliser price with full exposure. Dose and yield remain unchanged in Case B. Case C doubles only the imported-exposed share. Exposure is 60 percent, following the scenario discussed earlier [3]. Effective product price rises by 60 percent, not 100 percent. Case D combines full doubling with a 30 percent dose cut. Soil is legacy-rich and yield remains unchanged. Case E uses the same dose cut on phosphorus-poor soil. Yield falls by 8 percent in that declared scenario. Case F cuts dose by 50 percent on legacy-rich soil. Yield falls by only 1 percent in that scenario. These yield responses are assumptions, not measurements. They encode the critical-level logic from the literature [8]. Rich soil sits on the flat part of response. Poor soil sits on the steep part of response. The contrast is the point of the exercise.\n\nRequired farmgate price is defined carefully. It is the price restoring baseline margin per hectare. It equals total cost plus baseline margin, divided by yield. This definition separates cost recovery from market prediction. Markets may pay more or less than the required price. Farmers may accept lower margins for one season. Buyers may refuse the full increase. The ledger shows pressure, not destiny. Basket pass-through then applies a retail share factor. Farmgate value is assumed to be 25 percent of basket value. A 6 percent farmgate rise therefore becomes 1.5 percent at retail. This factor represents processing, transport, labour and retail margins. It also represents foods in the basket with lower exposure. Real baskets need product-by-product weights. The single factor is a teaching simplification. Its direction is robust even when its size changes. Unless farmgate value is the whole basket, pass-through shrinks. That condition almost never holds for processed food baskets.\n\nSource selection followed explicit inclusion criteria. Sources had to address phosphorus scarcity, balances or prices. Preference went to peer-reviewed journals and recognised publishers. Brazilian evidence was included because import dependence is central [3]. Price dynamics evidence was included for market context [4]. Legacy evidence was included for soil buffering [7]. Critical-level evidence was included for yield response [8]. Recycling evidence is used later for response options. Erosion evidence is used later for legacy limits. No source was used to invent the composite values. Literature supplies mechanisms and orders of magnitude. The ledger supplies transparent arithmetic. That division prevents false precision. It also prevents literature citations from decorating unsupported numbers. Every composite number is labelled as declared or invented. Every literature claim carries a numbered citation. The protocol can be repeated with local prices and soil tests. A local version should replace exposure, dose and yield first. It should then replace retail share and accessible legacy. Sensitivity analysis should vary each factor separately. The next section reports results and discusses sensitivities.\n\nTwo checks guard the arithmetic against common errors. The first check is dimensional consistency. Dose multiplied by price gives cost per hectare. Cost plus margin divided by yield gives price per kilogram. Input minus removal gives balance per hectare. Stock divided by annual deficit gives years. Each equation keeps its units visible throughout. The second check is base consistency for percentages. Fertiliser percentages use fertiliser cost as their base. Farmgate percentages use farmgate price as their base. Basket percentages use basket value as their base. Yield percentages use baseline yield as their base. Mixing those bases creates the doubling fallacy. Keeping them separate is the heart of the method. A reader who checks units and bases can audit every line. That reader needs no specialist software at all. A pencil, the tables and the equations are enough. Local adaptation should preserve both checks exactly. New values may enter, but units and bases must stay explicit. This discipline also helps compare farms fairly. Two farms may report the same dose cut percentage. Their soil status and yield response may still differ completely. The ledger forces those differences into separate rows. It refuses to average them away prematurely. That refusal is deliberate and protective."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the cost share. Baseline fertiliser cost is 60 units per hectare. Baseline revenue is 1,000 units per hectare. Fertiliser therefore represents 6 percent of revenue. Doubling its price adds another 60 units. Total cost rises from 760 to 820 units. Unit cost rises from 0.190 to 0.205 per kilogram. Restoring baseline margin requires 0.265 per kilogram. That is a 6.0 percent farmgate price rise. It is not a doubling of crop price. The reason is simple proportion arithmetic. A component that is 6 percent of revenue cannot double revenue. It can only add its own share when it doubles. This result is the core of the audit. It refutes the strongest form of the claim. It does not refute concern about margins. Margin falls from 240 to 180 units without pass-through. That is a 25 percent margin reduction. Farmers feel margin shocks more than consumers feel basket shocks. Policy debate often misses this asymmetry. Protecting farm margin and protecting basket price are different tasks.\n\nRetail scaling shrinks the consumer effect further. Farmgate value is 25 percent of basket value here. The 6.0 percent farmgate rise becomes 1.5 percent. The basket therefore rises from 100 to 101.5 units. That increase can matter for poor households. Food budgets have little slack at low incomes. A small percentage can still force real sacrifices. The audit does not call 1.5 percent trivial. It calls it different from 100 percent. Precision matters because responses differ by scale. A 1.5 percent rise may need targeted income support. A doubling would need emergency food policy. Confusing the two misdirects public resources. It can also trigger hoarding and speculative pricing. Fear itself can amplify a modest cost shock. Clear arithmetic is therefore a public good. It gives journalists and officials a proportion check. It also gives farmers a margin check. Both checks use the same ledger.\n\nImport exposure reduces the shock when only part reprices. In Case C, exposure is 60 percent of fertiliser cost. Effective price rises from 0.60 to 0.96 per kilogram. Fertiliser cost rises from 60 to 96 units. Total cost becomes 796 units per hectare. Required farmgate price becomes 0.259 per kilogram. That is a 3.6 percent farmgate rise. Basket pass-through becomes 0.9 percent. The difference from Case B is substantial. It shows why contract and origin details matter. A country can import 60 percent of supply nationally. An individual farmer may face higher or lower exposure. Cooperative stocks can delay repricing by months. Domestic producers may also raise prices toward import parity. Exposure can therefore exceed physical import share. The honest variable is repriced cost share. Officials should measure that variable directly. Headline import share is only a starting proxy. Withers and colleagues used import dependence to flag vulnerability [3]. Vulnerability still needs farm-level translation before price forecasts.\n\nLegacy-rich soil offers a second buffer. In Case D, dose falls by 30 percent. Product use drops from 100 to 70 kilograms. At doubled price, fertiliser cost is 84 units. Total cost becomes 784 units per hectare. Yield remains 4,000 kilograms by assumption. Required farmgate price becomes 0.256 per kilogram. That is a 2.4 percent farmgate rise. Basket pass-through becomes 0.6 percent. Phosphorus input falls to 14 kilograms per hectare. That exactly matches crop removal in the ledger. The dose cut therefore stops surplus accumulation. It does not mine legacy stock in this case. This is the cleanest response to a price shock. It saves money and reduces loss risk together. It requires soil above the critical level, however [8]. It also requires confidence in soil test results. Without testing, farmers may cut blindly. Blind cutting transfers risk to yield. The saving is then uncertain and possibly negative. Soil testing becomes an economic investment during shocks. Its value rises with fertiliser price.\n\nPhosphorus-poor soil reverses the conclusion. In Case E, dose also falls by 30 percent. Fertiliser cost is again 84 units per hectare. Total cost is again 784 units per hectare. Yield falls by 8 percent to 3,680 kilograms. Unit cost rises to about 0.213 per kilogram. Required farmgate price becomes about 0.278 per kilogram. That is an 11.3 percent farmgate rise. Basket pass-through becomes about 2.8 percent. Margin at the old price falls to 136 units. The dose cut saved 36 units against Case B. It lost 320 kilograms of saleable yield. At baseline price, lost revenue is 80 units. Saving fertiliser cost less than lost revenue. The cut is therefore a false economy here. This result protects poor-soil farmers from bad advice. It also shows why yield response dominates dose arithmetic. A small yield percentage acts on total revenue. A large dose percentage acts only on fertiliser cost. The two percentages have different bases. Comparing them directly is a category error.\n\nA deeper cut on rich soil can work for a while. In Case F, dose falls by 50 percent. Product use drops to 50 kilograms per hectare. At doubled price, fertiliser cost returns to 60 units. Total cost returns to 760 units per hectare. Yield falls by 1 percent to 3,960 kilograms. Required farmgate price becomes about 0.253 per kilogram. That is about a 1.0 percent farmgate rise. Basket pass-through becomes about 0.25 percent. Phosphorus input falls to 10 kilograms per hectare. Crop removal at reduced yield is about 13.9 kilograms. The deficit is about 3.9 kilograms per hectare. Accessible legacy stock of 30 kilograms covers about 7.7 years. That period ignores erosion and declining availability. It also assumes yield response stays near 1 percent. As soil approaches critical level, response will steepen [8]. The safe period is therefore shorter than simple division suggests. Legacy drawdown needs monitoring, not a fixed calendar. Annual soil tests should track the approach to critical level. Dose should rise again before yield penalty grows.\n\nSensitivity analysis shows which assumptions deserve scrutiny. If fertiliser share were 12 percent of revenue, effects would double. Case B farmgate rise would become 12 percent. Basket rise would become 3.0 percent at the same retail share. If farmgate share of basket were 50 percent, basket effects would double. Case B basket rise would become 3.0 percent. If both shares doubled together, basket rise would reach 6 percent. Even then, the basket would not double. A doubling would require extreme combined shares. It would also require full and immediate pass-through. Those conditions describe a narrow, unprocessed, fertiliser-intensive product. They do not describe a diversified food basket. Individual foods can still spike sharply. Fresh produce with high input share may rise more. Imported foods face exchange-rate effects as well. The audit conclusion is about basket arithmetic. It does not cap every individual food price. Product-level audits remain necessary for sensitive items.\n\nRecycling can reduce exposure over longer horizons. Powers and colleagues mapped phosphorus recycling opportunities globally [11]. Manure and urban wastes contain recoverable phosphorus [11]. Many recycling hot spots lie in import-dependent regions [11]. Brazil was among the regions with such opportunities [11]. Recycling does not solve a one-season shock immediately. Collection, treatment, transport and quality control take time. Manure phosphorus also varies in concentration and availability. Pathogens, salts and contaminants require management. Yet recycling changes the exposure variable structurally. Every recycled kilogram displaces some purchased phosphorus. It also returns phosphorus that might otherwise pollute water. That double benefit matches the broken-cycle diagnosis [2]. Neset and Cordell likewise stressed synergies across challenges [10]. Efficiency, diet and waste measures reinforce recycling [10]. The ledger can represent recycling as reduced purchased dose. It must also add recycling cost to other costs. Omitting that cost would flatter the option. Honest comparison needs full cost per available kilogram. Availability matters as much as total phosphorus content. A cheap source with low availability may disappoint. A costly source near the field may still win.\n\nErosion places a hard limit on legacy strategies. Alewell and colleagues modelled phosphorus loss through soil erosion [12]. Erosion contributed over half of total phosphorus losses [12]. Soil depletion could reach several kilograms per hectare yearly [12]. Those losses remove legacy stock without feeding crops. They also transfer phosphorus to rivers and lakes. Legacy drawdown by crops is productive use. Legacy loss by erosion is waste and pollution. The distinction matters for both economics and ecology. Cover crops and reduced tillage protect the stock. Contour planting and riparian buffers slow sediment movement. Such practices preserve the buffer for future crops. They also reduce eutrophication pressure downstream. A price shock that triggers dose cuts should not trigger soil neglect. Cutting fertiliser while losing topsoil is self-defeating. The accessible legacy calculation must subtract erosion. In the ledger, 2 kilograms yearly erosion would change results. A 3.9 kilogram crop deficit would become 5.9 kilograms total. Accessible stock would then last about 5.1 years. That sensitivity is large enough to guide practice. Soil conservation extends the value of past fertiliser spending.\n\nSeveral limits bound these findings clearly. The ledger holds other costs constant. Fuel, seed and credit costs often rise together. Correlated shocks can produce larger basket effects. Exchange-rate depreciation can raise import prices further. Speculation and hoarding can amplify short-run prices. Weather can cut yield independently of phosphorus. Market power can change pass-through in either direction. The composite crop may not represent livestock products. Animal foods embed feed conversion losses. Their fertiliser exposure per calorie can be higher. Processed foods embed energy and packaging costs. Their exposure can be lower or higher by product. The audit therefore offers a method, not a universal percentage. Its percentages belong to the declared composite only. Its proportions logic travels to other settings. Users must replace shares, exposure and soil status locally. They must also state time horizon and margin definition. Without those statements, pass-through claims remain slogans. With them, disagreement becomes productive and checkable. That is the standard this article proposes for public debate."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how imported phosphate price shocks reach the food basket. The method separated import exposure, fertiliser cost share, farmgate price and retail share. It also separated crop phosphorus removal from legacy soil phosphorus. The results reject proportional panic about the basket. Doubling fertiliser price required a 6.0 percent farmgate rise in the composite. The corresponding basket rise was 1.5 percent. With 60 percent import exposure, the basket rise was 0.9 percent. Legacy-rich soil allowed a dose cut that limited the rise to 0.6 percent. Phosphorus-poor soil made the same cut costly, raising the basket by 2.8 percent. Therefore, soil status decides whether dose reduction protects or harms. The conclusion is not that phosphate shocks are harmless. Margins fell sharply when pass-through was incomplete. Poor households can feel even small basket rises. Poor-soil farmers can lose yield from false economies. Imported phosphate dependence remains a strategic vulnerability [3]. Legacy soil phosphorus remains a real but uneven buffer [9]. Price volatility remains a food security risk [4]. The contribution of this audit is proportion discipline. Multiply the shares before forecasting the basket. Test the soil before cutting the dose. Count accessible legacy, not total legacy. Subtract erosion before counting safe years. Those four rules turn alarm into arithmetic. They also turn arithmetic into fairer policy. Support can then target margins, soils and households precisely. That precision is what the food basket debate needs.\n\nThis novel audit also gives each actor a different task. Farmers need soil tests before changing dose. Their decision depends on critical level and removal history. Advisers need exposure data before forecasting farmgate pressure. Their forecast depends on repriced cost share, not headlines. Retailers need product weights before forecasting basket change. Their basket contains many foods with different exposures. Officials need margin data before designing support. A basket rise can look small while margins collapse. Journalists need proportion checks before repeating doubling claims. A component share is not a final price. Each task uses the same ledger structure. Each task replaces different declared values with local evidence. That shared structure makes disagreement useful. Critics can point to the exact factor they dispute. They can propose a better exposure estimate. They can propose a different retail share. They can show a soil below critical level. The conclusion then changes in a traceable way. No hidden assumption needs to be guessed.\n\nFuture work should test the ledger against real farm accounts. Researchers should collect dose, price, yield and soil status together. They should follow the same farms through a price shock. They should record contracts, stocks and recycling use. They should also record erosion control and manure inputs. Retail studies should weight basket items by expenditure. They should separate fresh, processed and imported foods. Policy studies should compare support instruments by target. Fertiliser subsidies protect dose but may waste surplus. Income support protects households but not soil fertility. Soil testing support protects dose decisions directly. Recycling investment reduces exposure over longer horizons. Each instrument acts on a different ledger factor. Choosing among them requires naming that factor first. The food basket will not be protected by slogans. It will be protected by proportions, soil evidence and timely support. Imported phosphate will remain essential and volatile. Legacy soil phosphorus will remain valuable and uneven. The audit rules offered here keep both truths visible at once."
+    }
+  ],
+  "slug": "imported-phosphate-fertiliser-price-food-basket-passthrough-legacy-soil-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite ledger for one hectare: baseline yield 4,000 kg, other costs 700 units, baseline fertiliser 100 kg at 0.60 units per kg, baseline margin 240 units, farmgate share of basket value 25 percent. Values are teaching calculations, not market measurements.",
+      "rows": [
+        [
+          "Case",
+          "Dose (kg/ha)",
+          "Fertiliser cost",
+          "Total cost",
+          "Yield (kg/ha)",
+          "Unit cost",
+          "Farmgate rise",
+          "Basket rise"
+        ],
+        [
+          "A baseline",
+          "100",
+          "60",
+          "760",
+          "4000",
+          "0.190",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "B price doubles, full exposure",
+          "100",
+          "120",
+          "820",
+          "4000",
+          "0.205",
+          "6.0%",
+          "1.5%"
+        ],
+        [
+          "C price doubles, 60% exposure",
+          "100",
+          "96",
+          "796",
+          "4000",
+          "0.199",
+          "3.6%",
+          "0.9%"
+        ],
+        [
+          "D legacy-rich, dose cut 30%",
+          "70",
+          "84",
+          "784",
+          "4000",
+          "0.196",
+          "2.4%",
+          "0.6%"
+        ],
+        [
+          "E phosphorus-poor, dose cut 30%",
+          "70",
+          "84",
+          "784",
+          "3680",
+          "0.213",
+          "11.3%",
+          "2.8%"
+        ],
+        [
+          "F legacy-rich, dose cut 50%",
+          "50",
+          "60",
+          "760",
+          "3960",
+          "0.192",
+          "1.0%",
+          "0.25%"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite phosphorus balance: product contains 20 percent elemental phosphorus, grain contains 0.35 percent phosphorus, surplus legacy stock is 120 kg P per hectare and 25 percent is accessible. Values are teaching calculations, not soil measurements.",
+      "rows": [
+        [
+          "Dose (kg product/ha)",
+          "P input (kg/ha)",
+          "Crop removal (kg/ha)",
+          "Balance (kg/ha)",
+          "Accessible legacy years"
+        ],
+        [
+          "100",
+          "20",
+          "14.0",
+          "+6.0",
+          "stock still growing"
+        ],
+        [
+          "70",
+          "14",
+          "14.0",
+          "0.0",
+          "no drawdown before erosion"
+        ],
+        [
+          "50",
+          "10",
+          "13.9",
+          "-3.9",
+          "about 7.7 years"
+        ],
+        [
+          "50 with 2 kg erosion loss",
+          "10",
+          "13.9",
+          "-5.9 total",
+          "about 5.1 years"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "When Imported Phosphate Doubles, the Food Basket Does Not: Legacy Soil Phosphorus and Price Pass-Through"
+}
