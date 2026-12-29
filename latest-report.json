@@ -1,66 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "red-queen-host-parasite-matching-allele-frequency-cycles",
-      "title": "Running to stay in place: Red Queen host-parasite matching alleles and frequency cycles",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T20:55:00Z",
-      "published_long": "28 December 2026, 20:55 UTC (GMT)",
-      "abstract": "Objective: This study determines how matching-allele infection genetics generates Red Queen frequency cycles in which common host genotypes lose advantage as parasites adapt to them. Method: A discrete-generation replicator model tracked host allele frequency and matching parasite frequency over twenty generations, with infection cost of one half and parasite fitness proportional to matching host availability. Results: Host allele frequency oscillated between about 0.36 and 0.63 while parasite matching frequency lagged behind between about 0.32 and 0.69, producing continual turnover without fixation. Neither allele was eliminated, because rarity protected hosts and commonness attracted parasite adaptation. Conclusion: Negative frequency-dependent selection from matching-allele coevolution maintains genetic diversity through cycles rather than stable equilibrium. Therefore present commonness predicts future disadvantage, and diversity is an outcome of antagonistic coevolution rather than a static optimum, with direct implications for resistance deployment, conservation of host diversity, and interpretation of longitudinal allele-frequency data in natural and managed populations.",
-      "keywords": [
-        "Red Queen",
-        "host-parasite coevolution",
-        "matching allele",
-        "frequency-dependent selection",
-        "genetic diversity",
-        "balancing selection"
-      ],
-      "code": "zJJ1mYVtygN2"
-    },
-    {
-      "slug": "sequencing-phred-quality-score-error-probability-read-accuracy",
-      "title": "Reading the error bar on every base: sequencing Phred quality score, error probability and read accuracy",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T21:10:00Z",
-      "published_long": "28 December 2026, 21:10 UTC (GMT)",
-      "abstract": "Objective: This study determines how Phred quality scores translate into per-base error probability, expected errors per read, and the probability that an entire read is error-free. Method: Exact calculations evaluated quality scores from ten to forty for reads of 150 bases and datasets of one million bases, including the distortion created by averaging quality scores arithmetically. Results: Q20 implies one percent error, 1.5 expected errors per 150-base read, and only 22.2 percent error-free reads, while Q30 implies 0.1 percent error, 0.15 expected errors, and 86.1 percent error-free reads. Averaging half Q10 and half Q30 bases gives mean Q20 but true mean error probability of 5.05 percent, equivalent to about Q13. Conclusion: Phred scores are logarithmic error probabilities and must be averaged, filtered and interpreted on the probability scale. Therefore a ten-point quality gain is a tenfold error reduction, with decisive consequences for variant calling and assembly in modern genomic practice.",
-      "keywords": [
-        "Phred quality score",
-        "sequencing error",
-        "base calling",
-        "FASTQ",
-        "read accuracy",
-        "quality trimming"
-      ],
-      "code": "YD4YU4oItyGP"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "synaptic-quantal-release-binomial-vesicle-probability-failures.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: synaptic-quantal-release-binomial-vesicle-probability-failures | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141733,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-zJJ1mYVtygN2",
-    "Dragonfly-YD4YU4oItyGP"
-  ]
+  "code_check": []
 }
