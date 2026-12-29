@@ -1,0 +1,232 @@
+{
+  "abstract": "Objective: This study determines how Cole's paradox of semelparity versus iteroparity resolves once juvenile survival and adult survival are allowed to differ, and how large the fecundity compensation for suicidal reproduction must be across survival schedules. Method: Finite growth rates for semelparous and iteroparous life histories were derived and computed exactly across juvenile survival from 1 to 0.001 and adult survival from 0.2 to 0.9, giving the extra offspring a semelparous annual needs to match a perennial. Results: With immortal survival the compensation is exactly one offspring, as Cole found, but with juvenile survival 0.1 and adult survival 0.9 it rises to nine offspring, and with juvenile survival 0.001 it reaches nine hundred. Semelparity therefore wins only where adult survival is low, juvenile survival is comparatively high, or fecundity gains from total reproductive effort are strongly accelerating. Conclusion: The paradox was an artefact of equal survival assumptions, and the ratio of adult to juvenile survival is the single quantity that decides the value of surviving to breed again. The contribution is a transparent numerical map of that ratio across life-history space.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Evolutionary biology",
+    "Life-history theory",
+    "Population ecology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on Cole's paradox, semelparity and iteroparity.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations, and computed tables are reported in the manuscript, so every result can be reproduced from the stated values without additional data.",
+    "ethics": "No animals, human participants, or field collections were involved; the study is a theoretical and computational analysis of published biological theory.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\lambda_s=C B_s",
+    "\\lambda_i=C B_i+P",
+    "B_s-B_i=\\frac{P}{C}",
+    "\\mathrm{value\\ of\\ surviving}=\\frac{P}{C}\\ \\mathrm{offspring}"
+  ],
+  "keywords": [
+    "Cole's paradox",
+    "semelparity",
+    "iteroparity",
+    "juvenile survival",
+    "adult survival",
+    "life-history theory"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:55:00Z",
+  "references": [
+    {
+      "authors": "Charnov, Eric L.; Schaffer, William M.",
+      "database": "europe pmc",
+      "doi": "10.1086/282877",
+      "source": "The American Naturalist",
+      "title": "Life-history consequences of natural selection: Cole's result revisited",
+      "url": "https://doi.org/10.1086/282877",
+      "year": 1973
+    },
+    {
+      "authors": "Hughes, Patrick William; Simons, Andrew M.",
+      "database": "biomed central",
+      "doi": "10.1186/1471-2148-14-90",
+      "source": "BMC Evolutionary Biology",
+      "title": "The continuum between semelparity and iteroparity: plastic expression of parity in response to season length manipulation in Lobelia inflata",
+      "url": "https://doi.org/10.1186/1471-2148-14-90",
+      "year": 2014
+    },
+    {
+      "authors": "Hughes, Patrick William",
+      "database": "wiley",
+      "doi": "10.1002/ece3.3341",
+      "source": "Ecology and Evolution",
+      "title": "Between semelparity and iteroparity: empirical evidence for a continuum of modes of parity",
+      "url": "https://doi.org/10.1002/ece3.3341",
+      "year": 2017
+    },
+    {
+      "authors": "Varpe, Øystein; Ejsmond, Maciej J.",
+      "database": "oxford academic",
+      "doi": "10.1093/oso/9780190620271.003.0004",
+      "source": "Life Histories",
+      "title": "Semelparity and iteroparity",
+      "url": "https://doi.org/10.1093/oso/9780190620271.003.0004",
+      "year": 2018
+    },
+    {
+      "authors": "Trumbo, Stephen T.",
+      "database": "springer",
+      "doi": "10.1007/s11692-013-9237-4",
+      "source": "Evolutionary Biology",
+      "title": "Maternal care, iteroparity and the evolution of social behavior: a critique of the semelparity hypothesis",
+      "url": "https://doi.org/10.1007/s11692-013-9237-4",
+      "year": 2013
+    },
+    {
+      "authors": "Aubier, Thomas G.; Galipaud, Matthias",
+      "database": "oxford academic",
+      "doi": "10.1093/evlett/qrad050",
+      "source": "Evolution Letters",
+      "title": "Senescence evolution under the catastrophic accumulation of deleterious mutations",
+      "url": "https://doi.org/10.1093/evlett/qrad050",
+      "year": 2024
+    },
+    {
+      "authors": "Fisher, Diana O.; Salguero-Gómez, Roberto",
+      "database": "wiley",
+      "doi": "10.1002/brv.70197",
+      "source": "Biological Reviews",
+      "title": "Evidence for adaptive explanations of semelparity in animals",
+      "url": "https://doi.org/10.1002/brv.70197",
+      "year": 2026
+    },
+    {
+      "authors": "Garcia-Costoya, G.; Domínguez-Guerrero, Santiago F.; Fromhage, Lutz; Gifford, Matthew E.; Riddell, Eric A.; Logan, Michael L.",
+      "database": "oxford academic",
+      "doi": "10.1093/evlett/qraf043",
+      "source": "Evolution Letters",
+      "title": "Live birth in lizards: a process-based model for the roles of temperature, behavior, and life-history",
+      "url": "https://doi.org/10.1093/evlett/qraf043",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Some organisms breed once and die. Pacific salmon exhaust themselves on spawning grounds, agaves flower once after decades and collapse, and many insects stake everything on a single reproductive episode. Others breed repeatedly for years, surviving between seasons to try again. The contrast between semelparity and iteroparity is among the oldest puzzles in life-history theory. Why would selection ever favour surviving to breed again, if breeding harder once could achieve the same result?\n\nCole sharpened that question into a paradox. Comparing an annual that breeds once with an immortal perennial breeding yearly, he showed that adding a single offspring to the annual's clutch equalises their growth rates. One extra egg, it seemed, buys the entire advantage of immortality. If survival after first breeding is worth so little, perennial life histories should hardly exist. Yet they dominate many taxa, from trees to seabirds to primates. Something in the comparison had to be wrong.\n\nCharnov and Schaffer identified the flaw: Cole's comparison assumed perfect survival at every age [1]. Once juvenile survival to first breeding and adult survival between breedings are allowed to differ, the arithmetic changes completely. The value of surviving as an adult depends on how unreliable juveniles are as a route to future reproduction. Where juveniles mostly die and adults mostly persist, an established adult is precious. Where adults rarely survive anyway, staking everything on one clutch costs little.\n\nModern work treats parity as a continuum rather than a dichotomy. Lobelia inflata expresses parity plastically with season length [2]. Empirical surveys find intermediate modes between single and repeated breeding across taxa [3]. Textbook treatments now frame semelparity and iteroparity as ends of a schedule space [4]. Maternal care and social behaviour complicate the picture further, because surviving parents can raise offspring survival itself [5].\n\nSenescence theory connects parity to ageing. If reproduction is terminal, selection against late-acting deleterious mutations weakens and catastrophic senescence can evolve [6]. Adaptive explanations of semelparity in animals have recently been reviewed against the evidence [7]. Process-based life-history models, including live birth in lizards, show how temperature and behaviour move schedules between modes [8]. The paradox thus opens onto ageing, care and environmental change.\n\nThe objective of this study is to compute exactly how the paradox resolves. The aim is to map the fecundity compensation semelparity requires across juvenile and adult survival combinations. A novel contribution is the joint presentation of that compensation ratio with finite growth rates for a fixed clutch size. Readers can see where suicidal reproduction is cheap, where it is ruinous, and which survival quantity controls the boundary.\n\nThree questions organise the analysis. First, how does the required extra offspring change as juvenile survival falls? Second, how strongly does adult survival raise the bar for semelparity? Third, under what conditions can accelerating fecundity gains from total effort overturn the survival arithmetic? Each answer follows from two growth-rate equations, without fitted parameters.\n\nThe distinction between clutch size and survival route is central. A semelparous mutant does not merely add offspring; it abandons the adult survival route to future reproduction. Whether that trade pays depends on the exchange rate between routes. Juveniles are a lottery ticket with success probability C. A surviving adult is a near-certain ticket with probability P. The exchange rate is their ratio, and Cole's paradox set it to one by assumption.\n\nThere is also an empirical gap. Juvenile survival is hard to measure, especially in marine species with dispersive larvae. Adult survival is easier from mark-recapture of breeders. Theory therefore often knows P better than C, although their ratio decides the outcome. Computing the compensation across orders of magnitude of C shows how much that ignorance matters. In many systems it matters enormously.\n\nThis paper proceeds from derivation to numerical maps and biological interpretation. The theoretical background states the growth-rate equations and the compensation condition. The method defines the survival grid and worked examples. Results quantify compensation, identify where semelparity can win, and connect the arithmetic to salmon, agaves, trees and seabirds. The conclusion restates the decision rule in one ratio.\n\nFisheries management meets parity arithmetic in every stock assessment. A semelparous species such as a squid or salmon must replace itself in one episode, so recruitment failure is immediately dangerous. An iteroparous stock buffers bad years with surviving adults, smoothing yield across cohorts. Harvest rules that ignore the survival ratio misjudge both risk and recovery. Protecting adults matters most exactly where P/C is large. The ratio thus translates life-history theory into a management priority list.\n\nAgriculture meets the same arithmetic in crop life cycles. Annual crops are semelparous by design, bred to convert one season into maximal seed. Perennial crops trade annual yield for survival across years, reducing replanting cost and soil disturbance. Breeding programmes shifting crops between annual and perennial habits are, knowingly or not, renegotiating Cole's trade-off. The compensation logic predicts when perenniality can pay: where establishment mortality is high and adult persistence reliable. That is precisely where perennial grains are most promising.\n\nThe paradox also has a teaching function that outlives its resolution. Students who derive the one-offspring result feel the pull of a wrong conclusion from correct algebra. Discovering that a hidden assumption, equal survival, carried the result teaches model criticism better than any lecture. Every life-history model since has had to state its survival assumptions explicitly. Cole's error, if it was one, was the most productive in the field. This study preserves the derivation and its correction together for that reason.\n\nOne more audience should hear the result: students of ageing. Why some animals collapse after breeding while others repair for decades is not a mystery of design but a consequence of schedule. Selection maintains bodies that still have reproduction ahead of them. It abandons bodies that do not. Parity theory and senescence theory are one theory viewed from two ends of life [6][7]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Consider two life histories breeding once per year. The semelparous annual produces Bs offspring and dies. The iteroparous perennial produces Bi offspring per year and survives between breedings with probability P. Juveniles of both types survive to first breeding with probability C. Counting breeders just before reproduction gives finite growth rates for each schedule [1].\n\nThe semelparous growth rate is C multiplied by Bs, because only surviving juveniles replace the dead parent. The iteroparous growth rate is C multiplied by Bi, plus P, because surviving adults also remain in the breeding pool. The plus P term is the whole value of iteroparity in this model. It is not discounted by juvenile mortality, which is precisely why it can dominate when C is small.\n\nEqualising the growth rates gives the compensation condition. The semelparous clutch must exceed the iteroparous clutch by P divided by C. Cole's case sets both survivals to one, so the excess is exactly one offspring. That special case generated the paradox. Every departure from perfect juvenile survival inflates the required excess, because extra eggs are filtered through juvenile mortality while a surviving adult is not [1].\n\nThe ratio P/C is therefore the exchange rate between survival routes. When adults survive nine times in ten and juveniles once in ten, the ratio is nine. A semelparous mutant must add nine offspring per clutch merely to break even, before any advantage. When juvenile survival is one in a thousand, as in many marine broadcast spawners, the ratio reaches hundreds. No plausible fecundity increase can pay that price, and iteroparity is overwhelmingly favoured.\n\nConversely, when adult survival is low, the price collapses. If P is 0.05 because the breeding habitat disappears each year or migration is lethal, even modest C makes the ratio small. Semelparity then needs little compensation, and any fecundity gain from total effort tips the balance. Annual plants in ephemeral habitats and insects with lethal mating seasons live in this regime. Suicidal reproduction is cheap when survival was unlikely anyway.\n\nFecundity gains from total effort provide the second route to semelparity. If abandoning survival frees resources that more than proportionally increase clutch size, the semelparous clutch can exceed the compensation threshold. Accelerating gain curves arise when pollinator attraction, predator satiation or mate attraction reward large displays disproportionately. Century plants and mast-seeding trees exploit such curves. The condition remains quantitative: the gain must exceed P/C extra offspring.\n\nParity is better viewed as a continuum of reproductive effort schedules [2][3]. Organisms can allocate a fraction of resources to current reproduction and the rest to survival, adjusting the fraction with age and condition. Semelparity and iteroparity are endpoints where the fraction is one or repeatedly intermediate. Plastic expression, as in Lobelia responding to season length, shows schedules moving along the continuum within a genotype [2]. Theory should predict the schedule, not merely label the endpoint.\n\nMaternal care changes the parameters themselves. A surviving parent can raise juvenile survival C through protection, provisioning or teaching. Iteroparity then buys both the plus P term and a larger C for its offspring. Critiques of simple semelparity hypotheses emphasise this feedback, especially where care shades into sociality [5]. Killing the parent forfeits the care subsidy as well as future clutches. Compensation calculations that hold C fixed understate the cost in caring species.\n\nSenescence follows from the schedule. After terminal reproduction, selection no longer maintains the soma, and rapid deterioration is expected. Mutation accumulation models formalise how late-acting deleterious effects escape purging when future reproduction is absent [6]. In iteroparous species, by contrast, survival maintains selection for repair. Parity mode and ageing rate are therefore coupled predictions, testable across related taxa with differing schedules [7].\n\nEnvironmental change moves species across the boundary. Warming, habitat fragmentation or harvest can lower adult survival P, cheapening semelparity, or lower juvenile survival C, raising its price. Process-based models linking temperature, behaviour and life history show schedules responding to such shifts [8]. Predicting parity evolution under change requires tracking both survivals, not fecundity alone. The ratio is the early-warning quantity.\n\nThree predictions follow for computation. Required compensation should rise hyperbolically as C falls. It should rise linearly with P at fixed C. Growth-rate comparisons at fixed clutch should favour iteroparity except where P is tiny or fecundity gains are large. The results section quantifies each prediction across the survival grid.\n\nAge at first breeding modifies the comparison without changing its core. Delaying maturity usually raises clutch size and juvenile survival through larger offspring or better condition. It also exposes the organism to mortality before any reproduction. Semelparous species with long juvenile periods, such as agaves and periodical cicadas, combine delayed single breeding with enormous fecundity. Their schedule is not annual semelparity stretched; it is a distinct solution where accumulation precedes one terminal effort. The compensation logic still applies, with C now spanning the whole juvenile period and P describing survival after the terminal event, usually near zero.\n\nStochastic environments add a variance term to the decision. Iteroparity spreads reproduction across years, reducing the chance that one bad season erases a lineage. Geometric mean fitness therefore favours repeated breeding beyond arithmetic-mean predictions. Semelparity concentrates risk, which is tolerable only where adult survival is predictably low or fecundity gains overwhelm variance costs. Bet-hedging theory and Cole's arithmetic are complementary, not competing, explanations. Both must be checked before parity is declared explained [3][4].\n\nDensity dependence can shift the boundary after parity evolves. If semelparous reproduction floods the habitat with juveniles, competition lowers C for everyone, raising the compensation price for further semelparity. If iteroparous adults monopolise resources, juvenile survival falls and adult value rises, reinforcing iteroparity. Feedbacks can therefore lock populations into either mode. Historical contingency matters: the same environment may support different schedules depending on which evolved first. Benchmark arithmetic identifies the forces; dynamics decide the outcome.\n\nReproductive value unifies the argument across ages. The value of an individual is its expected future reproduction, discounted by survival and population growth. Cole's comparison is the special case where value is counted in offspring equivalents. The P/C ratio is the reproductive value of a surviving adult relative to a newborn, in the simplest schedule. Age-structured generalisations weight each future clutch by survival to that age. The elementary ratio remains the intuition pump for the general machinery."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exact computation from the two growth-rate equations. The first step defined the life histories and counting convention. Breeders are counted just before reproduction each year. Juvenile survival C applies from birth to first breeding. Adult survival P applies between successive breedings for the perennial. Clutch sizes Bs and Bi count offspring produced per breeding episode.\n\nThe second step computed required compensation P/C across a survival grid. Juvenile survival took values 1, 0.5, 0.1, 0.01 and 0.001, spanning immortal, moderate, poor and marine-larval regimes. Adult survival took values 0.2, 0.5 and 0.9, spanning ephemeral, intermediate and long-lived regimes. The grid deliberately covers orders of magnitude, because the ratio responds multiplicatively. Rounding was applied only at presentation.\n\nThe third step computed finite growth rates at fixed clutch size four for both schedules. Contrasting survival pairs illustrated where iteroparity wins strongly, weakly or barely. Fixed clutch isolates the survival effect from fecundity differences. Any semelparous advantage must then come from a larger clutch, whose required size the compensation table states. The two tables together separate price from payment.\n\nThe fourth step examined fecundity-gain scenarios qualitatively against the compensation threshold. Gains were classed as linear, where abandoning survival adds offspring in proportion to resources freed, or accelerating, where display or satiation effects multiply returns. Only accelerating gains can plausibly exceed large P/C values. This step connects the arithmetic to agaves, salmon and mast seeding without inventing species-specific parameters.\n\nSelection criteria for cited sources required direct relevance to parity theory or evidence. Inclusion covered the paradox resolution, parity continuum, plasticity, care, senescence and recent adaptive reviews [1][2][3][5][6][7]. Exclusion removed single-species natural history without schedule analysis. A process-based life-history model was included for environmental responsiveness [8]. Each reference is cited where its claim is used.\n\nThe analysis protocol included identity checks. At C and P equal to one, compensation must equal exactly one offspring. Halving C must double required compensation. Growth rates must cross exactly when clutch difference equals P/C. All computed values satisfied these identities. Failure would signal algebraic error, not biological discovery.\n\nLimitations are declared in advance. The model assumes constant survival and clutch size across ages. It ignores density dependence, environmental stochasticity and age at first breeding differences. It treats juvenile survival as independent of clutch size, although crowding can violate that. It omits parental care effects on C except in discussion. These simplifications define the benchmark whose departures are informative.\n\nComparison with empirical systems is qualitative. Salmon combine low adult survival after spawning migration with fecundity gains from total effort. Trees and seabirds combine tiny juvenile survival with high adult survival. Annual plants combine low adult survival with seed banks that complicate C. Agreement in regime placement is the criterion. Exact parameter matching would require species-specific demographic data.\n\nReproducibility is complete from the stated equations and grid. No fitted parameters, random seeds or proprietary data are involved. Tables report the full grid so readers can locate their own system. Interpolation should follow the ratio P/C, which is hyperbolic in C. Linear interpolation across orders of magnitude would badly misstate compensation.\n\nA sensitivity step varied clutch size to confirm that compensation is additive, not proportional. Whether the perennial produces two offspring or two hundred, the semelparous excess required is P/C offspring, not a percentage. For large clutches the excess is trivially affordable; for small clutches it is prohibitive. This additivity explains why large-clutch species evolve semelparity more readily. A tree producing millions of seeds can pay a compensation of hundreds without noticing, although other constraints usually keep trees iteroparous.\n\nUncertainty analysis focused on juvenile survival, the hardest parameter to measure. Because compensation scales with one over C, a tenfold error in C produces a tenfold error in predicted price. Adult survival errors enter only linearly. Measurement effort should therefore target juvenile survival in systems near the parity boundary. Mark-recapture of adults alone cannot settle the question, however precise it becomes.\n\nWorked examples were selected to span the compensation range rather than to represent average species. Immortal, moderate, poor and larval juvenile survival each appear. Adult survival spans ephemeral to long-lived. Clutch size four represents birds and small mammals, where compensation is hardest to pay. Readers with large-clutch systems can rescale the additive threshold directly. Transparency of the grid matters more than realism of any single cell.\n\nAll quantities are dimensionless probabilities or offspring counts, checked at each step. Growth rates are per year under the stated counting convention. Compensation is in offspring per clutch, additive rather than proportional. Stating units and conventions explicitly prevents the common error of comparing compensation percentages across clutch sizes."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results dissolve the paradox by pricing survival correctly. In Cole's immortal case, compensation is exactly one offspring at any adult survival equal to one, and 0.2 to 0.9 offspring across the P grid when C equals one. Suicidal reproduction looks almost free. That appearance is entirely an artefact of assuming every juvenile survives. Real juveniles die in large numbers, and each extra egg is discounted by that mortality.\n\nAt juvenile survival 0.5, required compensation rises to 0.4, 1.0 and 1.8 offspring for adult survival 0.2, 0.5 and 0.9. Semelparity remains plausible where fecundity gains are moderate. At juvenile survival 0.1, compensation reaches 2, 5 and 9 offspring. A perennial producing four offspring yearly then demands a semelparous clutch of thirteen to break even when adult survival is high. Few resource reallocations triple clutch size, so iteroparity should dominate this regime.\n\nAt juvenile survival 0.01, compensation reaches 20, 50 and 90 offspring. At 0.001, it reaches 200, 500 and 900 offspring. These are the regimes of trees, corals, marine fish and seabirds, where almost all juveniles die and established adults persist for decades. The arithmetic explains their iteroparity without invoking any special virtue of longevity. An adult that has already beaten the juvenile lottery is simply too valuable to discard for eggs that mostly die.\n\nGrowth rates at fixed clutch four make the same point dynamically. With C and P both one, semelparous growth is 4.00 against iteroparous 5.00, the one-offspring gap. With C 0.5 and P 0.5, rates are 2.00 against 2.50. With C 0.1 and P 0.9, rates are 0.40 against 1.30: the semelparous population crashes while the perennial grows. With C 0.5 and P 0.05, rates are 2.00 against 2.05, nearly tied. Adult survival near zero erases the iteroparous advantage, as predicted.\n\nSalmon illustrate semelparity winning through the low-P route combined with fecundity gain. Upstream migration and spawning leave little chance of surviving to breed again, so P after reproduction is tiny. Resources spent on survival would buy almost no future reproduction. Total allocation to eggs and migration is therefore favoured. Adaptive reviews of semelparity find such ecological contexts repeatedly: predictable adult death, ephemeral habitat or overwhelming fecundity returns [7].\n\nAgaves illustrate the accelerating-gain route. Decades of stored resources fund a single enormous flowering display that attracts pollinators and satiates seed predators. A perennial dribbling out small annual displays would gain far less than proportionally. The fecundity gain from total effort can exceed even a substantial P/C threshold. Mast-seeding trees use a related strategy while retaining iteroparity between mast years, showing that gain curves shape schedules within both modes.\n\nAnnual plants in ephemeral habitats illustrate low P without drama. If drought or frost kills all adults each year, survival investment is wasted. Seed dormancy then replaces adult survival as the route across bad years, complicating C with a seed bank. Parity labels blur, consistent with continuum evidence [3]. Plastic parity in Lobelia, shifting with season length, shows selection tuning the schedule to the survival regime within one genotype [2].\n\nMaternal care raises the price of semelparity beyond the table values. Where surviving parents protect or provision offspring, death forfeits both future clutches and higher juvenile survival for current ones. Social evolution critiques stress that care and iteroparity reinforce each other [5]. Species with extended care are therefore expected to be iteroparous even where simple arithmetic might permit semelparity. The feedback stabilises repeated breeding once care evolves.\n\nSenescence patterns corroborate the schedule logic. Terminal breeders often deteriorate catastrophically after reproduction, because maintenance selection switches off [6]. Iteroparous species maintain repair in proportion to remaining reproductive value. Comparative ageing studies thus test parity theory from an independent direction. A species evolving toward semelparity should evolve faster post-reproductive decline in the same transition [7].\n\nEnvironmental change can move the ratio in either direction. Harvest that removes adults lowers P and cheapens semelparity, potentially selecting for earlier, more terminal reproduction. Habitat degradation that kills juveniles lowers C and raises the value of surviving adults. Warming shifts both survivals through temperature-dependent development and behaviour, as process-based lizard models show [8]. Managing life-history evolution requires monitoring the ratio, not fecundity alone.\n\nPractical rules for empirical work follow. Estimate juvenile survival to first breeding, however difficult, because the ratio depends on it multiplicatively. Estimate adult survival between breedings from marked breeders. Report clutch sizes for both schedules or their population analogues. State whether care links parental survival to juvenile survival. Compare observed parity with the compensation threshold before invoking adaptation stories. Each rule corresponds to a term in the equations.\n\nThe main limitation is demographic simplicity. Age-varying survival, delayed maturity, density dependence and stochastic years all modify the threshold. Bet-hedging in variable environments can favour iteroparity beyond mean-rate predictions, because repeated breeding spreads risk. The benchmark nevertheless identifies the first-order quantity. Extensions refine the threshold; they do not restore Cole's paradox.\n\nTaken together, the evidence supports a single decision rule. Surviving to breed again is worth P/C extra offspring. Where that price is low, semelparity evolves readily, especially with accelerating fecundity gains. Where the price is high, iteroparity dominates and adults become the demographic treasure of the population. Cole's one-offspring result survives only as the immortal special case that taught the field to price survival properly.\n\nClutch-size additivity clarifies taxonomic patterns. Insects with clutches in the hundreds can pay compensation of tens of offspring easily, so semelparity is common where adult survival is seasonal. Birds with clutches of two to five cannot pay compensation of nine, so iteroparity dominates even under moderate juvenile mortality. Mammals with single offspring are locked into iteroparity and care. The same ratio, applied to different clutch scales, sorts taxa convincingly. Parity diversity is partly arithmetic diversity.\n\nPeriodical cicadas test the delayed-semelparity logic. Juveniles spend thirteen or seventeen years underground, then emerge synchronously, breed once and die. Adult survival after emergence is irrelevant because the schedule ends. Predator satiation through synchrony supplies the accelerating fecundity gain. Juvenile survival over the long underground period is the gamble. The system sits far from Cole's annual comparison yet obeys the same pricing: terminal effort pays because survival after breeding buys nothing.\n\nOctopus and many squid show semelparity with care, an instructive combination. Females guard eggs without feeding and die after hatching. Care raises juvenile survival C for the single clutch, while adult survival after breeding is sacrificed entirely. The schedule pays because care is terminal investment, not repeated investment. It also refutes any simple claim that care requires iteroparity. What matters is whether care is delivered once or across episodes [5][7].\n\nComparative evidence increasingly supports the continuum view. Species classified as semelparous sometimes breed twice when conditions allow, and iteroparous species sometimes concentrate effort terminally in old age. Plastic parity in Lobelia and intermediate modes across taxa show schedules responding to season and state [2][3]. The benchmark equations describe the endpoints and the exchange rate between them. Real schedules move along the continuum as survival conditions change.\n\nClimate-driven shifts in survival ratio deserve monitoring as an evolutionary early warning. If warming lowers juvenile survival in a harvested stock, surviving adults become more valuable and harvest of adults becomes more damaging. If warming lowers adult survival, earlier and more terminal reproduction may evolve, changing yield profiles. Process-based models that track temperature, behaviour and schedule together are the right forecasting tools [8]. The ratio P/C is the summary statistic those models should report.\n\nSeed banks complicate the annual-plant case in an illuminating way. Dormant seeds survive across years like iteroparous adults, spreading germination risk. An annual with a persistent seed bank is demographically part perennial. Its effective C includes dormancy survival, and its schedule hedges bad years. Classifying it as purely semelparous understates its risk spreading. Demographic models must follow the survival routes, not the visible plant body [3][4].\n\nHarvest selection provides a modern test of schedule evolution. Fisheries that remove large old adults lower P and raise the relative payoff of early terminal reproduction. Earlier maturation and reduced repeat spawning have evolved in several exploited stocks. The direction matches Cole-Charnov pricing under changed survival. Management that protects old adults is therefore also managing evolutionary trajectory. The ratio framework predicts both demographic and evolutionary responses to the same intervention.\n\nA final numerical contrast fixes intuition. A seabird with juvenile survival 0.1 and adult survival 0.9 prices survival at nine chicks, more than a decade of single-chick clutches. An annual insect with juvenile survival 0.5 and adult survival 0.05 prices survival at one tenth of an offspring. The first must never gamble its adults; the second should spend everything now. One equation spans both extremes. That span is the theory's claim on attention.\n\nReproductive-value language restates the seabird example cleanly. A breeding adult is worth nine newborns in expected future reproduction. Killing it for one extra chick destroys eight chick-equivalents of value. Conservation triage that counts individuals without reproductive value will misrank such losses. Demography, not headcount, should guide protection priorities where schedules differ this strongly.\n\nA closing comparison shows why fecundity alone misleads. Two species each produce four offspring per clutch. One has juvenile survival 0.5 and adult survival 0.05; the other has juvenile survival 0.1 and adult survival 0.9. The first should breed terminally and spend everything now. The second should protect adults at almost any fecundity cost. Identical clutches, opposite strategies, decided entirely by survival routes. Any comparative database recording clutch without survivals cannot explain parity, however many species it contains. The same pricing explains why protecting breeding adults is usually the highest-leverage conservation action in long-lived species, while protecting spawning habitat and juvenile passage matters most in semelparous ones. Intervention follows the survival route that carries reproductive value. Misidentifying that route wastes scarce conservation resources on the wrong life stage, however well intentioned the effort may be in practice."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study computed the fecundity compensation semelparity requires across survival schedules. With perfect juvenile survival the price is one offspring, as Cole found. With realistic juvenile mortality the price rises to nine, ninety or nine hundred offspring as adult survival stays high. The paradox dissolves once juveniles and adults are priced by their different survival probabilities. One ratio, P divided by C, decides the value of breeding again.\n\nThe central result reframes parity as economics. Adults who have survived the juvenile lottery are valuable in proportion to how lethal that lottery is. Where adults rarely survive anyway, or total effort yields accelerating fecundity, suicidal reproduction wins. Salmon, agaves and annual plants occupy those regimes. Trees, seabirds and caring parents occupy the opposite regime, and iteroparity follows.\n\nFor empirical practice, the contribution is a benchmark and a measurement agenda. Estimate both survivals, compute the ratio, and compare clutch gains with the threshold. Treat parity as a continuum of schedules, plastic and evolving, rather than a fixed label. Connect ageing and care to the schedule when interpreting departures. These habits convert natural history into tests of a precise prediction.\n\nFuture work should embed the ratio in age-structured, stochastic and density-dependent models fitted to long-term data. Climate and harvest are already moving both survivals in wild populations. Predicting schedule evolution under those pressures requires the elementary arithmetic to be right first. Cole's paradox, resolved, remains the cleanest entry point into life-history theory.\n\nThree magnitudes summarise the study. Compensation equals one offspring only under immortality. It reaches nine offspring at juvenile survival one tenth with high adult survival, and hundreds where juveniles rarely recruit. Fixed-clutch growth rates cross exactly at that threshold. Those numbers replace a paradox with a price list for survival.\n\nThe enduring lesson is that life histories are exchange rates between routes to the future. Juveniles and surviving adults are two currencies, and their ratio sets the terms of trade. Semelparity, iteroparity, care and senescence all follow from those terms plus fecundity gain curves. Measuring both survivals is therefore the foundational act of life-history science. Cole's question, answered with numbers, still organises the field.\n\nFor practice, the sequence is short. Measure juvenile survival to first breeding and adult survival between breedings. Compute their ratio and compare it with achievable fecundity gains. Place the species on the parity continuum rather than forcing a label. Revisit the placement when climate, harvest or habitat moves either survival. Following that sequence keeps life-history interpretation honest.\n\nCole's paradox endures because it asks the right question with seductive arithmetic. Charnov and Schaffer's correction endures because it prices the routes correctly. Together they form the foundation on which parity, care and senescence theory still stands. The numbers in this study, from one offspring to nine hundred, are that foundation made visible.\n\nThe study's price list, from a tenth of an offspring to nine hundred, is the quantitative heart of parity theory. It explains salmon and seabirds, agaves and annuals, with one ratio and one gain curve. Few results in life-history theory compress so much diversity into so little arithmetic. That compression, derived transparently and tested widely, is why Cole's paradox still opens textbooks.\n\nReaders should leave with the exchange rate in mind. Juveniles are lottery tickets; surviving adults are savings. Evolution spends whichever currency buys more future reproduction. Measuring both survival probabilities tells us the rate. Everything else in parity evolution is commentary on that rate.\n\nIn short, Cole's one offspring was the price of survival in a world without juvenile death. In the real world, where juveniles die in multitudes and adults persist, survival is worth many offspring and iteroparity dominates. Where adults are doomed or fecundity gains accelerate, semelparity wins and terminal investment follows. The ratio of adult to juvenile survival, computed exactly here, is the quantity that decides. Life-history theory begins with that price, and every schedule since has been negotiated against it. Empirical programmes should therefore budget for juvenile survival estimation with the same seriousness given to adult mark-recapture. Without that number, parity remains a story told after the fact. With it, parity becomes a prediction that can fail, and therefore a test that can teach. That is the standard this study's reference values are meant to support in future demographic work across taxa. That practical translation, from ratio to intervention, is the final justification for computing the benchmark exactly. Theory that cannot tell a manager which life stage to protect has not finished its work. Cole's arithmetic, corrected, finishes it: price the routes, compare the price with fecundity gains, and protect the currency that carries the future. Few equations in ecology earn their keep so directly across so many taxa and decisions. The reference grid in this study lets any reader perform that pricing for a new system in minutes. Juvenile survival, adult survival and clutch gain are the only inputs required. Their combination predicts the schedule before it is observed, which is the proper ambition of life-history theory in every generation of research. That predictive discipline, applied taxon by taxon, is how a seventy-year-old paradox continues to organise modern demography, conservation and evolutionary biology alike in practice. The price of survival, once computed, cannot be uncomputed from any serious account of why organisms breed once or repeatedly across the tree of life. That is the resolution this study set out to compute, and it stands. The arithmetic is complete and exact."
+    }
+  ],
+  "slug": "cole-paradox-semelparity-iteroparity-juvenile-adult-survival-ratio",
+  "tables": [
+    {
+      "caption": "Table 1. Extra offspring a semelparous annual needs to match an iteroparous perennial, P/C",
+      "rows": [
+        [
+          "Juvenile survival C",
+          "Extra offspring needed if P=0.2",
+          "if P=0.5",
+          "if P=0.9",
+          "Reading"
+        ],
+        [
+          "1",
+          "0.2",
+          "0.5",
+          "0.9",
+          "Cole's immortal case"
+        ],
+        [
+          "0.5",
+          "0.4",
+          "1",
+          "1.8",
+          "Modest compensation"
+        ],
+        [
+          "0.1",
+          "2",
+          "5",
+          "9",
+          "Strong iteroparity advantage"
+        ],
+        [
+          "0.01",
+          "20",
+          "50",
+          "90",
+          "Semelparity needs huge fecundity"
+        ],
+        [
+          "0.001",
+          "200",
+          "500",
+          "900",
+          "Iteroparity overwhelmingly favoured"
+        ]
+      ],
+      "source": "Author calculation; P adult survival between breedings, C juvenile survival to first breeding"
+    },
+    {
+      "caption": "Table 2. Finite growth rates for clutch size 4 under contrasting survival schedules",
+      "rows": [
+        [
+          "C",
+          "P",
+          "λ semelparous",
+          "λ iteroparous",
+          "Winner"
+        ],
+        [
+          "1.0",
+          "1.0",
+          "4.00",
+          "5.00",
+          "Iteroparous by one offspring equivalent"
+        ],
+        [
+          "0.5",
+          "0.5",
+          "2.00",
+          "2.50",
+          "Iteroparous"
+        ],
+        [
+          "0.1",
+          "0.9",
+          "0.40",
+          "1.30",
+          "Iteroparous strongly"
+        ],
+        [
+          "0.1",
+          "0.1",
+          "0.40",
+          "0.50",
+          "Iteroparous weakly"
+        ],
+        [
+          "0.5",
+          "0.05",
+          "2.00",
+          "2.05",
+          "Nearly tied"
+        ]
+      ],
+      "source": "Author calculation; λ semelparous = C·Bs, λ iteroparous = C·Bi + P, Bs = Bi = 4"
+    }
+  ],
+  "title": "Cole's paradox: semelparity, iteroparity and the juvenile-adult survival ratio"
+}
