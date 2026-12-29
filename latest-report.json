@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "trpv1-capsaicin-heat-nociceptor-desensitization-pain",
-      "title": "TRPV1 capsaicin and heat sensing in nociceptors: desensitization, inflammation and analgesia",
+      "slug": "undaria-pinnatifida-wakame-invasive-kelp",
+      "title": "Undaria pinnatifida wakame: prized food kelp, ballast-water invasion and harbour control",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -10,105 +10,41 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain TRPV1 heat and capsaicin sensing in pain fibres through TRPV1 vanilloid binding pocket, sodium and calcium influx in nociceptor terminals and measurable control of burning pain signalling and neuropeptide release. The method compares mechanistic, genetic, physiological and clinical evidence on TRPV1 tetramers, vanilloid binding pockets and heat pain thresholds across relevant tissues and model systems. The result shows that heat gated channel opening protects function while reserve, feedback and localisation remain intact, whereas sustained noxious heat and acidic inflammation converts compensation into inflammatory hyperalgesia and neuropathic pain. Evidence further indicates that timing, threshold and capsaicin evoked current density predict outcome better than protein abundance alone in most settings examined here. Therefore, topical capsaicin defunctionalisation or TRPV1 antagonism should be matched to mechanism, disease stage and reserve state rather than applied uniformly to every patient or experimental condition. This contribution offers a novel framework linking trpv1 biology, dorsal root ganglia physiology and practical indicators for monitoring, prevention and future targeted intervention studies. Keywords and title terms such as trpv1 capsaicin heat sensing nociceptors desensitization anchor the synthesis in the named molecular system and its organ-level consequences for health.",
+      "abstract": "The objective of this review is to explain how a nutritious annual kelp escaped cultivation and shipping routes to colonise temperate harbours. It asks which control methods contain wakame without damaging native reef communities. The method combined structured literature selection, comparison across native to East Asia, invasive in Europe, Australia and New Zealand, and checks of mechanism against field evidence. Sources were screened for direct data on Undaria pinnatifida, rocky reef and harbour structures and temperate rocky shores, marinas and mussel farms. The main result is that removal works best before reproduction, with outcomes governed by nutrient-rich coastal water. Evidence on air bladders in some populations and alginate in cell walls links physiology to harbour cleaning protocols. Risks from spread by recreational boats qualify optimistic claims and define monitoring priorities. Therefore, wakame should be managed and taught as a conditional symbiosis or interaction, not as a guaranteed benefit. Keywords such as wakame, Undaria pinnatifida, invasive kelp organise the synthesis for researchers, managers and students. Seasonal stage, especially sporophyll maturation, repeatedly changed the interpretation of results.",
       "keywords": [
-        "trpv1 channel",
-        "capsaicin",
-        "nociceptor",
-        "heat pain",
-        "desensitization"
+        "wakame",
+        "Undaria pinnatifida",
+        "invasive kelp",
+        "seaweed food",
+        "marine biosecurity"
       ],
-      "code": "vH8jDb3McWtC"
-    },
-    {
-      "slug": "trypanosoma-brucei-variant-surface-glycoprotein-switching",
-      "title": "Trypanosoma brucei sleeping sickness parasite: variant surface glycoprotein switching",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how antigenic variation of the variant surface glycoprotein coat shapes survival and wider effects in the kinetoplastid parasite Trypanosoma brucei. The method compares mechanistic, ecological and management evidence from sub-Saharan Africa where tsetse flies occur using explicit selection criteria. Studies were coded by parasitaemia wave height, VSG switching rate, place, season and experimental design. The result shows that monoallelic VSG expression from one expression site buffers stress only within clear environmental thresholds. Evidence that millions of VSG molecules cover each bloodstream parasite illustrates the scale of this dependence. Traits including a dense coat of variant surface glycoprotein explain both resilience and sudden vulnerability. Interactions with tsetse flies and cattle modify outcomes across sites. Monitoring antibody titre together with tsetse habitat gives earlier warning than abundance alone. Therefore, protecting blood and tissues of mammals and tsetse flies and managing human African trypanosomiasis and livestock nagana should safeguard disease elimination. This conclusion supports mechanism-based monitoring, targeted intervention and long-term comparison across regions and seasons.",
-      "keywords": [
-        "trypanosoma brucei",
-        "antigenic variation",
-        "vsg coat",
-        "tsetse fly",
-        "sleeping sickness"
-      ],
-      "code": "ygRMRq94gAqz"
-    },
-    {
-      "slug": "tuber-melanosporum-black-truffle-oak-brule",
-      "title": "Tuber melanosporum and the oak brûlé: black truffle symbiosis, aroma and orchard ecology",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how a hypogeous ectomycorrhizal fungus trades soil nutrients for tree carbon while building an aromatic fruiting body underground. It asks which soil, host and mating conditions turn colonised oak roots into a reliable black truffle harvest. The method combined structured literature selection, comparison across Périgord, Umbria and Spanish limestone hills, and checks of mechanism against field evidence. Sources were screened for direct data on Tuber melanosporum, holm oak and hazel roots and calcareous Mediterranean woodland and truffle orchards. The main result is that the brûlé can extend 1 to 3 metres from the trunk, with outcomes governed by open canopy with strong light. Evidence on marbled gleba veins and dimethyl sulphide links physiology to culinary markets for fresh winter truffles. Risks from fraud with cheaper imported species qualify optimistic claims and define monitoring priorities. Therefore, the Périgord black truffle should be managed and taught as a conditional symbiosis or interaction, not as a guaranteed benefit. Keywords such as black truffle, ectomycorrhiza, oak symbiosis organise the synthesis for researchers, managers and students.",
-      "keywords": [
-        "black truffle",
-        "ectomycorrhiza",
-        "oak symbiosis",
-        "brûlé",
-        "aroma volatiles"
-      ],
-      "code": "3Fnv8GJy49p6"
-    },
-    {
-      "slug": "type-iii-secretion-injectisome-translocon-effector-delivery",
-      "title": "Type III secretion injectisome builds a translocon for effector delivery into host cells",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:07:39Z",
-      "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how type III secretion injectisome builds a translocon for effector delivery into host cells within living cells and microbes. The method compared structural studies, genetic perturbations, biochemical assays and quantitative readouts across diverse experimental systems. The result is an ordered model in which basal body, export apparatus and needle filament convert host cell contact into stable injectisome anchoring. Evidence shows that basal body assembly and export apparatus insertion separate recognition from commitment and outcome. Basal body provides chemical specificity, whereas export apparatus contributes localisation, timing and feedback control during the pathway. Measurements of effector translocation into host cells, needle length distribution and translocon pore formation distinguish productive action from abortive molecular encounters. The synthesis also identifies thresholds, compensatory routes and species differences that limit simple linear interpretations of mechanism. Applications in antivirulence drug discovery and vaccine antigen design require selective modulation rather than indiscriminate inhibition of conserved machinery. Open questions concern native stoichiometry, transient intermediates and context-dependent regulation under physiological signal fluctuations in vivo. The conclusion is that specificity emerges from ordered interactions, proofreading and feedback, offering testable predictions for future experiments.",
-      "keywords": [
-        "type III secretion",
-        "injectisome",
-        "translocon",
-        "effector proteins",
-        "bacterial pathogenesis"
-      ],
-      "code": "NecpWqxMtcpp"
+      "code": "1N5f1KiBfrCj"
     }
   ],
   "rejected": [
     {
-      "file": "mutualism-stability-maize-antibiotic-residues.json",
+      "file": "mutualism-stability-norway-rat-ocean-acidification.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mutualism-stability-norway-rat-ocean-acidification | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mutualism-stability-oak-wetland-creation.json",
       "reasons": [
         "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mutualism-stability-maize-antibiotic-residues | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "mutualism-stability-nematode-worm-climate-refugia.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'climate-refugia-microrefugia-topography-species-persistence' title 'Climate Refugia and Microrefugia: Topography, Microclimate and Species Persistence' (title word overlap 43%/25%, must be under 40%; shared words: ['climate', 'persistence', 'refugia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mutualism-stability-nematode-worm-climate-refugia | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'climate-refugia-microrefugia-topography-species-persistence' title 'Climate Refugia and Microrefugia: Topography, Microclimate and Species Persistence' (title word overlap 43%/25%, must be under 40%; shared words: ['climate', 'persistence', 'refugia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mutualism-stability-oak-wetland-creation | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 306488,
+  "batch_inbox_bytes": 148741,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vH8jDb3McWtC",
-    "Dragonfly-ygRMRq94gAqz",
-    "Dragonfly-3Fnv8GJy49p6",
-    "Dragonfly-NecpWqxMtcpp"
+    "Dragonfly-1N5f1KiBfrCj"
   ]
 }
