@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "biology-fungi-adaptation-university-classrooms-observation-and-reflection-1005.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      "slug": "rufous-vented-ground-cuckoo-amazon-floor",
+      "title": "Rufous-vented ground cuckoo secrecy on Amazonian forest floors",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify the biology of the rufous-vented ground cuckoo (Neomorphus geoffroyi) in Amazonia and the Atlantic Forest of Brazil. The method is a structured review of specimen, photographic, acoustic and observational evidence, with explicit inclusion criteria. Results show a bird of 45 to 51 centimetres bound to terra firme forest floor, feeding mainly on large insects and spiders and scorpions. Evidence highlights a shaggy crest and long tail and behaviour such as running on the forest floor as defining features. Breeding centres on sites such as Amazonian terra firme, with a usual clutch of one egg. The main threats are Amazon deforestation and Atlantic Forest fragmentation, acting on already restricted habitat. Population size remains imprecise, and detection failure inflates apparent absence across the range. The conclusion is that protecting terra firme forest floor, reducing those threats and measuring detection honestly offer the strongest route to persistence for this vulnerable species of Cuculidae. Keywords from the title, including rufous-vented ground cuckoo secrecy, frame the synthesis that follows. Comparisons with the banded ground cuckoo sharpen interpretation of its distinctive traits. Survey design, not only habitat area, determines what managers can know.",
+      "keywords": [
+        "ground cuckoo",
+        "Amazonia",
+        "army ants",
+        "forest floor",
+        "Neotropical birds"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-fungi-adaptation-university-classrooms-observation-and-reflection-1005 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "mb3FVGMZJ84z"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47944,
+  "batch_inbox_bytes": 46511,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-mb3FVGMZJ84z"
+  ]
 }
