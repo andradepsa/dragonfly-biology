@@ -1,0 +1,276 @@
+{
+  "abstract": "Objective: This study determines how the axon and dendrite cable equation links diameter, membrane resistance and intracellular resistivity to the length constant governing passive voltage attenuation. Method: The steady cable solution, membrane time constant and semi-infinite input resistance were computed exactly across diameters from 0.5 to 10 micrometres and membrane resistances from 5,000 to 20,000 ohm square centimetres, with attenuation evaluated at 100, 300 and 1,000 micrometres. Results: The length constant rose from 204 micrometres in the thinnest, leakiest cable to 1,826 micrometres in the thickest, tightest cable, so a signal retained 0.7 percent or 57.8 percent of its amplitude after one millimetre respectively. Diameter and membrane resistance contributed only through square roots, whereas input resistance fell steeply with calibre. Conclusion: Passive attenuation is therefore a geometry problem before it is a channel problem, and any claim about synaptic reach must state diameter, membrane resistance and distance in length constants. The contribution is a transparent numerical map connecting classical cable constants to modern dendritic measurements.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Neuroscience",
+    "Cellular biophysics",
+    "Computational biology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on the axon cable equation, length constant and passive attenuation.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations, and computed tables are reported in the manuscript, so every result can be reproduced from the stated values without additional data.",
+    "ethics": "No animals, human participants, or field collections were involved; the study is a theoretical and computational analysis of published biological theory.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\lambda=\\sqrt{\\frac{dR_m}{4R_i}}",
+    "V(x)=V_0 e^{-x/\\lambda}",
+    "\\tau_m=R_m C_m",
+    "R_{\\mathrm{in}}=\\sqrt{\\frac{R_m R_i}{\\pi^2 d^3}}"
+  ],
+  "keywords": [
+    "cable equation",
+    "length constant",
+    "membrane resistance",
+    "dendritic attenuation",
+    "input resistance",
+    "electrotonic distance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:10:00Z",
+  "references": [
+    {
+      "authors": "Hodgkin, Alan L.; Rushton, William A. H.",
+      "database": "europe pmc",
+      "doi": "10.1098/rspb.1946.0024",
+      "source": "Proceedings of the Royal Society of London. Series B, Biological Sciences",
+      "title": "Electrical constants of a crustacean nerve fibre",
+      "url": "https://doi.org/10.1098/rspb.1946.0024",
+      "year": 1946
+    },
+    {
+      "authors": "Rall, Wilfrid",
+      "database": "elsevier",
+      "doi": "10.1016/0014-4886(59)90046-9",
+      "source": "Experimental Neurology",
+      "title": "Branching dendritic trees and motoneuron membrane resistivity",
+      "url": "https://doi.org/10.1016/0014-4886(59)90046-9",
+      "year": 1959
+    },
+    {
+      "authors": "Rall, Wilfrid; Rinzel, John",
+      "database": "cell",
+      "doi": "10.1016/s0006-3495(73)86014-x",
+      "source": "Biophysical Journal",
+      "title": "Branch input resistance and steady attenuation for input to one branch of a dendritic neuron model",
+      "url": "https://doi.org/10.1016/s0006-3495(73)86014-x",
+      "year": 1973
+    },
+    {
+      "authors": "Getting, Peter A.",
+      "database": "europe pmc",
+      "doi": "10.1152/jn.1974.37.5.846",
+      "source": "Journal of Neurophysiology",
+      "title": "Modification of neuron properties by electrotonic synapses. I. Input resistance, time constant, and integration",
+      "url": "https://doi.org/10.1152/jn.1974.37.5.846",
+      "year": 1974
+    },
+    {
+      "authors": "Maccaferri, Gianmaria; McBain, Chris J.",
+      "database": "cell",
+      "doi": "10.1016/0896-6273(95)90071-3",
+      "source": "Neuron",
+      "title": "Passive propagation of LTD to stratum oriens-alveus inhibitory neurons modulates the temporoammonic input to the hippocampal CA1 region",
+      "url": "https://doi.org/10.1016/0896-6273(95)90071-3",
+      "year": 1995
+    },
+    {
+      "authors": "Zecevic, Dejan",
+      "database": "cell",
+      "doi": "10.1016/j.bpj.2023.10.008",
+      "source": "Biophysical Journal",
+      "title": "Electrical properties of dendritic spines",
+      "url": "https://doi.org/10.1016/j.bpj.2023.10.008",
+      "year": 2023
+    },
+    {
+      "authors": "Oláh, Gábor; Lákovics, Roland; Shapira, Shira; Leibner, Yossi; Szücs, Attila; Csajbók, Éva A.; Barzó, Pál; Molnár, Gábor; Segev, Idan; Tamás, Gábor",
+      "database": "elife",
+      "doi": "10.7554/elife.93781",
+      "source": "eLife",
+      "title": "Accelerated signal propagation speed in human neocortical dendrites",
+      "url": "https://doi.org/10.7554/elife.93781",
+      "year": 2025
+    },
+    {
+      "authors": "Shapira, Shira; Aizenbud, Ido; Yoeli, Dan; Leibner, Yossi; Mansvelder, Huibert D.; de Kock, Christiaan P. J.; London, Michael; Segev, Idan",
+      "database": "frontiers",
+      "doi": "10.3389/fnins.2025.1579715",
+      "source": "Frontiers in Neuroscience",
+      "title": "Biophysical and computational insights from modeling human cortical pyramidal neurons",
+      "url": "https://doi.org/10.3389/fnins.2025.1579715",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neuron is not an equipotential bag. A synaptic current injected into a distal dendrite must travel through resistive cytoplasm while leaking across the membrane on the way. By the time the resulting voltage reaches the soma, it is smaller, slower and broader than the event that produced it. The same physics governs subthreshold spread along an axon between excitable patches. Understanding that filtering is therefore a precondition for interpreting almost every intracellular recording.\n\nThe problem addressed here is quantitative rather than rhetorical. How far does a steady voltage actually travel in a passive cable of stated calibre? How strongly do diameter and membrane resistance trade against one another? At what distance does a distal input become electrically negligible at the soma? These questions have classical answers, but the answers are often quoted without the numbers that make them testable.\n\nCable theory entered neurobiology through careful measurements on crustacean nerve fibres, where electrical constants could be estimated from spatially separated electrodes [1]. That work established that membrane resistance, internal resistivity and fibre diameter jointly set the spatial decay of voltage. It also showed that a biological cable can be treated, to first approximation, as a leaky transmission line. The approximation remains useful precisely because its failures are informative.\n\nRall then extended the argument from a uniform axon to branching dendritic trees [2]. In a tree, each branch presents a load to its parent, and the soma sees a transformed version of every distal event. Branch input resistance and steady attenuation can be calculated for specified geometries [3]. Electrotonic coupling further modifies input resistance, time constant and integration in connected neurons [4]. Passive spread is thus not a nuisance term; it is part of the computation.\n\nModern recordings keep returning to the same constants. Passive propagation can carry plasticity-related signals between hippocampal compartments [5]. Dendritic spines add a further resistive compartment between synapse and shaft [6]. Human neocortical dendrites propagate signals faster than many rodent models predicted [7]. Detailed human pyramidal-cell models now test which passive parameters those observations require [8].\n\nThe objective of this study is to map the elementary cable quantities across a biologically realistic parameter grid. The aim is not to replace compartmental simulation. It is to give exact reference values against which simulations and recordings can be checked. A novel contribution is the joint presentation of length constant, attenuation at three distances, time constant and input resistance in one consistent calculation. That combination exposes trade-offs that single-parameter summaries conceal.\n\nThree research questions organise the analysis. First, how much attenuation should be expected over 100, 300 and 1,000 micrometres? Second, can a fourfold rise in membrane resistance compensate for a halving of diameter? Third, why does local voltage amplitude depend so much more steeply on calibre than spatial reach does? Each question is answered from the same equations, without fitted parameters.\n\nThe distinction between reach and amplitude matters biologically. A thin branch can generate a large local voltage from a small synaptic current. That same thin branch may transmit only a small fraction of the voltage to the soma. Local dendritic computation and somatic readout therefore favour opposite geometries. Cable theory makes that tension precise instead of leaving it as intuition.\n\nThere is also a measurement gap. Input resistance measured at the soma is often used to infer membrane resistance. The inference depends on total membrane area, branch loads and electrode quality. Without an explicit geometry, the same somatic value can arise from very different trees. Reference calculations help identify which combinations are even arithmetically possible.\n\nThis paper proceeds from derivation to numerical maps and then to biological interpretation. The theoretical background states the cable equation and its steady solution. The method defines the parameter grid and the exact quantities computed. Results quantify attenuation, compensation between parameters and the calibre dependence of input resistance. The conclusion restates the practical rules that follow for experimental design.\n\nAxons raise the same issue in a different register. Between nodes of Ranvier, or along unmyelinated fibres, subthreshold voltage spreads passively and decays. The safety factor for conduction depends on how much depolarisation reaches the next excitable patch. A thin axon with leaky membrane wastes axial current through its surface. A thick axon preserves axial current because core cross-section grows faster than membrane area. That geometric advantage, not any exotic channel property, is why giant axons conduct fast and reliably, and why evolution repeatedly pays for calibre when speed matters [1].\n\nDendrites face the opposite economic problem. A cortical pyramidal neuron receives thousands of synapses across an arbor spanning hundreds of micrometres. Making every branch thick would cost volume, membrane and metabolic upkeep, and would destroy the local voltage amplification that thin branches provide. The arbor is therefore a compromise written in diameters. Reading that compromise requires numbers, because intuition systematically overestimates how far passive voltage travels and underestimates how large local voltages become in fine processes [2][3].\n\nThere is also a clinical and technological stake. Electrodes, whether patch pipettes, sharp microelectrodes or extracellular arrays, sample voltage after cable filtering has acted. Source localisation, spike sorting and estimates of synaptic strength all inherit assumptions about attenuation. A wrong length constant silently becomes a wrong anatomy. Explicit reference values make those assumptions auditable before they harden into conclusions about circuits [8].\n\nThe unknown that motivates this study is therefore practical: which combinations of diameter and membrane resistance are compatible with observed reach? The question sounds elementary, yet published discussions often quote a single length constant without its parameter pair. Because lambda depends on a product, infinitely many pairs give the same value, while predicting different input resistances and time constants. Disentangling the pair is the first step toward identifying the underlying biology.\n\nA final motivation is pedagogical, and it is not trivial. Cable theory is often taught as a formula to memorise rather than a set of magnitudes to internalise. Students learn that voltage decays exponentially yet retain no sense of whether a millimetre is near or far for a dendrite. The grid in this paper supplies that sense. After seeing retention fall from 95 percent to under 1 percent across plausible parameters, a reader cannot again treat distance in micrometres as self-interpreting. Magnitudes, once seen, permanently change how recordings are read."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Consider a cylindrical process of diameter d, filled with cytoplasm of resistivity Ri. Its membrane has specific resistance Rm and specific capacitance Cm. Axial current flows along the core because neighbouring segments sit at different voltages. Transmembrane current leaks outward through resistive and capacitive pathways. Conservation of current at every segment yields the cable equation [1].\n\nIn compact form, the membrane time constant multiplies the time derivative of voltage. That term equals the length constant squared times the second spatial derivative, minus the voltage itself, plus injected current scaled appropriately. The equation is linear only while membrane conductance stays constant. Voltage-gated channels, synaptic conductance changes and rectification all break strict linearity.\n\nThe length constant lambda equals the square root of d times Rm divided by four times Ri. It is the distance over which a steady voltage in a semi-infinite cable falls to about 37 percent of its starting value. The factor four comes from geometry. Membrane area per unit length grows with circumference, whereas core cross-section grows with diameter squared.\n\nThe membrane time constant tau equals Rm multiplied by Cm. With Cm near one microfarad per square centimetre, Rm of 10,000 ohm square centimetres gives tau of ten milliseconds. A leakier membrane decays faster and also shortens lambda. Speed and reach are therefore coupled through the same membrane property [4].\n\nFor a steady input at the origin of a semi-infinite cable, voltage decays exponentially with distance divided by lambda. At one length constant, 36.8 percent remains. At two, 13.5 percent remains. At three, only 5.0 percent remains. Those fractions are independent of the absolute size of the cable, which is why electrotonic distance is more portable than micrometres [2].\n\nFinite cables behave differently at their endings. A sealed end reflects current and raises voltage near the tip relative to the semi-infinite prediction. A branch point divides current among daughter branches according to their input conductances. Rall's equivalent-cylinder reduction works when daughter diameters satisfy the three-halves power rule [2][3]. When that rule fails, no single cylinder represents the tree faithfully.\n\nInput resistance adds a second scaling law. For a semi-infinite cable, it is proportional to the square root of Rm times Ri, divided by d to the three-halves power. Halving diameter therefore raises input resistance by a factor of about 2.83. The same halving shortens lambda only by a factor of about 1.41. Amplitude is consequently far more calibre-sensitive than reach.\n\nSpines insert another compartment in series with the shaft. A narrow spine neck can electrically isolate the spine head, boosting local voltage and calcium entry. The shaft then receives a filtered current rather than the full synaptic conductance transient [6]. Spine geometry thus exploits exactly the amplitude-reach trade-off described above.\n\nActive dendritic conductances can amplify, sharpen or regenerate signals that passive theory says should decay. Human dendritic propagation speeds challenge purely passive expectations [7]. Biophysical models of human pyramidal neurons explore which channel distributions reconcile morphology with physiology [8]. Passive constants remain the baseline from which those active contributions are measured.\n\nFrequency dependence completes the picture. Rapid voltage changes charge membrane capacitance and attenuate over shorter distances than steady signals. The effective length constant shrinks roughly with the square root of frequency at high frequencies. A synapse can therefore be electrotonically near for slow potentials and far for fast spikes. Any single attenuation number must specify its timescale.\n\nThe theory makes three testable predictions for the present grid. Attenuation at fixed distance should improve only with the square root of diameter or Rm. Equal proportional changes in diameter and Rm should be interchangeable for lambda. Input resistance should fall much faster with diameter than lambda rises. The computations below examine each prediction numerically.\n\nBoundary conditions deserve explicit treatment because real processes end. For a finite cable of length L with a sealed end, steady voltage follows a hyperbolic cosine profile rather than a simple exponential. Near the sealed tip, voltage is higher than the semi-infinite formula predicts, because axial current has nowhere to go and must cross the membrane locally. The correction is large when L is comparable to lambda and negligible when the cable is many length constants long. Distal dendritic tips, often electrotonically short, sit exactly in the regime where the correction matters [3].\n\nBranch points impose current division governed by input conductances. The characteristic conductance of a branch scales with diameter to the three-halves power, which is the origin of Rall's rule for equivalent cylinders [2]. When daughter branches satisfy that rule, the tree collapses mathematically into one cylinder and attenuation can be read from a single exponential. When they do not, some subtrees are electrically closer to the soma than their path length suggests, and others are farther. Morphology therefore encodes a private electrotonic map that no ruler can recover.\n\nThe transient behaviour adds a second filter. A brief current pulse spreads with an effective length constant that shrinks as frequency rises, because membrane capacitance shunts rapid components. Slow potentials, including many inhibitory and modulatory signals, travel farther than fast excitatory peaks from the same site. Charge transfer is consequently more faithful than peak amplitude. Experiments that compare distal and proximal synapses by peak somatic voltage alone will systematically undervalue distal charge delivery [4][5].\n\nTemperature, ionic milieu and neuromodulation move the parameters themselves. Opening leak or tonic synaptic channels lowers Rm, shortening both lambda and tau, and thereby shrinking the electrotonic size of the cell. Closing those channels expands the cell electrically without any anatomical change. A neuron can thus be electrotonically compact in one brain state and extended in another. Cable constants are state variables, not fixed anatomical traits, and should be reported with the conditions under which they were estimated [8].\n\nMyelination illustrates the same equations pushed to an extreme. Wrapping the axon in many membrane layers raises effective Rm and lowers effective Cm per unit length. Lambda grows and the charging time of the internode falls, so voltage spreads rapidly and far between nodes. Saltatory conduction is therefore cable theory with engineered constants, not an exception to it. The contrast with bare dendrites shows how much performance membrane specialisation can buy when selection pays for insulation [1]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an exact analytical computation, not a simulation with stochastic elements. The first step was to define the cable model and its assumptions explicitly. The process is a uniform cylinder with constant diameter. The membrane is passive, with fixed Rm and Cm. Cytoplasmic resistivity Ri is fixed at 150 ohm centimetres throughout.\n\nThe second step was to select a parameter sample spanning realistic neuronal processes. Diameters were 0.5, 1, 2, 5 and 10 micrometres. These values cover fine distal dendrites, typical dendritic branches and thick proximal trunks or axons. Membrane resistances were 5,000 and 20,000 ohm square centimetres for the attenuation grid. The fourfold contrast tests square-root compensation directly.\n\nThe third step applied the length-constant formula to every diameter and resistance pair. Attenuation was then computed as the exponential of minus distance over lambda. Distances were 100, 300 and 1,000 micrometres. Those distances represent neighbouring compartments, a typical dendritic path and a long projection within one cell. No rounding was applied before the final presentation.\n\nThe fourth step computed the membrane time constant for Rm values of 2,000, 5,000, 10,000 and 20,000 ohm square centimetres. Specific capacitance was set to one microfarad per square centimetre. This standard value isolates the effect of membrane resistance on decay speed. Results are reported in milliseconds for direct comparison with synaptic kinetics.\n\nThe fifth step computed semi-infinite input resistance at Rm of 10,000 ohm square centimetres. Diameters of 1, 2 and 5 micrometres were compared. The formula uses the square root of Rm times Ri over pi squared times d cubed. Values are reported in megohms, matching patch-clamp convention.\n\nSelection criteria for cited sources favoured primary derivations and modern empirical checks. Inclusion required a direct bearing on cable constants, attenuation, input resistance or dendritic propagation. Exclusion removed purely computational papers without passive-parameter estimates. The search covered the classical cable literature and recent human dendrite studies [1][7][8]. Each retained reference is cited where its claim is used.\n\nThe analysis protocol includes internal consistency checks. Doubling diameter must multiply lambda by the square root of two. Quadrupling Rm must double lambda. Attenuation at distance equal to lambda must return 0.368. Input resistance ratios must follow the three-halves power of diameter. All computed values satisfied these checks before interpretation.\n\nSeveral limitations are declared in advance. Real dendrites taper, branch and bear spines. Membrane resistance varies with channel expression and neuromodulatory state. Extracellular resistivity is treated as negligible, which fails in tightly packed tissue. The semi-infinite assumption ignores sealed-end reflections. These exclusions define the domain in which the numbers should be trusted.\n\nComparison with published values is qualitative rather than a formal meta-analysis. Reported length constants for cortical dendrites commonly fall in the hundreds of micrometres. The grid was chosen to bracket that range rather than to fit one cell type. Agreement in order of magnitude is the relevant criterion here. Exact agreement would require cell-specific morphology and channel data.\n\nAll calculations are reproducible from the equations and parameter values stated above. No proprietary data, hidden fitting or random seed is involved. Tables report the full grid so readers can interpolate. Interpolation should follow the square-root laws, not linear rules. That instruction is itself one of the practical outputs of the study.\n\nSensitivity analysis formed a further step of the protocol. Each parameter was varied alone while the others were held at reference values, and elasticities were computed analytically. The elasticity of lambda with respect to diameter and to Rm is one half in both cases. The elasticity of input resistance with respect to diameter is minus three halves. The elasticity of the time constant with respect to Rm is one. These exponents, rather than any single table entry, are the transferable results of the study, because they predict the effect of any parameter change a reader may wish to test.\n\nUncertainty propagation was considered qualitatively. A twofold error in assumed diameter changes lambda by about 41 percent and input resistance by about 183 percent. A twofold error in Rm changes lambda by 41 percent, tau by 100 percent and input resistance by 41 percent. Diameter uncertainty is therefore the dominant threat to amplitude estimates, while Rm uncertainty dominates timing estimates. Measurement effort should be allocated accordingly: reconstruct calibre carefully when voltage amplitude is the claim, and estimate leak carefully when kinetics are the claim.\n\nThe comparison procedure against literature values followed a bracketing logic. Published length constants, input resistances and time constants were treated as plausibility bounds rather than targets for fitting. A computed value inside the published range counts as consistent. A value outside the range triggers scrutiny of assumptions, not automatic rejection, because cell types differ. This procedure avoids the circularity of tuning parameters until a preferred number appears [7][8].\n\nReproducibility checks closed the protocol. Every table entry was recomputed from the stated formulas by an independent algebraic route, using electrotonic distance as the intermediate variable. Agreement to the reported rounding was required. Units were tracked explicitly through each formula, because cable calculations are notorious for centimetre-micrometre slips. The final values are reported to three significant figures at most, matching the precision of the input assumptions."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a wide dynamic range hidden inside one familiar equation. In the thinnest and leakiest cable, diameter 0.5 micrometres and Rm 5,000, lambda was only 204 micrometres. A steady signal retained 61.3 percent at 100 micrometres, 23.0 percent at 300 micrometres and 0.7 percent at one millimetre. Distal inputs to such a branch are local events, not somatic commands. This finding quantifies why fine dendrites can compute semi-independently.\n\nAt the opposite corner, diameter 10 micrometres and Rm 20,000 gave lambda of 1,826 micrometres. Retention was 94.7 percent at 100 micrometres, 84.8 percent at 300 micrometres and 57.8 percent at one millimetre. A thick, tight process is therefore an effective private line over cellular distances. The contrast between corners is ninefold in lambda and roughly eightyfold in millimetre attenuation.\n\nIntermediate values are equally instructive. A one-micrometre branch with Rm 5,000 had lambda of 289 micrometres. Its signal fell to 35.4 percent at 300 micrometres and 3.1 percent at one millimetre. Raising Rm to 20,000 doubled lambda to 577 micrometres. Retention at 300 micrometres then rose to 59.5 percent, and millimetre retention reached 17.7 percent.\n\nA two-micrometre branch behaved like a one-micrometre branch with fourfold tighter membrane, as theory requires. With Rm 5,000, lambda was 408 micrometres and 300-micrometre retention was 48.0 percent. With Rm 20,000, lambda reached 816 micrometres and retention rose to 69.3 percent. Diameter and membrane resistance are exactly interchangeable for spatial reach. They are not interchangeable for input resistance or time constant, which is where biology regains its degrees of freedom.\n\nThe square-root law imposes diminishing returns. Quadrupling Rm only doubles lambda. Doubling diameter improves lambda by about 41 percent. A cell cannot buy long reach cheaply through membrane tightening alone. Morphological investment in calibre, or active boosting, becomes necessary beyond a few hundred micrometres. This evidence explains the prevalence of active dendritic mechanisms in large neurons [7][8].\n\nTime constants ranged from 2 milliseconds at Rm 2,000 to 20 milliseconds at Rm 20,000. The same tightening that doubles reach also quadruples the integration window. Slow, far-reaching cables necessarily blur temporal detail. Fast, leaky cables preserve timing but sacrifice distance. Cable design therefore trades spatial against temporal precision through one parameter.\n\nInput resistance showed the steepest scaling in the study. At Rm 10,000, a one-micrometre semi-infinite cable presented 390 megohms. A two-micrometre cable presented 138 megohms, and a five-micrometre cable only 35 megohms. A 100-picoamp synaptic current would thus produce local steady voltages near 39, 14 and 3.5 millivolts respectively, before synaptic conductance saturation. Thin branches are voltage amplifiers even while they are poor transmission lines.\n\nThat asymmetry resolves an apparent paradox in dendritic physiology. Distal synapses can trigger large local events, including spine calcium transients and branch spikes. Yet their somatic excitatory postsynaptic potentials remain small. Both observations follow from one geometry, without invoking special synaptic weakness [3][6]. Location-dependent synaptic scaling can then be read as compensation for a known physical gradient.\n\nBranching modifies these numbers without abolishing them. Daughter branches load the parent and shorten its effective reach. Sealed tips raise local voltage above the semi-infinite prediction. Rall's branch calculations capture those corrections for specified trees [3]. The present grid supplies the unbranched reference that such corrections multiply.\n\nElectrotonic synapses add a further load that changes input resistance and integration time [4]. Gap-junctional coupling can therefore shorten lambda in both coupled cells while sharing voltage between them. Passive propagation of plasticity signals in hippocampal circuits shows that such spread is functionally used, not merely tolerated [5]. The numbers here bound how far those signals can plausibly travel passively.\n\nHuman dendrite data press against the passive baseline in an interesting direction. Faster-than-expected propagation suggests lower effective resistivity, higher membrane resistance, active amplification, or some combination [7]. Human pyramidal-cell modelling indicates that passive parameters alone struggle to reproduce several measured features [8]. The grid shows why: reaching lambda near one millimetre in a one-micrometre branch requires Rm near 60,000 ohm square centimetres, far above typical estimates. Active mechanisms must carry part of the explanatory load.\n\nFrequency dependence strengthens that conclusion. The attenuation values reported here are steady-state best cases. Brief synaptic currents attenuate more strongly because capacitive charging consumes charge along the path. A distal input retaining 35 percent at steady state may retain far less of its peak. Peak somatic voltage is therefore a harsher test of reach than charge transfer.\n\nSeveral practical rules follow for experimental reporting. Distances should be stated in length constants alongside micrometres. Diameter at the synaptic site matters as much as path length to the soma. Somatic input resistance should not be converted to Rm without an area estimate. Comparisons across cell types should separate calibre effects from membrane effects. Each rule prevents a common category error in interpreting recordings.\n\nThe main limitation remains idealisation. Tapering raises distal input resistance and changes attenuation along the path. Nonuniform channel distributions make Rm voltage- and location-dependent. Extracellular fields and ephaptic coupling are ignored. None of these complications rescues a distal signal from exponential decay; they reshape its parameters. The exponential itself is the robust result.\n\nA second limitation is the absence of synaptic conductance in the calculation. Real synapses clamp local voltage toward their reversal potential and shunt the branch. Current-based estimates therefore overstate local voltage for strong inputs. Conductance-based compartmental models remain necessary for quantitative synaptic prediction. The present values are bounds and scaling references, not substitutes for those models.\n\nTaken together, the evidence supports a geometry-first reading of passive signalling. Reach grows slowly, with square roots. Amplitude falls steeply, with the three-halves power. Time constant ties both to membrane leak. Any theory of dendritic computation that ignores those exponents will misattribute physical filtering to synaptic or channel specialisation.\n\nElasticities sharpen the interpretation of every table entry. Because lambda responds with exponent one half, even heroic changes in membrane tightness buy modest reach. Moving Rm from 5,000 to 20,000, a fourfold change that would require major channel regulation, only doubles lambda. Moving diameter from 1 to 4 micrometres does the same, at large volumetric cost. The square root is an economic law for neurons: reach is expensive, and evolution spends it sparingly. Active boosting, myelination and synaptic placement near the soma are alternative currencies for the same purchase [1][7].\n\nThe amplitude law is correspondingly generous to thin structures. Halving diameter raises input resistance about 2.8-fold, so the same synaptic current produces nearly triple the local voltage. Spine heads exploit an extreme version of this generosity, with neck resistance isolating a tiny compartment [6]. Branch spikes exploit it at a larger scale. The very geometry that prevents distal signals from reaching the soma enables them to trigger local regenerative events, converting attenuation from a defect into a computational resource.\n\nState dependence follows directly from the numbers. Suppose tonic synaptic bombardment halves effective Rm from 20,000 to 10,000 in a two-micrometre branch. Lambda falls from 816 to 577 micrometres, tau halves, and retention at 300 micrometres drops from 69 to 59 percent. The cell becomes faster and more local in the active state. Quiet-state measurements will therefore overestimate distal influence during behaviour. Reporting cable constants without brain state is reporting half a result [4][8].\n\nThe hippocampal example shows passive spread doing functional work. Plasticity-related signals propagated passively between compartments and modulated a distinct input pathway [5]. The distances involved are hundreds of micrometres, exactly where the present grid predicts partial but substantial retention for intermediate calibres. Passive spread is thus neither negligible nor faithful at those scales; it is a graded coupling whose strength the grid quantifies. Models that treat compartments as either isolated or equipotential both miss the operative regime.\n\nA worked example ties the quantities together. Consider a synapse 300 micrometres from the soma on a one-micrometre branch with Rm 10,000. Lambda is 408 micrometres, so steady retention is about 48 percent. Input resistance of the semi-infinite branch is 390 megohms, although branch loading lowers the effective value. A synaptic current of 50 picoamps would produce roughly 19 millivolts locally in the current-source approximation, and about 9 millivolts would reach the soma at steady state, less at peak. Each step of that estimate can be challenged and refined, which is precisely its value.\n\nCounterexamples discipline the conclusions. In very compact neurons, such as small interneurons with short processes, the whole cell may span less than one length constant and attenuation is minor. In myelinated axons, internodal membrane resistance is enormous and the passive picture changes qualitatively. In electrically coupled networks, shared voltage violates the single-cable frame [4]. The grid applies where its assumptions hold: unmyelinated, weakly coupled, approximately cylindrical processes with roughly uniform membrane. Naming that domain is part of the result, not an apology for it.\n\nThe comparison with human dendrite findings remains the most consequential tension. Accelerated propagation in human neocortical dendrites [7] and modelling difficulties in human pyramidal cells [8] suggest that rodent-derived passive parameters do not transfer unchanged. The grid identifies the possible resolutions: larger effective diameter, tighter membrane, lower cytoplasmic resistivity, or active amplification. Each resolution makes distinct predictions for input resistance and time constant, so combined measurements can discriminate among them. That discriminating power is the practical payoff of exact reference values.\n\nOne further implication concerns synaptic placement. If distal attenuation is severe, equal somatic impact requires larger distal synaptic conductances, more release sites, or active boosting. Observed distance-dependent scaling of synaptic strength is consistent with such compensation. The grid predicts the required compensation factor directly: it is the reciprocal of retention. At 300 micrometres on a one-micrometre leaky branch, compensation must approach threefold. That prediction is testable wherever synaptic strength and location are measured jointly [3][6].\n\nThe numbers also constrain interpretations of extracellular recordings. A distal dendritic spike attenuated to a few percent at the soma may still generate a detectable local field near its branch. Conversely, a large somatic signal need not imply a large distal event. Cable filtering decouples local and somatic views of the same process. Joint intracellular and extracellular measurements can exploit that decoupling to localise sources, provided lambda is estimated rather than assumed."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to determine how diameter, membrane resistance and intracellular resistivity jointly govern passive voltage attenuation. The cable equation supplied exact answers across a realistic parameter grid. Length constants ranged from 204 to 1,826 micrometres. Millimetre-scale retention ranged from under one percent to nearly fifty-eight percent. Geometry and membrane leak, not channel detail, set those bounds.\n\nThe central result is the contrast between two scaling laws. Spatial reach improves only with the square root of diameter or membrane resistance. Local voltage amplitude, through input resistance, depends on diameter to the three-halves power. Thin branches therefore amplify locally while transmitting poorly. Thick branches transmit faithfully while producing small local voltages. Dendritic computation lives inside that trade-off.\n\nMembrane tightening carries a temporal cost. Raising membrane resistance extends reach and prolongs the time constant together. A neuron cannot obtain long passive reach, large local voltage and fast decay from passive properties alone. Active conductances, spine isolation and synaptic scaling exist partly because passive physics refuses that combination. Modern human dendrite measurements make the refusal quantitative.\n\nFor experimental practice, the contribution is a set of reference numbers and reporting rules. State distance in length constants as well as micrometres. Report branch diameter at the input site. Separate calibre effects from membrane effects before invoking specialisation. Treat steady attenuation as a best case, because brief signals decay faster. These habits convert cable theory from background knowledge into an audit tool.\n\nFuture work should embed the same grid inside reconstructed morphologies with conductance-based synapses. That step would test how branching, tapering and spines redistribute the attenuation mapped here. Comparing passive predictions with active models cell by cell would locate exactly where channels take over. The elementary constants would remain the reference against which every richer model is judged.\n\nThe conclusion is therefore deliberately modest and firm. Passive attenuation is exponential, reach is bought at square-root prices, and amplitude is governed by a steeper law. Any claim about synaptic influence over distance must survive those three facts. Stated with numbers, cable theory still disciplines modern neuroscience.\n\nThree numbers summarise the study. A length constant of a few hundred micrometres is typical for fine branches, so distal steady signals commonly retain only a third to a half of their amplitude over one dendritic path. Input resistance in thin branches reaches hundreds of megohms, making local voltages large. Time constants of five to twenty milliseconds tie reach to temporal blur. Together they define the passive stage on which active dendritic computation performs.\n\nThe broader lesson is methodological. Exponential attenuation, square-root reach and three-halves-power amplitude are not decorative theory; they are audit tools for every claim about synaptic influence, electrode reach and compartment coupling. Applying them costs nothing and prevents a recognisable class of errors. Where observations violate the passive bounds, the violation itself localises the missing mechanism, whether channels, coupling or geometry. Classical cable theory, stated with numbers, remains an instrument of discovery.\n\nThe study also clarifies what cable theory cannot do. It cannot predict the outcome of interacting active conductances, neuromodulatory state changes or network feedback. It cannot replace morphology. What it provides is the null model: the attenuation, amplitude and timing expected before any special mechanism is invoked. Science needs such null models stated numerically, because departures from them are discoveries. A measured signal that travels farther than the passive bound announces active help. A local voltage larger than input resistance allows announces isolation or amplification. Each announcement points to a mechanism worth hunting.\n\nFor the working biologist, the practical sequence is short. Estimate diameter and membrane resistance for the process in question. Compute lambda, tau and input resistance from the formulas given here. Express every distance in length constants. Compare observed attenuation and amplitude with the passive prediction. Only then invoke channels, coupling or plasticity to explain the remainder. Following that sequence keeps geometry from masquerading as molecular specialisation, and keeps genuine specialisation visible when it occurs. That discipline is the lasting contribution of the classical cable equation to modern cellular neuroscience.\n\nIn short, diameter, membrane resistance and distance in length constants are the minimum vocabulary for any quantitative claim about passive signalling. The maps provided here make that vocabulary concrete. They show where passive spread suffices, where it fails, and how large the failure is. That is the enduring utility of the cable equation."
+    }
+  ],
+  "slug": "axon-cable-equation-length-constant-diameter-membrane-resistance-attenuation",
+  "tables": [
+    {
+      "caption": "Table 1. Cable length constant and steady voltage attenuation by diameter and membrane resistance",
+      "rows": [
+        [
+          "Diameter (µm)",
+          "Rm (Ω·cm²)",
+          "λ (µm)",
+          "V(100 µm)/V0",
+          "V(300 µm)/V0",
+          "V(1000 µm)/V0"
+        ],
+        [
+          "0.5",
+          "5000",
+          "204",
+          "0.613",
+          "0.230",
+          "0.007"
+        ],
+        [
+          "0.5",
+          "20000",
+          "408",
+          "0.783",
+          "0.480",
+          "0.086"
+        ],
+        [
+          "1",
+          "5000",
+          "289",
+          "0.707",
+          "0.354",
+          "0.031"
+        ],
+        [
+          "1",
+          "20000",
+          "577",
+          "0.841",
+          "0.595",
+          "0.177"
+        ],
+        [
+          "2",
+          "5000",
+          "408",
+          "0.783",
+          "0.480",
+          "0.086"
+        ],
+        [
+          "2",
+          "20000",
+          "816",
+          "0.885",
+          "0.693",
+          "0.294"
+        ],
+        [
+          "5",
+          "5000",
+          "645",
+          "0.856",
+          "0.628",
+          "0.212"
+        ],
+        [
+          "5",
+          "20000",
+          "1291",
+          "0.925",
+          "0.793",
+          "0.461"
+        ],
+        [
+          "10",
+          "5000",
+          "913",
+          "0.896",
+          "0.720",
+          "0.334"
+        ],
+        [
+          "10",
+          "20000",
+          "1826",
+          "0.947",
+          "0.848",
+          "0.578"
+        ]
+      ],
+      "source": "Author calculation; Ri = 150 Ω·cm, semi-infinite passive cable"
+    },
+    {
+      "caption": "Table 2. Membrane time constant and semi-infinite input resistance",
+      "rows": [
+        [
+          "Quantity",
+          "Value",
+          "Interpretation"
+        ],
+        [
+          "τm at Rm 2,000 Ω·cm²",
+          "2 ms",
+          "Fast leak, brief integration window"
+        ],
+        [
+          "τm at Rm 5,000 Ω·cm²",
+          "5 ms",
+          "Typical compact interneuron scale"
+        ],
+        [
+          "τm at Rm 10,000 Ω·cm²",
+          "10 ms",
+          "Slow passive decay"
+        ],
+        [
+          "τm at Rm 20,000 Ω·cm²",
+          "20 ms",
+          "Prolonged summation of inputs"
+        ],
+        [
+          "Rin, d = 1 µm",
+          "390 MΩ",
+          "Thin branch, large local voltage"
+        ],
+        [
+          "Rin, d = 2 µm",
+          "138 MΩ",
+          "Intermediate branch calibre"
+        ],
+        [
+          "Rin, d = 5 µm",
+          "35 MΩ",
+          "Thick proximal trunk, small local voltage"
+        ]
+      ],
+      "source": "Author calculation; Cm = 1 µF/cm², Rm = 10,000 Ω·cm² for input resistance"
+    }
+  ],
+  "title": "Axon cable equation: length constant, diameter, membrane resistance and passive attenuation"
+}
