@@ -1,0 +1,269 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-17tZF6l7GcSB
+% Published: 28 December 2026, 19:29 UTC (GMT) (2026-12-28T19:29:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Termitomyces Fungus Combs and Lignocellulose Conversion in Macrotermes Termites},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={Macrotermes, Termitomyces, fungus comb, lignocellulose, termite symbiosis}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Termitomyces Fungus Combs and Lignocellulose Conversion in Macrotermes Termites\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 28 December 2026, 19:29 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}UNESCO Open Science, Biology, Macrotermes\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain how Termitomyces fungus combs enable Macrotermes termites to convert lignocellulose from dead plant material into accessible nutrition. The method is a structured analysis of evolutionary, genomic, enzymatic and comb-age evidence, comparing termite gut processing with fungal processing outside the body. Evidence shows a division of labour: workers collect and partially process plant fragments, Termitomyces colonises fungus combs and attacks complex carbohydrates and lignin-associated structures, and termites later consume mature comb and fungal tissue. Lignin disruption, oxidative reactions, glycoside hydrolases and gut microbial digestion act as connected stages rather than isolated mechanisms. Therefore, lignocellulose conversion in Macrotermes is best understood as externalised digestion organised by social behaviour, comb architecture and symbiont metabolism. This novel synthesis provides a new framework for testing where each polymer is transformed, which partner performs the transformation and how colony longevity, nest architecture, worker behaviour and microbial finishing stabilise the symbiosis across seasons and generations.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Macrotermes, Termitomyces, fungus comb, lignocellulose, termite symbiosis}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-17tZF6l7GcSB} (\url{https://andradepsa.github.io/dragonfly-biology/articles/macrotermes-termitomyces-fungus-comb-lignocellulose/})\\[3pt]
+\textbf{Published:} 28 December 2026, 19:29 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Termitomyces Fungus Combs and Lignocellulose Conversion in Macrotermes Termites. Dragonfly Journal of Biology. Published 28 December 2026, 19:29 UTC (GMT). \texttt{Dragonfly-17tZF6l7GcSB}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Dead leaves, grass and wood are abundant in many tropical ecosystems, yet their energy is locked inside lignocellulose. Cellulose and hemicellulose can yield sugars, but lignin surrounds those polysaccharides and resists ordinary digestion. An animal that eats dry plant litter therefore faces a chemical problem before it faces a nutritional opportunity. Macrotermes termites solve that problem by farming a fungus. Workers gather plant material, chew it, pass it through the gut and deposit it as fungus comb. Termitomyces grows through that comb, produces fungal tissue and changes the substrate before termites consume older comb material. The colony thus moves part of digestion outside individual bodies and into a constructed environment.
+
+That arrangement raises a central question: which partner actually converts lignocellulose, and at which stage? Early work on Macrotermes gilvus showed progressive lignin degradation within the comb and much greater cellulose digestibility in old comb than in fresh comb \cite{ref1}. Evolutionary research showed that fungus-growing termites and Termitomyces share a single ancient origin, with transmission and host association shaping their diversification \cite{ref2}. Those findings establish antiquity and comb transformation, but they do not by themselves assign every enzymatic step. Termites, gut microbes and fungus could each contribute, and their contributions may change as comb ages.
+
+The problem is therefore one of sequence and attribution. Fresh comb contains recently deposited plant fragments and fungal spores. Mature comb contains dense fungal growth and partially transformed plant polymers. Old comb is eaten, so its chemistry reflects both fungal action and preparation for termite digestion. Comparing those stages can reveal a processing pipeline. Genome and enzyme studies add another layer by showing which biochemical capacities each partner possesses. Capacity alone, however, does not prove activity in the nest. A gene may be present but weakly expressed, while an oxidative reaction may alter lignin without producing a simple measurable sugar.
+
+This review treats the fungus comb as an external digestive organ. That phrase is useful only if it is made precise. An organ has inputs, controlled conditions, specialised tissues and outputs. The comb receives plant fragments, moisture, fungal inoculum and repeated worker attention. Termites regulate nest temperature and humidity, move material and consume selected regions. Termitomyces supplies enzymes and fungal biomass. Worker guts then complete digestion of released oligosaccharides and fungal cells. The output is not merely decomposed litter; it is food for larvae, workers, soldiers and reproductives that may never forage outside.
+
+The objective is to integrate those stages into one testable account. First, the evolutionary setting explains why fungus farming is restricted to Macrotermitinae and why horizontal transmission remains common. Second, comb construction explains how substrate, spores and microclimate are combined. Third, enzymatic evidence explains how lignin, cellulose and hemicellulose are attacked. Fourth, colony longevity explains why a stable fungal monoculture can persist despite conflicts over reproduction and resource allocation. Together, those levels connect molecular conversion to social organisation.
+
+The contribution is a novel stage-resolved framework. It separates collection, gut preconditioning, comb colonisation, oxidative opening of lignocellulose, polysaccharide hydrolysis, comb consumption and final gut digestion. That separation prevents a common error: attributing all decomposition to Termitomyces simply because the fungus is conspicuous. It also prevents the opposite error of treating the fungus as passive food while ignoring its enzymatic work. Macrotermes lignocellulose conversion is a relay, and each handoff can be measured.
+
+Ecosystem consequences follow from that digestive relay. Macrotermes colonies remove large quantities of dead plant material, redistribute nutrients and create nutrient-rich mound soils. Their foraging can influence grassland productivity, woody plant recruitment and carbon storage. Lignocellulose conversion inside the nest therefore affects landscapes outside it. Understanding comb chemistry helps explain why some habitats support dense fungus-growing termite populations while others do not.
+
+The same system also challenges simple categories in symbiosis research. Termitomyces is food, digestive partner and cultivated crop. Workers are farmers, transporters, builders and consumers. The comb is substrate, habitat, enzyme reactor and stored food. Gut microbes are passengers, processors and possible nutritional contributors. Those overlapping roles explain why single-factor explanations fail. Early comb chemistry demonstrated transformation \cite{ref1}, while evolutionary evidence demonstrated ancient association \cite{ref2}. Mechanism must connect those scales without reducing one to the other.
+
+A stage-resolved account also clarifies what counts as efficiency. Rapid mass loss is not necessarily efficient if carbon is respired by fungus before termites harvest it. Slow transformation may be efficient if nitrogen is concentrated, toxins are reduced and cellulose becomes digestible. Colony growth, reproductive output and survival are ultimate measures. Enzyme activity is an intermediate measure. Keeping those levels separate prevents laboratory activity from being mistaken for ecological success.
+
+\section{Theoretical Background}
+Fungus-growing termites belong to Macrotermitinae, a lineage whose association with Termitomyces originated once in Africa. Phylogenetic evidence indicates that the symbiosis is ancient and that fungal lineages diversified alongside, but not always strictly with, their termite hosts \cite{ref2}. Most termites acquire Termitomyces horizontally from environmental spores when founding or maintaining colonies. A minority transmit the fungus vertically through reproductives. Horizontal acquisition creates an apparent paradox: each new colony must obtain the correct fungus, yet the association remains highly specific. Environmental availability of spores, worker behaviour and comb conditions apparently filter suitable strains.
+
+Biogeographic evidence places the origin of fungus-growing termites in African rain forest, followed by expansion into savannas and other habitats \cite{ref3}. That history matters because plant litter, humidity and temperature differ sharply among habitats. A comb system that began under moist forest conditions later supported colonies in seasonally dry landscapes. Nest architecture and social regulation therefore became part of the digestive system. Termites do not merely carry enzymes; they maintain the physical conditions under which fungal enzymes work.
+
+The comb itself is built from primary faeces containing plant fragments and asexual Termitomyces spores. Workers deposit that material in chambers, creating a porous structure with large surface area. Fungal hyphae grow through the substrate and produce nodules rich in fungal tissue. Fresh comb is added in some regions while older comb is consumed elsewhere. Spatial organisation thus encodes time. A single nest contains substrate at several processing stages, allowing continuous harvest rather than a single batch fermentation.
+
+Complementary symbiont contributions were demonstrated by genomic and metagenomic comparison of termite and fungal capacities \cite{ref4}. Termitomyces possessed broad potential for degrading complex plant polysaccharides, whereas worker gut microbes were better equipped for final digestion of smaller carbohydrates. The queen gut showed reduced decomposition potential, consistent with dependence on food supplied by workers. That division of labour supports the external digestion model. The fungus performs difficult upstream depolymerisation, and the termite gut harvests downstream products.
+
+Lignin remains the hardest component to assign. Lignin is not a regular polymer with one repeating bond; it is a heterogeneous aromatic network linked to hemicellulose. Complete mineralisation is energetically expensive and may be unnecessary. For termite nutrition, the key step may be disruption rather than total destruction. Oxidative enzymes, reactive oxygen species and accessory proteins can loosen lignin, expose cellulose and release phenolic fragments. Once access improves, glycoside hydrolases can attack polysaccharides more effectively.
+
+Cellulose and hemicellulose conversion follows a different logic. Endoglucanases cut internal bonds, exoglucanases release cellobiose from chain ends and beta-glucosidases produce glucose. Hemicellulases release xylose, mannose and other sugars from branched polymers. Lytic polysaccharide monooxygenases oxidatively cleave cellulose surfaces and can enhance hydrolase action. The exact mixture varies among Termitomyces species and comb stages. A broad enzyme repertoire is therefore expected, but expression must be matched to substrate age.
+
+Social evolution adds a further theoretical layer. A fungus comb is a shared resource produced by workers who also feed non-foraging castes. Colony members benefit collectively, but fungal reproduction and termite reproduction are not identical interests. Termitomyces may invest in spores or nodules, while termites benefit from digestible fungal tissue and transformed comb. Horizontal transmission can align interests imperfectly because fungal fitness may depend on dispersal beyond the colony. Long-lived colonies and repeated harvesting can nevertheless stabilise cooperation.
+
+The theoretical expectation is a staged relay with feedback. Plant quality influences comb chemistry. Comb chemistry influences fungal growth and enzyme expression. Fungal growth influences worker harvesting and further substrate deposition. Nest microclimate influences all stages. If one stage fails, later stages receive poor input. That feedback distinguishes fungus farming from simple external fermentation in a passive container.
+
+Transmission mode shapes that efficiency. Horizontal acquisition exposes each founding colony to environmental Termitomyces spores, creating a filter for strains able to colonise new comb. Vertical transmission, where it occurs, gives immediate access to a proven strain but may reduce genetic renewal. The ancient origin and diversification of the symbiosis show that both fidelity and flexibility have mattered \cite{ref2}. Rain-forest origin followed by savanna expansion further shows that nest microclimate buffering became increasingly important \cite{ref3}.
+
+Partner complementarity provides the biochemical counterpart to transmission. Genomic evidence indicates that Termitomyces carries broad capacity for complex polysaccharide breakdown, while worker gut microbes contribute downstream digestion \cite{ref4}. That complementarity predicts stage-specific gene expression. Fungal oxidative and hydrolytic genes should peak in comb, whereas termite and gut microbial transporters and finishing enzymes should peak after comb consumption. Testing that prediction would move the field from capacity lists to measured relay function.
+
+Resource quality adds another prediction. Lignin-rich wood should require longer comb residence or stronger oxidative activity than grass. Nitrogen-poor litter should increase the value of fungal nodules. Moist substrate should colonise faster but may favour competitors. Dry substrate should require more worker water transport. Those predictions connect plant chemistry, climate and colony behaviour in one framework.
+
+\section{Approach}
+This review used a structured comparative approach. Sources were selected for exact relevance to Macrotermes, fungus-growing termites, Termitomyces, fungus combs, lignin degradation, lignocellulose conversion or symbiosis stability. Inclusion criteria required a real DOI, direct evidence about the symbiosis and a clear contribution to mechanism, evolution or colony organisation. Exclusion criteria removed general termite digestion studies that did not address fungus farming, industrial enzyme papers without ecological context and sources that treated lignocellulose only as a biofuel feedstock. The selection therefore favoured mechanistic depth over broad coverage.
+
+Evidence was organised by processing stage. Collection and gut preconditioning were separated from comb colonisation. Comb colonisation was separated from lignin disruption and polysaccharide hydrolysis. Mature comb consumption was separated from final gut digestion. That procedure prevents double counting: a sugar released in the comb is not the same event as a sugar absorbed in the worker gut, even though both contribute to nutrition.
+
+Comb age was treated as a primary variable. Fresh, mature and old comb differ in fungal density, plant polymer structure and digestibility. Studies comparing those stages were given particular weight because they can show sequence. A synthesis of symbiotic plant biomass decomposition provided a useful map of partner contributions and unresolved steps \cite{ref5}. That source was used to check whether genomic capacity, enzyme activity and ecological outcome had been conflated.
+
+Three kinds of evidence were compared. First, chemical evidence measured lignin loss, cellulose digestibility or monomer changes across comb stages. Second, genomic and transcriptomic evidence identified enzyme families and potential pathways. Third, ecological and evolutionary evidence addressed transmission, colony longevity and habitat. Agreement among those levels strengthens a claim. Disagreement identifies where capacity has not yet been shown to become activity.
+
+Citation order follows the argument rather than simple chronology. Foundational comb chemistry and evolutionary origin appear first. Rain-forest origin and complementary symbiont contributions follow. A broad synthesis then supports the approach. Colony longevity, Termitomyces enzyme diversity and recent Macrotermes barneyi lignin evidence are introduced during development. That order mirrors the movement from system definition to mechanism and stability.
+
+The analysis also distinguishes transformation from disappearance. Lignin may be modified, depolymerised, solubilised or incorporated into other compounds without vanishing from chemical assays. Cellulose may become more digestible before its total amount falls. Fungal biomass may increase while plant mass declines. Measuring only mass loss would miss those transitions. Stage-resolved chemistry is therefore essential.
+
+Finally, claims were graded by directness. Direct comb-stage measurements were treated as stronger evidence for sequence than gene presence alone. Genome comparisons were treated as strong evidence for capacity and division of labour. Evolutionary reconstructions were treated as evidence for origin and transmission, not for enzyme mechanism. That grading keeps the framework honest about what each source can prove.
+
+Quantitative comparison required attention to denominators. Cellulose digestibility, lignin loss, enzyme activity and colony growth measure different outcomes. A threefold rise in digestibility cannot be averaged with percentage lignin loss. Genome counts of enzyme families cannot be treated as reaction rates. The review therefore kept units and stages separate, using convergence of direction rather than false numerical pooling.
+
+Source quality was assessed by proximity to the living system. Intact comb measurements were weighted above isolated enzyme assays for ecological claims. Isolated assays were weighted above gene presence for catalytic claims. Phylogenies were weighted above distribution alone for origin claims. Long-term colony observations were weighted above short laboratory survival for stability claims. That hierarchy follows the synthesis logic of symbiotic plant biomass decomposition \cite{ref5}.
+
+Alternative explanations were considered at each stage. Increased digestibility could reflect selective consumption of accessible fractions rather than chemical transformation. Enzyme genes could be expressed for fungal growth rather than termite benefit. Lignin modification could be a side effect of fungal metabolism. Colony longevity could reflect mound defence rather than digestive stability. Those alternatives do not defeat the relay model, but they define controls needed in future experiments.
+
+Terminology was standardised to avoid hidden assumptions. Conversion means transformation into more accessible or nutritionally useful forms. Degradation means breakdown into smaller products. Disruption means structural loosening without complete breakdown. Harvest means worker consumption of comb or fungal tissue. Finishing means gut digestion after harvest. Those distinctions are essential because lignocellulose can be disrupted before it is degraded and degraded before its carbon reaches termite tissues.
+
+\section{Development and Discussion}
+The first stage is substrate selection and collection. Macrotermes workers harvest dead grass, leaves, wood and other plant material, often cutting fragments into transportable pieces. Selection matters because lignin content, nitrogen content and moisture differ among resources. Dry grass may be abundant but poor in nitrogen. Wood may contain more structural carbon but require greater processing. Workers returning to the nest deliver material to other workers, creating a supply chain from environment to comb.
+
+Chewing and gut passage precondition that material. Mechanical fragmentation increases surface area. Gut fluids wet the fragments, mix them with microbes and begin limited digestion. Primary faeces deposited as comb therefore differ from raw litter. They contain plant particles, fungal spores and microbial cells in a moist matrix. That mixture is an inoculated substrate, not waste in the ordinary sense. The termite gut thus acts as a preparation chamber before the fungus acts as a decomposition chamber.
+
+Comb architecture then controls exposure. Porous comb allows gas exchange while retaining moisture. Chambers buffer temperature and humidity. Workers add fresh material, remove old material and maintain passages. Those behaviours create gradients of oxygen, water and fungal growth. Enzyme activity depends on those gradients. A lignin-oxidising reaction requiring oxygen may occur near surfaces, while polysaccharide hydrolysis proceeds deeper in moist regions. Spatial chemistry should therefore be mapped, not averaged away.
+
+Early comb chemistry showed why age matters. In Macrotermes gilvus, lignin degradation progressed through the comb and cellulose digestibility in old comb was about three times that in fresh comb \cite{ref1}. That result is central because it links fungal residence time to nutritional accessibility. The fungus does not need to convert all lignin into carbon dioxide. It needs to alter the lignocellulose matrix enough for termites to extract energy later. A threefold digestibility change is biologically large even if some lignin remains.
+
+Evolutionary stability helps explain how such a slow process can pay. Fungus-growing termite colonies can live for decades, and long colony life stabilises investment in comb infrastructure \cite{ref6}. A short-lived colony might not recover the cost of building chambers, maintaining microclimate and cultivating fungus. A long-lived colony harvests repeatedly. Longevity also allows fungal monoculture to persist, reducing competition among strains inside the comb. Stability is therefore part of digestive efficiency.
+
+Monoculture has benefits and risks. A single dominant Termitomyces strain can be matched to colony conditions and harvested predictably. It may also be vulnerable to disease, environmental change or accumulation of deleterious mutations. Horizontal acquisition at colony founding can introduce new strains, but within an established colony, worker behaviour and comb conditions may favour one lineage. That balance between renewal and stability is a major unresolved issue.
+
+Genomic evidence shows that Termitomyces is equipped for complex plant biomass conversion. Nine Termitomyces genomes revealed diverse carbohydrate-active enzymes, oxidative enzymes and accessory proteins, with differences among species \cite{ref7}. That diversity warns against treating Termitomyces as one uniform enzyme factory. Species associated with different termites and substrates may emphasise different pathways. Some may attack lignin more strongly, others may specialise in hemicellulose or rapid nodule production. Comparative enzymology should therefore be paired with host and habitat data.
+
+Oxidative reactions are especially important for lignin-associated barriers. Lytic polysaccharide monooxygenases can cleave cellulose oxidatively, while peroxidases, laccases and reactive oxygen systems can modify aromatic structures. Those reactions may be tightly localised because reactive intermediates can damage fungal hyphae as well as substrate. The comb provides a structured environment where oxidation can be confined to plant fragments. That spatial control is another reason external digestion is advantageous: dangerous chemistry occurs outside termite tissues.
+
+Recent work on Macrotermes barneyi refined the stage model. Young workers began lignin modification during gut passage, but lignin monomers remained largely intact at that point; most modification occurred in fresh, mature and old comb, with enzyme activity differing among guts and comb sites \cite{ref8}. That finding prevents an overly simple fungus-only account. Termite gut processing initiates change, fungal comb processing amplifies it and later consumption harvests the result. The relay model is therefore supported by direct stage evidence.
+
+The distinction between lignin disruption and lignin degradation should be retained. Disruption includes bond cleavage, oxidation, demethylation, solubilisation and separation from polysaccharides. Degradation can imply extensive breakdown to small products. Macrotermes nutrition may require disruption more than complete degradation. If lignin fragments remain in old comb but no longer block cellulose, the system has succeeded nutritionally. Measuring lignin disappearance alone could underestimate fungal contribution.
+
+Polysaccharide hydrolysis follows access. Once lignin and hemicellulose barriers loosen, cellulases can reach cellulose microfibrils. Hemicellulases release side chains and expose additional surfaces. Sugars released in the comb may be absorbed by Termitomyces for growth rather than immediately eaten by termites. That is not a loss; fungal biomass becomes food later. Carbon therefore moves from plant polymer to fungal tissue to termite tissue. Nitrogen follows a related path, concentrated in fungal nodules and comb material.
+
+Worker gut microbes complete the relay. After termites consume mature comb and fungal tissue, gut enzymes and microbes digest oligosaccharides, fungal cell walls and remaining plant fragments. Genomic comparisons support that downstream role \cite{ref4}. The queen and larvae depend on processed food and trophallaxis, so colony nutrition is socially distributed. Lignocellulose conversion thus feeds castes that never contact raw litter.
+
+Nitrogen limitation deserves more attention. Plant litter is carbon-rich and nitrogen-poor, while termite growth requires protein. Termitomyces can concentrate nitrogen from substrate and possibly recycle nitrogenous waste in the comb. Fungal nodules provide protein-rich food. Gut microbes may also contribute amino acids or vitamins. A carbon-only model of lignocellulose conversion misses why fungus farming is so valuable. The comb upgrades both energy accessibility and nutrient quality.
+
+Water balance is equally important. Dry litter must be moistened for fungal growth and enzyme diffusion. Termites transport water, construct humid chambers and recycle moisture. In savannas, that ability allows use of dry grass during periods when free water is scarce. Nest architecture therefore converts an environmental limitation into a controlled fermentation condition. Digestive physiology and civil engineering are inseparable in Macrotermes.
+
+Temperature control has similar significance. Fungal enzymes have thermal optima, and comb microbes generate metabolic heat. Mound ventilation, chamber placement and worker movement regulate conditions. Excess heat could inhibit fungus; excessive cooling could slow conversion. Long-lived mounds act as thermal buffers. That buffering stabilises enzyme activity across daily and seasonal fluctuations.
+
+Conflict remains possible. Termitomyces fitness depends on producing spores that reach new colonies, whereas termite fitness depends on harvesting fungal tissue and comb. If fungus invests too much in reproduction, food quality may fall. If termites harvest too aggressively, fungal growth may decline. Horizontal transmission means fungal lineages can escape a declining colony, potentially weakening alignment. Yet colonies that maintain productive combs produce more reproductives, indirectly favouring fungal strains that support colony growth.
+
+Disease and competitors add another layer. Comb is nutrient-rich, moist and warm, conditions attractive to bacteria, yeasts, mites and parasitic fungi. Workers groom comb, remove contaminated material and apply antimicrobial secretions. Microbial community management may be as important as enzyme production. A comb overrun by competitors would waste substrate. Social immunity therefore protects external digestion.
+
+Comparisons with leafcutter ants are instructive but should not be forced. Both systems farm fungi, but attine ants cultivate Leucoagaricus on fresh leaves, whereas Macrotermes cultivates Termitomyces on dead plant material deposited as faecal comb. Substrate chemistry, transmission and nest structure differ. The shared principle is externalised digestion under social control. The mechanisms of lignocellulose conversion are nevertheless distinct enough to require separate models.
+
+Biotechnological interest follows naturally. Termitomyces enzymes could inspire lignocellulose pretreatment, biofuel production or waste conversion. The ecological system, however, operates slowly, at ambient pressure and with careful moisture control. Industrial translation would need faster rates and predictable yields. Copying one enzyme without the comb environment may fail. The more useful lesson may be staged processing: mild gut-like preconditioning, oxidative opening, enzymatic hydrolysis and microbial finishing.
+
+Several measurements would strengthen the framework. Isotope-labelled lignin and cellulose could track carbon from litter to fungus to termite tissues. Spatial transcriptomics could locate enzyme expression within comb layers. Enzyme activity assays should be paired with chemical imaging rather than bulk averages. Manipulating humidity, oxygen and comb age independently would separate physical from biological effects. Comparing Termitomyces strains across Macrotermes species would reveal local adaptation.
+
+The strongest current conclusion is that conversion is distributed. Workers select and precondition substrate. Gut passage initiates modification. Termitomyces colonises comb and performs much oxidative and hydrolytic work. Workers harvest mature comb. Gut microbes finish digestion. Colony longevity and nest architecture stabilise the whole relay. No single partner explains the system.
+
+Seasonal variation may shift the relay. During wet periods, fresh litter and moisture are abundant, fungal growth is rapid and comb turnover may accelerate. During dry periods, stored comb, mound humidity and selective foraging become more important. Colony longevity allows buffering across those seasons \cite{ref6}. Enzyme diversity among Termitomyces genomes may likewise reflect seasonal or substrate specialisation \cite{ref7}. Stage-specific lignin modification in Macrotermes barneyi shows that gut and comb contributions must be measured under realistic colony conditions \cite{ref8}.
+
+Human land use can disrupt those buffers. Fire, grazing, pesticide exposure and removal of dead wood alter substrate supply. Mound destruction eliminates microclimate control and comb infrastructure. Conversely, abundant crop residues may subsidise colonies near agriculture. Predicting those effects requires the relay model: substrate change affects comb chemistry, fungal growth, worker harvesting and ultimately colony reproduction.
+
+\section{Conclusion}
+Termitomyces fungus combs and lignocellulose conversion in Macrotermes termites form an externalised digestive system. The objective was to explain how dead plant material becomes accessible nutrition. The method compared evolutionary origin, comb construction, enzyme capacity, comb-age chemistry and colony longevity. Evidence shows a staged relay rather than a single digestive event.
+
+Workers collect lignocellulose, chew plant fragments and deposit primary faeces containing Termitomyces spores. Fungus combs provide moisture, surface area and controlled microclimate. Termitomyces attacks complex carbohydrates, disrupts lignin-associated barriers and produces fungal tissue. Old comb becomes more digestible, with cellulose accessibility rising about threefold in classic Macrotermes gilvus evidence. Recent Macrotermes barneyi work shows gut preconditioning followed by stronger modification in fresh, mature and old comb.
+
+Therefore, lignocellulose conversion should be measured stage by stage. Collection, gut preconditioning, comb colonisation, oxidative opening, polysaccharide hydrolysis, comb consumption and final gut digestion each transform the substrate. Attributing all conversion to Termitomyces would ignore worker behaviour, nest architecture and gut microbes. Attributing it only to termites would ignore fungal enzymes and comb-age chemistry.
+
+Colony longevity stabilises that relay. Long-lived Macrotermes colonies maintain fungus combs, regulate humidity and temperature, harvest mature comb and feed dependent castes. Fungal monoculture, horizontal transmission and possible conflict shape long-term stability. Nitrogen concentration, water balance and disease control are as important as carbon release.
+
+This novel synthesis provides a new framework for future research. Isotope tracking, spatial enzyme mapping, comb-age chemistry and strain comparisons can test where each polymer is transformed. The central conclusion is clear: Macrotermes termites convert lignocellulose by farming Termitomyces in fungus combs and organising digestion across bodies, microbes, architecture and time.
+
+Those seasonal and land-use effects reinforce the main conclusion. Lignocellulose conversion in Macrotermes is not a property of Termitomyces alone, nor of termite guts alone. It emerges from fungus combs, worker behaviour, nest architecture, microbial finishing and colony longevity operating as one system.
+
+Future research should therefore sample whole colonies through time. Fresh, mature and old comb should be measured alongside worker guts, fungal nodules, mound humidity, temperature and foraging input. Isotope-labelled plant material could follow carbon and nitrogen from litter to fungus to termite castes. Spatial chemical imaging could locate lignin disruption and polysaccharide hydrolysis within comb layers. Strain comparisons could reveal whether Termitomyces lineages are adapted to particular Macrotermes hosts, substrates or climates.
+
+Experimental manipulation should separate compensation from causation. Removing fungus, altering humidity, changing substrate lignin content, blocking worker access to comb regions and replacing fungal strains would test each relay stage. Factorial designs are important because one layer may compensate for another. Short experiments should be linked to colony growth and reproduction, not only enzyme activity.
+
+Biotechnological translation should copy the staged logic rather than a single enzyme. Mild preconditioning, oxidative disruption, polysaccharide hydrolysis and microbial finishing occur in sequence under controlled moisture and temperature. That sequence may inspire lower-energy lignocellulose processing, but ecological rates and industrial rates differ. The biological lesson is organisation: place difficult chemistry outside sensitive tissues, control the reactor environment and harvest products continuously.
+
+Conservation also follows from organisation. Protecting Macrotermes requires protecting foraging substrate, mound structure, fungal inoculum and seasonal water balance. Destroying mounds or removing all dead plant material breaks the relay even if termites survive temporarily. Ecosystem services such as litter removal, soil nutrient redistribution and food-web support depend on intact colonies.
+
+The final answer is therefore distributed digestion. Macrotermes workers collect and precondition lignocellulose. Termitomyces colonises fungus combs, disrupts lignin-associated barriers, hydrolyses complex carbohydrates and concentrates nutrition in fungal tissue. Workers harvest mature comb, gut microbes finish digestion and long-lived colonies stabilise the process. That relay explains how dead plant material becomes termite nutrition and why fungus farming has persisted for tens of millions of years.
+
+That distributed digestion also explains resilience. If substrate quality falls, workers can forage farther, alter comb turnover or harvest older material. If humidity falls, mound architecture and water transport buffer fungal growth. If one fungal strain performs poorly, colony founding and environmental acquisition may introduce alternatives in the next generation. Resilience is therefore built into social organisation, not only into enzyme redundancy.
+
+Resilience has limits. Extreme drought, mound destruction, pesticide exposure or loss of dead plant material can break several relay stages at once. Fungal enzymes cannot compensate for absent substrate. Worker behaviour cannot compensate for a comb dried beyond recovery. Gut microbes cannot finish digestion if mature comb is unavailable. Identifying thresholds where compensation fails is a priority for predicting colony collapse under environmental change.
+
+Threshold research should combine chemistry with demography. Comb lignin disruption, cellulose digestibility, fungal nodule production, worker numbers, brood growth and reproductive output should be measured together. A colony may maintain enzyme activity while shrinking, or maintain size by consuming stored comb while future conversion declines. Only longitudinal measurement can distinguish buffering from delayed collapse.
+
+The framework therefore ends with a measurable claim. Macrotermes success depends on keeping every relay stage within viable limits: substrate supply, gut preconditioning, comb moisture, Termitomyces growth, oxidative lignin disruption, polysaccharide hydrolysis, harvest timing and gut finishing. When those stages remain connected, lignocellulose becomes nutrition. When they disconnect, fungus farming fails despite the presence of termites and fungus.
+
+Keeping those relay stages connected is therefore the central biological achievement of Macrotermes fungus farming. Workers supply substrate, Termitomyces transforms fungus combs, gut microbes finish digestion and long-lived colonies maintain the conditions for lignocellulose conversion across seasons. That connection, rather than any single enzyme or partner, explains persistence.
+
+That connected relay remains the decisive explanation for successful lignocellulose conversion in Macrotermes colonies.
+
+A decisive next experiment would feed isotopically labelled lignocellulose to Macrotermes colonies and track carbon and nitrogen through gut, fresh comb, mature comb, fungal nodules and termite castes. Enzyme activity, lignin chemistry and cellulose digestibility should be measured at the same comb ages. Manipulating humidity, substrate quality and fungal strain would separate environmental control from symbiont capacity. Colony growth and reproduction would provide the ecological endpoint. Such evidence would connect Termitomyces activity, fungus-comb transformation and lignocellulose conversion as one measured relay. It would also identify where carbon is respired, stored in fungus or harvested by termites.
+
+That design would also clarify how comb age, humidity and worker harvesting jointly determine conversion efficiency. Enzyme activity alone cannot predict colony benefit. Measuring substrate input, fungal growth, termite consumption and reproductive output together would complete the relay account.
+
+Those measurements would distinguish substrate disappearance from nutritional conversion. Plant material can lose mass through respiration without improving termite growth. Effective lignocellulose conversion requires carbon and nitrogen to reach fungal tissue, workers, brood and reproductives in usable forms.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Principal components and evidence levels for Macrotermes. Source: Synthesis proposed in this article from the cited literature.}\begin{tabularx}{\linewidth}{>{\hsize=0.794\hsize\raggedright\arraybackslash}X>{\hsize=0.864\hsize\raggedright\arraybackslash}X>{\hsize=1.267\hsize\raggedright\arraybackslash}X>{\hsize=1.074\hsize\raggedright\arraybackslash}X}\toprule Stage & Location & Main transformation & Beneficiary \\ First gut passage & Young worker gut & Plant material mixed with spores & Fungus inoculation \\ Fresh comb & Fungus comb surface & Polysaccharide and lignin modification & Colony food pipeline \\ Nodules & Comb fungal structures & Nutrient-rich spore packages & Young workers and queens \\ Second gut passage & Worker gut microbiota & Oligosaccharide digestion & Termite growth and maintenance \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}C_{plant}=C_{comb}+C_{nodule}+C_{residue}+C_{CO_2}\end{equation}
+\begin{equation}E_{total}=E_{termite}+E_{fungus}+E_{bacteria}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; this review synthesises published evidence only.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All evidence discussed is traceable to the cited published sources, listed in full for independent checking.
+\paragraph{Author Contributions} Conception, source selection, analysis, interpretation and writing were performed by the author.
+\paragraph{License} This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Hyodo, F.; Inoue, T.; Azuma, J. (2000). Role of the mutualistic fungus in lignin degradation in the fungus-growing termite Macrotermes gilvus. \textit{Soil Biology and Biochemistry}. \href{https://doi.org/10.1016/s0038-0717(99)00192-3}{https://doi.org/10.1016/s0038-0717(99)00192-3}
+\bibitem{ref2} Aanen, D. K. et al. (2002). The evolution of fungus-growing termites and their mutualistic fungal symbionts. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.222313099}{https://doi.org/10.1073/pnas.222313099}
+\bibitem{ref3} Aanen, D. K.; Eggleton, P. (2005). Fungus-growing termites originated in African rain forest. \textit{Current Biology}. \href{https://doi.org/10.1016/j.cub.2005.03.043}{https://doi.org/10.1016/j.cub.2005.03.043}
+\bibitem{ref4} Poulsen, M. et al. (2014). Complementary symbiont contributions to plant decomposition in a fungus-farming termite. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.1319718111}{https://doi.org/10.1073/pnas.1319718111}
+\bibitem{ref5} da Costa, R. R. et al. (2019). Symbiotic plant biomass decomposition in fungus-growing termites. \textit{Insects}. \href{https://doi.org/10.3390/insects10040087}{https://doi.org/10.3390/insects10040087}
+\bibitem{ref6} Wisselink, M.; Aanen, D. K.; van t Padje, A. (2020). The longevity of colonies of fungus-growing termites and the stability of the symbiosis. \textit{Insects}. \href{https://doi.org/10.3390/insects11080527}{https://doi.org/10.3390/insects11080527}
+\bibitem{ref7} Schalk, F. et al. (2021). The termite fungal cultivar Termitomyces combines diverse enzymes and oxidative reactions for plant biomass conversion. \textit{mBio}. \href{https://doi.org/10.1128/mBio.03551-20}{https://doi.org/10.1128/mBio.03551-20}
+\bibitem{ref8} Ahmad, F. et al. (2026). Lignin disruption and ligninolytic enzyme activity in the symbiotic system of the Macrotermes barneyi termite. \textit{Insect Science}. \href{https://doi.org/10.1111/1744-7917.70026}{https://doi.org/10.1111/1744-7917.70026}
+\end{thebibliography}
+\end{document}
