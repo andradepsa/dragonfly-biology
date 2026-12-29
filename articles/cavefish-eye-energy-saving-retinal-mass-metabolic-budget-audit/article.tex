@@ -1,0 +1,288 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-GBQY6kjn3bFY
+% Published: 29 December 2026, 14:23 UTC (GMT) (2026-12-29T14:23:50Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Vanishing Eye and the Shrinking Fraction: Auditing Energy Saving in Cavefish Across Body Mass},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={cavefish eye regression, Astyanax mexicanus, energy saving audit, retinal metabolic cost, expensive tissue, body mass scaling}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Vanishing Eye and the Shrinking Fraction: Auditing Energy Saving in Cavefish Across Body Mass\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 14:23 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical study is to audit the energy saving attributed to eye regression in the Mexican cavefish Astyanax mexicanus. The vanishing eye is often described with one percentage, yet that fraction depends on body mass, retinal mass, residual tissue and the metabolic budget used as denominator. The method anchors a declared composite model to published estimates of visual cost. It then varies mass, residual visual tissue, compensatory sensory tissue and activity level in transparent steps. The results show a shrinking fraction with growth, from 15 percent of resting metabolism at one gram to 5 percent at eight and a half grams. Absolute visual cost nevertheless rises in the composite ledger, because the whole resting budget grows faster than the fraction falls. Net saving also shrinks after residual tissue and compensation are subtracted, and it shrinks again under a routine-activity denominator. The conclusion is that eye loss can release a meaningful juvenile energy margin without licensing a single timeless percentage. Therefore, claims about cavefish energy saving should report mass, denominator, residual cost and compensation together. This new approach contributes a checkable audit frame for separating a real energetic advantage from an inflated headline number.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} cavefish eye regression, Astyanax mexicanus, energy saving audit, retinal metabolic cost, expensive tissue, body mass scaling}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-GBQY6kjn3bFY} (\url{https://andradepsa.github.io/dragonfly-biology/articles/cavefish-eye-energy-saving-retinal-mass-metabolic-budget-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 14:23 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Vanishing Eye and the Shrinking Fraction: Auditing Energy Saving in Cavefish Across Body Mass. Dragonfly Journal of Biology. Published 29 December 2026, 14:23 UTC (GMT). \texttt{Dragonfly-GBQY6kjn3bFY}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A blind fish in a dark cave invites a simple story. Eyes are useless underground, eyes are expensive, and losing them must save energy. Each clause contains some truth, yet the joined claim can mislead. The Mexican tetra Astyanax mexicanus has eyed surface forms and blind cave forms. That contrast made it a central model for regressive evolution \cite{ref1}. Recent reviews still treat eye regression as a problem with several interacting mechanisms \cite{ref2}. Energy saving is one candidate mechanism, not a complete explanation by itself.
+
+The problem addressed here is narrower than the origin of blindness. It concerns the arithmetic used when an energetic advantage is quoted. A percentage without a body mass is incomplete. A percentage without a denominator is also incomplete. Resting metabolism, routine metabolism and daily energy expenditure are different budgets. A saving that looks large against the first can look modest against the third. The research question is therefore precise. How much of the cavefish energy-saving claim survives after mass, residual tissue, compensation and denominator are audited together?
+
+Published measurements give this question a real anchor. Moran, Softley and Warrant estimated that vision cost about 15 percent of resting metabolism in a one-gram eyed fish. The same estimate fell to about 5 percent in an eight-and-a-half-gram fish \cite{ref3}. Those two numbers already refute any single timeless percentage. They also show why juveniles deserve special attention. Small fish carry relatively larger eyes and brains. Food limitation may therefore bite hardest before adult size is reached \cite{ref3}.
+
+The expensive-tissue idea supplies the broader physiological logic. Neural tissue is costly to maintain, so a constrained budget can favour reducing it \cite{ref4}. Yet a costly tissue is not automatically a selected-against tissue. Selection also depends on benefit, developmental linkage, mutation supply and ecological opportunity. In permanent darkness, the visual benefit approaches zero. That asymmetry makes the cave case unusually clean, but not mechanically simple.
+
+Development complicates the ledger further. Cavefish embryos begin forming eyes before regression proceeds. Lens apoptosis helps trigger the breakdown of the developing eye \cite{ref5}. Expanded hedgehog signalling links eye reduction with amplified jaws and taste buds \cite{ref6}. The adult therefore does not simply delete a finished organ. It redirects a developmental programme, retaining remnants and enlarging other sensory structures. Any honest energy audit must subtract what remains and what is added.
+
+This article makes a novel contribution by turning those cautions into explicit accounts. It does not present new animal measurements. Instead, it builds a declared composite model from published anchor values and invented, clearly labelled assumptions. The new approach separates gross visual cost, net saving after residual tissue, compensation by other senses, and dilution under larger activity budgets. Each step can be checked with elementary arithmetic.
+
+The contribution matters beyond one cave species. Regressive traits are often explained with attractive economy metaphors. A trait is called costly, its loss is called saving, and the metaphor quietly becomes a cause. Auditing the numbers slows that slide. It asks whether the saving is large at the life stage where selection acts. It also asks whether alternative explanations, such as pleiotropy or neutral mutation, remain necessary \cite{ref2}.
+
+Three claims organise the argument. First, the fraction saved shrinks strongly with growth, even while absolute visual cost rises. Second, residual and compensatory tissues can remove a substantial part of the gross saving. Third, the denominator chosen for reporting can change the headline by more than the biology does. None of these claims denies an energetic advantage. Together, they replace a slogan with a bounded, testable statement.
+
+A useful analogy is a household budget during a pay cut. Removing one expensive appliance helps most when total income is small. The same appliance matters less after income grows, even if its electricity use rises. Fish growth creates a similar moving baseline. Juveniles operate with small reserves and high relative organ costs. Adults operate with larger reserves and different reproductive demands. Quoting one saving across that whole trajectory hides the stage where selection may bite.
+
+The cave setting sharpens the analogy. Surface rivers receive sunlight, algae, insects and seasonal floods of food. Caves receive imported detritus, bat guano in some systems, and episodic wash-ins. Energy arrives unevenly and often unpredictably. A margin saved every day can therefore matter during gaps between meals. It can also be stored as fat when food briefly becomes abundant. Cavefish physiology shows exactly such storage-oriented remodelling.
+
+Darkness also removes the benefit side of vision almost completely. A surface fish that reduced its eyes would lose predator detection and prey capture. A cave fish loses little useful information by the same reduction. That asymmetry is why direct selection is plausible here. It is also why the case should not be generalised carelessly. In lit environments, expensive senses usually pay for themselves. In caves, the payment stops while the maintenance bill continues \cite{ref3}.
+
+The audit nevertheless refuses to treat plausibility as measurement. It asks how large the bill is, who still pays part of it, and which budget it is charged against. Those three questions structure the calculations that follow. They also provide a portable checklist for other claims about costly traits. Wings, brains, guts and sensory organs all invite similar economy stories. Each story deserves the same mass, residual and denominator discipline.
+
+\section{Theoretical Background}
+Astyanax mexicanus entered caves from surface ancestors more than once. Independent cave populations converged on reduced eyes and pigmentation. They also evolved constructive changes in feeding and nonvisual sensation \cite{ref1}. This repeated pattern is why the species is so instructive. Similar outcomes under similar darkness suggest more than accidental decay. At the same time, different populations carry different genetic changes. Convergence in phenotype does not require identity in mechanism \cite{ref2}.
+
+Eye regression begins during embryonic development. The optic primordium forms, but the lens undergoes apoptosis. Retinal growth then arrests and the eye sinks beneath the skin \cite{ref5}. Transplant experiments showed that a surface-fish lens can rescue much retinal development. Later work refined that picture, showing that lens and retinal pigment epithelium act together \cite{ref7}. The adult cavefish is therefore not built by deleting an eye gene. It is built by altering signals that coordinate several optic tissues.
+
+Hedgehog signalling illustrates the developmental coupling. Expanded midline expression promotes lens death and eye degeneration in cavefish embryos \cite{ref5}. The same pathway also enhances jaw and taste-bud development. Selection for better feeding in darkness could thus reduce eyes as a side effect \cite{ref6}. This pleiotropic route competes with direct selection for energy saving. It may also cooperate with it, because a smaller eye then costs less to maintain.
+
+The expensive-tissue hypothesis began in a different anatomical debate. Aiello and Wheeler argued that a costly brain could be offset by reducing another costly organ system \cite{ref4}. Their original case concerned primate brains and guts. The transferable principle is budgetary rather than anatomical. When total resting expenditure is constrained, expensive tissues compete for a finite pool. Retina and optic tectum belong in that pool because neural signalling is metabolically demanding \cite{ref3}.
+
+Retinal cost is not just the mass of two eyeballs. Photoreceptors maintain ionic gradients and renew outer segments. Retinal neurons process signals before they leave the eye. The optic tectum then receives and interprets visual input. Moran and colleagues therefore counted eyes together with visual brain tissue \cite{ref3}. That choice matters for the audit. A claim based only on eyeball mass would understate the visual system. A claim based on the whole brain would overstate it.
+
+Body size changes every term in the account. Teleost resting metabolic rate generally scales with mass to a power below one. A broad comparative estimate placed the exponent near 0.79 across many species \cite{ref8}. Whole-animal expenditure rises with growth, while mass-specific expenditure falls. Eyes and brains also become relatively smaller as fish grow. The visual fraction can therefore fall even when absolute visual expenditure rises \cite{ref3}.
+
+Metabolic comparisons between cave and surface morphs add another layer. Pachon cavefish lacked the circadian rise in metabolism seen in surface fish under constant darkness. That absence produced an estimated 27 percent saving under natural photoperiods \cite{ref9}. This rhythm effect is distinct from the cost of visual tissue itself. Adding both percentages without care would double count overlapping budgets. The audit below keeps tissue cost separate from circadian scheduling.
+
+Fasting studies warn against equating lower expenditure with simple superiority. Cave morphs showed hypometabolism yet consumed reserves faster during prolonged starvation in one comparison \cite{ref10}. Energy saving, storage, appetite and reserve use form a coupled system. A fish can spend less at rest and still handle famine poorly. Selection acts on survival and reproduction across feast and famine, not on one respirometry number.
+
+Cave environments also impose more than darkness. Dissolved oxygen can be reduced in some Sierra de El Abra caves. Boggs and Gross reviewed oxygen limitation as an additional selective pressure \cite{ref11}. Lower oxygen raises the value of avoiding unnecessary aerobic demand. It also complicates attribution, because several traits may reduce oxygen use together. Eye regression could help through energy, oxygen, or both currencies.
+
+Nutrient limitation has reshaped cavefish physiology beyond the eye. Cave populations show insulin resistance linked to altered insulin-receptor signalling \cite{ref12}. Appetite, fat storage and glucose handling all differ from surface forms. These changes caution against isolating one organ in an otherwise unchanged body. The cavefish budget is a remodelled budget, not a surface budget minus eyes.
+
+Three evolutionary explanations remain in dialogue. Direct selection may favour eye loss because vision wastes energy in darkness. Indirect selection may favour feeding traits that developmentally suppress eyes \cite{ref6}. Neutral mutation may erode unused visual genes once purifying selection relaxes. Jeffery argued that adaptive evolution and pleiotropy both deserved serious weight \cite{ref13}. Modern reviews likewise resist a single-cause verdict \cite{ref2}. The present audit tests only the energetic term. It cannot, by itself, assign relative weights to all three routes.
+
+That limitation is a strength when stated plainly. A bounded calculation can show whether energy saving is plausible and when it is largest. It cannot prove that selection acted for that reason. Proof would need fitness data, genetic history and ecological reconstruction. The theoretical task is to prevent weak arithmetic from masquerading as such proof.
+
+Allometry deserves separate emphasis because it drives the headline change. Organs rarely grow in exact proportion to the body. Brains and eyes typically show negative allometry during vertebrate growth. Their absolute mass rises, but their share of body mass falls. Metabolic rate also rises less than proportionally with mass \cite{ref8}. Combining those two patterns produces a rapidly shrinking visual fraction. The published anchor values embody that combined effect \cite{ref3}.
+
+Temperature adds a further caution for any absolute comparison. Fish are ectotherms, so water temperature strongly influences metabolic rate. A cave stream and a surface river may differ thermally as well as in light. Respirometry comparisons must therefore control temperature carefully. The composite model avoids absolute oxygen units partly for this reason. Ratios within a stated budget travel better than invented universal rates. Even ratios, however, can shift if tissues differ in thermal sensitivity.
+
+Population history also matters. Pachon, Tinaja and Molino cavefish evolved under related but distinct conditions. Their eye reduction, pigmentation and metabolic traits are not identical \cite{ref12}. A percentage estimated from one morph should not be assigned to all cave populations. The audit uses the published estimate as an anchor, not as a species constant. Population-specific ledgers would be the natural next refinement.
+
+Hybrid fish offer a powerful way to separate correlated traits. Surface and cave morphs remain interfertile, producing variable offspring. Eye size, taste-bud number, jaw shape and metabolic rate can segregate partly independently. Such crosses helped reveal the inverse relation between eyes and oral traits \cite{ref6}. Future energetic work could measure visual cost across hybrid eye sizes. That design would test whether cost tracks eye development within one genetic background.
+
+The distinction between maintenance and construction cost is equally important. Building an eye during embryogenesis consumes materials and energy. Maintaining retina and tectum consumes energy every day thereafter. Regression may save both, but at different life stages and magnitudes. The anchor study addressed maintenance cost of the visual system \cite{ref3}. Construction savings remain an additional, largely unmeasured term. Including them without data would inflate the present ledger.
+
+Behaviour can spend or protect the saved margin. Cavefish explore, forage and interact without visual guidance. Mechanosensory and gustatory information guide those activities \cite{ref1}. If saved energy funds more searching, daily expenditure may not fall. Fitness could still rise through better food encounter. Conversely, reduced activity could protect reserves during famine. Expenditure alone cannot distinguish those strategies. Behavioural observation must accompany metabolic accounting.
+
+\section{Approach}
+The method is a theoretical audit with declared composite data. No new fish were measured, sampled or handled. Published values supply the empirical anchors. Invented assumptions supply the sensitivity tests, and each invented input is labelled as composite. This separation follows a simple protocol. First, fix the anchor percentages. Second, vary body mass. Third, subtract residual and compensatory costs. Fourth, change the denominator. Fifth, ask which conclusions survive every step.
+
+The selection criteria for anchor values were strict. A value had to concern Astyanax visual cost directly. It had to state body mass and a resting-metabolism denominator. It also had to include visual neural tissue beyond the eyeball. The estimates of 15 percent at one gram and 5 percent at eight and a half grams meet those criteria \cite{ref3}. Values for circadian saving were excluded from the tissue ledger. They describe scheduling of metabolism, a related but different effect \cite{ref9}.
+
+Step one interpolates the visual fraction between the two anchors. A power law is used because both metabolic rate and organ fractions scale multiplicatively. The exponent is chosen so the curve passes through both published points. This interpolation is a modelling convenience, not a measured growth trajectory. Intermediate masses therefore illustrate the audit logic. They should not be quoted as observations of real fish.
+
+Step two builds a composite resting budget. The one-gram fish is assigned 100 arbitrary energy units per day. Total resting expenditure then scales with mass to the power 0.80. That exponent is close to the comparative teleost estimate near 0.79 \cite{ref8}. Arbitrary units are deliberate. They expose ratios without pretending to know a universal oxygen-consumption value. Temperature, sex, population and feeding state would move any real absolute rate.
+
+Step three converts fractions into absolute visual cost. Multiplying the visual fraction by the resting budget gives visual units at each mass. This step reveals the central tension of the article. A shrinking percentage can accompany a growing absolute cost. Headlines usually report only the percentage. Selection, however, encounters absolute energy that could support growth, storage or reproduction.
+
+Step four subtracts residual visual tissue. Cavefish retain optic remnants and some retinal cells, even without functional vision \cite{ref7}. The audit therefore assumes that regression removes only part of the gross visual cost. Three composite scenarios retain 10, 20 or 30 percent of that cost. These percentages are sensitivity bounds, not anatomical measurements. Their purpose is to show how much residual tissue would matter.
+
+Step five subtracts compensation by nonvisual senses. Taste buds, jaws and mechanosensory structures are enlarged in cavefish \cite{ref1}. Their extra maintenance cost is unknown, so the audit uses percentage-point deductions. Scenarios subtract one, two or three points of resting metabolism. Again, these are declared composite values. They test fragility rather than estimate a real sensory budget.
+
+Step six changes the denominator. Resting metabolism is the smallest plausible budget. Routine activity, digestion and reproduction enlarge daily expenditure. A composite routine budget is set at 1.6 times resting expenditure. The same absolute saving is then expressed against that larger total. This step follows standard metabolic caution about comparing unlike rates \cite{ref8}. It also mirrors how a saving would appear in a whole daily budget.
+
+The analysis criteria for a robust claim were set before interpreting outcomes. A claim counted as robust only if its direction survived all residual scenarios. It also had to survive compensation and the routine denominator. A claim counted as fragile if plausible bookkeeping erased or reversed it. Magnitude claims required stricter language than direction claims. This distinction prevents a real but small effect from being advertised as huge.
+
+Data handling was deliberately elementary. Every table entry can be recomputed from the equations. Rounding is reported to one or two decimal places. Small rounding differences do not affect any conclusion. No statistical test is performed, because composite scenarios are not samples. Presenting p-values here would manufacture precision that the design does not contain.
+
+The protocol also excludes several tempting additions. Circadian saving is not added to tissue saving \cite{ref9}. Insulin-related metabolic change is not converted into an eye-specific benefit \cite{ref12}. Oxygen limitation is discussed as context, not folded into the energy units \cite{ref11}. These exclusions keep the audit conservative. They also make clear where a richer physiological model would need new measurements.
+
+A worked example clarifies the procedure before results are interpreted. Consider the two-gram composite fish. Its visual fraction is 10.5 percent of resting metabolism. Its resting budget is 174.1 arbitrary units. Multiplying gives 18.3 units spent on the visual system. Retaining 20 percent residual cost leaves a net saving of 8.4 percent. Subtracting two compensation points would leave 6.4 percent. Dividing by the routine factor 1.6 would leave 4.0 percent of routine expenditure.
+
+That single example shows why order of operations must be declared. Residual tissue is a fraction of gross visual cost. Compensation is expressed in percentage points of resting metabolism. Denominator dilution applies after both subtractions. Mixing those units would produce meaningless numbers. The equations therefore state each operation explicitly. Readers can substitute alternative assumptions and recompute every entry.
+
+Sensitivity ranges were chosen to be wide enough to challenge the conclusion. Residual retention from 10 to 30 percent spans optimistic and pessimistic regression. Compensation from one to three points spans modest to strong sensory reinvestment. A routine factor of 1.6 represents activity and digestion above rest. None of these values is presented as a measurement. Their role is to reveal which claims break under plausible bookkeeping.
+
+The audit also checks internal consistency at the anchor masses. At one gram, every formula must return the published 15 percent gross fraction. At eight and a half grams, it must return 5 percent \cite{ref3}. Intermediate values are interpolations between those fixed points. Extrapolation beyond the anchor range is avoided. Larvae smaller than one gram might show still larger fractions. Claiming so would require data rather than curve extension.
+
+Finally, the protocol separates three kinds of statement. Empirical statements cite published studies. Composite statements declare invented inputs. Interpretive statements judge plausibility under stated assumptions. Keeping those categories apart is the methodological core of the article. Most inflated economy claims blur exactly those boundaries. A reader should always know which numbers were measured and which were assumed.
+
+\section{Development and Discussion}
+The first result is the shrinking fraction itself. At one gram, the anchored visual cost is 15.0 percent of resting metabolism \cite{ref3}. The composite interpolation gives 10.5 percent at two grams. It gives 7.4 percent at four grams. At eight and a half grams, it returns to the published 5.0 percent anchor \cite{ref3}. A statement that cavefish save fifteen percent is therefore a juvenile statement. Applied to a large adult, it triples the anchored fraction.
+
+The second result appears only after absolute units are restored. The composite resting budget rises from 100 units at one gram to 554 units at eight and a half grams. Absolute visual cost rises from 15.0 to 27.7 units across the same interval. The eye system becomes relatively cheaper but absolutely more expensive. This is not a contradiction. It is the normal consequence of a growing denominator and a falling fraction.
+
+That distinction changes the evolutionary reading. A juvenile saving of 15 units from a 100-unit budget may affect survival during early growth. An adult saving of 27.7 units is larger in absolute terms. Yet it competes with a much larger total budget and with reproductive allocation. Which margin matters more depends on food supply and life-history timing. Percentage alone cannot answer that ecological question.
+
+Residual tissue reduces the net saving at every mass. If regression removes 80 percent of gross visual cost, the net juvenile saving becomes 12.0 percent of resting metabolism. The corresponding adult value becomes 4.0 percent. If only 70 percent is removed, the values fall to 10.5 and 3.5 percent. If 90 percent is removed, they rise to 13.5 and 4.5 percent. The direction survives all three scenarios. The headline magnitude does not.
+
+Residual cost is biologically realistic, not a pedantic correction. Cavefish retinas continue producing cells that are later removed by apoptosis \cite{ref7}. Optic remnants persist beneath the skin in many populations \cite{ref2}. Maintenance, turnover and signalling in remnant tissue cannot be assumed free. The exact residual fraction needs measurement. Until then, gross visual cost is an upper bound on saving, not the saving itself.
+
+Compensation removes a further slice. Subtracting two percentage points for enlarged nonvisual senses lowers the central juvenile estimate from 12.0 to 10.0 percent. The adult estimate falls from 4.0 to 2.0 percent. That adult value is half the residual-adjusted estimate. Small absolute corrections matter most when the gross fraction is already small. This asymmetry is a general lesson for regressive-trait accounting.
+
+Compensation is also biologically motivated. Cavefish invest in taste buds, jaws and cranial neuromasts \cite{ref1}. Hedgehog-mediated coupling means those gains may be developmentally linked to eye loss \cite{ref6}. Their energetic cost could be partly offset by better food detection. A complete fitness account would count both cost and benefit. The present audit subtracts cost only, so it remains conservative about net advantage.
+
+The denominator then dilutes the result again. Against a routine budget 1.6 times resting expenditure, the gross juvenile fraction falls from 15.0 to 9.4 percent. The gross adult fraction falls from 5.0 to 3.1 percent. After the central residual and compensation adjustments, the juvenile value becomes 6.3 percent. The adult value becomes 1.3 percent. Nothing biological changed in this step. Only the reporting frame changed, yet the headline moved severalfold.
+
+This dilution does not make the saving unreal. Resting metabolism is a legitimate denominator for comparing tissue maintenance. It is the denominator used by the anchor study \cite{ref3}. Problems begin when a resting percentage is silently read as a daily-budget percentage. Readers then imagine fifteen percent more energy for everything. The audit shows that such a reading overstates the juvenile margin and greatly overstates the adult margin.
+
+Life stage emerges as the strongest qualifier. Juveniles combine relatively large visual systems with small absolute reserves. Food shortage during growth can delay maturity or increase mortality. A double-digit resting saving at that stage is plausibly selectable. Adults retain a smaller fractional margin, although the absolute units are larger. Selection could therefore act early even if adult percentages look modest.
+
+The circadian result strengthens the broader energy story without rescuing careless addition. Eliminating the daily metabolic rhythm saved an estimated 27 percent under natural photoperiod comparisons \cite{ref9}. That effect may interact with visual tissue loss through shared neural and endocrine pathways. It should not simply be added to 15 percent. Different denominators, activity states and mechanisms are involved. Separate ledgers can later be integrated with a full daily model.
+
+Fasting evidence adds a necessary counterweight. Lower routine expenditure did not guarantee superior fasting endurance in the comparison by Salin and colleagues \cite{ref10}. Cavefish may allocate saved energy to storage, appetite or reproduction rather than endurance. They may also face different reserve composition and mobilisation rules. An energy saving is an opportunity, not a guaranteed fitness outcome. Ecology decides how the margin is spent.
+
+Oxygen limitation could raise the value of each saved unit. In hypoxic cave water, aerobic scope may constrain activity and digestion \cite{ref11}. Avoiding retinal and tectal demand could then help beyond its calorie value. Conversely, oxygen could be the primary currency and energy a correlated description. Distinguishing those currencies requires simultaneous respirometry and tissue-level measurements. The composite audit cannot separate them.
+
+Pleiotropy remains a serious alternative or partner mechanism. Selection for taste and jaw amplification can suppress eye development through hedgehog signalling \cite{ref6}. In that scenario, energy saving is a beneficial consequence rather than the initial target. Once eyes shrink, however, lower maintenance cost can reinforce the trend. Cause and consequence may therefore change order across evolutionary time. A mature explanation should allow that feedback.
+
+Neutral mutation also remains possible for later stages. Once vision no longer affects fitness, disabling mutations in visual genes can accumulate. Early regression might be driven by pleiotropy or energy selection. Later degeneration might proceed by relaxed constraint. Reviews of trait loss emphasise such stage-dependent mixtures \cite{ref2}. The audit supports plausibility for an early energetic advantage. It does not exclude neutral erosion afterward.
+
+Several measurements would sharpen every term. Eye, retina and optic-tectum mass should be measured across a growth series. Tissue respiration should be measured in surface, cave and hybrid morphs. Residual optic tissue should be weighed rather than assumed. Taste-bud and neuromast maintenance should enter the same budget. Daily expenditure should be measured under realistic feeding and activity. Those data would replace composite bounds with population-specific estimates.
+
+The evidence therefore supports a bounded verdict. Eye regression probably released a meaningful resting-energy margin, especially in juveniles. The margin was smaller than the gross visual percentage after residual and compensatory costs. It was smaller still as a share of routine daily expenditure. Claims that ignore mass and denominator should be rejected as incomplete. Claims that state those qualifiers remain scientifically useful.
+
+A further result concerns the timing of selection. Suppose food shortage strikes mainly during the first growth season. Juveniles then experience the largest fractional saving and the smallest reserves. Even a modest absolute margin could decide whether growth continues. Suppose instead that shortage strikes adults before reproduction. The fractional saving is smaller, but saved units could fund gonads or fat. Both scenarios are plausible, yet they predict different trait correlations. Field data on seasonal mortality would help distinguish them.
+
+The composite ledger also exposes a common rhetorical trick. Writers may quote the juvenile percentage beside a photograph of an adult cavefish. The image and number then describe different life stages. Nothing in the sentence is literally false, yet the impression is inflated. Mass-specific reporting prevents that mismatch. Captions, abstracts and textbooks should carry the same qualifiers as results sections. Audit discipline is therefore also a communication discipline.
+
+Comparisons with the human brain require similar care. The juvenile visual fraction approaches the share often quoted for the human brain \cite{ref3}. That comparison is vivid and broadly fair at one gram. It becomes misleading if transferred to adult fish or whole daily budgets. Analogies should travel with their denominators attached. Otherwise, a helpful scale comparison becomes another inflated headline.
+
+What would falsify the energetic interpretation? Measured residual cost near the full gross cost would erase the saving. Measured compensation exceeding the residual-adjusted margin would do the same. Evidence that juveniles never face food limitation would weaken selection through energy. Genetic evidence that eye loss preceded cave colonisation would also challenge the story. None of those findings has been established by the cited literature. The hypothesis remains plausible, bounded and testable.
+
+What would strengthen it beyond plausibility? Direct fitness differences linked to eye size in dark, food-limited conditions would help. So would replicated population comparisons controlling for phylogeny and temperature. Tissue respiration across hybrid eye sizes would connect mechanism to cost. Long-term budgets including storage and reproduction would connect cost to fitness. Each addition would move the claim from arithmetic plausibility toward causal evidence.
+
+Educational use is another implication. Cavefish are often taught as a simple example of use and disuse. That framing invites Lamarckian misunderstanding. A better lesson contrasts direct selection, pleiotropy and neutral mutation \cite{ref13}. Students can compute how the percentage changes with mass and denominator. They can then debate which mechanism the numbers actually support. The arithmetic becomes part of evolutionary reasoning, not decoration after it.
+
+The same audit template applies to other regressive traits. Flightless birds, burrowing mammals and parasitic organisms all lose costly structures. Each case needs mass scaling, residual cost, compensation and denominator control. Each also needs alternative explanations beside energy economy. Transferring the template is more valuable than transferring the cavefish percentage. Percentages are local; bookkeeping discipline is general.
+
+\section{Conclusion}
+The objective of this audit was to test how much cavefish energy saving survives honest bookkeeping. The method anchored a declared composite model to published visual-cost estimates. It varied body mass, retinal and visual-system cost, residual tissue, compensatory senses and the metabolic budget denominator. Across growth, the visual share fell from 15 percent of resting metabolism at one gram to 5 percent at eight and a half grams. Absolute visual cost nevertheless rose in the composite ledger. Net saving fell after residual tissue and compensation were subtracted. It fell again when expressed against routine rather than resting expenditure.
+
+The conclusion is therefore bounded rather than dismissive. Eye regression in Astyanax mexicanus plausibly released a meaningful juvenile energy margin. That margin should not be quoted as one timeless percentage for all cavefish. Mass, denominator, residual cost and compensation belong in every serious claim. Therefore, the vanishing eye saves energy, but the shrinking fraction decides how much of the story that saving can carry.
+
+This contribution offers a new approach for auditing other regressive traits. Separate gross cost from net saving. Restore absolute units beside percentages. State the life stage where selection is proposed to act. Keep pleiotropy, neutral mutation and direct energy selection in the same explanatory frame. Future measurements of residual tissue and compensatory senses can replace the composite bounds used here. Until then, bounded arithmetic is more informative than a dramatic headline.
+
+Three reporting rules follow for future work. First, state body mass beside every visual-cost percentage. Second, name the denominator, whether resting, routine or daily expenditure. Third, declare residual and compensatory assumptions before calling a gross cost a saving. Those rules are simple enough for abstracts and textbooks. They would prevent most inflation identified by this audit.
+
+The biological verdict remains genuinely interesting without exaggeration. A juvenile fish may avoid a double-digit share of resting expenditure by regressing its visual system. That is a large margin in a food-poor cave. An adult retains a smaller but still nonzero margin under conservative assumptions. Developmental coupling with feeding traits may have initiated or reinforced the change \cite{ref6}. Neutral erosion may have completed parts of it later \cite{ref2}.
+
+Energy saving should therefore stay in the explanation, but in its proper place. It is one quantified advantage among interacting mechanisms. It is strongest early in life and weakest as a whole-budget adult claim. Respecting those bounds makes the cavefish story more credible, not less. The eye vanished in darkness; the arithmetic should not vanish with it.
+
+A final distinction protects the conclusion from overreach. Plausible selection is not demonstrated selection, and a bounded saving is not a complete origin story. The audit strengthens the energetic hypothesis by showing where it is largest and how it shrinks. It weakens only the careless version that quotes one percentage for every mass and budget. That is the proper work of a theoretical paper. It clarifies what evidence would matter next, and it leaves the evolutionary verdict to measurements that can bear it. Readers who keep mass, denominator, residual tissue and compensation together will describe cavefish eye regression more accurately than any single headline can. That discipline also honours the animal itself, whose regression records adaptation, development and chance together rather than a single economical slogan repeated without its qualifying numbers.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite mass ledger anchored to published visual-cost fractions at one gram and eight and a half grams. Source: Declared composite teaching model computed in this article; anchor fractions from Moran, Softley and Warrant (2015), intermediate masses and arbitrary energy units are invented assumptions, not measurements.}\begin{tabularx}{\linewidth}{>{\hsize=0.839\hsize\raggedright\arraybackslash}X>{\hsize=0.941\hsize\raggedright\arraybackslash}X>{\hsize=0.854\hsize\raggedright\arraybackslash}X>{\hsize=0.883\hsize\raggedright\arraybackslash}X>{\hsize=1.483\hsize\raggedright\arraybackslash}X}\toprule Body mass g & Visual fraction percent & Resting budget units & Absolute visual units & Net saving percent after 20 percent residual \\ 1 & 15.0 & 100.0 & 15.0 & 12.0 \\ 2 & 10.5 & 174.1 & 18.3 & 8.4 \\ 4 & 7.4 & 303.1 & 22.3 & 5.9 \\ 8.5 & 5.0 & 554.0 & 27.7 & 4.0 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of net cavefish energy saving to residual tissue, compensation and denominator choice. Source: Declared composite sensitivity scenarios computed in this article; residual, compensation and routine-budget values are invented assumptions for auditing, not measurements.}\begin{tabularx}{\linewidth}{>{\hsize=1.285\hsize\raggedright\arraybackslash}X>{\hsize=0.778\hsize\raggedright\arraybackslash}X>{\hsize=0.764\hsize\raggedright\arraybackslash}X>{\hsize=1.173\hsize\raggedright\arraybackslash}X}\toprule Scenario & Juvenile 1 g percent & Adult 8.5 g percent & Interpretation \\ Gross visual cost, resting denominator & 15.0 & 5.0 & Upper bound before subtractions \\ After 20 percent residual tissue & 12.0 & 4.0 & Central residual-adjusted estimate \\ After residual and 2-point compensation & 10.0 & 2.0 & Conservative resting-budget estimate \\ Same net saving, routine denominator 1.6x & 6.3 & 1.3 & Daily-budget reading of same units \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}k = ln(15/5) / ln(8.5/1) = ln(3) / ln(8.5) = 0.513\end{equation}
+\begin{equation}Visual fraction f(M) = 15 x M^(-0.513) percent of resting metabolism\end{equation}
+\begin{equation}f(2) = 15 x 2^(-0.513) = 10.5 percent; f(4) = 15 x 4^(-0.513) = 7.4 percent\end{equation}
+\begin{equation}Composite resting budget R(M) = 100 x M^0.80 arbitrary energy units\end{equation}
+\begin{equation}R(8.5) = 100 x 8.5^0.80 = 554.0 units; visual units = 0.050 x 554.0 = 27.7\end{equation}
+\begin{equation}Net saving percent = gross fraction x (1 - residual fraction) - compensation points\end{equation}
+\begin{equation}Juvenile net = 15.0 x (1 - 0.20) - 2.0 = 10.0 percent of resting metabolism\end{equation}
+\begin{equation}Adult net = 5.0 x (1 - 0.20) - 2.0 = 2.0 percent of resting metabolism\end{equation}
+\begin{equation}Routine-denominator share = resting share / 1.6; juvenile 10.0/1.6 = 6.3 percent; adult 2.0/1.6 = 1.3 percent\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, personal data or new animal procedures were involved; the fish masses, energy units and sensitivity scenarios are declared composite teaching constructions, and no real individual animal was studied.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.
+\paragraph{Author Contributions} The author conceived the audit, performed the composite calculations, interpreted the literature and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Jeffery, W. R. (2001). Cavefish as a model system in evolutionary developmental biology. \textit{Developmental Biology}. \href{https://doi.org/10.1006/dbio.2000.0121}{https://doi.org/10.1006/dbio.2000.0121}
+\bibitem{ref2} Sifuentes-Romero, I., Aviles, A. M., Carter, J. L. et al. (2023). Trait loss in evolution: what cavefish have taught us about mechanisms underlying eye regression. \textit{Integrative and Comparative Biology}. \href{https://doi.org/10.1093/icb/icad032}{https://doi.org/10.1093/icb/icad032}
+\bibitem{ref3} Moran, D., Softley, R. and Warrant, E. J. (2015). The energetic cost of vision and the evolution of eyeless Mexican cavefish. \textit{Science Advances}. \href{https://doi.org/10.1126/sciadv.1500363}{https://doi.org/10.1126/sciadv.1500363}
+\bibitem{ref4} Aiello, L. C. and Wheeler, P. (1995). The expensive-tissue hypothesis: the brain and the digestive system in human and primate evolution. \textit{Current Anthropology}. \href{https://doi.org/10.1086/204350}{https://doi.org/10.1086/204350}
+\bibitem{ref5} Yamamoto, Y., Stock, D. W. and Jeffery, W. R. (2004). Hedgehog signalling controls eye degeneration in blind cavefish. \textit{Nature}. \href{https://doi.org/10.1038/nature02864}{https://doi.org/10.1038/nature02864}
+\bibitem{ref6} Yamamoto, Y., Byerly, M. S., Jackman, W. R. and Jeffery, W. R. (2009). Pleiotropic functions of embryonic sonic hedgehog expression link jaw and taste bud amplification with eye loss during cavefish evolution. \textit{Developmental Biology}. \href{https://doi.org/10.1016/j.ydbio.2009.03.003}{https://doi.org/10.1016/j.ydbio.2009.03.003}
+\bibitem{ref7} Strickler, A. G., Yamamoto, Y. and Jeffery, W. R. (2007). The lens controls cell survival in the retina: evidence from the blind cavefish Astyanax. \textit{Developmental Biology}. \href{https://doi.org/10.1016/j.ydbio.2007.08.050}{https://doi.org/10.1016/j.ydbio.2007.08.050}
+\bibitem{ref8} Clarke, A. and Johnston, N. M. (1999). Scaling of metabolic rate with body mass and temperature in teleost fish. \textit{Journal of Animal Ecology}. \href{https://doi.org/10.1046/j.1365-2656.1999.00337.x}{https://doi.org/10.1046/j.1365-2656.1999.00337.x}
+\bibitem{ref9} Moran, D., Softley, R. and Warrant, E. J. (2014). Eyeless Mexican cavefish save energy by eliminating the circadian rhythm in metabolism. \textit{PLOS ONE}. \href{https://doi.org/10.1371/journal.pone.0107877}{https://doi.org/10.1371/journal.pone.0107877}
+\bibitem{ref10} Salin, K., Voituron, Y., Mourin, J. and Hervant, F. (2010). Cave colonization without fasting capacities: an example with the fish Astyanax fasciatus mexicanus. \textit{Comparative Biochemistry and Physiology Part A}. \href{https://doi.org/10.1016/j.cbpa.2010.03.030}{https://doi.org/10.1016/j.cbpa.2010.03.030}
+\bibitem{ref11} Boggs, T. and Gross, J. B. (2021). Reduced oxygen as an environmental pressure in the evolution of the blind Mexican cavefish. \textit{Diversity}. \href{https://doi.org/10.3390/d13010026}{https://doi.org/10.3390/d13010026}
+\bibitem{ref12} Riddle, M. R., Aspiras, A. C., Gaudenz, K. et al. (2018). Insulin resistance in cavefish as an adaptation to a nutrient-limited environment. \textit{Nature}. \href{https://doi.org/10.1038/nature26136}{https://doi.org/10.1038/nature26136}
+\bibitem{ref13} Jeffery, W. R. (2005). Adaptive evolution of eye degeneration in the Mexican blind cavefish. \textit{Journal of Heredity}. \href{https://doi.org/10.1093/jhered/esi028}{https://doi.org/10.1093/jhered/esi028}
+\end{thebibliography}
+\end{document}
