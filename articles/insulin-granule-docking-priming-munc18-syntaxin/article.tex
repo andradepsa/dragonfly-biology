@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 17:40 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT215 · Biology, Physio, Mechanistic review\par}
+\vspace{3pt}{\small\color{dggray}Biology, Physio, Mechanistic review\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to explain insulin granule docking and priming b
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-SCE3TRGKbZiH} (\url{https://d-fly.pages.dev/r/Dragonfly-SCE3TRGKbZiH})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-SCE3TRGKbZiH} (\url{https://andradepsa.github.io/dragonfly-biology/articles/insulin-granule-docking-priming-munc18-syntaxin/})\\[3pt]
 \textbf{Published:} 22 December 2026, 17:40 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Insulin granule docking and priming by Munc18 and syntaxin in beta cells. Dragonfly Journal of Biology. Published 22 December 2026, 17:40 UTC (GMT). \texttt{Dragonfly-SCE3TRGKbZiH}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -184,7 +184,7 @@ The contribution is a ranked, testable map from readily releasable pool through 
 
 Original synthesis here ranks mechanisms, helping readers choose exchanger experiments with decisive readouts. Conclusion: insulin granule docking and priming succeeds through layered, redundant, stratification feedback-rich control. Conclusion for students: diagrams of insulin granule docking and priming should show feedback, bicarbonate cost and failure thresholds. Therefore, calcium current should be interpreted with exchange context, timing and demand in pancreatic islets after meals. Original synthesis here ranks mechanisms, helping readers choose inference experiments with decisive readouts.
 
-\begin{table}[htbp]\centering\caption{Core components, roles, readouts and perturbations in insulin granule docking and priming. Source: Synthesis of the sources cited in this review.}\begin{tabular}{llll}\toprule Component & Mechanistic role & Readout & Perturbation \\ Insulin secretory granules & Glucose metabolism raises ATP in beta cells & First-phase insulin release & Munc18 mutations \\ Munc18 chaperone & Potassium channels close and membrane depolarizes & Readily releasable pool size & Syntaxin cleavage toxins \\ Syntaxin1 SNARE & Calcium channels open near docked granules & Docked granule number & Calcium channel blockade \\ SNAP25 partner & Munc18 templates SNARE complex assembly & Fusion kinetics & Glucose absence \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Core components, roles, readouts and perturbations in insulin granule docking and priming. Source: Synthesis of the sources cited in this review.}\begin{tabularx}{\linewidth}{>{\hsize=0.878\hsize\raggedright\arraybackslash}X>{\hsize=1.368\hsize\raggedright\arraybackslash}X>{\hsize=0.924\hsize\raggedright\arraybackslash}X>{\hsize=0.830\hsize\raggedright\arraybackslash}X}\toprule Component & Mechanistic role & Readout & Perturbation \\ Insulin secretory granules & Glucose metabolism raises ATP in beta cells & First-phase insulin release & Munc18 mutations \\ Munc18 chaperone & Potassium channels close and membrane depolarizes & Readily releasable pool size & Syntaxin cleavage toxins \\ Syntaxin1 SNARE & Calcium channels open near docked granules & Docked granule number & Calcium channel blockade \\ SNAP25 partner & Munc18 templates SNARE complex assembly & Fusion kinetics & Glucose absence \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}Release = N_{ready} \cdot P_{fusion}([Ca^{2+}])\end{equation}
 
 \section*{Declarations}
@@ -201,12 +201,12 @@ Original synthesis here ranks mechanisms, helping readers choose exchanger exper
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Rorsman, P. and Renstrom, E. (2003). Insulin granule dynamics in pancreatic beta cells. \textit{Diabetologia}. \href{https://doi.org/10.1007/s00125-003-1153-1}{https://doi.org/10.1007/s00125-003-1153-1}
-\bibitem{ref2} Sudhof, T. C. (2013). Neurotransmitter release: the last millisecond in the life of a synaptic vesicle. \textit{Neuron}. \href{https://doi.org/10.1016/j.neuron.2013.10.022}{https://doi.org/10.1016/j.neuron.2013.10.022}
-\bibitem{ref3} Berridge, M. J. et al. (2003). Calcium signalling: dynamics, homeostasis and remodelling. \textit{Nature Reviews Molecular Cell Biology}. \href{https://doi.org/10.1038/nrm1155}{https://doi.org/10.1038/nrm1155}
-\bibitem{ref4} Foskett, J. K. et al. (2007). Inositol trisphosphate receptor Ca2+ release channels. \textit{Physiological Reviews}. \href{https://doi.org/10.1152/physrev.00035.2006}{https://doi.org/10.1152/physrev.00035.2006}
-\bibitem{ref5} Toyoshima, C. et al. (2000). Crystal structure of the calcium pump of sarcoplasmic reticulum at 2.6 angstrom resolution. \textit{Nature}. \href{https://doi.org/10.1038/35019101}{https://doi.org/10.1038/35019101}
-\bibitem{ref6} Hall, J. E. and Hall, M. E. (2021). Guyton and Hall Textbook of Medical Physiology. \textit{Elsevier}. \url{https://www.elsevier.com/}
+\bibitem{ref2} Oh, E.; Kalwat, M.; Kim, M.; Verhage, M.; et al. (2012). Munc18-1 Regulates First-phase Insulin Release by Promoting Granule Docking to Multiple Syntaxin Isoforms. \textit{Journal of Biological Chemistry}. \href{https://doi.org/10.1074/jbc.m112.361501}{https://doi.org/10.1074/jbc.m112.361501}
+\bibitem{ref3} Bar-On, D.; Nachliel, E.; Gutman, M.; Ashery, U. (2011). Dynamic Conformational Changes in MUNC18 Prevent Syntaxin Binding. \textit{PLoS Computational Biology}. \href{https://doi.org/10.1371/journal.pcbi.1001097}{https://doi.org/10.1371/journal.pcbi.1001097}
+\bibitem{ref4} Wang, X.; Gong, J.; Zhu, L.; Wang, S.; et al. (2020). Munc13 activates the Munc18‐1/syntaxin‐1 complex and enables Munc18‐1 to prime SNARE assembly. \textit{The EMBO Journal}. \href{https://doi.org/10.15252/embj.2019103631}{https://doi.org/10.15252/embj.2019103631}
+\bibitem{ref5} Toonen, R.; De Vries, K.; Zalm, R.; Südhof, T.; et al. (2005). Munc18--1 stabilizes syntaxin 1, but is not essential for syntaxin 1 targeting and SNARE complex formation. \textit{Journal of Neurochemistry}. \href{https://doi.org/10.1111/j.1471-4159.2005.03128.x}{https://doi.org/10.1111/j.1471-4159.2005.03128.x}
+\bibitem{ref6} Stefani, I.; Iwaszkiewicz, J.; Fasshauer, D. (2022). Exploring the conformational changes of the Munc18-1/syntaxin 1a complex. \textit{openRxiv}. \href{https://doi.org/10.1101/2022.11.29.518383}{https://doi.org/10.1101/2022.11.29.518383}
 \bibitem{ref7} Alberts, B. et al. (2022). Molecular Biology of the Cell. \textit{W. W. Norton \& Company}. \url{https://www.ncbi.nlm.nih.gov/books/NBK21054/}
-\bibitem{ref8} Nelson, D. L. and Cox, M. M. (2021). Lehninger Principles of Biochemistry. \textit{Macmillan Learning}. \url{https://www.macmillanlearning.com/}
+\bibitem{ref8} Dawidowski, D.; Cafiso, D. (2013). Allosteric Control of Syntaxin 1a by Munc18-1: Characterization of the Open and Closed Conformations of Syntaxin. \textit{Biophysical Journal}. \href{https://doi.org/10.1016/j.bpj.2013.02.004}{https://doi.org/10.1016/j.bpj.2013.02.004}
 \end{thebibliography}
 \end{document}
