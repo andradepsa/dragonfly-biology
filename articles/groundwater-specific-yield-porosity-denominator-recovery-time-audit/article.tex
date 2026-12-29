@@ -1,0 +1,260 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-bGFW27IuMgaL
+% Published: 29 December 2026, 16:35 UTC (GMT) (2026-12-29T16:35:03Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Groundwater Recovery Time and the Specific Yield Denominator: An Audit of Porosity, Recharge Surplus and Spring Ecosystems},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={groundwater recovery time, specific yield denominator, porosity, recharge surplus, spring ecosystems, groundwater-dependent ecosystems}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Groundwater Recovery Time and the Specific Yield Denominator: An Audit of Porosity, Recharge Surplus and Spring Ecosystems\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 16:35 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Groundwater recovery time is often quoted in decades after pumping lowers a water table. The objective of this article is to audit how the specific yield denominator changes that groundwater recovery estimate. The method is a theoretical denominator audit using a declared composite aquifer, explicit criteria and sensitivity analysis. Porosity counts every pore, whereas specific yield counts only water released by gravity drainage. Results show that confusing the two denominators multiplies storage debt and recovery time by three in the central case. A six metre fall over ten square kilometres gives 7.2 million cubic metres at specific yield 0.12. The same fall gives 21.6 million cubic metres at porosity 0.36. With a recharge surplus of 30 millimetres per year, recovery takes 24 years rather than 72 years. Spring ecosystems reconnect after eight years in the drainable ledger, not after twenty-four years. The conclusion is that recovery claims must name their denominator, surplus and ecological threshold. This novel contribution separates pore volume, drainable storage and living spring recovery in one transparent audit.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} groundwater recovery time, specific yield denominator, porosity, recharge surplus, spring ecosystems, groundwater-dependent ecosystems}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-bGFW27IuMgaL} (\url{https://andradepsa.github.io/dragonfly-biology/articles/groundwater-specific-yield-porosity-denominator-recovery-time-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 16:35 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Groundwater Recovery Time and the Specific Yield Denominator: An Audit of Porosity, Recharge Surplus and Spring Ecosystems. Dragonfly Journal of Biology. Published 29 December 2026, 16:35 UTC (GMT). \texttt{Dragonfly-bGFW27IuMgaL}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+The catalogue variant behind this article is a water table that takes decades to recharge after pumping. That image is familiar in dry regions and in school discussions of biogeochemical cycles. Rain falls, soil wets, roots drink, and only part of the water reaches the saturated zone. Wells then remove groundwater faster than recharge replaces it. The water table falls, springs weaken, and recovery is described as slow. The problem is that slow can mean eight years, twenty-four years or seventy-two years. Those numbers do not describe the same physical ledger. This article asks which denominator makes a recovery claim honest \cite{ref1}.
+
+Groundwater is not only a resource in pipes and irrigation canals. It is also a living ecosystem and a support for surface ecosystems. Recent synthesis describes groundwater as a hidden keystone ecosystem with unique biodiversity \cite{ref1}. Springs, wetlands, baseflow rivers and deep-rooted vegetation depend on groundwater discharge or shallow groundwater. When the water table falls below roots or spring outlets, ecological change can be abrupt. Recovery of a well level is therefore not the same event as recovery of a spring community. A biological audit must separate storage volume from ecological reconnection \cite{ref2}.
+
+Groundwater-dependent ecosystems include aquifer fauna, springs and vegetation using subsurface water \cite{ref2}. Their responses depend on depth, discharge, seasonality and the duration of drawdown. A short fall may stress plants without killing them. A long fall can remove habitat for stygobitic animals that disperse poorly through aquifers. The time needed for water levels to rise again matters biologically, not only economically. Yet public claims often give one recovery time without stating the storage parameter. The missing parameter is usually specific yield, and its absence creates uncertainty \cite{ref3}.
+
+Recharge estimation has many techniques, each with scale and reliability limits \cite{ref3}. Water-table fluctuation methods multiply a water-level rise by specific yield. Tracer methods follow chemical or isotopic signals through the unsaturated zone. Water-balance methods subtract evapotranspiration and runoff from precipitation. Numerical models combine heads, fluxes and aquifer properties. None of these methods allows porosity to replace specific yield silently. Porosity is total pore fraction. Specific yield is the drainable fraction released when the water table falls. The difference is specific retention, water held against gravity \cite{ref4}.
+
+The question of this article is narrow and testable. How much does recovery time change when porosity is used instead of specific yield? A second question follows for biology. How long until a spring threshold is reconnected, compared with full storage recovery? The objective is not to measure a real aquifer. The aim is to audit the arithmetic that converts a falling water table into a public claim. The gap is a denominator gap, not a lack of concern about groundwater depletion. Naming the denominator should be a minimum reporting rule.
+
+This article makes a novel contribution by joining three ledgers in one audit. The first ledger is pore volume, which describes space in rock or sediment. The second ledger is drainable storage, which describes water that gravity can release or refill. The third ledger is ecological threshold time, which describes when springs and roots reconnect. The framework is original in its bookkeeping, not in claiming new field measurements. Its aquifer is a declared invented composite with round values. Every number can be recomputed by a student with a calculator.
+
+The central case uses ten square kilometres, a six metre water-table fall and specific yield 0.12. Porosity is 0.36, so specific retention is 0.24 by subtraction. Recharge surplus after pumping stops is 30 millimetres per year over the same area. That surplus equals 300,000 cubic metres per year. Drainable debt is 7.2 million cubic metres, giving twenty-four years of recovery. Porosity debt is 21.6 million cubic metres, giving seventy-two years. The factor of three comes only from 0.36 divided by 0.12. No climate scenario is needed to create the disagreement.
+
+The article proceeds in four moves. First, the theoretical background separates recharge, porosity, specific yield, retention and discharge. Second, the approach states the composite aquifer, criteria, equations and sensitivity ranges. Third, the development compares denominator choices, surplus choices and spring thresholds. Fourth, the conclusion gives a reporting rule for teachers, managers and students. The contribution extends recharge discussion from annual input to recovery debt. It also protects real depletion warnings from inflated arithmetic. Honest denominators make slow recovery credible rather than rhetorical \cite{ref1}\cite{ref2}\cite{ref3}.
+
+A school analogy helps separate the two denominators before any equation appears. A sponge contains many pores, yet squeezing or draining releases only part of its water. The remaining water clings to fibres and small spaces. Sediment behaves in a comparable way under gravity drainage. Porosity describes the sponge volume available to water. Specific yield describes water that actually leaves when the level falls. Students who keep that image can audit a recovery claim without advanced hydrogeology. They only need to ask which fraction was multiplied by area and fall \cite{ref4}.
+
+The biological stakes begin below ground, where darkness hides most groundwater life. Amphipods, copepods, isopods and microbes inhabit pores, fractures and spring sediments. Many species have small ranges and slow reproduction. Their habitat depends on stable temperature, dissolved oxygen and permanent saturation. A falling water table can drain the upper part of that habitat. Recovery of saturation does not instantly restore lost populations. Time therefore has an evolutionary dimension in groundwater ecosystems \cite{ref1}.
+
+Human dependence adds another clock to the same aquifer. Households need wells that do not fail during dry months. Irrigators need predictable pumping lifts and energy costs. Towns need reserves that survive drought sequences. Each user may quote a different recovery horizon. A household cares about the next dry season. A town plan may care about thirty years. A spring species may care about the next breeding season. The audit keeps those horizons distinct instead of forcing one date \cite{ref2}.
+
+A final introductory caution concerns language used in public debate. Words such as empty, fossil, infinite and sustainable carry strong emotional charge. Each word needs a measurable definition before it guides decisions. Empty should mean a stated storage or discharge threshold. Fossil should mean dated old water with negligible modern recharge. Sustainable should mean abstraction balanced against recharge and ecosystem needs. The denominator audit replaces slogans with inspectable quantities. That replacement is the first step toward fair groundwater governance \cite{ref1}\cite{ref3}.
+
+\section{Theoretical Background}
+Recharge is water that reaches the water table and adds to groundwater storage. Precipitation alone is not recharge, because evapotranspiration, runoff and soil storage intercept much rainfall. Choosing a recharge technique requires matching method, scale and question \cite{ref3}. A point lysimeter, a catchment balance and a regional model answer different questions. Their estimates can differ without any one being fraudulent. The audit therefore treats recharge surplus as a declared input, not as a universal constant. Surplus means recharge minus natural discharge and groundwater evapotranspiration after pumping stops.
+
+Using groundwater levels to estimate recharge rests on a simple product \cite{ref4}. Recharge equals specific yield multiplied by water-table rise over a chosen interval. The method needs correction for entrapped air, barometric effects and pumping. It also needs a defensible specific yield for the material at the fluctuation zone. If specific yield is doubled, estimated recharge doubles for the same rise. If porosity replaces specific yield, recharge is inflated by the porosity ratio. The equation is simple, so denominator errors propagate without dilution \cite{ref4}.
+
+Specific yield is drainable porosity under gravity drainage. Total porosity equals specific yield plus specific retention in the classic partition. Fine sediments can have high porosity and low specific yield. Clay holds much water in small pores against gravity. Coarse sand may have lower porosity but drain a larger fraction. Fractured rock can transmit water quickly while storing little in fractures. These contrasts explain why a single porosity value cannot describe recoverable storage. Texture, pore size and depth to water all modify drainage \cite{ref5}.
+
+Uncertainty in specific yield is a major source of recharge uncertainty \cite{ref5}. A Brazilian study combined water-table fluctuation with an aquifer test to estimate both quantities. Its specific yield range was narrow because the test constrained the parameter. Without such constraint, literature values can span several fold for similar sediments. That spread enters recovery time directly. A recovery claim without a specific yield range hides its largest multiplier. Reporting a range is more honest than reporting a single dramatic year count \cite{ref5}.
+
+Independent storage estimates can test specific yield assumptions \cite{ref6}. Temporal gravity surveys measured mass change near recharge ponds and pumping wells. Dividing storage change by water-level change gave specific yield near 0.21 at that site. The value was site specific and carried uncertainty. It did not become a universal constant for other aquifers. The lesson is methodological rather than numerical. Storage, head change and specific yield must be measured or assumed together \cite{ref6}.
+
+Shallow groundwater evapotranspiration can bias fluctuation estimates \cite{ref7}. Plants and soil evaporation draw directly from shallow groundwater in warm seasons. Recession rates then reflect biological water use as well as drainage. Ignoring that flux can distort recharge and recovery calculations. This matters for biology because the same flux sustains riparian vegetation. A water table near roots is both storage and habitat support. Seasonal drawdown by transpiration is not identical to pumping depletion \cite{ref7}.
+
+Global groundwater depletion is real and measurable at large scale \cite{ref8}. Cumulative depletion transferred water from land storage toward oceans during the twentieth century. That evidence warns against dismissing slow recovery as a mere arithmetic trick. Some aquifers contain old water and refill very slowly. Others respond within years after pumping reductions. The denominator audit does not deny depletion. It prevents a correct warning from using an incorrect volume. Credibility requires separating global evidence from local bookkeeping \cite{ref8}.
+
+Springs are island-like ecosystems for groundwater meiofauna \cite{ref9}. Stygobitic copepods often disperse poorly and remain confined near particular springs. Spring area, discharge and elevation shape species richness patterns. A spring that dries for years may lose populations that cannot recolonise quickly. Water returning to a well does not guarantee that spring fauna return. Ecological recovery can lag hydrological recovery. It can also fail if source populations disappear during drawdown \cite{ref9}.
+
+Mediterranean springs are biodiversity refugia at the groundwater surface interface \cite{ref10}. They support specialised species under strong seasonal and climatic pressure. Threatened spring ecosystems need discharge protection, not only regional storage accounting \cite{ref11}. A regional aquifer can recover on average while a perched spring remains dry. Conversely, a spring can reconnect before full storage debt is repaid. Thresholds therefore need local elevation and discharge criteria. The audit uses a two metre reconnection rise as a declared teaching threshold \cite{ref10}\cite{ref11}.
+
+Textbook recharge analysis stresses assumptions behind every estimate \cite{ref12}. Scale, timing, unsaturated-zone delay and discharge capture all affect interpretation. Pumping does not only remove storage; it can capture discharge that fed springs. When pumping stops, captured discharge may return before heads fully recover. The reverse also occurs when new pumping begins. Head recovery, discharge recovery and ecosystem recovery follow related but distinct clocks. A denominator audit should state which clock is being reported \cite{ref12}.
+
+Unsaturated-zone delay separates rainfall timing from recharge timing. Water may spend weeks or years moving through soil and weathered rock. Preferential paths can shortcut that journey during intense storms. Roots remove part of the infiltrating water before it reaches saturation. Clay layers can perch water and divert it sideways. A wet year at the surface may therefore produce modest recharge. A moderate year with gentle rain may produce more. Surplus in the composite is an annual net input after those losses \cite{ref3}\cite{ref12}.
+
+Capture explains why pumping effects spread beyond the well. A pumping well first removes water from storage near the bore. Gradually it intercepts discharge that would have reached springs or streams. It may also induce leakage from rivers or adjacent layers. When pumping stops, storage refill and discharge recovery proceed together. Their rates need not match. A spring can strengthen while regional heads remain low. Regional heads can rise while a high spring remains disconnected. Elevation thresholds explain that apparent contradiction \cite{ref2}\cite{ref10}.
+
+Specific retention is not useless water in an ecological sense. Retained moisture supports soil microbes, roots and unsaturated-zone fauna. It also buffers plants between rainfall events. The audit excludes retention only from drainable storage volume. That exclusion is accounting, not a value judgement. Confusing retained water with recoverable groundwater overstates supply. Ignoring retained water in soil ecology understates habitat value. Both errors come from using one ledger for every question. Separate ledgers prevent that category mistake \cite{ref1}\cite{ref7}.
+
+Baseflow links groundwater storage to stream ecology during dry periods. When rain stops, groundwater discharge can sustain pools and riffles. Aquatic insects, fish and amphibians depend on that continuity. Pumping capture can shorten the flowing season even before wells fail. Recovery of baseflow may lag or lead head recovery locally. Stream gauges therefore complement observation wells in any audit. Biological surveys reveal whether returning flow restores habitat function. Hydrology and ecology must be read together \cite{ref2}\cite{ref10}.
+
+\section{Approach}
+The method is a theoretical audit, not a field experiment. No wells were drilled, no springs were sampled and no aquifer was observed. All area, fall, porosity, specific yield and surplus values are declared composite inputs. They are invented for teaching and decision analysis. The procedure has six steps with explicit criteria. First, define the aquifer area and water-table fall. Second, partition porosity into specific yield and retention. Third, compute drainable and pore-volume debts. Fourth, divide each debt by annual surplus. Fifth, compute an ecological threshold time. Sixth, test sensitivity to specific yield and surplus \cite{ref3}\cite{ref4}.
+
+The composite aquifer covers ten square kilometres, equal to ten million square metres. The water table falls six metres during pumping. Total porosity is 0.36, a plausible teaching value for porous sediment. Specific yield is 0.12 in the central case. Specific retention is therefore 0.24, because 0.36 minus 0.12 equals 0.24. The spring threshold requires a two metre rise from the pumped level. Full recovery requires the whole six metre rise. These values are round so that every multiplication remains visible \cite{ref5}.
+
+Annual surplus is recharge minus natural discharge after pumping stops. The central surplus is 30 millimetres per year, written as 0.030 metres per year. Multiplying by ten million square metres gives 300,000 cubic metres per year. Sensitivity cases use 10, 20, 30, 50 and 80 millimetres per year. Those cases represent dry, modest, central, wet and very favourable refill conditions. They are scenarios, not forecasts for a named place. Climate variability and land-use change are held constant by design \cite{ref12}.
+
+Specific yield sensitivity uses 0.05, 0.08, 0.12, 0.18 and 0.25. The low values represent fine or poorly draining material. The high value represents coarse, freely draining sediment. Porosity remains 0.36 for the mistaken-denominator comparison. That comparison isolates one error at a time. It does not claim that porosity and specific yield vary independently in nature. In real sediments they covary with texture and structure. The audit separates them only to expose the reporting error \cite{ref6}.
+
+The first equation partitions porosity into yield and retention. The second computes drainable debt from area, specific yield and fall. The third computes pore-volume debt from area, porosity and fall. The fourth converts surplus depth into annual volume. The fifth divides debt by annual surplus to obtain years. The sixth gives the inflation factor as porosity divided by specific yield. The seventh computes threshold debt for a two metre rise. The eighth repeats threshold time under the mistaken denominator. Each equation uses only declared inputs \cite{ref4}\cite{ref5}.
+
+Selection criteria for references favoured recharge methods, specific yield estimation and groundwater ecology. Inclusion required a real publication with a digital object identifier. Exclusion removed unsourced web claims and purely promotional material. Sources were diversified across publishers and indexes where that was true. Recent ecosystem reviews balance older recharge method papers. The reference list supports concepts, not the invented composite numbers. No reference is used as evidence that the composite aquifer exists. That separation protects the audit from false empirical authority \cite{ref1}\cite{ref2}.
+
+Comparison criteria are stated before results are interpreted. A denominator is acceptable only if it represents water released or refilled by gravity. A recovery time is acceptable only if surplus and area are stated. An ecological time is acceptable only if its threshold rise is stated. A claim fails the audit if it mixes pore volume with drainable refill. A claim also fails if it hides sensitivity to surplus. These criteria are deliberately strict for teaching use. They can be relaxed only with site data and uncertainty ranges \cite{ref7}.
+
+Limitations are part of the approach rather than an afterthought. The model assumes uniform fall over the whole area. Real cones of depression are deepest near pumping wells. The model assumes constant surplus and no renewed pumping. Real recharge varies with rainfall sequences and land cover. The model assumes instant drainage and refill at the stated specific yield. Delayed yield and unsaturated-zone lag can extend real times. The audit therefore estimates bookkeeping time, not a guaranteed calendar date \cite{ref8}\cite{ref12}.
+
+Arithmetic checks were built into the procedure before interpretation. Porosity minus specific yield must equal specific retention. Drainable debt divided by area and fall must return specific yield. Pore debt divided by area and fall must return porosity. Annual surplus divided by area must return surplus depth. Recovery years multiplied by annual surplus must return debt. Threshold years must scale with threshold rise. These inverse checks catch unit and decimal errors. They also let readers verify the audit without trusting the author \cite{ref5}.
+
+Units receive explicit attention because recovery claims often mix depths and volumes. Millimetres per year describe a depth rate over an area. Cubic metres per year describe a volume rate for that area. Metres describe head change at a point or average over a region. Dimensionless fractions describe storage released per unit volume. Multiplying depth by area gives volume. Multiplying volume fraction by bulk volume gives water volume. Keeping units visible prevents a depth from being treated as a volume. The tables therefore label every column with its unit \cite{ref4}.
+
+Scenario design follows a one-factor-at-a-time rule. Specific yield changes while surplus remains central. Surplus changes while specific yield remains central. Porosity error changes while both physical inputs remain central. That design attributes each time change to one cause. Combined extremes are discussed only after single-factor effects are clear. The approach is transparent for teaching, although real aquifers couple the factors. Coupling can be added later with monitored data and numerical models. Transparency comes first in a denominator audit \cite{ref6}\cite{ref12}.
+
+Reproducibility requires that another reader obtain identical results from the inputs. The composite values are therefore repeated in equations, tables and text. Rounding is limited to one decimal place for years where needed. Million cubic metres are used only after exact products are shown. Percentages are avoided where fractions are clearer. The audit can be rebuilt in a spreadsheet in a few minutes. That ease is deliberate, because hidden complexity would defeat the purpose. Simple arithmetic exposes the denominator error without specialist software \cite{ref4}\cite{ref12}.
+
+\section{Development and Discussion}
+The central result is a threefold denominator effect. Drainable debt equals ten million multiplied by 0.12 multiplied by six. That product is 7.2 million cubic metres. Pore-volume debt equals ten million multiplied by 0.36 multiplied by six. That product is 21.6 million cubic metres. Annual surplus is 300,000 cubic metres. Division gives twenty-four years for drainable recovery. Division gives seventy-two years for pore-volume recovery. The evidence shows that denominator choice alone creates two extra generations of waiting \cite{ref4}\cite{ref5}.
+
+The result does not make twenty-four years short. A child born when pumping stops would be an adult at full recovery. Farmers, spring species and riparian trees experience that interval differently. Annual crops can change planting decisions each season. Long-lived trees may die before roots reconnect with groundwater. Stygobitic animals may lose isolated populations within a few dry years \cite{ref9}. The honest number remains serious. Inflating it to seventy-two years weakens trust when specialists check the arithmetic.
+
+Specific yield sensitivity shows a wide but ordered range. At specific yield 0.05, drainable debt is 3.0 million cubic metres. Recovery at central surplus takes ten years. At 0.08, debt is 4.8 million and recovery takes sixteen years. At 0.12, debt is 7.2 million and recovery takes twenty-four years. At 0.18, debt is 10.8 million and recovery takes thirty-six years. At 0.25, debt is 15.0 million and recovery takes fifty years. Higher specific yield means more water must refill each metre of rise \cite{ref6}.
+
+That sensitivity contains a counterintuitive teaching point. A freely draining aquifer releases more water during pumping. It also needs more refill volume to raise the water table again. Low specific yield aquifers show larger head falls for the same pumped volume. Their recovery in metres can look faster once surplus arrives. Neither behaviour is simply better. Biology cares about depth, discharge and duration together. Managers care about volume, head and reliability together. One parameter cannot rank aquifers without the others \cite{ref2}\cite{ref7}.
+
+Surplus sensitivity is equally strong. With central drainable debt of 7.2 million cubic metres, surplus controls the clock. At 10 millimetres per year, annual refill is 100,000 cubic metres. Recovery then takes seventy-two years. At 20 millimetres, refill is 200,000 and recovery takes thirty-six years. At 30 millimetres, recovery takes twenty-four years. At 50 millimetres, refill is 500,000 and recovery takes 14.4 years. At 80 millimetres, recovery takes nine years. Dry decades can therefore mimic a denominator error \cite{ref3}\cite{ref12}.
+
+Combining low surplus with porosity error produces extreme claims. Pore-volume debt of 21.6 million divided by 100,000 gives 216 years. That number may sound like a fossil-water warning. In this composite it is only two pessimistic choices multiplied together. One choice is physical, namely low surplus. The other choice is bookkeeping error, namely porosity as drainable storage. Public communication should not blend them. A real fossil aquifer needs age evidence, not inflated storage arithmetic \cite{ref8}.
+
+The ecological threshold result is shorter than full recovery. A two metre rise needs ten million multiplied by 0.12 multiplied by two. Threshold debt is 2.4 million cubic metres. At 300,000 cubic metres per year, reconnection takes eight years. The mistaken porosity ledger gives 7.2 million cubic metres for the same rise. That mistaken threshold time is twenty-four years. A spring could therefore be declared lost for a generation by arithmetic alone. Field discharge monitoring would settle the matter sooner \cite{ref10}\cite{ref11}.
+
+Threshold timing matters because species do not wait for full storage. Roots need water within reach during dry seasons. Spring invertebrates need permanent wetted habitat and stable temperature. Fish and amphibians need connected pools during breeding periods. If reconnection occurs after eight years, some populations may persist in refuges. If managers believe reconnection needs twenty-four years, protection may be abandoned. Wrong denominators can change conservation decisions. They can also divert scarce water from sites that could recover \cite{ref1}\cite{ref9}.
+
+The audit also clarifies recharge claims during pumping. Suppose water levels rise one metre in a wet year. At specific yield 0.12, storage gain is 1.2 million cubic metres over the area. At porosity 0.36, claimed gain becomes 3.6 million cubic metres. The wet year then appears to repay half the six metre debt. In drainable terms it repays one sixth of that debt. Optimism and pessimism can both come from the same error. Denominator discipline is not a pro-pumping or anti-pumping position \cite{ref4}\cite{ref7}.
+
+Real aquifers add complications that the composite deliberately excludes. Confined layers release water by compression, with much smaller storage coefficients. Karst conduits transmit water rapidly but store it unevenly. Fractured basalt can have dual porosity and delayed drainage. River leakage can refill pumping cones from surface water. Irrigation return flow can add recharge while degrading quality. Each complication changes surplus, storage or threshold. None justifies silently replacing specific yield with porosity \cite{ref5}\cite{ref6}.
+
+Groundwater ecology adds a quality dimension to recovery. Returning water may carry nitrate, pesticides or salts from the surface. Spring species can face chemical stress even after discharge resumes. Warm recharge can alter cold-water habitat. Sediment can clog spring outlets during intense storms. A volume audit cannot certify ecological recovery. It can only prevent false timing claims. Biological monitoring must accompany head and discharge monitoring \cite{ref10}\cite{ref11}.
+
+The findings support a three-line reporting rule. Line one states drainable debt with area, fall and specific yield. Line two states surplus depth, annual volume and recovery years. Line three states ecological threshold rise and threshold years. Porosity may be reported as material description, never as refill volume. Sensitivity ranges should accompany every line. That rule is simple enough for school projects and public meetings. It is also strict enough for technical review \cite{ref3}\cite{ref12}.
+
+Education can use the audit as a numeracy exercise with biological meaning. Students first compute pore volume from area, fall and porosity. They then compute drainable volume from area, fall and specific yield. Next they divide both volumes by the same annual surplus. The two recovery times reveal the denominator effect immediately. A final step asks when roots or springs reconnect. That sequence joins mathematics, Earth science and ecology in one problem. It also teaches that a correct multiplication can answer the wrong question \cite{ref3}.
+
+Management decisions change when threshold time replaces full recovery time. A spring reconnecting in eight years may justify temporary pumping limits. Temporary limits can protect refuges until discharge returns. A spring believed dry for twenty-four years may receive no protection. Land may then be drained, paved or converted before water returns. Those surface changes can prevent ecological recovery permanently. Timing errors therefore become land-use errors. Accurate denominators support proportionate, time-limited protection measures \cite{ref10}\cite{ref11}.
+
+Monitoring design should follow the three ledgers separately. Observation wells track head recovery across the aquifer. Spring gauges track discharge and threshold reconnection. Soil-moisture probes track retained water in the root zone. Biological sampling tracks whether species persist or return. Pumping meters track whether abstraction truly stopped. Rainfall records explain surplus variation between years. No single instrument can certify all three recoveries. A dashboard with separate indicators prevents false reassurance \cite{ref2}\cite{ref5}.
+
+Climate change can move surplus in either direction at a given site. More intense rainfall may increase runoff and reduce infiltration. Longer dry seasons may increase evapotranspiration and root uptake. Warmer air can raise irrigation demand and pumping pressure. Vegetation change can alter both recharge and discharge. The composite surplus range partly represents that uncertainty. It does not predict which scenario will occur. Local climate and land-use evidence must choose the relevant range \cite{ref7}\cite{ref12}.
+
+Equity also depends on honest recovery arithmetic. Small farmers may bear pumping restrictions before large users do. Spring-dependent communities may lose water while regional storage looks adequate. Future users inherit debt created by present abstraction. Inflated recovery times can justify excessive restrictions without evidence. Understated times can license pumping that ecosystems cannot survive. A transparent denominator does not settle fairness by itself. It gives affected people numbers they can inspect and contest \cite{ref1}\cite{ref8}.
+
+A comparison with confined aquifers prevents overgeneralising the composite. Confined storage coefficients can be orders of magnitude smaller than specific yield. Small pumped volumes can then cause large head declines over wide areas. Recovery of head can be comparatively rapid when pumping stops. Water quality and land subsidence may nevertheless persist. Unconfined specific yield must never be transferred to confined systems. Each aquifer type needs its own storage denominator. The audit rule is to name the correct parameter, not to reuse one value \cite{ref6}\cite{ref8}.
+
+One practical test can be applied to any published recovery claim. Rewrite the claim with its denominator, surplus and threshold in brackets. If those brackets cannot be filled from the source, the claim is incomplete. If porosity fills the denominator bracket, the claim is wrong for drainable storage. If surplus lacks an area, the years cannot be checked. If threshold lacks an elevation, spring recovery cannot be judged. That bracket test turns reading into auditing. It also gives authors a clear way to repair weak claims \cite{ref3}\cite{ref4}.
+
+\section{Conclusion}
+The conclusion of this audit is conditional but clear. Groundwater recovery time depends on the specific yield denominator, recharge surplus and ecological threshold. In the declared composite, drainable debt is 7.2 million cubic metres. Recovery takes twenty-four years at a surplus of 30 millimetres per year. Using porosity 0.36 instead of specific yield 0.12 triples debt to 21.6 million. That error stretches recovery to seventy-two years. Spring reconnection takes eight years in the drainable ledger. The mistaken ledger delays that threshold to twenty-four years.
+
+The objective was to audit recovery claims, not to measure a real aquifer. The method used a declared composite, explicit criteria and sensitivity analysis. Results show that denominator choice and surplus choice each change the clock several fold. Specific yield sensitivity spans ten to fifty years at central surplus. Surplus sensitivity spans nine to seventy-two years at central specific yield. Those ranges are the honest product of the audit. A single year count without inputs is not a scientific result \cite{ref4}\cite{ref5}.
+
+This novel contribution separates pore volume, drainable storage and spring threshold recovery. It extends recharge teaching from annual input to storage debt and living thresholds. The framework helps students see why decades can be real without exaggeration. It also helps managers defend protection for springs that can reconnect. Groundwater ecosystems deserve that precision because their species often cannot move elsewhere \cite{ref1}\cite{ref2}\cite{ref9}. A wrong denominator can waste both alarm and hope.
+
+Future work should replace composite inputs with monitored site values. Water levels, spring discharge, evapotranspiration and pumping records should share one timeline. Specific yield should be constrained by aquifer tests or independent storage estimates \cite{ref5}\cite{ref6}. Biological surveys should track whether reconnection restores populations. Until then, every recovery claim should name its denominator. That small discipline protects aquifers, springs and public trust at the same time \cite{ref10}\cite{ref11}\cite{ref12}.
+
+The reporting rule can be written on one classroom board. State area, fall and specific yield before quoting storage debt. State surplus depth and annual volume before quoting recovery years. State threshold rise before quoting spring or root reconnection. Keep porosity as a material property, not as drainable volume. Add sensitivity ranges for specific yield and surplus. Those five habits would prevent most denominator confusion. They cost nothing and require no new instrument \cite{ref3}\cite{ref4}.
+
+Slow groundwater recovery remains a serious warning after the audit. Twenty-four years exceeds many political and farming horizons. Eight years can exceed the survival time of isolated spring populations. Honest arithmetic therefore strengthens, rather than weakens, conservation. It shows which sites need urgent protection and which can recover. It also shows where pumping reductions could reconnect ecosystems soonest. Precision is a form of care for hidden life below ground \cite{ref1}\cite{ref9}\cite{ref11}.
+
+Teachers can close the lesson with one question for any recovery claim. Which denominator, which surplus and which threshold produced that number? Students who ask those three questions read environmental claims critically. Managers who answer them earn trust before requesting sacrifice. Communities who inspect them can defend springs with evidence. The composite aquifer is invented, but the discipline is real. Groundwater recovery deserves arithmetic as careful as the life it supports \cite{ref1}\cite{ref2}\cite{ref12}.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Specific yield denominator audit for a declared composite aquifer of ten square kilometres with a six metre water-table fall and recharge surplus of 30 millimetres per year. Values are invented teaching inputs, not field measurements. Source: Author's exact calculation from the declared composite model; no well, spring or aquifer sample was observed.}\begin{tabularx}{\linewidth}{>{\hsize=1.179\hsize\raggedright\arraybackslash}X>{\hsize=0.853\hsize\raggedright\arraybackslash}X>{\hsize=1.070\hsize\raggedright\arraybackslash}X>{\hsize=0.898\hsize\raggedright\arraybackslash}X}\toprule Storage parameter & Value & Debt (million cubic metres) & Recovery time (years) \\ Specific yield, fine material & 0.05 & 3.0 & 10 \\ Specific yield, modest drainage & 0.08 & 4.8 & 16 \\ Specific yield, central case & 0.12 & 7.2 & 24 \\ Specific yield, coarse material & 0.18 & 10.8 & 36 \\ Specific yield, free drainage & 0.25 & 15.0 & 50 \\ Porosity used by mistake & 0.36 & 21.6 & 72 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Recharge surplus sensitivity for the central drainable debt of 7.2 million cubic metres over ten square kilometres. Surplus is recharge minus natural discharge after pumping stops in the declared composite model. Source: Author's exact calculation from the declared composite model; surplus cases are scenarios, not observed recharge.}\begin{tabularx}{\linewidth}{>{\hsize=0.894\hsize\raggedright\arraybackslash}X>{\hsize=1.093\hsize\raggedright\arraybackslash}X>{\hsize=0.894\hsize\raggedright\arraybackslash}X>{\hsize=1.120\hsize\raggedright\arraybackslash}X}\toprule Surplus (mm per year) & Annual refill (cubic metres) & Recovery time (years) & Spring threshold time (years) \\ 10 & 100,000 & 72 & 24 \\ 20 & 200,000 & 36 & 12 \\ 30 & 300,000 & 24 & 8 \\ 50 & 500,000 & 14.4 & 4.8 \\ 80 & 800,000 & 9 & 3 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Porosity partition: n = Sy + Sr = 0.12 + 0.24 = 0.36\end{equation}
+\begin{equation}Drainable debt: Vd = A x Sy x fall = 10,000,000 x 0.12 x 6 = 7,200,000 cubic metres\end{equation}
+\begin{equation}Pore-volume debt: Vp = A x n x fall = 10,000,000 x 0.36 x 6 = 21,600,000 cubic metres\end{equation}
+\begin{equation}Annual surplus volume: Q = A x surplus = 10,000,000 x 0.030 = 300,000 cubic metres per year\end{equation}
+\begin{equation}Drainable recovery time: Td = Vd / Q = 7,200,000 / 300,000 = 24 years\end{equation}
+\begin{equation}Mistaken recovery time: Tp = Vp / Q = 21,600,000 / 300,000 = 72 years\end{equation}
+\begin{equation}Denominator inflation factor: n / Sy = 0.36 / 0.12 = 3\end{equation}
+\begin{equation}Spring threshold time: Tt = (10,000,000 x 0.12 x 2) / 300,000 = 8 years\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; all area, fall, porosity, specific yield and surplus values are a declared composite teaching model stated as such in the text, and no field trial or observation was used or claimed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every debt, surplus and recovery figure is fully derived in the text, tables and equations from the declared model inputs.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Saccò, M.; Mammola, S.; Altermatt, F.; Alther, R.; Bolpagni, R.; Brancelj, A.; et al. (2024). Groundwater is a hidden global keystone ecosystem. \textit{Global Change Biology}. \url{https://doi.org/10.1111/gcb.17066}
+\bibitem{ref2} Eamus, D.; Zolfaghar, S.; Villalobos-Vega, R.; Cleverly, J.; Huete, A. (2015). Groundwater-dependent ecosystems: recent insights from satellite and field-based studies. \textit{Hydrology and Earth System Sciences}. \url{https://doi.org/10.5194/hess-19-4229-2015}
+\bibitem{ref3} Scanlon, B. R.; Healy, R. W.; Cook, P. G. (2002). Choosing appropriate techniques for quantifying groundwater recharge. \textit{Hydrogeology Journal}. \url{https://doi.org/10.1007/s10040-001-0176-2}
+\bibitem{ref4} Healy, R. W.; Cook, P. G. (2002). Using groundwater levels to estimate recharge. \textit{Hydrogeology Journal}. \url{https://doi.org/10.1007/s10040-001-0178-0}
+\bibitem{ref5} Penner, G. C.; Martins, R. T. A. A.; Rodrigues, S.; Wendland, E. (2023). Uncertainty in groundwater recharge estimation using groundwater level fluctuation and aquifer test. \textit{Revista Brasileira de Recursos Hídricos}. \url{https://doi.org/10.1590/2318-0331.282320220113}
+\bibitem{ref6} Gehman, C. L.; Harry, D. L.; Sanford, W. E.; Stednick, J. D.; Beckman, N. A. (2009). Estimating specific yield and storage change in an unconfined aquifer using temporal gravity surveys. \textit{Water Resources Research}. \url{https://doi.org/10.1029/2007WR006096}
+\bibitem{ref7} Boumis, G.; Kumar, M.; Nimmo, J. R.; Clement, T. P. (2022). Influence of shallow groundwater evapotranspiration on recharge estimation using the water table fluctuation method. \textit{Water Resources Research}. \url{https://doi.org/10.1029/2022WR032073}
+\bibitem{ref8} Konikow, L. F. (2011). Contribution of global groundwater depletion since 1900 to sea-level rise. \textit{Geophysical Research Letters}. \url{https://doi.org/10.1029/2011GL048604}
+\bibitem{ref9} Fattorini, S.; Borges, P. A. V.; Fiasca, B.; Galassi, D. M. P. (2016). Trapped in the web of water: Groundwater-fed springs are island-like ecosystems for the meiofauna. \textit{Ecology and Evolution}. \url{https://doi.org/10.1002/ece3.2535}
+\bibitem{ref10} Fernández-Martínez, M.; Barquín, J.; Bonada, N.; Cantonati, M.; Churro, C.; Corbera, J.; et al. (2024). Mediterranean springs: Keystone ecosystems and biodiversity refugia threatened by global change. \textit{Global Change Biology}. \url{https://doi.org/10.1111/gcb.16997}
+\bibitem{ref11} Brim Box, J.; Davis, J.; Howard, J.; Work, K. (2023). Editorial: Threatened aquatic gems: freshwater springs and groundwater-dependent ecosystems. \textit{Frontiers in Environmental Science}. \url{https://doi.org/10.3389/fenvs.2023.1270348}
+\bibitem{ref12} Healy, R. W. (2010). Estimating Groundwater Recharge. \textit{Cambridge University Press}. \url{https://doi.org/10.1017/CBO9780511780745}
+\end{thebibliography}
+\end{document}
