@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this article is to audit how body-size change can distort claims about toepad evolution in island anole lizards. The method is a theoretical ledger for a declared invented composite population, starting at 60.0 millimetres snout-vent length, 4.00 grams mass and 12.0 square millimetres of hind toepad area. Four scenarios move length and pad area independently, and expected pad area is calculated by isometric square scaling while mass follows cubic scaling. The results show that a five percent raw pad increase becomes 9.33 percent relative excess when bodies shrink by two percent, whereas unchanged pads still yield 4.12 percent relative excess. Conversely, ten percent pad growth during five percent body growth is slightly below isometric expectation and reduces pad area per gram. A breeder-equation ledger further separates survivor shifts from evolutionary response across three heritabilities. The conclusion is that absolute area, expected area, mass-specific area, sampling error and predicted response must be reported together before bigger toepads are claimed as adaptation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real lizard population.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Expected pad area = 12.0 x (scenario length / 60.0)^2",
+    "Relative pad excess (%) = 100 x (observed pad area / expected pad area - 1)",
+    "Scenario A: 100 x (12.60 / 11.5248 - 1) = 9.33 percent",
+    "Scenario mass (g) = 4.00 x (scenario length / 60.0)^3",
+    "Pad area per gram = observed pad area / scenario mass; baseline = 12.0 / 4.00 = 3.000",
+    "Evolutionary response R = heritability x selection differential S",
+    "Middle response case: R = 0.40 x 0.40 = 0.16 SD; 0.16 x 1.2 = 0.192 square millimetres per generation"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "island lizards",
+    "Anolis",
+    "toepad area",
+    "allometry",
+    "natural selection",
+    "evolutionary response"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:10:05Z",
+  "references": [
+    {
+      "authors": "Donihue, Colin M.; Herrel, Anthony; Fabre, Anne-Claire; Kamath, Ambika; Geneva, Anthony J.; Schoener, Thomas W.; Kolbe, Jason J.; Losos, Jonathan B.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "nature.com",
+      "title": "Hurricane-induced selection on the morphology of an island lizard",
+      "url": "https://doi.org/10.1038/s41586-018-0352-3",
+      "year": 2018
+    },
+    {
+      "authors": "Stuart, Yoel E.; Campbell, Todd S.; Hohenlohe, Paul A.; Reynolds, R. Graham; Revell, Liam J.; Losos, Jonathan B.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rapid evolution of a native species following invasion by a congener",
+      "url": "https://doi.org/10.1126/science.1257008",
+      "year": 2014
+    },
+    {
+      "authors": "Winchell, Kristin M.; Reynolds, R. Graham; Prado-Irwin, Sofia R.; Puente-Rolón, Alberto R.; Revell, Liam J.",
+      "database": "wiley",
+      "source": "Evolution",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Phenotypic shifts in urban areas in the tropical lizard Anolis cristatellus",
+      "url": "https://doi.org/10.1111/evo.12925",
+      "year": 2016
+    },
+    {
+      "authors": "Kolbe, Jason J.; Leal, Manuel; Schoener, Thomas W.; Spiller, David A.; Losos, Jonathan B.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Founder effects persist despite adaptive differentiation: a field experiment with lizards",
+      "url": "https://doi.org/10.1126/science.1209566",
+      "year": 2012
+    },
+    {
+      "authors": "Losos, Jonathan B.; Schoener, Thomas W.; Langerhans, R. Brian; Spiller, David A.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Rapid temporal reversal in predator-driven natural selection",
+      "url": "https://doi.org/10.1126/science.1133584",
+      "year": 2006
+    },
+    {
+      "authors": "Arnold, Stevan J.",
+      "database": "oxford academic",
+      "source": "American Zoologist",
+      "source_site": "academic.oup.com",
+      "title": "Morphology, performance and fitness",
+      "url": "https://doi.org/10.1093/icb/23.2.347",
+      "year": 1983
+    },
+    {
+      "authors": "Irschick, Duncan J.; Austin, Christopher C.; Petren, Ken; Fisher, Robert N.; Losos, Jonathan B.; Ellers, Olaf",
+      "database": "oxford academic",
+      "source": "Biological Journal of the Linnean Society",
+      "source_site": "academic.oup.com",
+      "title": "A comparative analysis of clinging ability among pad-bearing lizards",
+      "url": "https://doi.org/10.1111/j.1095-8312.1996.tb01451.x",
+      "year": 1996
+    },
+    {
+      "authors": "Elstrott, Jennifer; Irschick, Duncan J.",
+      "database": "oxford academic",
+      "source": "Biological Journal of the Linnean Society",
+      "source_site": "academic.oup.com",
+      "title": "Evolutionary correlations among morphology, habitat use and clinging performance in Caribbean Anolis lizards",
+      "url": "https://doi.org/10.1111/j.1095-8312.2004.00402.x",
+      "year": 2004
+    },
+    {
+      "authors": "Crandell, Kristen E.; Herrel, Anthony; Sasa, Mahmood; Losos, Jonathan B.; Autumn, Kellar",
+      "database": "elsevier",
+      "source": "Zoology",
+      "source_site": "sciencedirect.com",
+      "title": "Stick or grip? Co-evolution of adhesive toepads and claws in Anolis lizards",
+      "url": "https://doi.org/10.1016/j.zool.2014.05.001",
+      "year": 2014
+    },
+    {
+      "authors": "Losos, Jonathan B.",
+      "database": "wiley",
+      "source": "Evolution",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The evolution of form and function: morphology and locomotor performance in West Indian Anolis lizards",
+      "url": "https://doi.org/10.1111/j.1558-5646.1990.tb05225.x",
+      "year": 1990
+    },
+    {
+      "authors": "Lande, Russell; Arnold, Stevan J.",
+      "database": "wiley",
+      "source": "Evolution",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "The measurement of selection on correlated characters",
+      "url": "https://doi.org/10.1111/j.1558-5646.1983.tb00236.x",
+      "year": 1983
+    },
+    {
+      "authors": "Winchell, Kristin M.; Campbell-Staton, Shane C.; Losos, Jonathan B.; Revell, Liam J.; Verrelli, Brian C.; Geneva, Anthony J.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "pnas.org",
+      "title": "Genome-wide parallelism underlies contemporary adaptation in urban lizards",
+      "url": "https://doi.org/10.1073/pnas.2216789120",
+      "year": 2023
+    },
+    {
+      "authors": "Calsbeek, Ryan; Smith, Thomas B.",
+      "database": "wiley",
+      "source": "Evolution",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Probing the adaptive landscape using experimental islands: density-dependent natural selection on lizard body size",
+      "url": "https://doi.org/10.1111/j.1558-5646.2007.00093.x",
+      "year": 2007
+    },
+    {
+      "authors": "Campbell-Staton, Shane C.; Cheviron, Zachary A.; Rochette, Nicholas; Catchen, Julian; Losos, Jonathan B.; Edwards, Scott V.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "Winter storms drive rapid phenotypic, regulatory, and genomic shifts in the green anole lizard",
+      "url": "https://doi.org/10.1126/science.aam5512",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An island lizard can look changed after a storm. Its feet may seem broader on a photograph. Its body may also be shorter than before. Those two impressions do not carry the same meaning. A larger toepad can improve clinging on smooth bark. A smaller body can also improve the same ratio. The animal then holds less mass with each unit of pad. A headline about bigger feet may therefore hide a body-size story. This article audits that distinction with explicit arithmetic. It asks when a reported toepad increase is truly relative growth. It also asks when smaller survivors create the appearance of growth. The problem is practical for evolution teaching and field reporting. Students often read a percentage as a direct trait change. Yet percentages need a denominator, a scaling rule and a time frame. Without those three pieces, selection can be overstated or missed. Island anoles are an unusually clear system for this lesson. Their limbs, toepads and perch choices respond to habitat structure. Donihue and colleagues compared island lizards before and after hurricanes [1].\n\nSurvivors differed in body size, limb proportions and toepad size [1]. That design showed selection within weeks, not only across generations. Stuart and colleagues later documented larger toepads after about twenty generations [2]. Their native lizards shifted to higher perches after a congener arrived [2]. Winchell and colleagues found parallel urban shifts in limbs and toepads [3]. Those studies make rapid morphological change biologically credible. They do not remove the need for careful size correction. A pad is an area, while snout-vent length is a length. Areas scale with the square of length under simple isometry. Mass scales roughly with the cube of length. Clinging safety depends on force relative to weight. Force is linked to pad area, but weight follows mass. The same raw pad change can thus help or fail. It depends on what happened to the whole animal. This article contributes a transparent audit ledger for that judgment. The ledger separates absolute pad area from expected pad area. It also separates relative pad excess from pad area per gram.\n\nFinally, it separates a selection differential from an evolutionary response. Those separations are often compressed into one dramatic sentence. Compression is where many classroom explanations go wrong. A survivor mean is not automatically the next generation mean. Heritability, mating, gene flow and later selection intervene. Founder effects can also persist while adaptation proceeds [4]. Predator-driven selection can even reverse direction within one generation [5]. A single before-and-after contrast therefore needs modest language. It can support selection, but not every evolutionary claim. The objective here is narrower and more useful. We build a declared invented composite island population. Every number is stated, rounded openly and recalculable by hand. No real island, species sample or storm is represented. The composite starts at sixty millimetres snout-vent length. Its mean mass is four grams. Its measured hind toepad area is twelve square millimetres. Four contrasting outcomes then move body and pad differently. One outcome combines smaller bodies with larger pads. Another keeps pads unchanged while bodies shrink. A third grows both body and pad in near-isometric proportion.\n\nA fourth grows the pad faster than the body. The audit compares those outcomes on equal terms. It shows that identical raw percentages can reverse verdicts. It also shows that unchanged pads can become relatively larger. The central claim is simple but consequential. Toepad evolution should be reported as a size-aware balance sheet. Raw area, expected area, mass-specific area and response belong together. Any one column alone can mislead a careful reader. The sections below first review the biological background. They then state the composite method and its assumptions. Next they work through sensitivity, error and alternative explanations. The conclusion gives a reporting checklist for island lizard studies. It also states what evidence would strengthen or overturn the audit. Throughout, citations anchor mechanisms in published research. Invented values are never presented as field observations. That boundary protects both the arithmetic and the biology. The stakes extend beyond one charismatic lizard group. Island populations are used to teach evolution in real time. Their small size makes change visible within a human career.\n\nThat visibility is a gift and a trap. A visible mean shift invites a simple story. The simple story may name the wrong trait as the target. It may also confuse survival sorting with inherited change. A rigorous audit slows the story down productively. It asks what changed, relative to what, and over how long. Those questions are accessible to secondary-school students. They require ratios, squares, cubes and careful units. They also connect mathematics with natural selection directly. The BNCC evolution skill behind this article values model comparison. Students should compare explanations, not merely repeat a conclusion. A denominator audit gives them competing explanations to test. Direct pad selection is one explanation. Indirect body-size selection is another. Plasticity, founder composition and sampling error are further rivals. Each rival predicts a different pattern across the ledger columns. That is why the composite uses contrasting scenarios. Scenario labels are deliberately plain and memorable. Readers can trace every verdict back to two input changes. The contribution is a new framework for that tracing.\n\nIt extends familiar size correction into a response audit. The framework is intentionally small enough for classroom use. A teacher can rebuild it on one board. A researcher can expand it with measured allometry. Both uses share the same evidentiary discipline.\n\nThis article also offers a novel advance for reporting standards. Its contribution is not a new species record. Its contribution is a disciplined way to compare claims. That discipline matters when storms create urgent headlines. It matters equally when cities create new perches [3]. It matters when competitors push natives upward [2]. In each setting, morphology and behaviour change together. The audit keeps those changes analytically separate. Separation does not deny their ecological connection. It makes the connection testable rather than assumed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ecomorphology links form, performance and habitat use in lizards. Arnold framed that chain as morphology, performance and fitness [6]. A trait matters when it changes a performance capacity. Performance then matters when it changes survival or reproduction. Toepads sit early in that chain for arboreal anoles. Their subdigital lamellae and setae generate adhesion and friction. Larger pads generally support greater clinging force. Irschick and colleagues found clinging tightly correlated with pad area [7]. That relationship held across pad-bearing lizard species [7]. Elstrott and Irschick compared twelve Caribbean Anolis species [8]. Species with relatively larger toepads were relatively better clingers [8]. Higher-perching species also tended toward larger relative pads [8]. Crandell and colleagues added claws to the same functional system [9]. Toepad size, claw dimensions and perch height covaried across species [9]. Pads and claws therefore form a combined gripping apparatus. A pad-only audit is useful, but it is not complete. Losos showed that body size explains much morphological variation [10]. Size evolution also accounted for much performance evolution [10]. Removing size revealed clearer limb and performance relationships [10].\n\nThat classic result motivates the present denominator discipline. A long limb on a large lizard is not automatically long. Likewise, a broad pad on a large lizard is not automatically broad. Relative traits require an explicit scaling expectation. Isometry gives the simplest expectation for a teaching audit. If length rises by five percent, area rises by about ten percent. The exact factor is 1.05 squared, namely 1.1025. If length falls by two percent, expected area falls by 3.96 percent. The exact factor is 0.98 squared, namely 0.9604. Real allometry may use a different exponent. Comparative data can estimate that exponent for a clade or population. Elstrott and Irschick reported near-isometric scaling against mass [8]. Their result warns against assuming ever-stronger pads in larger species. A safety factor can fall as mass grows faster than area. That physical tension shapes perch use and storm survival. During high wind, grip must resist drag and body weight. A smaller animal presents less area and less mass. A larger pad increases contact and potential adhesion.\n\nBoth routes can raise the margin against dislodgement. Donihue and colleagues interpreted survivor morphology through clinging capacity [1]. Their survivors were smaller, with relatively longer humeri [1]. They also had shorter femora and larger toepads for their size [1]. The pattern was parallel on two islands [1]. Parallelism strengthened the selection interpretation. Yet even strong evidence benefits from transparent components. Readers should see absolute means beside size-adjusted effects. Otherwise they cannot judge which component drove the ratio. Selection measurement has its own established vocabulary. Lande and Arnold distinguished differentials from selection gradients [11]. A differential is the mean shift among selected individuals. A gradient estimates direct selection while holding correlated traits constant. Correlated body size can therefore create indirect trait shifts. If storms favour small bodies, pads may appear relatively larger. That appearance need not mean direct selection on pad tissue. Multivariate analysis helps separate direct and indirect paths. The breeder equation adds a second necessary distinction. Response equals heritability multiplied by the selection differential. A large differential with low heritability yields modest response.\n\nA moderate differential repeated across generations can accumulate. Stuart and colleagues observed toepad divergence after about twenty generations [2]. Their case joined behavioural shift, competition and morphological evolution [2]. Winchell and colleagues found urban anoles with more lamellae [3]. Common-garden evidence suggested a genetic basis for some differences [3]. Later genomic work found parallel signatures across urban populations [12]. Those findings support rapid adaptation from standing variation. They still do not license ignoring body size. Density can also select for larger bodies on islands. Calsbeek and Smith manipulated density across replicate anole populations [13]. Selection for larger size strengthened as density increased [13]. A storm, a competitor and crowding can pull size differently. Campbell-Staton and colleagues showed rapid cold-tolerance shifts after winter storms [14]. Extreme events can therefore select on several trait systems. The audit must allow opposing pressures in one population. Founder history adds another layer to island comparisons. Kolbe and colleagues established lizards on seven small islands [4]. Founder differences persisted despite adaptive hindlimb shortening [4]. Initial composition can thus echo through later means.\n\nLosos and colleagues showed selection reversing after predator introduction [5]. Longer legs were favoured first, then shorter legs [5]. Behavioural movement to narrow perches changed the selective surface [5]. A trait mean can consequently move without a simple trend. These studies converge on one methodological moral. Island lizard evolution is fast, multivariate and context dependent. Percentages alone cannot carry that complexity honestly. The theoretical background therefore predicts three audit outcomes. First, relative pad excess should exceed raw pad change when bodies shrink. Second, raw pad growth can vanish after isometric correction. Third, pad area per gram can fall despite absolute pad growth. The composite calculations below test those predictions exactly. Allometry deserves one further theoretical clarification. An exponent is an empirical claim, not a decorative constant. Square scaling follows geometry when shape stays similar. Living lizards may not preserve shape as they grow. Juveniles and adults can differ in proportions. Sexes can follow partly separate growth trajectories. Populations can evolve different intercepts or slopes. A single pooled regression may hide those differences.\n\nThe audit therefore treats isometry as a reference, not a law. Sensitivity analysis should accompany any real application. If the exponent were 1.8, expected growth would be gentler. Scenario C would then show a small positive excess. If the exponent were 2.2, expected growth would be steeper. Scenario C would look more clearly below expectation. The sign of a near-zero verdict is exponent dependent. That dependence must be reported, not averaged away. Intercept differences matter as much as slope differences. Two populations can share a slope but differ in elevation. Elevation is the relative pad advantage at common length. Slope describes how that advantage changes with length. A storm could select on either component. It could also select on body length itself. Arnold's performance chain helps locate the mechanism [6]. Pad area affects clinging performance only through contact mechanics. Lamella number, setal density and claw curvature modify that link [9]. Perch surface and wind exposure modify it further. Fitness then depends on survival, mating and fecundity. A larger safety margin need not raise reproductive output.\n\nIt might trade against sprinting, growth or egg production. Evolutionary interpretation must keep those trade-offs visible.\n\nSexual dimorphism adds a further theoretical complication. Males often defend territories from exposed perches. Females may move differently while carrying eggs. Juveniles face different predators and perch diameters. Pooling those classes can manufacture a mean shift. Stratified allometry is therefore part of the theory. It is not a statistical afterthought. The same logic applies across islands. Vegetation structure can differ between nearby cays [4][5]. A pooled island mean may hide opposite local responses. Replication must preserve island identity in the analysis."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field study. It uses one declared invented composite island population. The baseline mean snout-vent length is 60.0 millimetres. The baseline mean body mass is 4.00 grams. The baseline measured hind toepad area is 12.0 square millimetres. These round values were chosen for hand checking. They are not estimates for Anolis scriptus or any other species. Four scenarios alter length and pad area independently. Scenario A reduces length by two percent to 58.8 millimetres. It increases pad area by five percent to 12.6 square millimetres. Scenario B also reduces length to 58.8 millimetres. It leaves pad area unchanged at 12.0 square millimetres. Scenario C increases length by five percent to 63.0 millimetres. It increases pad area by ten percent to 13.2 square millimetres. Scenario D increases length by two percent to 61.2 millimetres. It increases pad area by twelve percent to 13.44 square millimetres. Expected pad area uses isometric area scaling. The formula multiplies baseline area by the squared length ratio. Relative pad excess divides observed area by expected area.\n\nIt then subtracts one and converts the result to percent. Mass uses isometric volume scaling for internal consistency. The formula multiplies baseline mass by the cubed length ratio. Pad area per gram divides observed pad area by scenario mass. Its percentage change compares that ratio with the baseline ratio. The baseline ratio is exactly 3.00 square millimetres per gram. Clinging force is treated as proportional to pad area. That simplification follows the comparative pad-force relationship [7]. It ignores setal density, claw shape and substrate roughness. Crandell and colleagues showed why those omissions matter [9]. The ledger therefore estimates a margin, not a measured force. A second ledger examines evolutionary response to selection. It assumes a standardized selection differential of 0.40. That value means selected parents average 0.40 standard deviations above the mean. Three heritabilities are tested: 0.25, 0.40 and 0.55. Response per generation equals heritability times the differential. The trait standard deviation is set at 1.2 square millimetres. That value equals ten percent of the baseline pad mean. Multiplying standardized response by 1.2 gives square millimetres.\n\nDividing by twelve gives percentage change in the mean. A five-generation column simply multiplies the one-generation response. It is a ceiling under constant selection and constant heritability. Real populations rarely keep both quantities constant. Gene flow, drift, plasticity and reversing selection can intervene [4][5]. The column is included to expose naive extrapolation, not endorse it. Measurement error receives a separate sensitivity check. A single outline error of 0.3 square millimetres is assumed. That error equals 2.5 percent of the baseline mean. Averaging four independent scans halves its standard error. The averaged error becomes 0.15 square millimetres. Sampling error uses the same 1.2 standard deviation. With thirty-six lizards, the standard error of one mean is 0.20. With one hundred forty-four lizards, it falls to 0.10. The standard error of a difference multiplies by the square root of two. Those values show when a 0.6 difference is fragile or firm. All calculations use unrounded inputs before final rounding. Percentages are reported to two decimals in the tables. Masses are reported to four decimals where useful.\n\nRatios are reported to three decimals. Small rounding differences are therefore expected and harmless. The audit criteria were fixed before interpreting scenarios. A scenario supports relative pad enlargement only above expected area. It supports improved mass-specific grip only above 3.00. It supports evolutionary response only through the breeder equation. A survivor shift alone does not satisfy the third criterion. That rule follows the selection framework of Lande and Arnold [11]. It also respects founder and reversal effects in island experiments [4][5]. Alternative allometric exponents are discussed as sensitivity, not hidden. An exponent below two would soften the correction for growth. An exponent above two would strengthen it. The isometric case remains the transparent reference line. Readers can substitute an empirically estimated exponent later. The method is replicable from the stated inputs alone. No unpublished data, animal handling or site access were involved. Three decision rules prevent post hoc storytelling. First, relative enlargement requires observed area above expected area. A difference within measurement error is classified as isometric. Second, functional improvement requires pad area per gram above baseline.\n\nThat rule can disagree with the first rule. Scenario C illustrates the disagreement clearly. Third, evolutionary response requires a heritable transmission step. A survivor differential alone is classified as selection evidence. It is not classified as completed evolution. These rules were chosen before scenario interpretation. They mirror the distinction between differentials and gradients [11]. They also respect rapid reversal and founder persistence [4][5]. A sensitivity table for exponents was considered but not added. Two tables already carry the central audit. Exponent sensitivity is instead stated numerically in the discussion. That choice keeps the article focused on denominators. It also avoids implying that invented exponents are estimates. Real work should estimate allometry from its own sample. It should report confidence intervals for slope and intercept. It should test whether sexes share one scaling line. It should repeat scans blindly to estimate outline error. It should preserve raw images and measurement definitions. Lamella counts should accompany area where possible [3][8]. Claw measurements should accompany pads on rough substrates [9]. Perch height and diameter should be recorded for each animal.\n\nThose additions would convert the ledger into a field protocol. The present article stops at the theoretical audit stage.\n\nThe procedure followed five explicit steps. Step one defined the baseline composite values. Step two applied inclusion criteria for four scenarios. Step three compared observed and expected pad area. Step four analysed mass-specific grip and response. Step five reviewed rival explanations against published evidence. The data source for mechanisms was the reference list. The sample in the ledger is hypothetical by design. Selection criteria for scenarios required contrasting denominators. Exclusion criteria removed any claim about a real population. This protocol makes the method fully reproducible."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Scenario A is the storm-like case in the composite ledger. Body length falls from 60.0 to 58.8 millimetres. Pad area rises from 12.0 to 12.6 square millimetres. The raw pad increase is exactly five percent. Expected pad area is 12 times 0.9604, or 11.5248. Observed area exceeds that expectation by 1.0752 square millimetres. Relative pad excess is therefore 9.33 percent. The size correction almost doubles the apparent pad effect. Mass falls to 4 times 0.941192, or 3.7648 grams. Pad area per gram rises to 3.347 square millimetres per gram. That is an 11.56 percent improvement over baseline. Both smaller mass and larger pads contribute to the margin. Reporting only five percent would understate functional change. Reporting only 9.33 percent would hide the body contribution. The honest report needs all three numbers together. Donihue and colleagues faced a similar multivariate pattern [1]. Their interpretation gained strength from parallel island shifts [1]. A composite cannot borrow that empirical strength. It can only show how the components should be displayed. Scenario B isolates the denominator effect.\n\nLength again falls to 58.8 millimetres. Pad area stays exactly at 12.0 square millimetres. Expected area remains 11.5248 under isometry. Relative pad excess is therefore 4.12 percent. No pad growth occurred in absolute terms. Yet the animal is relatively better padded for its length. Pad area per gram rises to 3.187. That is a 6.25 percent functional improvement. A headline claiming bigger toepads would be false. A headline claiming greater pad area per gram would be true. The distinction is not semantic decoration. It changes the biological mechanism being proposed. Selection may have favoured smaller bodies directly. Pads may simply have failed to shrink with the body. Developmental coupling could also produce the same pattern. Multivariate gradients would be needed to separate those paths [11]. Scenario C gives the opposite warning. Length rises five percent to 63.0 millimetres. Pad area rises ten percent to 13.2 square millimetres. Expected area is 12 times 1.1025, or 13.23. Observed area is 0.03 below expectation. Relative pad excess is therefore minus 0.23 percent. The apparently impressive ten percent growth is just isometry.\n\nMass rises to 4.6305 grams under cubic scaling. Pad area per gram falls to 2.851. That is 4.97 percent below the baseline ratio. The larger lizard has more pad but less pad per gram. Its clinging safety margin may actually decline. This result matches the scaling concern in comparative anoles [8]. Larger species did not gain proportional clinging advantage [8]. A raw percentage would reverse the functional verdict here. Scenario D shows genuine relative enlargement during growth. Length rises two percent to 61.2 millimetres. Pad area rises twelve percent to 13.44 square millimetres. Expected area is 12 times 1.0404, or 12.4848. Relative excess is 7.65 percent above expectation. Mass rises to 4.2448 grams. Pad area per gram reaches 3.166. That is 5.54 percent above baseline. Here absolute, relative and mass-specific measures agree. Agreement across columns makes the adaptive interpretation cleaner. It still does not prove direct selection on pads. Perch height, claw form and behaviour could covary [9]. Stuart and colleagues strengthened inference with competitor manipulation [2]. Winchell and colleagues used paired urban and forest populations [3].\n\nDesign, not arithmetic alone, carries causal weight. The response ledger adds the generational test. With heritability 0.25, response is 0.10 standard deviations. That equals 0.12 square millimetres per generation. It is one percent of the baseline mean. With heritability 0.40, response is 0.16 standard deviations. That equals 0.192 square millimetres, or 1.60 percent. With heritability 0.55, response is 0.22 standard deviations. That equals 0.264 square millimetres, or 2.20 percent. Five constant generations would give 0.60, 0.96 or 1.32. Those totals equal five, eight or eleven percent. The middle path resembles a plausible rapid-evolution headline. Its assumptions are nevertheless demanding. Selection must stay directional for five generations. Heritability must remain stable as variance changes. Immigrants must not dilute the local response. Plastic growth must not mimic inherited change. Losos and colleagues showed how quickly selection can reverse [5]. Kolbe and colleagues showed founder effects persisting during adaptation [4]. Calsbeek and Smith showed density altering selection on size [13]. Each mechanism can bend the naive five-generation line. Genomic parallelism can support a response interpretation [12].\n\nIt cannot replace measuring parents, offspring and trait means. Measurement error can also move a borderline verdict. Scenario C sits only 0.03 below expected area. A 0.3 outline error dwarfs that tiny gap. Its correct verdict is effectively isometric, not negative. Scenario B has a 0.4752 excess over expectation. One outline error could still distort that estimate. Averaging four scans reduces independent error to 0.15. Blind rescoring would further protect the comparison. Sampling error is equally important. A 0.6 difference with thirty-six lizards per group is modest. Its difference standard error is about 0.283. The signal is about 2.12 standard errors. With one hundred forty-four per group, precision improves sharply. The difference standard error falls to about 0.141. The same signal becomes about 4.24 standard errors. Sample size therefore changes confidence, not the arithmetic mean. Sex and age composition can create another false shift. Males, females and juveniles may differ in size and pads. A survivor sample enriched for one class needs stratification. Seasonal condition can change mass without changing length.\n\nPad area per gram is sensitive to that condition effect. Gravid females would require particular care in real studies. Substrate choice can also confound performance inference. Smooth leaves reward adhesion differently from rough bark. Claws contribute more on rough surfaces [9]. Perch diameter affects limb posture and grip geometry. Behaviour may move lizards before morphology evolves. That sequence appeared in predator and competitor studies [2][5]. The audit therefore recommends a four-column reporting standard. Column one gives absolute length, mass and pad area. Column two gives expected pad area under stated allometry. Column three gives relative excess and pad area per gram. Column four gives selection differential, heritability and predicted response. Sample sizes and standard errors belong beside every mean. Sex, age, island and perch context belong in the design summary. That standard is stricter than a single percentage headline. It is also easy for students to audit. Each column answers a different biological question. Confusing those questions is the main error exposed here. The composite results are not evidence about a real population.\n\nThey are a worked example with declared invented values. Their value lies in preventing denominator mistakes elsewhere. A real study could replace every input with measured values. The formulas and verdict rules would remain unchanged. That portability is the contribution of the ledger. A classroom exercise can make the audit tangible. Give students only the raw pad percentages first. Most will rank Scenario D highest and Scenario B lowest. Then reveal the length changes for each scenario. Ask them to calculate expected area before judging adaptation. Scenario B usually produces the strongest surprise. Nothing grew, yet relative padding improved. Scenario C produces the opposite surprise. The pad grew, yet mass-specific grip declined. That reversal teaches why ratios need mechanisms. It also teaches that arithmetic can overturn intuition. The next step is to ask for a causal design. Students must propose evidence beyond before-and-after means. Common-garden rearing tests inherited differences [3]. Pedigrees or genomic relatedness estimate heritability. Mark-recapture data estimate survival by phenotype. Perch observations test behavioural mediation [2][5]. Replicate islands test whether shifts repeat independently [1][4].\n\nEach design answers a different rival explanation. No single design answers every rival at once. That limitation is normal in evolutionary field biology. It argues for triangulation rather than rhetorical certainty. The ledger helps decide which evidence is missing. If relative excess is strong but heritability is unknown, response is unresolved. If heritability is known but allometry is guessed, relative excess is unresolved. If both are known but founders differed, history remains unresolved. Naming the unresolved column is scientific progress. It prevents a strong result in one column from covering gaps elsewhere. Journal reviewers could apply the same checklist. Editors could ask authors for absolute means in supplements. Figure captions could state the scaling exponent used. Abstracts could avoid unqualified claims about bigger traits. Those small practices would improve comparability across studies. They would also help meta-analyses extract consistent effect sizes. A meta-analysis mixing raw and relative effects would be incoherent. Standardized differentials and size-adjusted effects must stay separate. Lande and Arnold supplied the vocabulary for that separation [11]. Modern genomic studies add another evidence layer [12][14].\n\nGenomic shifts do not rescue a poorly defined phenotype. Phenotype definition remains the foundation of the claim. Precise denominators are therefore not statistical pedantry. They are part of the biological hypothesis itself.\n\nThe results indicate a clear hierarchy of evidence. Absolute area alone is the weakest claim. Relative excess is stronger when allometry is measured. Mass-specific area adds functional meaning to the ratio. Heritable response adds generational meaning to selection. Replicated parallel shifts add causal confidence [1][3][12]. Behavioural data explain why selection changed [2][5]. Founder data explain why starting points differed [4]. Density data explain why body size moved [13]. Thermal data show that storms select beyond morphology [14]. Together, those layers form a mature evolutionary account."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that toepad change needs size-aware reporting. In the composite, smaller bodies amplified a five percent pad increase. The relative excess reached 9.33 percent in Scenario A. Unchanged pads still produced 4.12 percent relative excess. Ten percent pad growth vanished under isometric correction. It also reduced pad area per gram by 4.97 percent. Genuine relative enlargement required pad growth beyond body scaling. Scenario D met that test with 7.65 percent excess. These results follow directly from the stated invented inputs. They should not be quoted as observations of real lizards. Their purpose is to discipline interpretation of real studies. Hurricane survivors, urban populations and competitor shifts remain important evidence [1][2][3]. Founder effects and reversing selection remain necessary cautions [4][5]. Comparative scaling explains why denominators cannot be optional [7][8][10]. Selection theory explains why survivor means are not responses [11]. A complete report should show absolute and expected pad area. It should show mass-specific pad area beside relative excess. It should state sample size, sex, age and measurement error. It should separate differential, heritability and predicted response.\n\nIt should name the allometric exponent and test alternatives. With those pieces, readers can judge adaptation claims fairly. Without them, a percentage can point in the wrong direction. Bigger pads, smaller bodies and better grip are different claims. Island lizard evolution deserves language precise enough to separate them. For teaching, the four scenarios form a compact lesson. Students can calculate each column with basic algebra. They can then debate which scenario best supports adaptation. The debate should end with evidence requests, not slogans. What was the sample size on each island? Were males and females analysed separately? Were pads scanned more than once? Was heritability estimated in the same population? Did perch use change before morphology changed? Those questions turn a headline into an investigation. They also honour the strength of the published studies. Donihue and colleagues used an immediate before-and-after comparison [1]. Stuart and colleagues followed divergence across generations [2]. Winchell and colleagues combined morphology, habitat and common-garden evidence [3]. Kolbe and colleagues separated founder effects from adaptation experimentally [4].\n\nLosos and colleagues demonstrated reversal within one generation [5]. The audit does not diminish those achievements. It clarifies what each design can and cannot prove. Future island lizard reports can adopt the ledger directly. They should publish absolute means before adjusted effects. They should state allometric assumptions beside every ratio. They should distinguish selection, response and functional improvement. That discipline will make rapid evolution claims stronger. It will also make negative or isometric results easier to publish. A trait that merely keeps pace with body growth is still informative. It tells us where selection did not create relative enlargement. Science gains from that precision as much as from discovery.\n\nA final checklist can travel with every future claim. State the absolute trait mean and its unit. State the body-size mean beside it. State the scaling rule used for expectation. State relative excess with its uncertainty. State pad area per gram when grip is invoked. State whether selection or response was measured. State heritability before predicting the next generation. State island, sex, age and perch context. State measurement error and sample size. State which rival explanations remain open. That checklist is short enough for an abstract supplement. It is strong enough to prevent denominator illusions. Island lizards will keep evolving under storms and cities. Our descriptions should evolve toward equal precision. Bigger pads may sometimes be the true story. Smaller bodies may sometimes explain the ratio. Better grip may arise through either route. The audit lets readers tell those stories apart. That clarity is the lasting value of the ledger."
+    }
+  ],
+  "slug": "island-anole-toepad-area-body-size-allometry-selection-response-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite allometry ledger. Baseline is 60.0 mm snout-vent length, 4.00 g mass and 12.0 square millimetres hind toepad area. Expected pad area uses square scaling with length and mass uses cubic scaling. Values are teaching calculations, not measurements of any real lizard population.",
+      "rows": [
+        [
+          "Scenario",
+          "Length (mm)",
+          "Pad area",
+          "Expected pad",
+          "Relative excess (%)",
+          "Mass (g)",
+          "Pad per gram",
+          "Change per gram (%)"
+        ],
+        [
+          "Baseline",
+          "60.0",
+          "12.00",
+          "12.0000",
+          "0.00",
+          "4.0000",
+          "3.000",
+          "0.00"
+        ],
+        [
+          "A smaller body, larger pad",
+          "58.8",
+          "12.60",
+          "11.5248",
+          "9.33",
+          "3.7648",
+          "3.347",
+          "11.56"
+        ],
+        [
+          "B smaller body, same pad",
+          "58.8",
+          "12.00",
+          "11.5248",
+          "4.12",
+          "3.7648",
+          "3.187",
+          "6.25"
+        ],
+        [
+          "C larger body, larger pad",
+          "63.0",
+          "13.20",
+          "13.2300",
+          "-0.23",
+          "4.6305",
+          "2.851",
+          "-4.97"
+        ],
+        [
+          "D larger body, much larger pad",
+          "61.2",
+          "13.44",
+          "12.4848",
+          "7.65",
+          "4.2448",
+          "3.166",
+          "5.54"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite response ledger. Standardized selection differential is 0.40 and trait standard deviation is 1.2 square millimetres. Five-generation values assume constant selection and heritability and are ceilings for discussion, not forecasts.",
+      "rows": [
+        [
+          "Heritability",
+          "Response (SD per generation)",
+          "Response (square mm)",
+          "Mean change (%)",
+          "Five generations (square mm)",
+          "Five-generation change (%)"
+        ],
+        [
+          "0.25",
+          "0.10",
+          "0.120",
+          "1.00",
+          "0.60",
+          "5.00"
+        ],
+        [
+          "0.40",
+          "0.16",
+          "0.192",
+          "1.60",
+          "0.96",
+          "8.00"
+        ],
+        [
+          "0.55",
+          "0.22",
+          "0.264",
+          "2.20",
+          "1.32",
+          "11.00"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "Bigger Pads or Smaller Bodies? An Allometry Audit of Toepad Change in Island Anole Lizards"
+}

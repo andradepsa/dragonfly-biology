@@ -1,0 +1,276 @@
+{
+  "abstract": "The objective of this article is to audit inspection intervals, egg batches and larva counts in Redi's meat jars. First seen is not first hatched, yet daily inspection can make maggots appear suddenly. The method is a theoretical ledger with declared invented composite scenarios. Egg laying, thermal hatching, survival and detection receive separate stated values. Four inspection schedules and three batch numbers are compared by hand-checkable arithmetic. The results show that a 48 hour gap manufactures sudden appearance from ordinary development. One batch of 180 eggs yields about 120 detected larvae under the stated fractions. Temperature shifts hatching by many hours without changing laying time. Aggregated oviposition and state dependent attraction explain uneven batch arrival. The conclusion is that appearance dates are intervals and larva totals need egg batch denominators. Gauze records attempted oviposition while excluding adult flies from meat. This novel audit shows careful timing and counting strengthen Redi's rejection of spontaneous generation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real jar, fly population or historical experiment.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Accumulated degree hours = (temperature - threshold) x hours = (25 - 10) x 18 = 270",
+    "Hatching time = laying time + required degree hours / (temperature - threshold) = 8 + 270 / 15 = 26 hours",
+    "At 20 degrees: hatching time = 8 + 270 / 10 = 35 hours; at 30 degrees: 8 + 270 / 20 = 21.5 hours",
+    "Appearance interval width = inspection gap; maximum midpoint error = gap / 2",
+    "Detected larvae = eggs x hatching x survival x detection = 180 x 0.85 x 0.90 x 0.87 = 119.8",
+    "Three batches: 540 x 0.85 x 0.90 x 0.87 = 359.4 detected larvae",
+    "Detected yield per egg = 0.85 x 0.90 x 0.87 = 0.6656, about 66.6 percent"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "spontaneous generation",
+    "blow fly oviposition",
+    "carrion decomposition",
+    "larval development",
+    "forensic entomology",
+    "interval censoring"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:16:50Z",
+  "references": [
+    {
+      "authors": "Redi, Francesco; Bigelow, Mab (translator)",
+      "database": "internet archive",
+      "source": "The Open Court Publishing Company, Chicago",
+      "source_site": "archive.org",
+      "title": "Experiments on the generation of insects",
+      "url": "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt",
+      "year": 1909
+    },
+    {
+      "authors": "Brodie, Bekka S.; Wong, Warren H. L.; VanLaerhoven, Sherah; Gries, Gerhard",
+      "database": "wiley",
+      "source": "Insect Science",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Is aggregated oviposition by the blow flies Lucilia sericata and Phormia regina (Diptera: Calliphoridae) really pheromone-mediated?",
+      "url": "https://doi.org/10.1111/1744-7917.12160",
+      "year": 2015
+    },
+    {
+      "authors": "Donovan, Sarah E.; Hall, Martin J. R.; Turner, Ben D.; Moncrieff, C. B.",
+      "database": "wiley",
+      "source": "Medical and Veterinary Entomology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Larval growth rates of the blowfly, Calliphora vicina, over a range of temperatures",
+      "url": "https://doi.org/10.1111/j.1365-2915.2006.00600.x",
+      "year": 2006
+    },
+    {
+      "authors": "Roll-Hansen, Nils",
+      "database": "oxford academic",
+      "source": "Journal of the History of Medicine and Allied Sciences",
+      "source_site": "academic.oup.com",
+      "title": "Experimental method and spontaneous generation: the controversy between Pasteur and Pouchet, 1859-64",
+      "url": "https://doi.org/10.1093/jhmas/xxxiv.3.273",
+      "year": 1979
+    },
+    {
+      "authors": "Liu, Wenqi; Longnecker, Michael; Tarone, Aaron M.; Tomberlin, Jeffery K.",
+      "database": "elsevier",
+      "source": "Animal Behaviour",
+      "source_site": "sciencedirect.com",
+      "title": "Responses of Lucilia sericata (Diptera: Calliphoridae) to compounds from microbial decomposition of larval resources",
+      "url": "https://doi.org/10.1016/j.anbehav.2016.03.022",
+      "year": 2016
+    },
+    {
+      "authors": "Brodie, Bekka S.; Babcock, Tamara; Gries, Regine; Benn, Arlan; Gries, Gerhard",
+      "database": "springer",
+      "source": "Journal of Chemical Ecology",
+      "source_site": "link.springer.com",
+      "title": "Acquired smell? Mature females of the common green bottle fly shift semiochemical preferences from feces feeding sites to carrion oviposition sites",
+      "url": "https://doi.org/10.1007/s10886-015-0658-7",
+      "year": 2016
+    },
+    {
+      "authors": "Huntington, Timothy E.; Higley, Leon G.",
+      "database": "oxford academic",
+      "source": "Journal of Medical Entomology",
+      "source_site": "academic.oup.com",
+      "title": "Decomposed flesh as a vitellogenic protein source for the forensically important Lucilia sericata (Diptera: Calliphoridae)",
+      "url": "https://doi.org/10.1603/ME09052",
+      "year": 2010
+    },
+    {
+      "authors": "Yan, G.; Liu, S.; Schlink, A. C.; Flematti, G. R.; Brodie, B. S.; Bohman, B.; Greeff, J. C.; Vercoe, P. E.; Hu, J.; Martin, G. B.",
+      "database": "oxford academic",
+      "source": "Journal of Economic Entomology",
+      "source_site": "academic.oup.com",
+      "title": "Behavior and electrophysiological response of gravid and non-gravid Lucilia cuprina (Diptera: Calliphoridae) to carrion-associated compounds",
+      "url": "https://doi.org/10.1093/jee/toy115",
+      "year": 2018
+    },
+    {
+      "authors": "Amendt, Jens; Campobasso, Carlo P.; Gaudry, Emmanuel; Reiter, Christian; LeBlanc, Hélène N.; Hall, Martin J. R.",
+      "database": "springer",
+      "source": "International Journal of Legal Medicine",
+      "source_site": "link.springer.com",
+      "title": "Best practice in forensic entomology: standards and guidelines",
+      "url": "https://doi.org/10.1007/s00414-006-0086-x",
+      "year": 2007
+    },
+    {
+      "authors": "Hurlbert, Stuart H.",
+      "database": "wiley",
+      "source": "Ecological Monographs",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Pseudoreplication and the design of ecological field experiments",
+      "url": "https://doi.org/10.2307/1942661",
+      "year": 1984
+    },
+    {
+      "authors": "Jordan, Heather R.; Tomberlin, Jeffery K.",
+      "database": "mdpi",
+      "source": "Insects",
+      "source_site": "mdpi.com",
+      "title": "Abiotic and biotic factors regulating inter-kingdom engagement between insects and microbe activity on vertebrate remains",
+      "url": "https://www.mdpi.com/2075-4450/8/2/54",
+      "year": 2017
+    },
+    {
+      "authors": "Sales, T.; Ferreira-Keppler, R. L.; Martins, R. T.; Barros, L. M.",
+      "database": "museu paraense emilio goeldi",
+      "source": "Boletim do Museu Paraense Emílio Goeldi - Ciências Naturais",
+      "source_site": "boletimcn.museu-goeldi.br",
+      "title": "Development time, body mass and length of immatures of Paralucilia fulvinota (Bigot, 1877) (Diptera: Calliphoridae) reared under natural conditions in a Central Amazon forest",
+      "url": "https://doi.org/10.46357/bcnaturais.v16i1.319",
+      "year": 2021
+    },
+    {
+      "authors": "Trumbo, Stephen T.; Steiger, Sandra",
+      "database": "springer",
+      "source": "Chemoecology",
+      "source_site": "link.springer.com",
+      "title": "Finding a fresh carcass: bacterially derived volatiles and burying beetle search success",
+      "url": "https://doi.org/10.1007/s00049-020-00318-0",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A jar of meat left in warm air soon moves with maggots. The movement looks sudden to anyone who checks once a day. Yesterday the surface seemed bare and still. Today white larvae crawl through every fold. That apparent suddenness once supported spontaneous generation. It also hides a simpler measurement problem. First seen is not first hatched, and first hatched is not first laid.\n\nFrancesco Redi attacked the old doctrine with covered and uncovered vessels in 1668 [1]. Flies reached exposed meat and maggots followed. Gauze admitted air and odour but excluded adult flies. Eggs appeared on the gauze itself, while protected meat stayed free of larvae. The contrast remains a model of controlled comparison. Yet the timing and counting inside each vessel deserve separate scrutiny.\n\nThis article asks a narrower question than the famous barrier question. How much can an inspection schedule distort the apparent birth of maggots? A daily visit records an interval, not an instant. Eggs may arrive, hatch and grow between two visits. The observer then dates a whole hidden sequence to the morning of discovery. That dating error can look like creation from nothing.\n\nEgg batches create a second distortion. A gravid blow fly does not lay one egg at a time. Aggregated oviposition places many eggs together on carrion or a surrogate medium [2]. One visit by one female can therefore seed a crowd. Counting larvae without counting batches confuses reproductive events with offspring numbers. A jar with three batches is not three times as spontaneous as a jar with one.\n\nTemperature creates a third distortion. Blow fly larvae grow faster in warmth and slower in cold. Donovan and colleagues measured Calliphora vicina growth across temperatures from 4 to 30 degrees Celsius [3]. Their accumulated degree hour framework turns calendar time into thermal time. Two jars inspected after equal hours may therefore hold larvae of unequal developmental age. Equal clock time does not guarantee equal biology.\n\nThe problem matters beyond history of science. Students often repeat Redi's arrangement with meat, jars and cloth. They may inspect at lesson times fixed by a school timetable. Weekend gaps, cold rooms and missed egg clusters then shape the record. A sound conclusion needs those gaps named, not hidden. Otherwise a teaching demonstration quietly teaches false precision about timing and counts.\n\nOur objective is to audit inspection intervals and egg batch denominators in the meat jar experiment. The contribution is a transparent ledger separating laying, hatching, survival and detection. Each stage receives its own number and its own uncertainty. Declared invented composite scenarios make every calculation checkable by hand. No scenario claims to reconstruct Redi's actual jars or counts.\n\nThree rival readings of a crowded jar must stay apart. Meat might generate larvae by itself, as spontaneous generation claimed. Flies might lay eggs that hatch unobserved between inspections. Or eggs might arrive early but develop slowly until warmth accelerates growth. Only the first reading requires life from nonliving matter. The other two require ordinary insects plus imperfect observation.\n\nThe gauze vessel answers part of that rivalry. It shows whether adult access matters while air still passes. It does not by itself date oviposition or hatching. Nor does a sealed vessel solve the timing problem. Sealing changes air exchange, moisture and odour release together. Each cover therefore controls some pathways and alters others at the same time.\n\nA modern reader should also resist a single decisive morning. Evidence accumulates across vessels, meats, seasons and repetitions. Redi varied materials and repeated trials rather than resting on one jar [1]. That breadth strengthens the access conclusion. It does not remove interval censoring from any single observation. Repetition narrows doubt about pattern, while schedules bound doubt about timing.\n\nInterval censoring is the technical name for the timing gap. The event is known only to lie between two inspections. A larva first seen at hour 48 hatched after hour 24 and by hour 48. Assigning hatching to hour 48 overstates its age by up to a day. Assigning it to hour 24 understates age instead. The honest record is the whole interval.\n\nBatch denominators impose similar honesty on counts. Suppose 180 eggs form one batch and 85 percent hatch. The expected larvae number 153 before survival and detection losses. A count of 120 then needs no mystery. It follows from ordinary fractions applied in sequence. Without the starting denominator, 120 looks like a creation event rather than a remainder.\n\nDetection adds another fraction that observers rarely state. Small first instar larvae hide in folds, fluids and shadows. Some eggs sit under meat edges or inside crevices. A careful count still misses a share of the animals present. That missed share grows when larvae are young and pale. It shrinks as feeding larvae enlarge, move and aggregate visibly.\n\nThis audit therefore treats appearance as a chain of filters. Attraction brings a female to the jar. Oviposition deposits a batch of eggs. Thermal time governs hatching and growth. Survival, concealment and inspection timing govern the recorded count. A break or delay at any link changes the final picture. The meat itself is substrate and signal, not parent.\n\nThe sections below build that chain step by step. Historical and entomological background comes first. A declared composite method then fixes schedules, batches and fractions. Development and discussion test sensitivity to temperature, missed batches and long gaps. The conclusion states what a careful jar record should report. The aim is modest but consequential for interpretation."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Spontaneous generation held that living things could arise from decaying matter. Maggots in putrefying flesh were its most familiar example. Redi's Esperienze intorno alla generazione degl'insetti appeared in Florence in 1668 [1]. He placed meats and other materials in vessels with different covers. Open vessels received flies and then maggots. Covered vessels putrefied without producing maggots on the protected material.\n\nThe gauze detail matters because air remained available. A sealed vessel alone left an obvious objection about excluded air. Gauze separated air passage from adult fly passage. Odour escaped through the mesh and attracted flies to its surface. Eggs laid there proved attempted access rather than indifference. The negative result inside gained meaning from that positive evidence outside.\n\nLater controversies shifted the question from insects to microorganisms. Roll-Hansen analysed the Pasteur and Pouchet dispute of 1859 to 1864 [4]. That debate turned on specific experiments, contamination pathways and standards of proof. It shows why barrier claims need pathway by pathway accounting. A cover, neck or seal never controls only one thing. Each design choice opens, blocks or alters several routes.\n\nModern blow fly research separates attraction, feeding and oviposition. Liu and colleagues tested Lucilia sericata responses to decomposition compounds [5]. Dimethyl disulphide, indole, isobutylamine and phenylacetic acid drew different responses. Sex, physiological state and concentration changed the outcome. A fly near meat is therefore not automatically a fly ready to lay. Presence, appetite and reproductive readiness are distinct states.\n\nGravid females read carrion odour differently from young females. Brodie and colleagues showed shifting semiochemical preferences with maturity and protein feeding [6]. Dimethyl trisulfide attracted gravid Lucilia sericata toward carrion. Indole, abundant in faeces, signalled food more than an oviposition site. The same jar can thus attract feeders early and layers later. Visitor counts alone cannot date egg deposition.\n\nProtein feeding also changes what a female needs from flesh. Huntington and Higley supplied fresh or decomposed beef liver to Lucilia sericata [7]. Both diets supported equal ovarian development over five days. Decomposed flesh remained useful protein even after oviposition suitability faded. Attraction to old meat may therefore reflect adult nutrition. It need not imply fresh eggs are being added.\n\nAggregated oviposition magnifies the batch problem. Brodie and colleagues examined Lucilia sericata and Phormia regina laying in aggregations [2]. Feeding flies made liver more attractive to other females. Semiochemicals from feeding, rather than a dedicated oviposition pheromone, explained aggregation. One early female can thus recruit later females indirectly. Larval crowds may record social amplification, not independent arrivals.\n\nGravid Lucilia cuprina also detect carrion compounds at lower doses. Yan and colleagues compared gravid and non gravid responses to four compounds [8]. Only dimethyl trisulfide evoked strong responses in their combined assays. Gravid flies were more sensitive than non gravid flies. Reproductive state therefore filters the signal before any egg exists. Equal odour exposure does not mean equal laying probability.\n\nOnce eggs are laid, thermal time governs development. Donovan and colleagues estimated a minimum developmental temperature near 1 degree for Calliphora vicina [3]. About 4700 accumulated degree hours carried larvae from hatching to pupariation. That figure concerns later development, not egg hatching alone. Still, it proves the principle clearly. Calendar hours must be weighted by temperature before ages are compared.\n\nEgg hatching is only the first thermal gate. First instar larvae are small, pale and easily overlooked. Growth then makes them conspicuous at a rate set by warmth and food. A cold jar may contain hatched larvae that nobody notices. A warm jar may reveal large larvae soon after a short gap. Visibility is a developmental stage, not a birth certificate.\n\nForensic entomology formalises these cautions for legal evidence. Amendt and colleagues set best practice standards for collection and interpretation [9]. Temperature records, species identification and preservation method all affect age estimates. Minimum postmortem interval reasoning depends on colonisation timing. The same logic applies in miniature to a school jar. First observation bounds colonisation; it does not pinpoint it.\n\nReplication logic adds a further warning. Hurlbert defined pseudoreplication as testing treatment effects without independent replicates [10]. Many larvae in one jar share one meat piece, one position and one history. They are not independent trials of the cover treatment. Counting 150 larvae does not create 150 experiments. The jar, not the larva, is the experimental unit.\n\nThat unit problem interacts with batch counting. Eggs from one female share parentage, timing and placement. Larvae from several batches share the jar environment afterwards. Treating each larva as independent inflates confidence dramatically. Honest analysis reports jars, batches and larvae as separate levels. Each level answers a different question about access and reproduction.\n\nMicrobes complicate the signal further. Decomposition volatiles arise partly from microbial activity on carrion. Liu and colleagues framed those compounds as public information for blow flies [5]. Meat age, microbial community and moisture therefore shape attraction. Two jars started together may diverge as microbes diverge. Equal starting mass does not guarantee equal odour trajectories.\n\nJordan and Tomberlin reviewed engagement between insects and microbes on vertebrate remains [11]. Flies respond to microbial cues and also alter microbial communities. Eggs, larvae, secretions and feeding change the resource itself. The jar is a feedback system, not a passive stage. Early colonisation can accelerate or redirect later attraction. Timing records must allow for that feedback.\n\nSales and colleagues measured immature development in an Amazonian blow fly under natural conditions [12]. Paralucilia fulvinota completed development in eleven days near 24.5 degrees. Accumulated degree days and degree hours summarised thermal exposure. Field conditions varied in rain, humidity and temperature together. Their study reinforces a simple point. Development clocks run on weather, not wall calendars.\n\nTrumbo and Steiger tested bacterial volatiles and burying beetle search success [13]. Dimethyl trisulfide attracted many carrion insects yet deterred breeding beetles. A compound can therefore signal resource to one taxon and risk to another. Odour meaning depends on receiver, state and context. Redi's jars likewise spoke differently to flies, microbes and observers. No single smell reading settles the sequence.\n\nTogether, these sources support a chain model of appearance. Historical work supplies the controlled contrast. Chemical ecology supplies attraction and oviposition filters. Developmental studies supply thermal timing. Design theory supplies the correct counting unit. The audit below combines those pieces without claiming new field data. Its novelty lies in separating dates and denominators explicitly."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with declared invented composite scenarios. No animals were kept, killed or observed for this article. No historical jar was reconstructed from archival measurements. Numbers are teaching values chosen for transparent arithmetic. Each value is stated before use and can be replaced. Conclusions concern interpretation logic, not a particular fly population.\n\nStep one fixes the inspection schedule. Four schedules are compared: every 6, 12, 24 and 48 hours. A hypothetical egg batch is laid at hour 8. Hatching follows after a stated thermal requirement. The first inspection after hatching records larvae as present. The previous inspection records them as absent. Appearance is therefore bracketed between those two visits.\n\nStep two fixes thermal time for hatching. The composite egg stage requires 270 accumulated degree hours above 10 degrees. At 25 degrees, the excess is 15 degrees per hour. Division gives 270 divided by 15, or 18 hours. Eggs laid at hour 8 then hatch at hour 26. This threshold and requirement are declared assumptions, not species constants.\n\nTemperature sensitivity uses the same requirement at other temperatures. At 20 degrees, excess heat is 10 degrees per hour. Hatching then needs 27 hours and occurs at hour 35. At 30 degrees, excess heat is 20 degrees per hour. Hatching needs 13.5 hours and occurs at hour 21.5. One laying time thus yields three different discovery mornings.\n\nStep three fixes the egg batch denominator. One composite batch contains 180 eggs. Hatching success is set at 85 percent. Survival to counting is set at 90 percent. Detection during counting is set at 87 percent. Multiplication gives the expected recorded larvae. Each fraction is declared and deliberately ordinary rather than extreme.\n\nThe arithmetic is simple enough to audit by hand. First, 180 multiplied by 0.85 gives 153 hatched larvae. Next, 153 multiplied by 0.90 gives 137.7 survivors. Then 137.7 multiplied by 0.87 gives about 119.8 detected larvae. A recorded count near 120 therefore matches one batch. No spontaneous creation term is needed in the ledger.\n\nStep four varies batch number while holding fractions constant. Two batches start with 360 eggs and yield about 240 detected larvae. Three batches start with 540 eggs and yield about 359 detected larvae. The count scales with reproductive events, not with meat mass alone. A missed batch in the notebook halves or thirds the inferred laying effort. Denominator errors propagate directly into interpretation.\n\nStep five compares cover treatments under equal schedules. Open jars allow attraction, landing and oviposition on meat. Gauze jars allow odour escape and egg laying on mesh. Sealed jars restrict odour, air exchange and access together. The composite assigns batches only where access permits deposition. This separation follows the historical contrast reported by Redi [1].\n\nCriteria for a sound record are stated explicitly. Report jar identity, cover type, meat type and starting mass. Report inspection times and ambient temperature at each visit. Report egg batches seen, larvae counted and counting method. Report position, sunlight and obvious disturbance between visits. Missing entries should remain missing, never silently treated as zero.\n\nExclusion criteria protect the ledger from false precision. A jar with a torn gauze cannot test fly exclusion. A jar moved between sun and shade lacks a clean thermal record. A count after larvae pupariate mixes stages and losses. Such jars may still teach observation, but not clean comparison. They should be flagged rather than quietly pooled with intact jars.\n\nSample size means independent jars, not individual larvae. Hurlbert's pseudoreplication warning governs this choice [10]. Ten jars per cover give ten treatment units. Thousands of larvae inside them do not multiply independence. Batch counts nest within jars and larvae nest within batches. Analysis must respect that hierarchy or overstate certainty.\n\nForensic standards inform the recording protocol. Amendt and colleagues emphasise documented collection, preservation and temperature data [9]. A classroom version needs less equipment but the same discipline. Photograph the surface before disturbing it. Count batches before counting larvae. Note whether eggs sit on meat, gauze, rim or lid. Location often carries the causal evidence.\n\nAnalysis compares intervals rather than pretending exact event times. For each schedule, interval width equals the inspection gap. Midpoint error is at most half that width. A 48 hour gap permits midpoint error up to 24 hours. A 6 hour gap permits at most 3 hours. Shorter gaps buy timing precision at the cost of disturbance.\n\nDisturbance itself enters the audit as a trade off. Opening jars to inspect may release odour or admit flies. Handling gauze may dislodge eggs onto meat. Frequent visits can therefore contaminate the treatment they measure. Non invasive photography through glass reduces that risk. The best schedule balances timing precision against interference.\n\nSelection of literature followed relevance to each chain link. Historical sources cover the original contrast and later controversy. Chemical ecology covers attraction and oviposition state. Developmental sources cover thermal timing and growth. Design sources cover replication and evidence standards. No source is asked to prove more than its design allows.\n\nThe protocol yields two tables and six equations. Table one compares inspection schedules and appearance intervals. Table two compares batch denominators and expected detected larvae. Equations state thermal time, interval width and count fractions. Together they let readers substitute local values. A teacher in a cold room should not copy warm room timing."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case begins with eggs laid at hour 8. At 25 degrees, hatching occurs at hour 26. A 6 hour schedule inspects at hours 24 and 30. Larvae are absent at 24 and present at 30. The appearance interval is therefore 24 to 30. Its midpoint is hour 27, only one hour after true hatching.\n\nA 12 hour schedule inspects at hours 24 and 36. The interval widens to twelve hours. Its midpoint is hour 30, four hours after hatching. A 24 hour schedule inspects at hours 24 and 48. The midpoint becomes hour 36, ten hours late. Nothing biological changed between these records. Only the observer's visiting rhythm changed.\n\nA 48 hour schedule creates the most dramatic illusion. Inspection at hour 0 finds clean meat. Inspection at hour 48 finds feeding larvae. The midpoint estimate is hour 24, two hours before true hatching. Worse, the naive record says larvae appeared on day two. That phrasing hides forty hours of laying, hatching and growth. Suddenness is manufactured by absence.\n\nTable one summarises those schedule effects. Interval width equals the gap between inspections. Maximum midpoint error equals half the interval width. The base hatching time stays fixed at hour 26. Recorded appearance nevertheless moves with the timetable. Any claim about generation speed must first disclose that timetable. Without it, speed comparisons between jars are meaningless.\n\nTemperature shifts the true event inside the interval. At 20 degrees, hatching moves to hour 35. Daily inspection still brackets it between 24 and 48. The midpoint estimate of hour 36 is then nearly exact. At 30 degrees, hatching moves to hour 21.5. Daily inspection brackets it between 0 and 24 if visits start at setup. Warmth can move discovery by a full day.\n\nThat interaction defeats simple calendar comparisons. A warm open jar may show larvae on day one. A cold open jar may show larvae on day two. The difference need not reflect different laying times. It may reflect thermal accumulation after identical laying. Donovan and colleagues provide the developmental basis for this caution [3]. Degree hours, not dates, align the biology.\n\nVisibility lags hatching as well. Newly hatched larvae are tiny and translucent. An inspector may record absence hours after hatching occurred. Detection probability rises as larvae feed and grow. The appearance interval therefore brackets detectable presence, not hatching itself. Table one understates uncertainty by assuming perfect detection at first visit after hatching. Real records carry a wider interval.\n\nEgg batch arithmetic explains crowd size without mystery. One batch of 180 eggs yields about 120 detected larvae. Two batches yield about 240 detected larvae. Three batches yield about 359 detected larvae. The meat did not become more generative in the third jar. More females, or more visits, supplied more eggs. Count differences track reproductive input first.\n\nAggregated oviposition makes batch number partly social. Feeding females enhance carrion attractiveness for other females [2]. Early arrivals can therefore recruit later layers. A jar near a fly source may accumulate batches quickly. A jar farther away may receive one batch or none. Position and neighbourhood become hidden treatments unless jars are interspersed. Hurlbert's interspersion advice applies directly here [10].\n\nState dependent attraction adds another hidden filter. Gravid females respond to carrion cues that young females may ignore [6]. Protein hungry females may feed without laying [7]. A jar visited by many feeders may still receive few eggs. Conversely, one gravid female may deposit a full batch unnoticed. Visitor counts and egg counts measure different behaviours. Neither substitutes for the other.\n\nGauze jars reveal attempted oviposition through eggs on mesh. Those eggs are positive evidence of attraction and laying effort. Counting only larvae on meat would record zero and miss the attempt. Counting eggs on gauze restores the denominator. It also dates effort within the inspection interval. Location specific counting therefore strengthens both causal and timing inference.\n\nSealed jars require more cautious reading. Absence of larvae may reflect excluded flies. It may also reflect suppressed odour, altered moisture or anaerobic change. The sealed treatment bundles several mechanisms together. Gauze separates adult access from air passage more cleanly. Roll-Hansen's controversy analysis shows why bundled barriers invite dispute [4]. Each pathway needs its own accounting.\n\nMissed batches distort survival estimates severely. Suppose 240 larvae are counted but only one batch was recorded. Dividing by 180 eggs gives an impossible yield above one. The error signals a missing denominator, not miraculous survival. Suppose 120 larvae are counted from three recorded batches. Yield falls to about one third of expectation. Cold, desiccation, predation or poor detection may explain the shortfall.\n\nDetection fractions deserve direct calibration. A known number of marked larvae could test counting recovery in principle. Ethical and practical limits may prevent that in classrooms. Photographs counted independently by two observers offer a partial check. Disagreement between counters estimates detection uncertainty. Reporting both counts beats reporting one false exact total.\n\nMeat type changes signal and substrate together. Fish, veal and eel differ in fat, moisture and surface structure. Redi varied materials across vessels [1]. Modern volatile studies show decomposition compounds differ by resource and stage [5]. Pooling meats without blocking hides those differences. A fair design pairs covers within each meat type. Comparison then holds substrate roughly constant.\n\nSurface area matters as much as mass. Eggs are laid on surfaces, crevices and moist edges. A flat thin piece offers more landing area than a compact cube. Equal masses can present unequal oviposition opportunities. Recording dimensions prevents mass from masquerading as exposure. Photographs with a scale bar preserve that information cheaply.\n\nSunlight creates thermal and drying gradients. A jar in sun warms faster and dries sooner. Larvae may develop quickly but face desiccation at edges. A shaded jar stays moist and cool. Position can therefore mimic or mask cover effects. Rotating positions helps, but rotation itself disturbs jars. Interspersed placement from the start is cleaner [10].\n\nMicrobial feedback can amplify small initial differences. Early eggs and larvae alter the resource and its odour [11]. Feeding liquefies tissue and spreads microbes. Later females encounter a changed signal. Batch arrival times thus affect subsequent batch probability. Independence between batches inside one jar is doubtful. The ledger should treat batches as clustered events.\n\nVolatile meaning also depends on receiver state. Dimethyl trisulfide attracts gravid blow flies to carrion [6][8]. The same compound deterred breeding burying beetles in field tests [13]. Odour intensity alone cannot predict who will lay. Species, sex, maturity and competition filter the response. A jar record should note which insects actually visited.\n\nForensic practice shows how to document such chains. Amendt and colleagues require temperature data and careful specimen handling [9]. Sales and colleagues report accumulated degree measures under natural conditions [12]. A school jar needs humbler tools but identical logic. Time, temperature, stage and location belong in every row. Without them, later reinterpretation becomes guesswork.\n\nSensitivity analysis shows which assumptions matter most. Halving detection from 87 to about 44 percent halves the count. Doubling batches doubles the count. Shifting temperature from 20 to 30 degrees moves hatching by 13.5 hours. Lengthening inspection gaps widens timing error without changing biology. Counts are most sensitive to input and detection. Dates are most sensitive to schedule and temperature.\n\nThese sensitivities reorder what observers should measure first. Batch location and number deserve priority over exact larva totals. Inspection times deserve priority over narrative discovery dates. Temperature deserves priority over room labels like warm or cold. Cover integrity deserves priority over elegant treatment names. A torn gauze converts exclusion into access without changing the label.\n\nThe historical conclusion survives this audit intact. Protected meat did not produce maggots, while exposed meat did [1]. Eggs on gauze identified the missing pathway. Modern evidence confirms attraction, batch laying and thermal development. Interval censoring explains sudden appearance without reviving spontaneous generation. Better bookkeeping strengthens Redi's inference rather than weakening it.\n\nLimits remain clear and should be stated. Composite fractions are invented for teaching arithmetic. Real hatching, survival and detection vary by species and setting. Egg batch size varies among females and species. Thermal thresholds vary and development curves bend at extremes. Substituting local measurements is essential before predicting any real jar.\n\nEthical and practical limits also apply to replication. Decaying meat attracts insects and produces strong odour. Schools must consider hygiene, allergies and local rules. Sealed observation, photographs and short durations reduce nuisance. No vertebrate animal need suffer for this demonstration. The audit itself required no new animal use at all.\n\nEvidence therefore supports a disciplined reading of appearance. Results show schedule, temperature, batches and detection jointly shape records. Findings indicate that sudden crowds are expected under ordinary oviposition. The meat supplies food and signal, while flies supply eggs. That division of roles is the enduring biological lesson. Counting carefully makes the lesson visible.\n\nConsider two classrooms running the same arrangement in different weeks. One room averages 20 degrees and the other averages 30 degrees. Both inspect jars every morning before lessons. Eggs laid on the first afternoon hatch at different thermal speeds. The warm room records larvae a day earlier. Comparing discovery dates without temperatures would invent a treatment difference. Recording degree hours removes that phantom contrast and aligns both records.\n\nConsider also a jar inspected only on Monday and Friday. Eggs laid on Tuesday hatch before Wednesday in warm weather. By Friday, larvae are large, active and numerous. The notebook suggests a four day transformation from clean meat to crowd. In truth, laying, hatching and growth occupied separate subintervals. Each subinterval has its own mechanism and evidence. Collapsing them creates the illusion of sudden generation.\n\nBatch location deserves a column of its own in every notebook. Eggs on meat, eggs on gauze and eggs on the rim mean different things. Rim eggs may fall inward when a lid is lifted. Gauze eggs prove attempted access without successful deposition on meat. Meat eggs prove access succeeded. Mixing those locations destroys causal information that costs nothing to preserve. A simple sketch preserves it better than memory.\n\nCounting method likewise belongs beside every total. A surface count misses larvae inside folds and fluid. A destructive count disturbs the jar and ends further observation. Photographic counting preserves the jar but misses hidden animals. Each method has a different detection fraction. Totals from different methods are not directly comparable. Stating the method lets readers judge which fraction plausibly applies.\n\nSeason changes the background fly community as well. Warm months bring abundant gravid females near open windows. Cold months may bring none for days. An open jar with no larvae in winter proves little about meat. It may simply record absent flies. Positive controls, meaning exposed meat that does attract laying, anchor interpretation. Without them, negative results float without context.\n\nThese practical cases converge on one reporting standard. Dates should be intervals, counts should carry denominators, and temperatures should accompany both. Covers should be inspected for tears and gaps at every visit. Positions should be interspersed so sunlight does not mimic treatment. Batches should be recorded by location before larvae are counted. Such discipline is cheap, teachable and decisive for interpretation [10][9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit inspection intervals and egg batch denominators in Redi's meat jars. The method separated laying, hatching, survival and detection in declared composite ledgers. Results show that first seen is not first hatched. A 48 hour gap can manufacture sudden appearance from ordinary development. Temperature shifts hatching inside the same inspection interval.\n\nBatch arithmetic carries the same lesson for counts. One batch of 180 eggs can yield about 120 detected larvae. Two or three batches scale the crowd without any generative meat. Aggregated oviposition and state dependent attraction explain uneven batch arrival [2][6]. Counting larvae without batches therefore misstates reproductive input. Denominators turn crowds into accountable remainders.\n\nGauze remains the decisive historical contrast. It admits air and odour while excluding adult flies from meat [1]. Eggs on the mesh record attempted oviposition directly. Sealed jars bundle more mechanisms and deserve weaker interpretation. Modern volatile and developmental evidence supports the chain model [5][3]. Access, attraction, laying and growth are separate events.\n\nA sound jar record should report five things every time. Report cover integrity and meat dimensions. Report inspection times and temperatures. Report egg batches by location. Report larva counts with counting method. Report jar position and disturbance between visits. Those entries convert anecdote into interpretable evidence.\n\nReplication must count jars, not larvae. Larvae within a jar share meat, position and history [10]. Batches within a jar share odour feedback and microclimate. Treating individuals as independent trials inflates confidence. Honest hierarchy protects both classroom and forensic inference [9]. Precision claimed must match design actually performed.\n\nTeachers can use the ledger without new animal harm. Students can substitute local temperatures and inspection gaps. They can test how counts change with batch number. They can see why weekend absence creates apparent suddenness. The exercise teaches experimental design and arithmetic together. It also honours Redi's controlled comparison rather than merely retelling it.\n\nResearchers should treat appearance dates as intervals in any colonisation study. Midpoint estimates need error bounds equal to half the gap. Detection lag widens those bounds further. Thermal time should replace calendar time where development matters. Batch denominators should accompany every larva total. These habits prevent schedule artefacts from becoming biological claims.\n\nLimits of this audit are explicit. Composite values are invented and declared, not measured. Species, meat, microbes and weather will move every fraction. Historical jars cannot be reconstructed from these scenarios. The contribution is interpretive discipline, not new empirical rates. Local measurement must replace teaching numbers before prediction.\n\nTherefore, maggots in exposed meat need no spontaneous generation. Flies find carrion odour, gravid females lay batches, and warmth governs hatching. Inspection gaps hide the sequence and then reveal a crowd. Redi's gauze exposed the pathway by blocking adult access. Careful timing and counting complete the explanation.\n\nThe conclusion is that appearance is a record, not an event. Objective, method, results and conclusion align on that point. Inspection intervals bound dates, egg batches bound counts, and temperature bounds development. Meat feeds larvae but does not parent them. First seen is not first hatched, and crowds are not creation."
+    }
+  ],
+  "slug": "redi-meat-jar-inspection-interval-egg-batch-larva-count-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite inspection ledger. Eggs are laid at hour 8 and hatch at hour 26 at 25 degrees Celsius. Values are teaching calculations, not observations of any real jar, fly or historical experiment.",
+      "rows": [
+        [
+          "Inspection gap (hours)",
+          "Last absent (hour)",
+          "First present (hour)",
+          "Interval width (hours)",
+          "Midpoint (hour)",
+          "Midpoint error (hours)"
+        ],
+        [
+          "6",
+          "24",
+          "30",
+          "6",
+          "27",
+          "+1"
+        ],
+        [
+          "12",
+          "24",
+          "36",
+          "12",
+          "30",
+          "+4"
+        ],
+        [
+          "24",
+          "24",
+          "48",
+          "24",
+          "36",
+          "+10"
+        ],
+        [
+          "48",
+          "0",
+          "48",
+          "48",
+          "24",
+          "-2"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite egg batch ledger. Each batch has 180 eggs, hatching is 85 percent, survival to counting is 90 percent, and detection is 87 percent. Values are teaching calculations, not field counts.",
+      "rows": [
+        [
+          "Egg batches",
+          "Eggs laid",
+          "Hatched larvae",
+          "Survivors",
+          "Detected larvae",
+          "Detected per batch"
+        ],
+        [
+          "1",
+          "180",
+          "153.0",
+          "137.7",
+          "119.8",
+          "119.8"
+        ],
+        [
+          "2",
+          "360",
+          "306.0",
+          "275.4",
+          "239.6",
+          "119.8"
+        ],
+        [
+          "3",
+          "540",
+          "459.0",
+          "413.1",
+          "359.4",
+          "119.8"
+        ],
+        [
+          "0 on gauze-protected meat",
+          "0",
+          "0",
+          "0",
+          "0",
+          "not applicable"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "First Seen Is Not First Hatched: Inspection Intervals, Egg Batches and Larva Counts in Redi's Meat Jars"
+}
