@@ -1,0 +1,292 @@
+{
+  "abstract": "Objective: This study determines how the Bertalanffy growth function translates asymptotic length, growth coefficient and theoretical age at zero length into length at age, annual increments and time to reach a stated fraction of final size. Method: Length, percentage of asymptotic length and yearly increments were computed exactly for a fish reaching 60 centimetres with growth coefficient 0.25 per year, and timing was compared across coefficients from 0.1 to 0.5 per year together with the growth performance index and Ford-Walford slope. Results: The reference fish reached 27.9 centimetres at age two, 44.8 at age five and 55.7 at age ten, while annual increments fell from 11.7 to 1.3 centimetres. Raising the coefficient from 0.1 to 0.5 shortened the age at 95 percent of asymptotic length from 29.5 to 5.5 years. Conclusion: Asymptotic length sets the destination, the coefficient sets the timetable, and neither parameter is interpretable alone because estimation errors in the two are strongly coupled. The contribution is a transparent numerical reference for reading growth parameters in fisheries assessment.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Fisheries biology",
+    "Life-history theory",
+    "Population ecology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on Bertalanffy growth, asymptotic length and the coefficient K.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations, and computed tables are reported in the manuscript, so every result can be reproduced from the stated values without additional data.",
+    "ethics": "No animals, human participants, or field collections were involved; the study is a theoretical and computational analysis of published biological theory.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\frac{dL}{dt}=K(L_\\infty-L)",
+    "L(t)=L_\\infty\\left(1-e^{-K(t-t_0)}\\right)",
+    "L_{t+1}=L_\\infty(1-e^{-K})+e^{-K}L_t",
+    "\\phi'=\\log_{10}K+2\\log_{10}L_\\infty"
+  ],
+  "keywords": [
+    "Bertalanffy growth",
+    "asymptotic length",
+    "growth coefficient",
+    "length at age",
+    "Ford-Walford plot",
+    "growth performance index"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:25:00Z",
+  "references": [
+    {
+      "authors": "Yamada, Sakutaro",
+      "database": "wiley",
+      "doi": "10.1046/j.1444-2906.2002.00562.x",
+      "source": "Fisheries Science",
+      "title": "A new concept related to growth coefficient",
+      "url": "https://doi.org/10.1046/j.1444-2906.2002.00562.x",
+      "year": 2002
+    },
+    {
+      "authors": "Mendo, Jaime; Jurado, Enrique",
+      "database": "elsevier",
+      "doi": "10.1016/0165-7836(93)90086-m",
+      "source": "Fisheries Research",
+      "title": "Length-based growth parameter estimates of the Peruvian scallop (Argopecten purpuratus)",
+      "url": "https://doi.org/10.1016/0165-7836(93)90086-m",
+      "year": 1993
+    },
+    {
+      "authors": "Cerviño, Santiago",
+      "database": "elsevier",
+      "doi": "10.1016/j.fishres.2013.11.010",
+      "source": "Fisheries Research",
+      "title": "Estimating growth from sex ratio-at-length data in species with sexual size dimorphism",
+      "url": "https://doi.org/10.1016/j.fishres.2013.11.010",
+      "year": 2014
+    },
+    {
+      "authors": "Wang, Hsiao-Yun; Shen, Shiao-Fong; Chen, Yi-Shin; Kiang, Yu-Kai; Heino, Mikko",
+      "database": "nature",
+      "doi": "10.1038/s41467-020-17937-4",
+      "source": "Nature Communications",
+      "title": "Life histories determine divergent population trends for fishes under climate warming",
+      "url": "https://doi.org/10.1038/s41467-020-17937-4",
+      "year": 2020
+    },
+    {
+      "authors": "Bello, Giuseppe; Santamaria, Nunziata; Corriero, Aldo",
+      "database": "europe pmc",
+      "doi": "10.3390/ani11020390",
+      "source": "Animals",
+      "title": "Multiple-phase biometric relationships and sexual maturity in the Atlantic bluefin tuna, Thunnus thynnus",
+      "url": "https://doi.org/10.3390/ani11020390",
+      "year": 2021
+    },
+    {
+      "authors": "Abdellatif, Mahmoud; Kindong, Richard; AbouelFadl, Khaled Y.; Tian, Siquan",
+      "database": "europe pmc",
+      "doi": "10.3390/biology15110868",
+      "source": "Biology",
+      "title": "Bayesian growth modeling and length-based indicators: stock assessment of Nile tilapia (Oreochromis niloticus) in Lake Nasser, Egypt",
+      "url": "https://doi.org/10.3390/biology15110868",
+      "year": 2026
+    },
+    {
+      "authors": "Hinterman, Kevin D.; Hoehn, Melissa R.; Gardner, L. David; Hamilton, Scott L.",
+      "database": "wiley",
+      "doi": "10.1111/jfb.70639",
+      "source": "Journal of Fish Biology",
+      "title": "Age, growth and sexual dimorphism of the monkeyface prickleback (Cebidichthys violaceus)",
+      "url": "https://doi.org/10.1111/jfb.70639",
+      "year": 2026
+    },
+    {
+      "authors": "Younis, Ahmed M.; AbouelFadl, Khaled Y.; AbouDeaf, Ebtesam A. A.; Kassem, Mahmoud A. H.; Abdellatif, Mahmoud; Mohammed, Khaled A. S.; Osman, Alaa G. M.",
+      "database": "europe pmc",
+      "doi": "10.3390/biology15222057",
+      "source": "Biology",
+      "title": "An integrated assessment of life-history traits and biological reference points of Oreochromis niloticus in Lake Nubia, Sudan",
+      "url": "https://doi.org/10.3390/biology15222057",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Growth is the most measured and most misread quantity in fisheries biology. A length-at-age curve summarises feeding, temperature, mortality risk and reproductive scheduling in three parameters. Managers then convert those parameters into reference points, yield forecasts and minimum sizes. If the parameters are read naively, every downstream quantity inherits the error. The Bertalanffy growth function deserves exact reading because so much depends on it.\n\nThe problem is that the three parameters are routinely quoted as if independent. Asymptotic length L∞ is reported as if it were a maximum observed size. The growth coefficient K is reported as if it were a growth rate in centimetres per year. The parameter t0 is reported as if it were a birth date. None of those readings is correct, and each produces a characteristic management mistake. This study replaces the loose readings with computed consequences.\n\nThe function originated in a physiological argument about anabolism scaling with surface and catabolism with volume. Whatever its mechanistic status, its empirical success across fishes, molluscs and crustaceans is unmatched. Reconsiderations of the growth coefficient itself show how easily K is misinterpreted [1]. Length-based estimates for the Peruvian scallop illustrate its use where ageing is difficult [2]. Sex-specific growth adds a further layer, because pooled curves can distort both parameters [3].\n\nModern applications widen the stakes. Life-history parameters, growth included, determine how fish populations respond to warming [4]. Tuna biometrics show that length, weight and maturity relationships need not share one simple phase [5]. Bayesian growth modelling now propagates parameter uncertainty into stock indicators [6]. Recent age and growth studies continue to report dimorphism that pooled fits would hide [7][8].\n\nThe objective here is deliberately elementary: compute exactly what a stated parameter set implies. The aim is to give readers reference magnitudes for length at age, increments, timing and parameter coupling. A novel contribution is the joint presentation of those implications with the growth performance index and the Ford-Walford linearisation. Together they show why two stocks with different parameters can be biologically similar, and why similar parameters can hide different timetables.\n\nThree questions organise the analysis. First, how fast does length approach its asymptote in a typical medium-lived fish? Second, how strongly does K control the age at which growth is effectively complete? Third, why do estimates of L∞ and K trade against each other so reliably in fitted data? Each answer follows from the function itself, without new field data.\n\nThe distinction between destination and timetable is central. Two populations can share L∞ of 60 centimetres and differ fivefold in K. One is effectively grown by age six; the other is still growing at age thirty. Their vulnerability to fishing, their generation times and their recovery rates differ accordingly. Quoting L∞ alone erases that biology. Quoting K alone erases size. The pair, with t0, is the smallest honest summary.\n\nThere is also an estimation gap. Old fish are rare in samples, so the asymptote is extrapolated from curvature at younger ages. Small changes in the oldest length classes swing L∞ and K in opposite directions. Recognising that coupling is essential before comparing parameters across studies. Apparent geographic differences in growth may be estimation artefacts wearing biological clothes.\n\nThis paper proceeds from the function's derivation to exact numerical maps. The theoretical background states the differential form and its integrated solution. The method defines the reference parameter set and the comparisons computed. Results quantify length at age, increments, timing, performance index and linearisation. The conclusion restates rules for reporting and comparing growth parameters responsibly.\n\nAquaculture reads the same curve with different anxieties. A farmer feeding fish to market size cares about the age at which increments no longer repay feed and tank time. That age sits where the growth curve bends, not where it ends. Harvesting at the asymptote would waste years of maintenance ration for centimetres. The Bertalanffy parameters thus set an economic clock as well as a biological one. Misreading K as a daily or annual length gain distorts feed budgets, grading schedules and loan repayments alike. Exact increments by age are the quantities a production plan actually spends.\n\nConservation faces the mirror problem. A long-lived species with small K replaces harvested adults slowly, whatever its final size. Protecting large old females matters because the curve says few individuals survive to replace them quickly. Recovery timelines quoted to policymakers should derive from the growth timetable and maturity schedule together. A species reaching 95 percent of L∞ at age thirty cannot rebound on a five-year political cycle. The arithmetic is unforgiving, and stating it plainly is a scientific duty [4].\n\nThere is also a comparative temptation to resist. Parameter tables invite ranking species by K as if faster were simply better. Yet K covaries with size, temperature, mortality and reproductive mode across taxa. A small tropical fish and a large cold-water fish inhabit different life-history worlds. The growth performance index and related invariants exist to make comparisons fairer, not to crown winners. This study keeps comparison inside one reference frame so that magnitudes stay honest [1].\n\nStudents meet the function early and often meet it badly. Textbooks present the equation, a fitted curve and a table of parameters, then move on. The magnitudes that make parameters meaningful, increments by age and years to near-final size, rarely appear. This paper supplies those magnitudes for one transparent case. After computing them once, a reader can estimate them mentally for any parameter set. That mental arithmetic is the real educational product.\n\nOne more audience deserves mention: the reader of parameter databases. Compilations of growth parameters across thousands of stocks enable comparative life-history science. They also propagate every reporting weakness at scale. A database entry without sex, age range or estimation method is a number stripped of its meaning. The reference computations here show how much meaning the missing fields carry. Databases should demand them, and users should filter by them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Bertalanffy function begins with a balance argument. Growth in mass reflects anabolism, proportional to absorptive surface, minus catabolism, proportional to mass itself. If mass scales with length cubed and surface with length squared, length growth becomes proportional to the gap between current length and an asymptotic length. That proportionality is the whole model in one sentence [1].\n\nFormally, the rate of change of length equals K multiplied by L∞ minus L. The coefficient K has units of inverse time. It is not a length increment and cannot be compared with one. When the gap is large, growth is fast. As length approaches the asymptote, the same K produces ever smaller increments. Deceleration is therefore built into the function, not added as a separate ageing process.\n\nIntegrating the differential equation gives length at age t as L∞ times one minus the exponential of minus K times t minus t0. The parameter t0 is the theoretical age at which length would be zero if the adult curve extended backward. It is usually slightly negative. Larval growth follows different rules, so t0 has no literal birth interpretation. Treating it as one biases early-age predictions.\n\nThe function has no inflection point in length. Length growth is fastest at the start of the modelled phase and decelerates monotonically. Weight, scaling roughly with length cubed, does show an inflection. For isometric weight growth, maximum weight increment occurs near two thirds of L∞. That age often approximates the onset of heavy reproductive allocation, which is why growth and maturity schedules interact [5].\n\nThe Ford-Walford transformation linearises the function for equally spaced ages. Length next year equals an intercept plus a slope times length this year. The slope is the exponential of minus K. The intercept is L∞ times one minus that slope. Where the line crosses the diagonal, length no longer changes, and that crossing is L∞. Graphical estimation historically exploited this geometry, and it remains a useful diagnostic [2].\n\nParameter coupling follows from the same geometry. Data covering only young ages constrain early slope well but the asymptote weakly. A larger L∞ with smaller K can trace almost the same young-age curve as a smaller L∞ with larger K. The likelihood surface therefore forms a ridge. Bayesian methods make that ridge visible as correlated posterior uncertainty [6]. Point estimates without correlation conceal it.\n\nThe growth performance index φ′ combines K and L∞ into one comparable number. It equals log K plus twice log L∞, with length in centimetres. Along the estimation ridge, φ′ stays comparatively stable while its components swing. That stability is its purpose. Stocks of one species often share φ′ across environments even when individual parameters differ. The index is a comparison tool, not a mechanism.\n\nSexual dimorphism breaks the single-curve assumption. If females reach larger L∞ or grow at different K, a pooled fit averages two trajectories into a curve neither sex follows. Sex ratio at length can itself inform growth estimation when dimorphism is strong [3]. Recent studies of pricklebacks and tilapia report exactly such sex-specific patterns [7][8]. Sex-specific parameters should be the default where sample sizes allow.\n\nEnvironmental change moves the parameters. Temperature alters metabolic scope, feeding season and maturation, shifting K, L∞ or both. Life-history theory predicts coordinated shifts rather than isolated parameter changes [4]. Comparing growth across decades without temperature context risks attributing physiology to fishing or the reverse. The function describes the curve; it does not explain why the curve moved.\n\nLength-based methods extend the function where ages are unknown. Modal progression and length-frequency analysis estimate parameters from size structure alone, as in scallop assessment [2]. Those estimates lean heavily on the assumed functional form. If growth is seasonal or multi-phase, as tuna biometrics suggest [5], a single Bertalanffy curve smooths over structure that matters. Model checking against residuals by size class is therefore obligatory.\n\nThree predictions follow for the computations. Increments should decline geometrically with age. Timing to a stated fraction of L∞ should scale inversely with K. The Ford-Walford slope should recover K exactly for noise-free lengths. Verifying those identities in numbers, rather than asserting them, is the work of the results section.\n\nThe physiological derivation deserves scrutiny because it is often overstated. Surface-proportional anabolism and volume-proportional catabolism yield the Bertalanffy form only under isometric growth and constant coefficients. Real fish change shape, allocate to gonads seasonally and alter metabolic rate with temperature and ration. The function survives these violations as a flexible description, not as a law. Its parameters summarise a trajectory; they do not prove the mechanism that produced it. Mechanistic claims require independent evidence about feeding, metabolism and allocation [1].\n\nAlternative growth functions make different shape assumptions. Gompertz and logistic curves impose inflection in length itself, suiting organisms whose early growth accelerates. The Bertalanffy curve assumes deceleration from the modelled start. Choosing among them by fit alone, without examining residuals by age, invites overconfidence. Where juveniles grow slowly before accelerating, Bertalanffy fits can distort t0 and early increments. Model choice is therefore part of growth reporting, not a preliminary to it.\n\nMortality interacts with observed growth in samples. If fast growers reach sizes targeted by predators or gear sooner, survivors at old ages are disproportionately slow growers. Mean length at old age then falls below the cohort trajectory, a phenomenon sometimes called Lee's phenomenon in back-calculated lengths. The fitted asymptote shrinks accordingly. Growth estimation and mortality estimation are consequently entangled, and assessment models increasingly fit them jointly rather than sequentially [6].\n\nThe relationship between growth and mortality completes the theoretical frame. Across fish stocks, natural mortality tends to scale with K, because fast life histories pair rapid growth with high turnover. Empirical invariants linking mortality, K and maturity age exploit that coordination. They provide priors when direct mortality estimates are weak. They also warn that changing growth in a model while holding mortality fixed may violate life-history consistency [4].\n\nDensity dependence adds a final theoretical caution. Growth parameters estimated at one stock density need not hold at another. Reduced competition after depletion often accelerates growth, raising K or L∞. Recovery projections using depleted-state parameters may therefore overstate future growth at rebuilt density. Time-varying growth models increasingly allow parameters to drift with environment and density. A fixed curve is a snapshot, and snapshots expire [4][6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exact computation from stated parameters, with no fitted data. The first step defined a reference fish with L∞ of 60 centimetres, K of 0.25 per year and t0 of minus 0.5 years. These values represent a medium-sized, medium-lived teleost. They were chosen for arithmetic transparency, not to mimic a named stock. Every implication below follows from those three numbers.\n\nThe second step computed length at integer ages from zero to fifteen years. Percentage of asymptotic length and annual increment were derived at each age. Increments are differences between successive lengths, matching how growth is observed in samples. Reporting both length and increment exposes the deceleration that length alone hides. Rounding was applied only at presentation.\n\nThe third step varied K across 0.1, 0.2, 0.25, 0.3 and 0.5 per year at fixed L∞ and t0. For each value, the ages at 50 and 95 percent of L∞ were solved analytically. The growth performance index and Ford-Walford slope were computed alongside. This comparison isolates the timetable effect of K. It also shows how φ′ responds when only one component changes.\n\nThe fourth step examined parameter coupling through the Ford-Walford geometry. Intercept and slope were computed for the reference fish. The effect of raising L∞ while lowering K along an approximate ridge was reasoned from the linearisation. This step connects the algebra to the familiar negative correlation in published parameter pairs. It explains why cross-study comparisons need φ′ or joint uncertainty.\n\nSelection criteria for cited sources required direct relevance to growth estimation or interpretation. Inclusion covered coefficient interpretation, length-based estimation, dimorphism, climate-linked life history and modern Bayesian assessment [1][3][4][6]. Exclusion removed purely taxonomic or distributional studies. Recent empirical papers were included to show current reporting practice [7][8]. Each reference is cited where its specific claim is used.\n\nThe analysis protocol included identity checks. Length at very large age must approach 60 centimetres. Increments must shrink by the factor exponential of minus K each year. The Ford-Walford line must cross the diagonal at L∞. Age at 95 percent must satisfy the logarithmic formula. All computed values passed these checks before interpretation began.\n\nLimitations are declared in advance. Real growth is seasonal in most temperate and many tropical stocks. Individual variability means a mean curve describes no actual fish. Size-selective mortality and fishing truncate observed length at age. Measurement error in ageing structures biases K. The computations show what the function implies, not what any wild population does.\n\nComparison with published parameter sets is qualitative. Reported K values for medium teleosts commonly fall between 0.1 and 0.5 per year. Asymptotic lengths vary far more widely across species. The reference set sits inside the plausible envelope for both. Agreement in order of magnitude is the criterion, because exact agreement would require a named stock and its data.\n\nReproducibility is complete from the stated equations. No random seed, proprietary data or hidden fitting is involved. Tables report the full age range and K grid for interpolation. Interpolation of timing should follow inverse-K scaling, not linear rules. That instruction is itself a practical output for assessment scientists.\n\nA further step translated parameters into management-relevant ages. Age at 50 percent of L∞ approximates the midpoint of growth. Age at 95 percent approximates effective completion. The gap between them measures how long the slow tail lasts. For the reference fish that gap spans about nine years, longer than the entire juvenile phase. Reporting both ages prevents the common error of treating half-grown as nearly grown.\n\nSensitivity analysis used elasticities. Timing to a fixed fraction of L∞ has elasticity minus one with respect to K: doubling K halves the time. Length at a fixed young age responds less than proportionally, because the exponential saturates. The growth performance index responds to proportional changes in K and L∞ with weights one and two on the log scale. These elasticities let readers propagate parameter uncertainty without refitting. They also identify which parameter deserves measurement effort for a given management question.\n\nUncertainty reasoning followed the ridge geometry. Along the estimation ridge, predicted lengths at sampled ages barely change while extrapolated old-age lengths change greatly. Predictions inside the sampled range are therefore robust even when parameters are not. Predictions outside it, including L∞ itself, are fragile. Assessment advice should distinguish those two classes explicitly. Reference points depending on old fish inherit the fragility [6][8].\n\nWorked-example selection followed a transparency criterion. Parameters were round numbers whose consequences can be verified by hand. Ages were integers matching otolith annuli. The K grid spanned the range reported for medium teleosts. Nothing in the design favours a particular stock or outcome. The same protocol applied to another parameter set would produce a directly comparable reference table.\n\nAll computations were checked dimensionally. K carries inverse years, t0 carries years, and lengths carry centimetres throughout. The growth performance index assumes centimetres, a convention that must be stated because metres would shift its value. Ford-Walford slope is dimensionless. These unit disciplines prevent the silent errors that plague parameter comparisons across studies using different length units."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The reference fish grew quickly and then spent most of its life approaching its asymptote. Length was 7.1 centimetres at age zero, 18.8 at age one and 27.9 at age two. By age five it reached 44.8 centimetres, about 75 percent of L∞. By age ten it reached 55.7 centimetres, about 93 percent. At age fifteen it stood at 58.8 centimetres, still short of the 60-centimetre asymptote it never formally reaches.\n\nAnnual increments told the sharper story. Growth added 11.7 centimetres in the second year of life and 9.1 in the third. By age five the increment was 4.4 centimetres. By age ten it was 1.4 centimetres, and by age fifteen only 0.4 centimetres. Each increment was about 78 percent of the previous one, the exponential of minus 0.25. A reader who sees only lengths misses how completely growth front-loads into youth.\n\nThe timetable effect of K was large. At K of 0.1 per year, half of L∞ was reached at age 6.4 and 95 percent at age 29.5. At K of 0.25, those ages fell to 2.3 and 11.5 years. At K of 0.5, they fell to 0.9 and 5.5 years. A fivefold change in K compressed the growth schedule more than fivefold in absolute years saved at the upper end. Generation time and recovery potential move with that compression [4].\n\nGrowth performance index responded logarithmically. At L∞ of 60 centimetres, φ′ rose from 2.56 at K 0.1 to 3.26 at K 0.5. The index therefore compresses large timetable differences into modest numerical differences. That compression is useful for cross-stock comparison and dangerous for intuition. A φ′ difference of 0.3 already signals a doubling of K at fixed L∞. Small index differences deserve biological respect.\n\nThe Ford-Walford line for the reference fish had slope 0.779 and intercept 13.3 centimetres. Length next year is thus 13.3 plus 0.779 times length this year. The line crosses the diagonal at 60 centimetres, recovering L∞ exactly. In real data, scatter around that line diagnoses ageing error, seasonality and individual variability. Systematic curvature warns that one Bertalanffy curve is the wrong model [2][5].\n\nParameter coupling can now be stated concretely. Suppose sampling covers ages one to five, where reference lengths run from 18.8 to 44.8 centimetres. A curve with L∞ of 75 centimetres and K near 0.17 traces a similar path through those ages. It predicts much larger old fish that the sample never sees. Without old individuals, data cannot strongly reject it. Published pairs with high L∞ and low K often sit on exactly this ridge [6].\n\nBayesian growth modelling addresses the ridge honestly by carrying correlated uncertainty into indicators [6]. Length-based indicators for tilapia in Lake Nasser illustrate the modern workflow. Integrated life-history assessment in Lake Nubia shows the same parameters feeding reference points [8]. The computations here explain why uncertainty propagation is not statistical decoration. It is the difference between a stock judged overfished and one judged safe.\n\nSexual dimorphism compounds the coupling problem. If females grow to larger L∞ than males, pooled length at age mixes two asymptotes. The pooled K then reflects changing sex composition with age as much as individual growth. Sex ratio at length carries information about that mixture [3]. Prickleback and tilapia studies reporting dimorphic growth underline the practical need for sex-specific fits [7][8].\n\nClimate warming shifts the whole parameter set, not one number at a time. Faster early growth with smaller asymptotic size is a recurring expectation under warming. Life-history analysis shows population trends diverging according to how growth, maturity and mortality move together [4]. Reading a rising K as good news, without checking L∞ and maturity, repeats the single-parameter error this paper warns against. Coordinated change is the signal.\n\nWeight growth adds a further timetable. With isometric scaling, maximum weight increment occurs near 40 centimetres for the reference fish, at about age 3.9 years. Before that age, delaying harvest gains weight quickly. After it, gains slow while natural mortality continues to remove fish. Yield-per-recruit reasoning rests on exactly this balance. The length curve alone does not reveal the weight inflection; cubing it does.\n\nSeasonality, ignored here, oscillates increments around the smooth curve. In strongly seasonal stocks, length at age depends on birth season and capture month. Fitting the non-seasonal function to such data inflates residual variance and can bias K. Seasonal extensions exist and should be tested where sampling spans the year. The smooth reference remains useful as the annual average around which seasons swing.\n\nIndividual variability similarly widens length at age without moving the mean curve. Fast and slow growers may follow different parameter pairs. Size-selective fishing then removes fast growers disproportionately, shifting observed means downward. Apparent growth decline under exploitation can therefore reflect selection and truncation, not only environment. Assessment models that ignore this risk misreading their own data.\n\nPractical reporting rules follow. Always report L∞, K and t0 together, with units and sex. Report φ′ for comparison and the age range actually sampled. State whether ages were read directly or inferred from lengths. Show the Ford-Walford plot or residuals by age. Give uncertainty that respects parameter correlation. Each rule is cheap; each prevents a known misreading.\n\nThe main limitation is the reference fish itself. No wild stock grows exactly on a smooth curve with fixed parameters. The value of the exercise is calibration, not description. Readers can now attach magnitudes to parameter changes: what doubling K does to timing, what a ridge does to L∞, what increments look like at each age. Calibrated intuition is the product.\n\nTaken together, the evidence supports reading Bertalanffy parameters as a coupled system. Destination, timetable and early-life offset must be interpreted jointly. Increments decline geometrically, timing scales inversely with K, and estimation ridges couple the headline parameters. Fisheries science has used the function for generations; using it with exact magnitudes is the continuing task.\n\nThe tail of growth deserves emphasis because management often ignores it. Between ages ten and fifteen the reference fish added only 3.1 centimetres in total. Yet those years carry most of the lifetime egg production for many species, because fecundity scales with mass. Slow length growth does not mean low reproductive value. Protecting the tail of the curve protects the spawning stock. Size limits set from growth alone, without fecundity, miss that asymmetry [5][8].\n\nConversely, the juvenile phase dominates yield calculations. Most length, and much weight, is gained before age five in the reference case. Harvesting before the weight inflection forfeits growth that would have been nearly free in time. Harvesting long after it pays natural mortality for small gains. The optimum sits between, set by mortality and price as well as growth. Bertalanffy parameters locate the bend where that optimisation must happen.\n\nComparisons across K values clarify life-history pace. At K of 0.1, the fish is a slow, long-lived strategist still growing at thirty. At K of 0.5, it is effectively grown by age six and must reproduce early or not at all. Natural mortality, maturity age and fecundity scheduling covary with that pace across species [4]. A single parameter thus indexes a syndrome. Reading K as mere curve shape wastes its comparative information; reading it as destiny overstates it. The syndrome is statistical, with instructive exceptions.\n\nThe scallop case shows the function working without ages. Length-based estimation recovered growth parameters from size structure where direct ageing was impractical [2]. Such estimates depend on steady recruitment and mortality assumptions. When those fail, parameters absorb the failure silently. The reference computations here cannot detect that absorption, but they show which predictions would move if parameters shifted. Sensitivity, again, is the bridge between curve and decision.\n\nTuna biometrics warn against forcing one phase on complex growth. Length-weight relationships and maturity schedules shifted across size ranges in Atlantic bluefin tuna [5]. A single Bertalanffy curve averaged over those phases would misstate both juvenile and adult increments. Residual patterns by size are the diagnostic. Where residuals wave systematically, multi-phase or seasonal models deserve testing before parameters are quoted.\n\nTilapia assessments show the modern reporting standard emerging. Bayesian growth modelling carried uncertainty into length-based indicators for Lake Nasser [6]. Integrated assessment for Lake Nubia combined growth with other life-history traits for reference points [8]. Dimorphic growth in pricklebacks reinforced sex-specific reporting [7]. Against that standard, a bare parameter triple without uncertainty, sex or age range looks increasingly incomplete. The elementary computations here support that judgement by showing how much rides on each number.\n\nA worked sensitivity example closes the results. Suppose true K is 0.20 but a fit returns 0.25 with L∞ adjusted downward to compensate. Predicted length at age five barely moves, so yield advice for young fish survives. Predicted length at age fifteen falls noticeably, so spawning-stock calculations shift. The same estimation error is harmless for one decision and serious for another. Knowing which decision depends on the tail is therefore essential assessment literacy.\n\nUncertainty in t0 deserves a final numerical note. Shifting t0 by half a year shifts every predicted length along the curve by half a year of growth. At age two that is roughly four centimetres for the reference fish. At age ten it is under one centimetre. Early-age predictions are therefore t0-sensitive, while old-age predictions are not. Studies of juvenile growth must estimate t0 carefully or model early phases separately [5].\n\nThe same asymmetry affects length-based methods. Young size classes carry most information about K and t0. Old size classes carry most information about L∞. A sample truncated by gear selectivity loses exactly the classes that identify the asymptote. Gear-aware sampling design is thus growth estimation design. The scallop and tilapia applications both illustrate how sampling structure shapes parameter credibility [2][6].\n\nDensity-dependent growth would move the reference curve itself. If depletion raised K from 0.25 to 0.30, age at 95 percent of L∞ would fall from 11.5 to 9.5 years. Managers might credit recovery policy for faster growth that competition release produced. Conversely, rebuilt stocks may grow slower per fish while producing more total yield. Interpreting parameter drift requires density context. Fixed-parameter assessment treats a moving target as stationary [4].\n\nA last comparison fixes the scale of parameter uncertainty that matters. Changing K by 0.05 per year around the reference value moves age at 95 percent of L∞ by roughly two years. Changing L∞ by five centimetres moves predicted old-age length by nearly five centimetres but young-age length by far less. Advice sensitive to two years of recovery time, or to five centimetres of spawning size, must therefore demand parameter precision that many datasets cannot supply. Honest uncertainty intervals are the only remedy [6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study computed what a stated Bertalanffy parameter set actually implies. A 60-centimetre fish with K of 0.25 per year reached three quarters of its asymptotic length by age five. Annual increments fell from nearly twelve centimetres to under half a centimetre across the lifespan. Timing to effective completion of growth ranged from five to thirty years across plausible K values. Those magnitudes, not the parameter names, are what management consumes.\n\nThe central result is coupling. Asymptotic length sets the destination and K sets the timetable, but estimation entangles them along a ridge. The growth performance index stabilises comparison precisely because it respects that entanglement. Sex, season, temperature and selective mortality move or distort the curve in ways a single pooled fit conceals. Modern Bayesian and length-based assessments exist to carry those complications honestly.\n\nFor practice, the contribution is a set of reference numbers and reporting rules. Quote the parameter triple together, with sex and sampled age range. Convert K into ages at stated fractions of L∞ before interpreting it. Inspect increments and Ford-Walford geometry, not only fitted lengths. Treat small φ′ differences as biologically large. These habits convert a venerable function from a curve-fitting ritual into an instrument.\n\nFuture work should pair such reference computations with stock-specific data and uncertainty. The interesting questions are comparative: how parameters move with temperature, exploitation and sex, and how those movements propagate to reference points. Exact elementary calculations remain the audit layer beneath those comparisons. A growth curve read with numbers is a life history understood; read without them, it is only a line.\n\nThree magnitudes summarise the study. Increments decline geometrically, by about 22 percent per year in the reference case. Timing to effective completion of growth scales inversely with K and spans decades across plausible values. Estimation couples L∞ and K along a ridge that only old fish, sex-specific data or informative priors can break. Those three facts govern every responsible use of the function.\n\nThe broader lesson is that growth parameters are compressed life histories. They encode feeding, temperature, mortality risk and reproductive scheduling in three numbers. Decompressing them into lengths, increments and ages, as done here, restores the biology that compression hides. Managers, farmers and conservationists each need a different decompression, but all need the arithmetic done exactly. A curve read with numbers becomes a timetable for decisions; read without them, it is decoration.\n\nFor assessment practice, the sequence is short. Fit the curve with sex and season considered. Report the parameter triple with uncertainty and sampled ages. Decompress parameters into lengths, increments and timing before advising. Check whether advice depends on the fragile tail or the robust juvenile phase. Compare stocks through φ′ and life-history context, not raw K alone. Following that sequence keeps a nineteenth-century physiological idea serving twenty-first-century decisions honestly.\n\nThe function will keep its place because it compresses growth into interpretable quantities. This study has shown how to decompress them exactly. Destination, timetable and offset, read together with magnitudes, turn a fitted curve into biological understanding. That is the standard every growth report should meet.\n\nThe study's reference fish is imaginary, but its lessons are not. Every real assessment contains the same geometry: geometric increments, inverse-K timing, a coupled estimation ridge and a long reproductive tail. Computing those features for stated parameters takes minutes. Skipping the computation risks advice built on misread numbers. The Bertalanffy function rewards readers who decompress it and punishes those who quote it.\n\nThat is the final claim. Asymptotic length, growth coefficient and t0 are a compressed life history, and compression demands careful reading. Length at age, increments, timing and performance index are the decompression. Fisheries, aquaculture and conservation all spend the decompressed quantities. Supplying them exactly, as this study has done, is elementary work with outsized consequences.\n\nReaders leaving with one habit should leave with this: never quote K without converting it into time, and never quote L∞ without asking which ages identified it. Those two conversions expose most growth misreadings before they reach a decision. The Bertalanffy function, decompressed, remains one of biology's most useful summaries. Growth parameters earn their keep only when their implications are computed, compared and carried into decisions with uncertainty intact. That computation is simple, exact and, as the magnitudes here show, impossible to replace with intuition alone."
+    }
+  ],
+  "slug": "bertalanffy-growth-asymptotic-length-coefficient-k-length-at-age",
+  "tables": [
+    {
+      "caption": "Table 1. Bertalanffy length at age for L∞ = 60 cm, K = 0.25 yr⁻¹, t0 = −0.5 yr",
+      "rows": [
+        [
+          "Age (yr)",
+          "Length (cm)",
+          "% of L∞",
+          "Annual increment (cm)"
+        ],
+        [
+          "0",
+          "7.1",
+          "11.8",
+          "—"
+        ],
+        [
+          "1",
+          "18.8",
+          "31.3",
+          "11.7"
+        ],
+        [
+          "2",
+          "27.9",
+          "46.5",
+          "9.1"
+        ],
+        [
+          "3",
+          "35.0",
+          "58.3",
+          "7.1"
+        ],
+        [
+          "4",
+          "40.5",
+          "67.5",
+          "5.5"
+        ],
+        [
+          "5",
+          "44.8",
+          "74.7",
+          "4.3"
+        ],
+        [
+          "6",
+          "48.2",
+          "80.3",
+          "3.4"
+        ],
+        [
+          "7",
+          "50.8",
+          "84.7",
+          "2.6"
+        ],
+        [
+          "8",
+          "52.8",
+          "88.1",
+          "2.0"
+        ],
+        [
+          "9",
+          "54.4",
+          "90.7",
+          "1.6"
+        ],
+        [
+          "10",
+          "55.7",
+          "92.8",
+          "1.2"
+        ],
+        [
+          "11",
+          "56.6",
+          "94.4",
+          "1.0"
+        ],
+        [
+          "12",
+          "57.4",
+          "95.6",
+          "0.7"
+        ],
+        [
+          "13",
+          "57.9",
+          "96.6",
+          "0.6"
+        ],
+        [
+          "14",
+          "58.4",
+          "97.3",
+          "0.5"
+        ],
+        [
+          "15",
+          "58.8",
+          "97.9",
+          "0.4"
+        ]
+      ],
+      "source": "Author calculation from the stated growth function"
+    },
+    {
+      "caption": "Table 2. Effect of the growth coefficient K on timing and growth performance",
+      "rows": [
+        [
+          "K (yr⁻¹)",
+          "Age at 50% L∞",
+          "Age at 95% L∞",
+          "φ′ (L∞=60 cm)",
+          "Ford–Walford slope e^-K"
+        ],
+        [
+          "0.1",
+          "6.4",
+          "29.5",
+          "2.56",
+          "0.905"
+        ],
+        [
+          "0.2",
+          "3.0",
+          "14.5",
+          "2.86",
+          "0.819"
+        ],
+        [
+          "0.25",
+          "2.3",
+          "11.5",
+          "2.95",
+          "0.779"
+        ],
+        [
+          "0.3",
+          "1.8",
+          "9.5",
+          "3.03",
+          "0.741"
+        ],
+        [
+          "0.5",
+          "0.9",
+          "5.5",
+          "3.26",
+          "0.607"
+        ]
+      ],
+      "source": "Author calculation; t0 = −0.5 yr, φ′ = log10 K + 2 log10 L∞"
+    }
+  ],
+  "title": "Bertalanffy growth: asymptotic length, coefficient K and length at age"
+}
