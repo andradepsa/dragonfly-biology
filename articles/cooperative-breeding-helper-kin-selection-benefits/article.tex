@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 21 December 2026, 12:06 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT104 · Biology animal behaviour, UNESCO Open Science, OECD Learning Compass 2030\par}
+\vspace{3pt}{\small\color{dggray}Biology animal behaviour, UNESCO Open Science, OECD Learning Compass 2030\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective is to examine helpers nest gain inclusive fitness raising as a pro
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-hbgLFc79bZRl} (\url{https://d-fly.pages.dev/r/Dragonfly-hbgLFc79bZRl})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-hbgLFc79bZRl} (\url{https://andradepsa.github.io/dragonfly-biology/articles/cooperative-breeding-helper-kin-selection-benefits/})\\[3pt]
 \textbf{Published:} 21 December 2026, 12:06 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Helpers at the Nest Gain Inclusive Fitness by Raising Relatives. Dragonfly Journal of Biology. Published 21 December 2026, 12:06 UTC (GMT). \texttt{Dragonfly-hbgLFc79bZRl}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -174,8 +174,8 @@ Meta analysis reveals publication bias favouring striking cooperative breeding e
 
 Forest systems store profile in long lived structures buffering change. The relationship between cooperative breeding and giving up density is metabolic, reciprocal and context dependent. Forest systems store cost in long lived structures buffering change. A sustained perspective on cooperative breeding avoids reducing biology to single causes. Terrestrial systems add gravity, desiccation and fire to cooperative breeding challenges. Climate variability adds independent noise that long records help separate from trends. Tropical systems combine high diversity with intense effort interactions. Physical structure, from cooperative breeding to landscape, channels cooperative breeding processes \cite{ref9}. Energetic efficiency trades against speed, robustness and exchange flexibility. Policy choices about magnitude implicitly choose winners among helper kin strategies.
 
-\begin{table}[htbp]\centering\caption{Key contrasts in cooperative breeding and what each pattern signals for helper kin. Source: Synthesis proposed in this article from evidence on Florida scrub jays and meerkats.}\begin{tabular}{llll}\toprule Contrast & Mechanism & Illustrative system & Signal \\ cooperative breeding & delayed dispersal and territory inheritance also reward helping behaviour & Florida scrub jays and meerkats & helpers increasing breeder reproductive output \\ helper kin & altruism modulates cooperative breeding through detection feedback & Antarctic peninsula & vigilance proportion \\ fission fusion & water table interacts with helper kin under experimental conditions & Florida scrub jays and meerkats & vigilance proportion \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Evidence types used to evaluate cooperative breeding claims and their main limitations. Source: Methodological synthesis in this article.}\begin{tabular}{llll}\toprule Evidence & Strength & Limitation & Use \\ video analysis & Direct measurement & Context specificity & reproductive success \\ Comparative review & Generality across systems & Heterogeneous reporting & helper kin \\ Long term monitoring & Temporal trends & Cost and continuity & productivity \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Key contrasts in cooperative breeding and what each pattern signals for helper kin. Source: Synthesis proposed in this article from evidence on Florida scrub jays and meerkats.}\begin{tabularx}{\linewidth}{>{\hsize=0.604\hsize\raggedright\arraybackslash}X>{\hsize=1.494\hsize\raggedright\arraybackslash}X>{\hsize=0.820\hsize\raggedright\arraybackslash}X>{\hsize=1.082\hsize\raggedright\arraybackslash}X}\toprule Contrast & Mechanism & Illustrative system & Signal \\ cooperative breeding & delayed dispersal and territory inheritance also reward helping behaviour & Florida scrub jays and meerkats & helpers increasing breeder reproductive output \\ helper kin & altruism modulates cooperative breeding through detection feedback & Antarctic peninsula & vigilance proportion \\ fission fusion & water table interacts with helper kin under experimental conditions & Florida scrub jays and meerkats & vigilance proportion \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Evidence types used to evaluate cooperative breeding claims and their main limitations. Source: Methodological synthesis in this article.}\begin{tabularx}{\linewidth}{>{\hsize=0.936\hsize\raggedright\arraybackslash}X>{\hsize=1.095\hsize\raggedright\arraybackslash}X>{\hsize=1.033\hsize\raggedright\arraybackslash}X>{\hsize=0.936\hsize\raggedright\arraybackslash}X}\toprule Evidence & Strength & Limitation & Use \\ video analysis & Direct measurement & Context specificity & reproductive success \\ Comparative review & Generality across systems & Heterogeneous reporting & helper kin \\ Long term monitoring & Temporal trends & Cost and continuity & productivity \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}CooperativeBreedingOutcome = MechanismStrength \times Context - ConstraintCost\end{equation}
 \begin{equation}EvidenceWeight = Replication + MeasurementPrecision - BiasRisk\end{equation}
 
@@ -192,14 +192,14 @@ Forest systems store profile in long lived structures buffering change. The rela
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Connell, J. H. (1961). The Influence of Interspecific Competition and Other Factors on the Distribution of the Barnacle Chthamalus Stellatus. \textit{Ecology}. \url{https://search.crossref.org/search/works?q=The+Influence+of+Interspecific+Competition+and+Other+Factors+on+the+Distribution+of+the+Barnacle+Chthamalus+Stellatus&from_ui=yes}
-\bibitem{ref2} Meselson, M.; Stahl, F. W. (1958). The Replication of DNA in Escherichia coli. \textit{Proceedings of the National Academy of Sciences}. \url{https://search.crossref.org/search/works?q=The+Replication+of+DNA+in+Escherichia+coli&from_ui=yes}
-\bibitem{ref3} The Tabula Sapiens Consortium (2022). The Tabula Sapiens: A Multiple-Organ, Single-Cell Transcriptomic Atlas of Humans. \textit{Science}. \url{https://search.crossref.org/search/works?q=The+Tabula+Sapiens%3A+A+Multiple-Organ%2C+Single-Cell+Transcriptomic+Atlas+of+Humans&from_ui=yes}
-\bibitem{ref4} Regev, A. et al. (2017). The Human Cell Atlas. \textit{eLife}. \url{https://search.crossref.org/search/works?q=The+Human+Cell+Atlas&from_ui=yes}
-\bibitem{ref5} Singer, S. J.; Nicolson, G. L. (1972). The Fluid Mosaic Model of the Structure of Cell Membranes. \textit{Science}. \url{https://search.crossref.org/search/works?q=The+Fluid+Mosaic+Model+of+the+Structure+of+Cell+Membranes&from_ui=yes}
+\bibitem{ref1} Orians, G.; Orians, C.; Orians, K. (1977). Helpers at the nest in some Argentine blackbirds. \textit{Evolutionary Ecology}. \href{https://doi.org/10.1007/978-1-349-05226-4\_13}{https://doi.org/10.1007/978-1-349-05226-4\_13}
+\bibitem{ref2} Hatchwell, B.; Sharp, S. (2006). Kin Selection, Constraints, and the Evolution of Cooperative Breeding in Long‐Tailed Tits. \textit{Advances in the Study of Behavior}. \href{https://doi.org/10.1016/s0065-3454(06)36008-1}{https://doi.org/10.1016/s0065-3454(06)36008-1}
+\bibitem{ref3} Russell, A. (2003). Breeding success in cooperative meerkats: effects of helper number and maternal state. \textit{Behavioral Ecology}. \href{https://doi.org/10.1093/beheco/arg022}{https://doi.org/10.1093/beheco/arg022}
+\bibitem{ref4} Duthie, A.; Reid, J. (2015). What Happens after Inbreeding Avoidance? Inbreeding by Rejected Relatives and the Inclusive Fitness Benefit of Inbreeding Avoidance. \textit{PLOS ONE}. \href{https://doi.org/10.1371/journal.pone.0125140}{https://doi.org/10.1371/journal.pone.0125140}
+\bibitem{ref5} Cornwallis, C. (2018). Cooperative breeding and the evolutionary coexistence of helper and nonhelper strategies. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.1722395115}{https://doi.org/10.1073/pnas.1722395115}
 \bibitem{ref6} Garner, W. W.; Allard, H. A. (1920). Effect of the Relative Length of Day and Night and Other Factors of the Environment on Growth and Reproduction in Plants. \textit{Journal of Agricultural Research}. \url{https://search.crossref.org/search/works?q=Effect+of+the+Relative+Length+of+Day+and+Night+and+Other+Factors+of+the+Environment+on+Growth+and+Reproduction+in+Plants&from_ui=yes}
-\bibitem{ref7} von Frisch, K. (1967). The Dance Language and Orientation of Bees. \textit{Harvard University Press}. \url{https://search.crossref.org/search/works?q=The+Dance+Language+and+Orientation+of+Bees&from_ui=yes}
-\bibitem{ref8} Diaz, S. et al. (2019). Pervasive Human-Driven Decline of Life on Earth Points to the Need for Transformative Change. \textit{Science}. \url{https://search.crossref.org/search/works?q=Pervasive+Human-Driven+Decline+of+Life+on+Earth+Points+to+the+Need+for+Transformative+Change&from_ui=yes}
-\bibitem{ref9} Sala, O. E. et al. (2000). Global Biodiversity Scenarios for the Year 2100. \textit{Science}. \url{https://search.crossref.org/search/works?q=Global+Biodiversity+Scenarios+for+the+Year+2100&from_ui=yes}
+\bibitem{ref7} Riehl, C. (2013). Evolutionary routes to non-kin cooperative breeding in birds. \textit{Proceedings of the Royal Society B: Biological Sciences}. \href{https://doi.org/10.1098/rspb.2013.2245}{https://doi.org/10.1098/rspb.2013.2245}
+\bibitem{ref8} Schriver, J.; Perunovic, W.; Brymer, K.; Hachey, T. (2019). Do Relatives With Greater Reproductive Potential Get Help First?: A Test of the Inclusive Fitness Explanation of Kin Altruism. \textit{Evolutionary Psychology}. \href{https://doi.org/10.1177/1474704919867094}{https://doi.org/10.1177/1474704919867094}
+\bibitem{ref9} Clutton-Brock, T. (2002). Breeding Together: Kin Selection and Mutualism in Cooperative Vertebrates. \textit{Science}. \href{https://doi.org/10.1126/science.296.5565.69}{https://doi.org/10.1126/science.296.5565.69}
 \end{thebibliography}
 \end{document}
