@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "weddell-seal-diving-bradycardia-splenic-contraction-oxygen",
-      "title": "Weddell seal diving bradycardia, splenic contraction and oxygen conservation during deep foraging",
+      "slug": "western-quoll-chuditch-jarrah-forest-recovery",
+      "title": "Western quoll, or chuditch, recovery across jarrah forest and mallee",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
@@ -10,56 +10,111 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:07:39Z",
       "published_long": "23 December 2026, 14:07 UTC (GMT)",
-      "abstract": "The objective of this review is to explain Weddell seal oxygen conservation during prolonged deep dives through arterial chemoreceptors and facial cold receptors, vagal bradycardia and peripheral vasoconstriction and measurable control of extended aerobic dive duration. The method compares mechanistic, genetic, physiological and clinical evidence on vagus nerve pathways, spleen red pulp reservoirs and heart rate during dives across relevant tissues and model systems. The result shows that vagal slowing of heart rate protects function while reserve, feedback and localisation remain intact, whereas sustained submersion and breath holding converts compensation into lactate accumulation beyond aerobic dive limit. Evidence further indicates that timing, threshold and dive duration and depth predict outcome better than protein abundance alone in most settings examined here. Therefore, surface recovery breathing and dive profile adjustment should be matched to mechanism, disease stage and reserve state rather than applied uniformly to every patient or experimental condition. This contribution offers a novel framework linking weddell biology, Antarctic fast ice holes physiology and practical indicators for monitoring, prevention and future targeted intervention studies. Keywords and title terms such as weddell seal diving bradycardia splenic contraction anchor the synthesis in the named molecular system and its organ-level consequences for health.",
+      "abstract": "The objective of this review is to explain how the western quoll (Dasyurus geoffroii) persists in jarrah and karri forest, mallee shrubland and riparian strips across south-western Western Australia, with reintroduced groups farther east, and which actions most improve survival and recruitment. The method compares evidence on diet and bandicoots, shelter in hollow logs, earth burrows, rock crevices and tree hollows, movement, reproduction, red foxes, feral cats, radio tracking and camera traps. The result shows that food, safe shelter, low adult mortality and connected habitat must coincide, because autumn mating, up to six pouch young, and dispersal in spring limits recovery speed. Evidence further indicates that fox baiting works best when combined with translocations and honest monitoring. Therefore, this article contributes a novel framework linking a pointed muzzle, white flank spots and strong climbing claws to measurable indicators for a species that is vulnerable after a collapse to a small south-western refuge. Protecting this an apex small carnivore whose presence signals intact forest food webs also safeguards the wider mammal community and its seasonal food webs.",
       "keywords": [
-        "weddell seal",
-        "diving physiology",
-        "bradycardia",
-        "splenic contraction",
-        "oxygen stores"
+        "western quoll",
+        "chuditch",
+        "dasyurus geoffroii",
+        "jarrah forest",
+        "predator control"
       ],
-      "code": "lxwKUahmkZkR"
+      "code": "n5Caqt7CWXey"
+    },
+    {
+      "slug": "western-ringtail-possum-peppermint-canopy-heat",
+      "title": "Western ringtail possum peppermint canopy, dreys and heat stress",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the western ringtail possum (Pseudocheirus occidentalis) persists in peppermint woodland, jarrah forest and urban gardens across coastal south-western Western Australia, especially near Busselton, and which actions most improve survival and recruitment. The method compares evidence on diet and peppermint leaves, shelter in leaf dreys, tree hollows and dense canopy, movement, reproduction, habitat clearing, heatwaves, spotlight counts and drey surveys. The result shows that food, safe shelter, low adult mortality and connected habitat must coincide, because one or two joeys, often in autumn and spring peaks limits recovery speed. Evidence further indicates that canopy bridges works best when combined with urban tree protection and honest monitoring. Therefore, this article contributes a novel framework linking a curled white-tipped tail used as a fifth limb to measurable indicators for a species that is critically endangered after rapid recent declines. Protecting this a folivore whose dreys shelter birds and invertebrates also safeguards the wider mammal community and its seasonal food webs.",
+      "keywords": [
+        "western ringtail possum",
+        "pseudocheirus occidentalis",
+        "peppermint tree",
+        "drey",
+        "heatwave"
+      ],
+      "code": "A6654M2Xj09G"
+    },
+    {
+      "slug": "western-tarsier-peat-swamp-lowland-forest-borneo",
+      "title": "Western tarsier hunting grounds in Bornean peat swamp and lowland forest",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the western tarsier (Cephalopachus bancanus) persists in peat swamp forest, lowland rainforest and secondary growth across Borneo, Sumatra and nearby islands, and which actions most improve survival and recruitment. The method compares evidence on diet and grasshoppers, shelter in vine tangles, palm crowns and thick undergrowth, movement, reproduction, oil-palm conversion, logging, spotlight transects and acoustic recorders. The result shows that food, safe shelter, low adult mortality and connected habitat must coincide, because one infant parked while the mother hunts nearby limits recovery speed. Evidence further indicates that peatland protection works best when combined with corridor retention and honest monitoring. Therefore, this article contributes a novel framework linking a long naked tail tuft and rotating head to measurable indicators for a species that is vulnerable as lowland forest is converted. Protecting this a specialist predator of forest-floor and understory arthropods also safeguards the wider mammal community and its seasonal food webs.",
+      "keywords": [
+        "western tarsier",
+        "cephalopachus bancanus",
+        "borneo",
+        "peat swamp",
+        "nocturnal primate"
+      ],
+      "code": "ZmKUf6k3fInn"
+    },
+    {
+      "slug": "white-spot-syndrome-virus-shrimp-aquaculture-outbreaks",
+      "title": "White spot syndrome virus in shrimp: aquaculture outbreaks and immune defence",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:07:39Z",
+      "published_long": "23 December 2026, 14:07 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how systemic infection of ectodermal and mesodermal tissues shapes survival and wider effects in white spot syndrome virus of penaeid shrimp. The method compares mechanistic, ecological and management evidence from shrimp farming regions of Asia and the Americas using explicit selection criteria. Studies were coded by pond mortality rate, viral load, place, season and experimental design. The result shows that viral attachment to host cell surface proteins buffers stress only within clear environmental thresholds. Evidence that outbreaks can kill most pond shrimp within days illustrates the scale of this dependence. Traits including a large double-stranded DNA genome near 300 kilobases explain both resilience and sudden vulnerability. Interactions with Penaeus vannamei and tiger shrimp modify outcomes across sites. Monitoring water temperature together with temperature shifts gives earlier warning than abundance alone. Therefore, protecting shrimp ponds, hatcheries and wild crustacean populations and managing rapid mass mortality in farmed shrimp should safeguard biosecurity protocols. This conclusion supports mechanism-based monitoring, targeted intervention and long-term comparison across regions and seasons.",
+      "keywords": [
+        "white spot syndrome virus",
+        "shrimp aquaculture",
+        "crustacean immunity",
+        "virus outbreaks",
+        "biosecurity"
+      ],
+      "code": "Z3wxSyxtWZEs"
     }
   ],
   "rejected": [
     {
-      "file": "vanilla-planifolia-hand-pollination-curing-vanillin-orchid-vine.json",
+      "file": "biology-dna-ecosystems-university-classrooms-future-directions-1029.json",
       "reasons": [
-        "theme already published or too similar to published 'vanilla-orchid-hand-pollination-flavour' title 'Vanilla orchids, hand pollination and flavour chemistry of cured pods' (title word overlap 50%/27%, must be under 40%; shared words: ['hand', 'pods', 'pollination', 'vanilla']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vanilla-planifolia-hand-pollination-curing-vanillin-orchid-vine | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'vanilla-orchid-hand-pollination-flavour' title 'Vanilla orchids, hand pollination and flavour chemistry of cured pods' (title word overlap 50%/27%, must be under 40%; shared words: ['hand', 'pods', 'pollination', 'vanilla']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-dna-ecosystems-university-classrooms-future-directions-1029 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "victoria-amazonica-giant-water-lily-beetle-thermogenesis-pollination.json",
+      "file": "biology-proteins-ecosystems-university-classrooms-future-directions-1028.json",
       "reasons": [
-        "theme already published or too similar to published 'victoria-amazonica-giant-water-lily-leaves' title 'Victoria amazonica giant water lily leaves, buoyancy and beetle pollination' (title word overlap 56%/36%, must be under 40%; shared words: ['amazonica', 'beetle', 'giant', 'leaves', 'victoria']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: victoria-amazonica-giant-water-lily-beetle-thermogenesis-pollination | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'victoria-amazonica-giant-water-lily-leaves' title 'Victoria amazonica giant water lily leaves, buoyancy and beetle pollination' (title word overlap 56%/36%, must be under 40%; shared words: ['amazonica', 'beetle', 'giant', 'leaves', 'victoria']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biology-proteins-ecosystems-university-classrooms-future-directions-1028 | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "virginia-eelgrass-seagrass-restoration-seed-broadcasting.json",
+      "file": "western-long-beaked-echidna-papuan-earthworm-forests.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'chesapeake-eelgrass-heat-dieback-recovery' title 'Eelgrass meadows in Chesapeake Bay: summer heat, turbidity and seed-based recovery' (title word overlap 40%/21%, must be under 40%; shared words: ['bay', 'eelgrass', 'meadows', 'seed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "PDF missing title: expected text \"Western long-beaked echidna and the earthworm forests of the Bird's Head\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: virginia-eelgrass-seagrass-restoration-seed-broadcasting | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'chesapeake-eelgrass-heat-dieback-recovery' title 'Eelgrass meadows in Chesapeake Bay: summer heat, turbidity and seed-based recovery' (title word overlap 40%/21%, must be under 40%; shared words: ['bay', 'eelgrass', 'meadows', 'seed']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "welwitschia-mirabilis-two-leaves-namib-fog-desert-longevity.json",
-      "reasons": [
-        "theme already published or too similar to published 'welwitschia-desert-two-leaves-longevity' title 'Welwitschia mirabilis, two lifelong leaves and fog water in the Namib desert' (title word overlap 62%/42%, must be under 40%; shared words: ['leaves', 'mirabilis', 'namib', 'two', 'welwitschia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: welwitschia-mirabilis-two-leaves-namib-fog-desert-longevity | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'welwitschia-desert-two-leaves-longevity' title 'Welwitschia mirabilis, two lifelong leaves and fog water in the Namib desert' (title word overlap 62%/42%, must be under 40%; shared words: ['leaves', 'mirabilis', 'namib', 'two', 'welwitschia']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: western-long-beaked-echidna-papuan-earthworm-forests | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Western long-beaked echidna and the earthworm forests of the Bird's Head\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 240727,
+  "batch_inbox_bytes": 344779,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-lxwKUahmkZkR"
+    "Dragonfly-n5Caqt7CWXey",
+    "Dragonfly-A6654M2Xj09G",
+    "Dragonfly-ZmKUf6k3fInn",
+    "Dragonfly-Z3wxSyxtWZEs"
   ]
 }
