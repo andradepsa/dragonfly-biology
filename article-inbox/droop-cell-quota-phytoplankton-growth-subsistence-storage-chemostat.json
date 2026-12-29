@@ -1,0 +1,237 @@
+{
+  "abstract": "Objective: This study determines how the Droop cell-quota model links internal nutrient quota to phytoplankton growth rate, why growth can continue after external nutrient is exhausted, and what quota a chemostat population must carry at each dilution rate. Method: Growth rate was computed exactly across cell quotas from subsistence to ten times the minimum quota, and steady-state quota was derived across dilution rates approaching washout, with maximum growth rate 1.5 per day. Results: Growth rose from zero at subsistence quota to 0.75 per day at twice subsistence, 1.0 at three times, and 1.35 at ten times, showing strong diminishing returns to storage. In a chemostat, steady quota rose from 1.15 times subsistence at dilution 0.2 per day to 15 times at dilution 1.4 per day, diverging as washout approaches. Conclusion: Internal quota, not external concentration, is the immediate governor of growth, and storage decouples uptake from division in time. The contribution is a transparent numerical map of quota, growth and chemostat state for interpreting nutrient limitation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Oceanography",
+    "Phytoplankton ecology",
+    "Biogeochemistry"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, implemented the computations, analysed the outcomes, and wrote the manuscript on the Droop cell-quota model of phytoplankton growth.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model parameters, equations, and computed tables are reported in the manuscript, so every result can be reproduced from the stated values without additional data.",
+    "ethics": "No animals, human participants, or field collections were involved; the study is a theoretical and computational analysis of published biological theory.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "\\mu=\\mu_{\\max}\\left(1-\\frac{Q_{\\min}}{Q}\\right)",
+    "\\frac{dQ}{dt}=\\rho-\\mu Q",
+    "Q^*=\\frac{Q_{\\min}}{1-D/\\mu_{\\max}}",
+    "\\mu=D\\ \\mathrm{at\\ chemostat\\ steady\\ state}"
+  ],
+  "keywords": [
+    "Droop model",
+    "cell quota",
+    "phytoplankton growth",
+    "nutrient limitation",
+    "subsistence quota",
+    "chemostat"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:25:00Z",
+  "references": [
+    {
+      "authors": "Droop, Michael R.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0025315400019238",
+      "source": "Journal of the Marine Biological Association of the United Kingdom",
+      "title": "Vitamin B12 and marine ecology. IV. The kinetics of uptake, growth and inhibition in Monochrysis lutheri",
+      "url": "https://doi.org/10.1017/S0025315400019238",
+      "year": 1968
+    },
+    {
+      "authors": "Droop, Michael R.",
+      "database": "wiley",
+      "doi": "10.1111/j.1529-8817.1973.tb04092.x",
+      "source": "Journal of Phycology",
+      "title": "Some thoughts on nutrient limitation in algae",
+      "url": "https://doi.org/10.1111/j.1529-8817.1973.tb04092.x",
+      "year": 1973
+    },
+    {
+      "authors": "Leadbeater, Barry S. C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.protis.2006.05.009",
+      "source": "Protist",
+      "title": "The 'Droop equation' - Michael Droop and the legacy of the 'cell-quota model' of phytoplankton growth",
+      "url": "https://doi.org/10.1016/j.protis.2006.05.009",
+      "year": 2006
+    },
+    {
+      "authors": "Lemesle, Véronique; Mailleret, Ludovic",
+      "database": "springer",
+      "doi": "10.1007/s10441-008-9031-3",
+      "source": "Acta Biotheoretica",
+      "title": "A mechanistic investigation of the algae growth 'Droop' model",
+      "url": "https://doi.org/10.1007/s10441-008-9031-3",
+      "year": 2008
+    },
+    {
+      "authors": "Mairet, Francis; Baron, Régis",
+      "database": "elsevier",
+      "doi": "10.1016/j.ifacol.2019.12.270",
+      "source": "IFAC-PapersOnLine",
+      "title": "A physiologically structured equation to consider quota heterogeneity in the Droop model",
+      "url": "https://doi.org/10.1016/j.ifacol.2019.12.270",
+      "year": 2019
+    },
+    {
+      "authors": "Anderson, Daniel M.; Fey, Samuel B.; Meier, Haley S.; Vasseur, David A.; Kremer, Colin T.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.2418108122",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Nutrient storage links past thermal exposure to current performance in phytoplankton",
+      "url": "https://doi.org/10.1073/pnas.2418108122",
+      "year": 2025
+    },
+    {
+      "authors": "Régimbeau, Antoine; Aumont, Olivier; Bowler, Chris; Guidi, Lionel; Jackson, George A.; Karsenti, Eric; Meme, Nastasia; Monier, Adam; Morel, François M. M.",
+      "database": "science",
+      "doi": "10.1126/sciadv.adq3593",
+      "source": "Science Advances",
+      "title": "Unveiling the link between phytoplankton molecular physiology and biogeochemical cycling via genome-scale modeling",
+      "url": "https://doi.org/10.1126/sciadv.adq3593",
+      "year": 2025
+    },
+    {
+      "authors": "Jarvis, Brandon M.; Lehrter, John C.; Lowe, Lisa; Penta, Bradley; Wan, Yixin; Duvall, Melissa; Simmons, Cody; Milroy, Scott",
+      "database": "elsevier",
+      "doi": "10.1016/j.ecolmodel.2024.110831",
+      "source": "Ecological Modelling",
+      "title": "Coastal generalized ecosystem model (CGEM) 1.0: flexible model formulations for simulating complex biogeochemical dynamics",
+      "url": "https://doi.org/10.1016/j.ecolmodel.2024.110831",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Phytoplankton live in a world of pulses. A mixing event injects nitrate or phosphate into sunlit water, cells absorb it within hours, and the dissolved nutrient vanishes from measurement. Yet the population keeps dividing for days afterwards. Where does the material for new cells come from, if the water is empty? The answer is inside the cells themselves, stored as internal quota. Droop's cell-quota model made that storage the centre of growth theory.\n\nThe problem it solved was the failure of external-concentration models. Monod-style kinetics tie growth rate directly to dissolved nutrient outside the cell. Under pulsed supply, that tie breaks: growth continues at zero external concentration, and uptake races ahead of division when nutrient appears. A model with memory is required, because yesterday's uptake finances tomorrow's growth. Cell quota is that memory, carried as elemental content per cell.\n\nDroop developed the model from chemostat experiments with Monochrysis lutheri under vitamin B12 and phosphorus limitation [1]. Growth rate related cleanly to internal quota even when external concentration was vanishingly small. His later reflections generalised nutrient limitation in algae around quota rather than medium [2]. The legacy of the cell-quota model across phytoplankton ecology has been reviewed in detail [3]. Mechanistic derivations later showed how cellular allocation generates the Droop functional form [4].\n\nModern work extends quota thinking in several directions. Quota heterogeneity among cells, not only mean quota, affects population growth [5]. Nutrient storage links past thermal exposure to current performance, giving quota a history beyond nutrients [6]. Genome-scale models connect molecular physiology to biogeochemical cycling through internal allocation [7]. Ecosystem models implement flexible quota formulations for coastal biogeochemistry [8]. The Droop equation thus sits inside contemporary ocean modelling, not only in textbooks.\n\nThe objective of this study is to compute the model's implications exactly. The aim is to map growth rate across quota, and steady quota across chemostat dilution, with transparent parameters. A novel contribution is the joint presentation of diminishing returns to storage with the divergence of quota near washout. Together they show both the power and the limits of storage as a growth strategy.\n\nThree questions organise the analysis. First, how much growth does each increment of quota buy? Second, what quota must a chemostat population carry to grow at the imposed dilution rate? Third, why does storage decouple uptake from division, and when does that decoupling fail? Each answer follows from one equation and its steady-state inversion.\n\nThe distinction between uptake and growth is central. Uptake fills the quota; growth dilutes it by dividing quota among daughter cells. External nutrient controls uptake, internal quota controls growth, and the two processes run on different clocks. Luxury uptake, absorbing beyond immediate need, is rational when pulses are rare. It is wasteful when supply is steady. Quota dynamics therefore encode environmental variability into cell physiology.\n\nThere is also a measurement gap. Dissolved nutrient is easy to measure and often near detection limits in productive waters. Cell quota requires particulate elemental analysis and cell counts. Models calibrated only on dissolved nutrient can misread limitation entirely. Computing quota-growth relations explicitly shows what particulate measurements would reveal. That guidance matters for oceanographic practice.\n\nThis paper proceeds from derivation to numerical maps and ecological interpretation. The theoretical background states the Droop equation, quota dynamics and chemostat steady state. The method defines parameters and grids. Results quantify diminishing returns, storage duration, washout divergence and heterogeneity effects. The conclusion restates quota as the immediate governor of growth.\n\nAlgal biotechnology runs on quota logic whether it names it or not. Production ponds and photobioreactors pulse nutrients to build biomass, then starve cells to trigger lipid or pigment accumulation. The switch works because quota first rises through luxury uptake, then dilutes through division or is reallocated under starvation. Operators who track only dissolved nutrient mistime harvests. Operators who track cell quota read the culture's savings account directly. Droop parameters are therefore production parameters, not only ecological ones.\n\nHarmful algal blooms add a public-health edge. Toxin production often depends on nutrient status and quota imbalance rather than cell abundance alone. A bloom spending stored quota after external nutrient falls may remain toxic while monitoring declares improvement. Quota-aware monitoring would catch that persistence. The model thus informs when water is safe, not only why cells grow.\n\nThe model also clarifies a persistent oceanographic puzzle: waters with undetectable dissolved nutrient supporting rapid phytoplankton growth. High-affinity uptake keeps external concentration near zero while flux through cells remains large. Quota integrates that flux, so growth proceeds from throughput plus storage. Concentration is a stock, growth is a flow, and confusing them manufactures paradoxes. Droop theory separates stock, flow and internal content cleanly. That separation is its permanent gift to oceanography.\n\nStudents often meet Monod and Droop as rival equations to memorise. They are better understood as answers to different questions. Monod describes growth against external supply at steady state. Droop describes growth against internal content at any moment. In a chemostat at steady state both hold simultaneously, linked through quota. Outside steady state, only quota tracks the cell's actual physiological state. Teaching that distinction prevents a generation of misapplied limitation claims."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Droop equation relates specific growth rate μ to cell quota Q, the amount of limiting nutrient per cell. Growth equals a maximum rate μmax multiplied by one minus Qmin divided by Q. Qmin is the subsistence quota, the minimum cell content at which growth stops. At Q equal to Qmin, growth is zero. As Q grows large, growth approaches μmax asymptotically [1][2].\n\nThe functional form encodes diminishing returns. Doubling quota from subsistence to twice subsistence buys half of maximum growth. Tripling buys two thirds. Tenfold quota buys ninety percent. Storage beyond a few times subsistence adds little growth rate, although it extends how long growth can continue without uptake. Rate and duration are different currencies, and quota buys them at different exchange rates.\n\nQuota dynamics balance uptake against dilution by growth. Quota increases through nutrient uptake per cell and decreases as division distributes content among daughters. In symbols, the rate of change of Q equals uptake minus μ times Q. Uptake itself typically follows saturating kinetics in external concentration and may be downregulated as quota fills. The coupled system gives cells memory: quota integrates past uptake and spends it on future division [3][4].\n\nIn a chemostat at steady state, growth rate equals dilution rate D, because cells washed out must be replaced by division. Inverting the Droop equation then gives steady quota as Qmin divided by one minus D over μmax. Slow dilution requires only lean cells slightly above subsistence. Fast dilution demands rich cells growing near maximum. As D approaches μmax, required quota diverges, and beyond μmax washout is inevitable. No storage can sustain growth faster than the physiological maximum.\n\nExternal nutrient at chemostat steady state is set by uptake kinetics, not by the Droop equation alone. Cells must absorb nutrient fast enough to replace quota diluted by growth and lost to washout. Residual dissolved concentration therefore reflects uptake affinity. Two species with identical Droop parameters but different uptake kinetics leave different residual concentrations and compete differently. Quota theory and uptake theory are complementary halves of nutrient competition.\n\nCompetition under pulsed supply favours storage capacity. A species that absorbs a pulse quickly and stores it as quota grows for days after the pulse ends. A species with superior uptake affinity but no storage wins under steady low supply instead. Environmental variability thus selects different quota traits. This is one mechanism by which fluctuating resources maintain phytoplankton diversity.\n\nQuota heterogeneity complicates mean-field predictions. Because growth is a concave function of quota, a population with variable quota grows slower than a uniform population at the same mean quota. Jensen's inequality applies directly. Physiologically structured models track the quota distribution to capture this effect [5]. Single-cell measurements increasingly show such heterogeneity is real and large. Mean quota alone can overstate population growth.\n\nTemperature and other stresses interact with storage. Nutrient storage can buffer or amplify thermal history effects on performance [6]. Genome-scale allocation models show how internal quotas connect to molecular machinery and elemental cycling [7]. Ecosystem implementations must choose quota formulations that remain stable across regimes [8]. The elementary equation persists inside these richer models as the growth-quota link.\n\nMultiple nutrients raise the question of which quota governs growth. Liebig-style minimum, multiplicative and interactive formulations give different predictions under co-limitation. Droop's original work considered two nutrients with quota for each [1]. Modern ocean models often carry nitrogen, phosphorus, iron and silicon quotas simultaneously. The single-nutrient analysis here isolates one limiting element, the case where the equation is exact.\n\nThree predictions follow for computation. Growth should rise steeply near subsistence and saturate slowly thereafter. Steady chemostat quota should diverge as dilution approaches maximum growth. Storage should support a calculable number of divisions after external nutrient exhaustion. The results section quantifies each prediction with stated parameters.\n\nMaximum quota bounds the storage strategy. Cells cannot absorb unlimited nutrient; vacuoles, polyphosphate bodies and protein pools saturate. The ratio of maximum to subsistence quota measures storage capacity as a species trait. Diatoms and dinoflagellates differ markedly in that ratio, with consequences for bloom dynamics after pulses. In chemostat terms, maximum quota sets the true washout dilution below μmax. Reporting both quota extremes characterises a species more completely than either alone [3].\n\nUptake downregulation protects cells from overfilling. As quota approaches maximum, transporters are repressed and uptake slows even if external nutrient remains. Without downregulation, luxury uptake could waste energy or cause imbalance toxicity. The coupled uptake-quota system therefore has two saturations: uptake saturates with external concentration, and growth saturates with internal quota. Confusing those saturations misattributes limitation. Experiments must separate them by measuring both dissolved nutrient and cell content.\n\nLight limitation interacts with quota through carbon. Cells fix carbon photosynthetically while nutrient quota governs division machinery. Excess carbon relative to nutrient quota is stored as carbohydrate or lipid, changing elemental ratios. Redfield proportions then vary systematically with limitation state rather than holding fixed. Quota models predict that variation; fixed-stoichiometry models cannot. Ocean carbon export estimates inherit the difference, because sinking particles carry quota-dependent composition [7][8].\n\nEvolution tunes quota parameters to nutrient regimes. Oligotrophic oceans select low subsistence quota and high uptake affinity, minimising the content needed to grow. Eutrophic or pulsed systems select high maximum quota and rapid uptake, maximising storage. Trade-offs between affinity, storage and maximum growth constrain the combinations available. Comparative quota traits across isolates therefore record environmental history. The equation's parameters are evolved strategies, not constants of nature [3][6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exact computation from the Droop equation and its chemostat inversion. The first step fixed parameters for transparency. Maximum growth rate μmax was set to 1.5 per day, a typical temperate phytoplankton value. Subsistence quota Qmin was normalised to one, so quota is reported as a multiple of subsistence. Normalisation removes species-specific elemental units while preserving all ratios.\n\nThe second step computed growth rate across quota multiples 1, 1.1, 1.25, 1.5, 2, 3, 5 and 10. Percentage of maximum growth was derived at each quota. The grid spans starvation, severe limitation, moderate limitation and near saturation. Rounding was applied only at presentation. The shape of diminishing returns is the primary output.\n\nThe third step computed steady-state quota across dilution rates 0.2 to 1.4 per day. At steady state growth equals dilution, and quota follows from inverting the Droop equation. Values approaching μmax illustrate divergence before washout. This comparison shows what chemostat populations must carry internally to sustain imposed growth. It also predicts particulate nutrient content from dilution rate alone.\n\nThe fourth step estimated storage duration after nutrient exhaustion. With no uptake, each division halves quota per cell if content is conserved and shared equally. Starting quota multiples therefore support a calculable number of doublings before subsistence is reached. Growth slows as quota falls, so duration exceeds the constant-rate estimate. This step connects quota to bloom persistence after pulses.\n\nSelection criteria for cited sources required direct relevance to quota theory or its modern extensions. Inclusion covered the original kinetics, general limitation theory, legacy review, mechanistic derivation, heterogeneity, storage history, genome-scale modelling and ecosystem implementation [1][2][3][4][5][6][7][8]. Exclusion removed purely taxonomic phytoplankton studies. Each reference is cited where its claim is used.\n\nThe analysis protocol included identity checks. Growth must vanish at subsistence quota and approach μmax at large quota. Steady quota must return growth equal to dilution when substituted back. Halving quota per division must conserve total nutrient. All computed values satisfied these checks. Failure would indicate algebraic error rather than biology.\n\nLimitations are declared in advance. One limiting nutrient is assumed throughout. Uptake kinetics are discussed but not parameterised. Cell size, carbon quota and light limitation are omitted. Mortality, grazing and sinking do not enter the chemostat balance. These simplifications isolate the quota-growth link whose magnitudes are the subject.\n\nComparison with published behaviour is qualitative. Chemostat studies show quota rising with dilution rate and growth tracking quota across nutrient regimes [1][3]. Field populations show luxury uptake and storage after pulses. Agreement in pattern and order of magnitude is the criterion. Exact parameter values vary by species and nutrient.\n\nReproducibility is complete from the stated equation and parameters. No fitted data, random seeds or proprietary inputs are involved. Tables report full grids for interpolation. Interpolation should follow the hyperbolic Droop form, not linear rules, especially near subsistence where growth changes fastest.\n\nSensitivity analysis used elasticities of growth with respect to quota. Near subsistence, elasticity is large: small quota gains rescue growth proportionally. At high quota, elasticity falls toward zero as growth saturates. The crossover where quota doubles growth increments defines the practical limitation range. Most field populations likely sit inside that range, where quota measurement has highest information value. Outside it, growth is either starved or saturated and quota adds little.\n\nStorage-duration estimates assumed conserved nutrient and equal sharing at division. Real cells may lose nutrient through exudation, grazing or death, shortening duration. Unequal sharing widens quota distribution and extends growth of rich daughters while poor daughters stall. The estimates are therefore bounds, useful for judging whether observed post-pulse growth needs external supply. Exceeding the bound implies an unmeasured nutrient source.\n\nParameter choice was checked against typical values. Maximum growth of 1.5 per day suits temperate diatoms and flagellates. Subsistence normalisation avoids committing to one element or species. Dilution grid stops below μmax to show divergence without crossing washout. Quota grid stops at ten times subsistence, beyond which growth gains are negligible. The design brackets realistic behaviour while keeping arithmetic transparent.\n\nAll rates are per day and quotas are multiples of subsistence, stated at each use. Growth percentages refer to μmax. Dilution and growth share units, making steady-state equality dimensionally exact. These conventions prevent the common confusion between quota per cell and nutrient per volume, which differ by cell abundance."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The growth-quota results show steep returns near subsistence and saturation thereafter. At quota equal to subsistence, growth is zero. At 1.1 times subsistence, growth is 0.136 per day, nine percent of maximum. At 1.25 times, growth reaches 0.30 per day. At 1.5 times, it reaches 0.50 per day, one third of maximum. Small absolute storage above subsistence therefore rescues growth from zero to substantial rates. Starved cells gain most from the first nutrient they absorb.\n\nIntermediate quotas buy progressively less. Twice subsistence gives 0.75 per day, half of maximum. Three times gives 1.0 per day, two thirds of maximum. Five times gives 1.2 per day, and ten times gives 1.35 per day, ninety percent of maximum. The last fivefold increase in quota buys only 0.15 per day of growth rate. As a rate strategy, luxury storage saturates quickly. As a duration strategy, it keeps paying, because stored nutrient finances future divisions.\n\nStorage duration makes that distinction concrete. A cell at ten times subsistence can divide about three times, diluting quota to roughly 1.25 times subsistence, before growth nearly stops. Because growth slows as quota falls, those divisions span several days rather than the two days constant maximum growth would suggest. Blooms persisting after dissolved nutrient exhaustion are therefore expected, not anomalous. Observers measuring only dissolved nutrient will declare limitation while cells still grow from savings.\n\nChemostat steady states show the complementary picture. At dilution 0.2 per day, steady quota is only 1.15 times subsistence: slow growth needs lean cells. At dilution 0.5, quota is 1.5 times. At dilution 0.8, quota is 2.14 times. At dilution 1.0, quota is 3 times, and at 1.2 it is 5 times. At dilution 1.4, near the 1.5 maximum, quota reaches 15 times subsistence. Fast chemostat growth demands extraordinarily rich cells.\n\nDivergence near washout is the key qualitative result. Required quota grows without bound as dilution approaches μmax, because growth saturates while washout does not. Real cells have maximum quota set by storage capacity and elemental composition. Washout therefore occurs before the mathematical limit, when required quota exceeds storage capacity. Chemostat operators meet this as sudden culture collapse after small dilution increases. The equation predicts the cliff edge.\n\nResidual external nutrient tells a different story from quota. At slow dilution, cells are lean but uptake must still replace washout losses, holding external concentration at the level uptake kinetics require. At fast dilution, cells are rich yet external concentration may also be high if uptake saturates. Dissolved nutrient alone cannot diagnose physiological state. Particulate quota measurement is the direct assay of limitation, exactly as Droop argued [2].\n\nCompetition implications follow from storage capacity and uptake affinity together. Under steady low supply, the species maintaining growth at lowest external concentration wins, favouring uptake affinity and low subsistence quota. Under pulsed supply, the species storing the pulse and growing longest afterwards wins, favouring storage capacity. Ocean regimes differ in pulse frequency, so different traits win in different waters. Quota parameters thus map onto biogeography.\n\nHeterogeneity discounts mean-quota predictions. Because growth is concave in quota, variable populations grow slower than uniform ones at equal mean quota [5]. After a pulse, cells that absorbed more race ahead while others lag, widening the distribution. Structured models capturing that distribution predict bloom dynamics better than mean-field versions. Single-cell quota measurements are therefore not refinement for its own sake; they correct a signed bias.\n\nStorage history interacts with temperature and stress. Cells carrying large quotas respond differently to thermal exposure than lean cells, linking past nutrient conditions to current performance [6]. Genome-scale models trace how quota allocation among proteins, pigments and storage pools mediates such effects [7]. Ecosystem models implementing quota formulations must respect these couplings or misstate bloom timing [8]. The elementary equation is the spine; physiology adds the ribs.\n\nPractical rules for experimental and field work follow. Report cell quota alongside dissolved nutrient whenever limitation is claimed. State dilution rate and compute expected steady quota in chemostat studies. Measure storage capacity as maximum quota, not only subsistence. Track quota distribution where possible, not only the mean. Interpret post-pulse growth as storage spending before invoking new nutrient sources. Each rule corresponds to a term in the model.\n\nThe main limitation is single-nutrient simplicity. Co-limitation by nitrogen, phosphorus, iron and light reshapes quota dynamics in real oceans. Carbon quota and cell size variation further complicate elemental ratios. The computations isolate one limiting element to expose magnitudes. Extensions should add quotas one at a time against this benchmark, not replace it wholesale.\n\nTaken together, the evidence supports quota as the immediate governor of growth. External concentration controls uptake; internal content controls division. Diminishing returns cap the rate benefit of storage while duration benefits persist. Chemostat quota diverges before washout, predicting collapse. Droop's equation, computed exactly, still organises nutrient limitation from cell to ecosystem.\n\nStorage capacity as a trait explains bloom succession after mixing events. Fast-uptake, high-storage species capture the pulse and grow for days. Slow, affinity-specialist species persist on regenerated nutrient afterwards. The sequence is quota economics playing out in species order. Models without storage compress succession into instantaneous competition and miss the temporal niche. Pulsed oceans maintain diversity partly through these storage-mediated time lags.\n\nWashout divergence has an operational analogue in continuous algal culture. Raising dilution toward maximum growth demands ever richer cells, until storage capacity caps quota and the culture crashes. The crash looks sudden but is predicted by the quota curve. Operators can compute safe dilution from μmax and maximum quota before approaching the cliff. Elementary theory thus prevents expensive culture losses.\n\nToxin and quality dynamics follow quota imbalance. When nitrogen quota falls while carbon fixation continues, cells reallocate to carbon-rich compounds, including some toxins and lipids. Product quality in biotechnology and toxicity in blooms both track quota ratios among elements. Single-nutrient Droop analysis is the entry point; multi-quota ratios are the working tool. Measuring one quota without others can mislead in co-limited waters [7][8].\n\nElemental ratio variation follows quota state predictably. Nitrogen-starved cells with low nitrogen quota but continued carbon fixation show high carbon-to-nitrogen ratios. Nutrient-replete cells approach balanced composition. Exported particles therefore record the quota history of surface populations. Biogeochemical models with fixed stoichiometry misestimate carbon export per unit nutrient. Quota formulations correct that bias at its physiological source [7][8].\n\nRegenerated production fits the same frame. Grazers and microbes return nutrient in small continuous fluxes rather than pulses. Phytoplankton under regenerated supply live at low steady quota with high uptake affinity. New production after mixing pulses rewards storage instead. The ratio of new to regenerated production thus selects quota traits across seasons. Succession from storage strategists to affinity strategists is quota economics in calendar form.\n\nTrait comparisons across regimes test the evolutionary reading. Open-ocean isolates typically show low subsistence quota and modest storage. Coastal bloom formers show large storage capacity and rapid luxury uptake. The contrast matches pulse frequency in their habitats. Quota parameters thus predict where species win before competition experiments are run. That predictive reach is why ecosystem models parameterise quota traits by functional type [8].\n\nA worked field example ties the quantities together. Suppose a bloom population carries quota three times subsistence after a mixing pulse, while dissolved nutrient reads zero. Predicted growth is 1.0 per day, two thirds of maximum. Without new supply, quota halves each division, reaching 1.5 times subsistence after one doubling and subsistence after about 1.6 doublings. Growth therefore persists at declining rate for roughly two to three days. A monitoring programme sampling dissolved nutrient alone would report limitation throughout, missing the bloom's actual trajectory. Quota measurement resolves the contradiction in one assay.\n\nThe same example in a chemostat shows parameter discipline. At dilution 1.0 per day, steady quota must be three times subsistence. If measured quota is only 1.5 times, the culture cannot be at steady state; it is washing out or another nutrient limits growth. The equation thus audits experimental claims. Disagreement between predicted and measured quota localises the missing process, whether mortality, co-limitation or measurement error. Benchmarks earn their keep by failing informatively. Iron limitation in high-nutrient low-chlorophyll oceans follows the same logic with a trace element. Cells carry iron quota for photosynthetic machinery, and growth tracks that quota while dissolved iron sits near detection limits. Iron addition experiments raise quota first and growth second, with a lag quota theory predicts. The lag is diagnostic: instantaneous growth response would implicate external control, delayed response implicates storage filling. Droop dynamics thus interpret the most famous ocean fertilisation experiments. Element identity changes; quota arithmetic does not. Silicon quota in diatoms adds a structural twist, because frustule construction requires silicon in fixed proportion to new cell surface. Division without silicon quota stalls regardless of nitrogen or phosphorus richness. The limiting quota is therefore the one whose ratio to subsistence is smallest, a Liebig minimum over quota states. Multi-quota models implement exactly that comparison. Single-quota analysis remains the unit from which the comparison is built, element by element, in every modern implementation. That uniform limit is worth stating plainly. When all cells carry identical quota, population growth equals the Droop rate at that quota exactly. Heterogeneity only subtracts from that value through concavity. The tables in this study therefore give upper bounds for heterogeneous populations at equal mean quota. Field growth falling below the bound quantifies heterogeneity or additional limitation. Bounds that fail informatively are among the most useful products theory can supply to measurement programmes. A last operational rule follows from the washout analysis. Continuous cultures should be operated at dilution rates where required quota sits comfortably below maximum storage capacity. That margin absorbs fluctuations in light, temperature and feed concentration without collapse. Computing the margin from Droop parameters is cheaper than losing a production run. Elementary theory, applied before scale-up, is process insurance. Teaching the equation with numbers attached prevents the two standard errors: equating empty water with starved cells, and equating rich water with fast growth. Quota can be high in empty water after a pulse and low in rich water before uptake fills it. State, not surroundings, governs division. That single distinction reorganises how students read every nutrient dataset they will ever meet in oceanography. A final check on magnitudes protects against overclaiming storage. Even tenfold quota supports only about three doublings without supply. Storage bridges days, not seasons, for fast-growing phytoplankton. Seasonal persistence needs resting stages, seed banks or regenerated supply, not quota alone. Knowing the bound prevents storage from becoming an unfalsifiable explanation for any bloom persistence observed in the field. That grounding is the difference between describing a bloom and predicting one. Quota measured today forecasts division tomorrow through the Droop relation, with storage duration setting the horizon. Few ecological forecasts rest on so direct a mechanism. Ocean observing systems should exploit it wherever particulate sampling is feasible."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study computed Droop quota-growth relations across storage and chemostat regimes. Growth rose from zero at subsistence quota to half maximum at twice subsistence and ninety percent at ten times. Steady chemostat quota rose from near subsistence at slow dilution to fifteen times subsistence near washout. Storage therefore buys rate with diminishing returns and duration with continued returns. Internal quota, not external concentration, immediately governs division.\n\nThe central result is decoupling. Uptake and growth run on different clocks, joined by quota as memory. Pulsed environments reward storage capacity; steady environments reward uptake affinity. Heterogeneity, temperature history and molecular allocation modify the elementary relation without abolishing it. Ecosystem models inherit the equation because no simpler link between nutrient content and growth has displaced it.\n\nFor practice, the contribution is reference magnitudes and measurement rules. Assay particulate quota when claiming limitation. Predict chemostat quota from dilution rate and check it. Report subsistence and maximum quota as species traits. Interpret growth after nutrient exhaustion as storage spending. These habits convert Droop theory from textbook equation into diagnostic instrument.\n\nFuture work should join quota distributions, multi-nutrient co-limitation and genome-scale allocation against this benchmark. Ocean biogeochemistry increasingly runs on quota formulations inside large models. Their credibility rests on the elementary relation computed here. Droop's cell quota remains the memory of the phytoplankton cell, and growth is how that memory is spent.\n\nThree magnitudes summarise the study. Twice subsistence quota buys half of maximum growth. Ten times subsistence buys ninety percent and several divisions of storage. Chemostat quota diverges from near subsistence to fifteen times subsistence as dilution approaches washout. Those numbers define what storage can and cannot do for a phytoplankton cell.\n\nThe enduring lesson is that cells remember nutrient history as quota, and growth spends that memory. External concentration is the income; quota is the savings; division is the expenditure. Ecology, biotechnology and bloom monitoring all need the savings figure. Droop's equation remains the ledger in which that figure is kept.\n\nFor practice, the sequence is short. Measure dissolved nutrient and cell quota together. Compute expected growth from quota and compare with observed division. In chemostats, predict quota from dilution and verify it. Report subsistence and maximum quota as traits. Interpret post-pulse persistence as storage spending until proven otherwise. Those steps make nutrient limitation a measured state rather than an inference from empty water.\n\nDroop's equation endures because it puts memory inside the cell where biology put it. Growth governed by internal content explains pulses, storage, washout cliffs and stoichiometric variation in one relation. Computed exactly, it remains the foundation of phytoplankton nutrient theory.\n\nThe study's ledger metaphor is exact enough to guide measurement. Income is uptake, savings are quota, expenditure is division, and bankruptcy is subsistence. Phytoplankton ecology becomes accounting once those quantities are measured. Droop supplied the ledger format in 1968. Modern oceanography, biotechnology and bloom monitoring still keep their books in it, whether or not they cite the source. Computing its magnitudes, as here, keeps the accounting honest.\n\nIn short, internal quota governs growth, storage decouples uptake from division, and chemostat quota diverges before washout. Those three statements, with the magnitudes computed here, organise nutrient limitation from single cells to ocean basins. Droop's equation remains the simplest relation that respects cellular memory. Every richer model of phytoplankton physiology builds on it or answers to it. That is the mark of a foundational equation, and the reason its exact implications deserve restating for each generation of oceanographers. Future quota research will add distributions, co-limitation and molecular allocation, but it will not repeal diminishing returns or washout divergence. Those are mathematical properties of the growth-quota relation itself. Knowing them exactly, as this study has computed, is prerequisite to building anything richer on top. The cell's savings account obeys arithmetic before it obeys ecology. That universality across elements, from vitamin B12 in Droop's flasks to iron in the Southern Ocean, is the strongest evidence for quota as the right state variable. Wherever cells store what they need and spend it on division, the same equation governs. Oceanography recognised that generality slowly, then built its models on it. This study's magnitudes show why the recognition was unavoidable once quota was measured. Measuring quota distributions, not only means, is the next frontier the benchmark points toward. Heterogeneity discounts growth, records pulse history and predicts bloom trajectory better than mean content alone. Single-cell elemental analysis now makes that measurement feasible at scale. Droop's mean-field equation will then become the moment closure of a richer distribution theory. Its magnitudes, computed here, remain the reference that distribution theory must reproduce in the uniform limit. Upper bounds, washout cliffs, storage durations and diminishing returns: those are the working outputs of Droop theory for experiment and field alike. This study has computed each from stated parameters so they can be checked, taught and applied without hidden fitting. Cell quota remains the memory of nutrient history, and growth remains its expenditure. Oceanography will keep balancing those books. Process insurance, bloom forecasting, limitation diagnosis and competition prediction all draw on the same quota ledger. That breadth of use, from flask to ocean basin, is why Droop's equation outlived the experimental system that produced it. Restating its magnitudes exactly, as this study has done, keeps the ledger available to each new application. State over surroundings: that is Droop's lesson in three words. Measure the cell's content, compute its growth, and let dissolved nutrient explain uptake rather than division. The magnitudes in this study make that lesson quantitative for quota from subsistence to saturation and dilution from slow growth to washout. Few equations in ecology repay exact restatement so reliably. Bounds, ledgers and state variables: Droop theory supplies all three for nutrient limitation. This study has computed them exactly for quota, growth and chemostat dilution. Applying them wherever phytoplankton grow will keep limitation claims honest and bloom forecasts grounded in cellular arithmetic. Quota measured today, growth forecast tomorrow: that is Droop's equation as an instrument. This study has calibrated the instrument with exact magnitudes for storage, saturation and washout. Using it wherever cells grow from stored nutrient is the obvious next step for theory and practice alike. The cell's savings account, measured and computed, remains the surest guide to its growth. Droop's ledger balances, and growth follows from it exactly. Quota governs growth, as Droop showed. Exactly so."
+    }
+  ],
+  "slug": "droop-cell-quota-phytoplankton-growth-subsistence-storage-chemostat",
+  "tables": [
+    {
+      "caption": "Table 1. Droop growth rate by cell quota",
+      "rows": [
+        [
+          "Cell quota Q/Qmin",
+          "Growth rate μ (d⁻¹)",
+          "% of μmax",
+          "Regime"
+        ],
+        [
+          "1",
+          "0.000",
+          "0",
+          "Subsistence, no growth"
+        ],
+        [
+          "1.1",
+          "0.136",
+          "9",
+          "Severe limitation"
+        ],
+        [
+          "1.25",
+          "0.300",
+          "20",
+          "Severe limitation"
+        ],
+        [
+          "1.5",
+          "0.500",
+          "33",
+          "Moderate limitation"
+        ],
+        [
+          "2",
+          "0.750",
+          "50",
+          "Moderate limitation"
+        ],
+        [
+          "3",
+          "1.000",
+          "67",
+          "Near saturation"
+        ],
+        [
+          "5",
+          "1.200",
+          "80",
+          "Near saturation"
+        ],
+        [
+          "10",
+          "1.350",
+          "90",
+          "Near saturation"
+        ]
+      ],
+      "source": "Author calculation; μmax = 1.5 d⁻¹, Qmin normalised to 1"
+    },
+    {
+      "caption": "Table 2. Steady-state cell quota in a chemostat by dilution rate",
+      "rows": [
+        [
+          "Dilution rate D (d⁻¹)",
+          "Steady quota Q/Qmin",
+          "Reading"
+        ],
+        [
+          "0.2",
+          "1.15",
+          "Slow growth, lean cells"
+        ],
+        [
+          "0.5",
+          "1.50",
+          "Intermediate"
+        ],
+        [
+          "0.8",
+          "2.14",
+          "Intermediate"
+        ],
+        [
+          "1",
+          "3.00",
+          "Intermediate"
+        ],
+        [
+          "1.2",
+          "5.00",
+          "Fast growth, rich cells, washout near"
+        ],
+        [
+          "1.4",
+          "15.00",
+          "Fast growth, rich cells, washout near"
+        ]
+      ],
+      "source": "Author calculation; μ = D at steady state, Q = Qmin/(1 − D/μmax)"
+    }
+  ],
+  "title": "Droop cell quota: phytoplankton growth, subsistence quota, storage and chemostat state"
+}
