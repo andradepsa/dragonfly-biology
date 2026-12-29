@@ -1,0 +1,320 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Biology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-EumKeSU354mE
+% Published: 29 December 2026, 15:04 UTC (GMT) (2026-12-29T15:04:49Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF BIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Biology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Too Early Is Also Late: Oyster Shell Cultch Planting Date, Barnacle Fouling and the Spat Settlement Window},pdfauthor={Dragonfly Journal of Biology},
+  pdfsubject={Dragonfly Journal of Biology},pdfkeywords={oyster shell cultch, spat settlement, barnacle fouling, reef restoration, planting date, larval recruitment}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF BIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Too Early Is Also Late: Oyster Shell Cultch Planting Date, Barnacle Fouling and the Spat Settlement Window\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 15:04 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Biology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit whether the calendar date chosen for planting oyster shell cultch can matter as much as the amount of shell planted. The method is a theoretical ledger for a declared invented composite reef of 1,000 square metres. Planting dates from twelve weeks before to eight weeks after a forecast spat peak are compared under stated fouling, settlement-cue, larval-window and early-survival factors. Every factor is printed, so each result can be recalculated by hand. The results show a clear interior optimum rather than a simple earlier-is-better rule. Planting two weeks before the peak yields 123.2 recruits per square metre at ninety days. Planting twelve weeks early yields only 33.6, because barnacles, algae and silt occupy most clean shell before oyster larvae arrive. Planting on the peak date yields 95.2, and planting eight weeks late yields 21.9. A split planting lowers the average outcome but protects the worst case when the peak shifts. The conclusion is that shell should be treated as perishable settlement space with a short useful life. Restoration calendars therefore need local spat monitoring and a planting trigger, not only a shell budget and a construction season.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} oyster shell cultch, spat settlement, barnacle fouling, reef restoration, planting date, larval recruitment}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-EumKeSU354mE} (\url{https://andradepsa.github.io/dragonfly-biology/articles/oyster-shell-cultch-planting-date-barnacle-fouling-spat-window-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 15:04 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Too Early Is Also Late: Oyster Shell Cultch Planting Date, Barnacle Fouling and the Spat Settlement Window. Dragonfly Journal of Biology. Published 29 December 2026, 15:04 UTC (GMT). \texttt{Dragonfly-EumKeSU354mE}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Oyster shells returned to a bay look like a simple gift. A barge unloads clean shell over mud. Divers or surveyors later check the new reef. The project report records tonnes planted and hectares covered. Those two numbers are easy to audit. They are also incomplete measures of biological success.
+
+Native oyster reefs have collapsed across most estuaries worldwide. Beck and colleagues estimated that about 85 percent of oyster reefs had been lost globally \cite{ref1}. Restoration therefore tries to rebuild both animals and habitat. Shell is not merely rubble in that effort. It is the hard surface that young oysters require. Without suitable substrate, larvae cannot become a reef.
+
+Global restoration guidance stresses planning, biosecurity, construction and monitoring together \cite{ref2}. Yet one operational choice often hides inside a construction schedule. That choice is the week when shell enters the water. Contractors prefer calm weather and available vessels. Funders prefer spending inside a fiscal year. Oyster larvae follow temperature, food and spawning cues instead.
+
+A shell planted too early does not wait empty. Barnacles can settle on exposed faces. Algae film the surface within days or weeks. Silt collects in cups and crevices. Small crabs and snails move into the new structure. By the oyster settlement peak, clean space may already be scarce.
+
+A shell planted too late faces the opposite problem. The strongest larval pulse may already have passed. Remaining larvae are fewer and less predictable. Fresh shell may also lack a mature microbial film. Such films can influence where competent larvae explore and attach. Late planting therefore wastes both shell and season.
+
+Evidence from China shows why competing settlers matter. Jiang and colleagues found separate recruitment peaks for oysters and barnacles near a natural reef \cite{ref3}. Their oyster peak arrived in August in that system. Barnacle recruitment peaked earlier in spring and again in midsummer. Adding substrate in August best matched the oyster window there. The same calendar date would be wrong in another estuary.
+
+Settlement timing also varies sharply between nearby places. Kimmel and colleagues recorded eastern oyster settlement from April to October in northeastern Florida \cite{ref4}. Small spring peaks preceded larger peaks around September. Their results supported site-specific assessment before restoration practice. A regional calendar copied from elsewhere can miss the local peak. Monitoring must therefore precede confident planting dates.
+
+The problem examined here is a timing mismatch, not shell shortage. A project can plant the right material in the wrong week. It can then report full delivery and poor recruitment. Managers may blame larval supply or water quality afterwards. The planting date may never enter the failure analysis. That omission is the audit gap addressed here.
+
+This article makes a specific contribution to that gap. It separates four effects that are usually merged into one outcome. Those effects are fouling, settlement cue, larval-window capture and early survival. Each effect receives an explicit numerical factor. The factors form a declared invented composite, not field measurements. Their purpose is transparent comparison between planting dates.
+
+The central question is deliberately narrow. For the same reef area and same shell quantity, which planting offset performs best? A second question concerns forecast error. Spawning peaks shift with temperature and freshwater inflow. A date that is optimal under a perfect forecast may fail under a shifted peak. Split planting is therefore tested as insurance.
+
+Three claims are audited in the following sections. First, earlier planting is not automatically safer planting. Second, the best date can precede the peak by a short conditioning interval. Third, tonnes of shell cannot compensate cheaply for a badly missed window. Each claim is tested with arithmetic that readers can repeat.
+
+Calcium gives the question a biogeochemical dimension as well. Oyster shell is mostly calcium carbonate built by living animals. Returned shell keeps that mineral structure inside the estuary. It also creates surface for the next generation. Timing decides whether the mineral archive becomes living reef. Poor timing leaves calcium on the bottom without equivalent recruitment.
+
+This timing problem is easy to miss in ordinary reporting. A reef can receive excellent shell and still recruit poorly. The failure may be attributed to a weak larval year. Yet collectors on a neighbouring reef might show strong settlement. The difference could be immersion age alone. Only dated shell sections can reveal that pattern.
+
+The novel element here is the treatment of shell age as a depreciating asset. Clean cultch loses value while it waits underwater. Its value rises briefly through microbial conditioning. It then falls as competitors and silt accumulate. That depreciation curve is the new framework proposed in this article. It turns a construction date into a biological variable.
+
+School and community restoration projects face the same issue at smaller scale. Volunteers often plant shell on a fixed weekend. That weekend may suit people rather than larvae. A small delay or advance can change the biological result. Monitoring collectors give volunteers a visible reason for the chosen date. Participation then includes phenology, not only physical planting.
+
+A final introductory caution concerns scale. Timing effects multiply whatever a site can deliver. A larva-rich estuary can hide modest mistiming. A larva-poor estuary exposes every lost week. Comparing projects without settlement data is therefore misleading. The audit keeps larval supply constant to isolate the calendar effect.
+
+\section{Theoretical Background}
+Oysters begin life as free-swimming larvae in the plankton. After roughly two to three weeks, competent larvae seek hard substrate. They explore surfaces with a muscular foot. Attachment and metamorphosis convert a larva into spat. The young oyster then cements itself permanently to the surface. Unlike a mobile animal, it cannot relocate after a poor choice.
+
+Local phenology can be long and multimodal. Diggles tracked Sydney rock oyster spatfall in Pumicestone Passage, Australia \cite{ref5}. Settlement peaked in January there and occurred when water exceeded about 24 degrees Celsius. Cleaned shell cultch attracted far more spat than concrete collectors. Shielded internal surfaces received most recruits on concrete units. Temperature, surface orientation and silt protection all shaped settlement.
+
+Substrate quality therefore has a permanent demographic effect. Theuerkauf and colleagues compared loose shell, embedded shell and concrete reef units \cite{ref6}. Recruitment, retention and biomass differed strongly among those materials. Loose oyster shell performed far better than shell embedded in concrete. Their work confirms that surface presentation matters, not only material identity. Timing adds another dimension to surface presentation.
+
+Shell condition can matter as much as shell presence. Hanke and colleagues tested relic black shell against sun-cured white shell \cite{ref7}. Settlement was significantly higher on the white restoration shell. Buried shell resurfaced after storms performed poorly as settlement substrate. Their result warns against counting every shell fragment as equal. A fouled or buried surface is not equivalent to clean cultch.
+
+Fouling is ecological succession on a new hard surface. Bacteria and microalgae usually arrive first. Barnacle larvae, tube worms, bryozoans and macroalgae can follow. Some early colonists may provide settlement cues for oysters. Others occupy space or overgrow newly settled spat. The net effect depends on which organisms arrive first.
+
+Barnacles are especially effective competitors for exposed shell. They settle gregariously and cement their bases to hard surfaces. Their shells create sharp, crowded topography. Oyster larvae may still settle between barnacles. Yet available flat area declines as barnacle cover expands. Barnacle feeding currents can also intercept food and larvae.
+
+Seasonal separation can reduce that competition. Jiang and colleagues documented offset oyster and barnacle recruitment peaks in China \cite{ref3}. They identified August as the favourable substrate-addition window near their reef. That finding is local, not a universal planting month. Its general lesson is stronger than its calendar date. Planting should target the gap between competitor and oyster peaks.
+
+Hydrodynamics further filters which larvae reach a surface. Whitman and Reidenbach measured flow and recruitment over intertidal oyster surfaces \cite{ref8}. Rough reef topography created sheltered interstitial zones. Shear stress there was far lower than on exposed surfaces. Recruitment was greatest where larvae were less likely to be dislodged. Planting date cannot rescue shell placed in hostile flow.
+
+Patch geometry interacts with larval behaviour and water depth. Fuchs and Reidenbach modelled settlement on reef patches of different lengths \cite{ref9}. Larger patches captured more settlers in total. Smaller patches could produce higher settler density. Diving larvae settled most successfully over rough substrate in shallow water. Restoration design must therefore join timing, patch size and depth.
+
+Post-settlement survival is a separate bottleneck. Powers and colleagues surveyed constructed reefs in North Carolina sanctuaries \cite{ref10}. Successful reefs combined vertical relief, live oysters and recent recruitment. Failed reefs often suffered sediment burial, poor water quality or weak recruitment. Settlement alone did not guarantee a persistent reef. Early survival must enter any honest planting-date ledger.
+
+Standard monitoring metrics help separate those stages. Baggett and colleagues recommended reef dimensions, height, oyster density and size structure \cite{ref11}. They also recommended temperature, salinity and dissolved oxygen records. A planting-date audit needs two additional fields. Those fields are shell immersion date and weekly spat-collector counts. Without them, timing effects remain invisible in project data.
+
+Physical setting strongly modifies restoration outcomes. Smith and Castorani synthesised 158 restored reefs in a meta-analysis \cite{ref12}. Oyster production recovery was greater in subtidal and polyhaline settings. Recovery also increased with tidal range. Their results caution against universal performance promises. A timing rule must be calibrated to salinity, elevation and larval supply.
+
+Recent Virginia work reinforces that spatial context. Tedford-Callahan and colleagues linked recruitment to hydrodynamics, elevation and restoration history \cite{ref13}. Natural reefs recruited about four times more than restored reefs. A one-metre elevation increase tripled recruitment in their system. Those findings do not make timing irrelevant. They show that timing operates inside stronger physical constraints.
+
+The theoretical expectation is therefore a hump-shaped response. Very early shell loses clean area to fouling and silt. Slightly early shell gains microbial conditioning while retaining open space. Shell planted at the peak misses the first larval pulse. Late shell misses most of the season. The optimum should lie shortly before the forecast peak.
+
+Larval supply itself is patchy in space and time. Adult broodstock location shapes where larvae originate. Tides and wind move larvae between channels and flats. Freshwater pulses can flush larvae from an estuary. A settlement peak is therefore a local event. Regional spawning dates provide only a first approximation.
+
+Temperature links spawning, larval development and fouling rate. Warm water can accelerate oyster larval development. It can also accelerate barnacle growth and algal films. The race between oyster arrival and surface occupation tightens. Cold water may slow both processes together. Timing rules must therefore be seasonal, not fixed by month alone.
+
+Conspecific cues add another layer to settlement choice. Larvae often settle near adult oysters and existing reef structure. Shell hash and reef odours may signal suitable habitat. A restored reef beside living broodstock starts with an advantage. Isolated shell in a larva-poor area starts with a deficit. Planting date cannot create larvae that never arrive.
+
+Grazers and predators modify fouling after immersion. Snails scrape algal films from shell surfaces. Crabs crush barnacles and young oysters alike. Fish pick invertebrates from reef crevices. The same predator can therefore help and harm recruitment. Net survival depends on the local food web assembled on the shell.
+
+Reef persistence also requires shell production to exceed shell loss. Living oysters add new shell as they grow and die. Boring organisms, dissolution and burial remove old shell. Recruitment must replace those losses over years. A single well-timed cohort is a beginning, not permanence. Repeated cohorts build the vertical relief that protects later spat.
+
+\section{Approach}
+The method is a theoretical audit using a declared invented composite reef. No real bay, project, contractor or oyster population is represented. All numerical factors are assumptions stated for calculation. They are plausible teaching values, not measurements. The contribution is the accounting structure and its sensitivity tests. Local projects must replace every factor with monitored values.
+
+The composite reef covers 1,000 square metres of bottom. Shell quantity, reef height and water quality stay constant. Only the planting date changes between scenarios. The forecast spat peak is week zero. Offsets range from twelve weeks before to eight weeks after that peak. Negative offsets mean planting before the peak.
+
+Potential settlement is set at 400 competent settlers per square metre. That value assumes clean, conditioned shell present for the full larval window. It is a normalising ceiling, not a field prediction. Four multipliers then reduce or preserve that ceiling. The multipliers are free surface, settlement cue, window capture and ninety-day survival. Their product gives recruits per square metre.
+
+Free surface represents shell area not occupied or buried before settlement. It declines by six percentage points for each week planted before the peak. Twelve weeks early therefore leaves 28 percent free surface. Eight weeks early leaves 52 percent. Four weeks early leaves 76 percent. Two weeks early leaves 88 percent.
+
+The six-percent weekly fouling rate is intentionally simple. Real fouling is patchy, seasonal and species specific. Barnacle pulses can cover shell much faster. Cold or turbid water can slow colonisation. Sensitivity tests later halve and double the rate. The simple rate keeps the main ledger auditable by hand.
+
+Settlement cue represents microbial film and surface conditioning. Shell immersed at least two weeks before the peak receives a cue factor of 1.00. Shell planted on or after the peak receives 0.80. That penalty represents fresh, unconditioned surface during the main pulse. It is separate from free-surface loss. Conditioning helps only until fouling begins to dominate.
+
+Window capture represents the share of the seasonal larval supply still available. Shell planted at least two weeks early captures 1.00 of the supply. Planting at the peak captures 0.85, missing an early pulse. Four weeks late captures 0.45. Eight weeks late captures 0.18. These values encode a peaked, finite settlement season.
+
+Early survival is measured to ninety days after settlement. Very early planting receives lower survival because predators and fouling are established. Twelve weeks early uses 0.30 survival. Eight weeks early uses 0.32. Planting from four weeks early to the peak uses 0.35. Late planting uses 0.38 because the census follows a shorter exposure period.
+
+The recruit equation multiplies potential settlement by all four factors. For planting two weeks early, the calculation is 400 times 0.88 times 1.00 times 1.00 times 0.35. The result is 123.2 recruits per square metre. For twelve weeks early, 400 times 0.28 times 1.00 times 1.00 times 0.30 equals 33.6. Both calculations use identical shell quantity.
+
+Cost is added to expose the price of mistiming. The composite planting operation costs 18,000 currency units in total. That cost includes shell, transport and placement for 1,000 square metres. Total recruits equal recruits per square metre multiplied by 1,000. Cost per thousand recruits therefore equals 18,000 divided by recruits per square metre. The simplification follows directly from the chosen reef area.
+
+Forecast error is tested separately from the main ledger. The actual peak may arrive four weeks early, on forecast, or four weeks late. Four strategies are compared under those three states. They are planting eight weeks early, two weeks early, two weeks late, or split planting. Split planting places half the shell six weeks early and half two weeks late.
+
+For split planting, each half is scored by its actual offset. The two halves are then averaged by area. Mean performance and worst-case performance are reported separately. That distinction matters because insurance can lower the mean. A strategy with a slightly lower average may still protect a minimum outcome. Managers must state which objective they value.
+
+Three sensitivity checks test fragile assumptions. First, weekly fouling is halved to three percent. Second, weekly fouling is doubled to twelve percent. Third, the settlement-cue penalty for fresh shell is removed. Each check changes one assumption at a time. The ranking of planting dates is then re-examined.
+
+Monitoring requirements are part of the method, not an afterthought. Weekly spat collectors should start before the expected season \cite{ref4}. Temperature and salinity should be logged beside those collectors \cite{ref11}. Barnacle cover on test shell should be photographed weekly. Those observations convert a fixed calendar into a trigger-based operation. The trigger is the decision rule proposed here.
+
+The procedure followed five explicit steps. Step one defined the composite reef and fixed shell quantity. Step two selected planting offsets around a forecast peak. Step three assigned fouling, cue, window and survival factors. Step four compared recruitment and cost across offsets. Step five tested forecast error and sensitivity cases.
+
+Source selection used peer-reviewed oyster restoration literature. Inclusion criteria required relevance to settlement, substrate, fouling or reef performance. Exclusion criteria removed purely genetic and purely economic studies. The search prioritised restoration guidelines, settlement experiments and meta-analyses. Each retained source supports a named mechanism in the ledger. No source was used to claim that composite factors were measured.
+
+Sample logic in this theoretical audit is scenario based. Each planting offset is one scenario sample. Each forecast shift is one environmental state. Split planting combines two half-area samples. Data values are the stated factors and their products. Analysis compares means, worst cases and cost ratios. Review of the arithmetic requires only the printed equations.
+
+Criteria for a successful strategy were set before ranking. The first criterion was recruits per square metre at ninety days. The second criterion was worst-case performance under peak shift. The third criterion was cost per thousand recruits. A strategy could win on mean performance and lose on insurance value. Reporting all three criteria prevents a single-number verdict.
+
+Rounding follows a fixed convention throughout the ledger. Factors carry two decimal places. Recruits carry one decimal place per square metre. Costs carry one decimal place per thousand recruits. Small rounding differences do not change any ranking. Readers using unrounded products will reproduce the same conclusions.
+
+\section{Development and Discussion}
+The main result is a pronounced interior optimum. Planting two weeks before the forecast peak produces 123.2 recruits per square metre. Planting four weeks early produces 106.4 recruits. Planting on the peak date produces 95.2 recruits. The best date is therefore neither the earliest nor the peak itself. Short conditioning beats both haste and delay.
+
+Very early planting performs badly in the ledger. Twelve weeks early produces only 33.6 recruits per square metre. That is 27 percent of the optimum outcome. Eight weeks early produces 66.6 recruits, still barely half the optimum. The shell was present for every larva. Presence alone did not preserve usable settlement surface.
+
+This result matches the competitor-timing evidence from China \cite{ref3}. Substrate added during a barnacle peak can be occupied before oysters arrive. It also matches the shell-condition warning from relic shell studies \cite{ref7}. Surface state at larval arrival matters more than surface delivered months earlier. Project reports should therefore record immersion age at settlement. Tonnes planted cannot substitute for that variable.
+
+Late planting fails through a different mechanism. Four weeks late produces 54.7 recruits per square metre. Eight weeks late produces only 21.9 recruits. Free surface remains complete in both late scenarios. The losses come from missed larvae and weak conditioning. Clean shell after the season is clean shell wasted.
+
+Cost per recruit makes the timing penalty concrete. At the optimum, cost is about 146 currency units per thousand recruits. Twelve weeks early, cost rises to about 536 per thousand. Eight weeks late, cost reaches about 822 per thousand. The same 18,000-unit operation therefore buys very different biology. Mistiming is a budget problem, not only an ecological detail.
+
+Compensating with more shell is expensive and uncertain. Matching the optimum from twelve weeks early would require about 3.7 times the recruitment. Simply tripling shell area might not triple recruits. Larval supply, flow and patch geometry impose their own limits \cite{ref9}. Extra shell also needs space, permits and transport. Correct timing is usually cheaper than brute-force compensation.
+
+Forecast error changes the ranking but not the lesson. Planting two weeks before the forecast peak averages 95.6 recruits across three peak shifts. Its worst case is 79.0 recruits when the peak arrives early. Planting eight weeks early averages only 68.9 recruits. Its worst case falls to 33.6 when the peak arrives late. Early insurance is therefore poor insurance.
+
+Planting two weeks after the forecast peak is a gamble. It averages 79.6 recruits across the three shift states. It reaches 123.2 if the actual peak is four weeks late. It falls to 36.5 if the actual peak is four weeks early. That spread is too wide for a single irreversible operation. Hope is not a planting strategy.
+
+Split planting behaves like genuine insurance. Half six weeks early and half two weeks late averages 82.7 recruits. Its worst case is 79.8 recruits across the tested shifts. That worst case slightly exceeds the single optimum strategy. The price is a lower mean than planting everything two weeks early. Managers facing vessel or weather uncertainty may accept that trade.
+
+A narrower split performs differently. Half four weeks early and half on the forecast peak averages 87.4 recruits. Its worst case is 75.0 recruits. It preserves more average performance than the wider split. It protects the minimum less completely. Split width should therefore match forecast uncertainty, not habit.
+
+Sensitivity analysis shows which assumption drives the optimum. Halving fouling to three percent weekly raises early-planting outcomes. Two weeks early then produces 131.6 recruits per square metre. Four weeks early produces 123.2 recruits. The optimum remains shortly before the peak. Slower fouling widens the safe window without removing it.
+
+Doubling fouling to twelve percent weekly compresses the window. Two weeks early then leaves 76 percent free surface. Its outcome falls to 106.4 recruits per square metre. Four weeks early falls to 72.8 recruits. Planting on the peak still produces 95.2 recruits. Under heavy barnacle pressure, late conditioning becomes relatively attractive.
+
+Removing the fresh-shell cue penalty also shifts the balance. Planting on the peak would rise from 95.2 to 119.0 recruits. That remains slightly below the 123.2 optimum. Planting four weeks late would rise to 68.4 recruits. The late-season penalty persists because larvae are gone. Cue uncertainty cannot rescue a missed window.
+
+These sensitivities identify the measurements that matter most. Weekly barnacle and silt cover estimate the fouling rate. Spat collectors estimate the true larval window \cite{ref4}. Paired fresh and conditioned shell estimates the cue factor. Ninety-day counts estimate early survival. Each factor can be measured with small test panels before full planting.
+
+Elevation and flow may still dominate in some estuaries. Tedford-Callahan and colleagues found strong elevation and hydrodynamic effects \cite{ref13}. Smith and Castorani found salinity and tidal-range effects across many reefs \cite{ref12}. Timing optimisation should follow site selection, not replace it. A perfectly timed reef in lethal water still fails. Sequence matters: place first, then time precisely.
+
+Predation and burial also limit what timing can achieve. Powers and colleagues linked reef failure to burial and poor recruitment \cite{ref10}. Whitman and Reidenbach showed that sheltered microtopography aids settlement \cite{ref8}. Shell planted at the right week can still sink into mud. Reef height and substrate stability remain essential. Timing is a multiplier on design quality, not a substitute.
+
+A practical trigger rule follows from the ledger. Deploy spat collectors and test shell at least eight weeks before the expected peak. Record oyster spat, barnacle cover, temperature and salinity weekly. Plant the main shell when spat first appears but before the main pulse. Aim to finish about two weeks before the forecast peak. Split the operation if forecast uncertainty exceeds about two weeks.
+
+Contracts should reward that biological window. Payment milestones usually reward mobilisation and tonnes delivered. A timing clause could reward completion inside an agreed settlement window. Weather delays would then trigger split planting rather than silent drift. Monitoring data would justify the change to funders. The contract would finally price the week, not only the shell.
+
+Reporting should change in parallel. Every restoration report should state shell immersion dates by reef section. It should state the observed spat peak from collectors. It should report barnacle cover at that peak. Baggett and colleagues already recommend standard density and environmental metrics \cite{ref11}. Adding three timing fields costs little. Those fields make failure analysis possible.
+
+Several limitations bound this audit. The composite factors are invented and deliberately simple. Real fouling depends on species, temperature, turbidity and grazing. Larval supply varies between years and tides. Survival beyond ninety days is not modelled. Disease, hypoxia and storms can erase a well-timed cohort. The ledger is a decision scaffold, not a prediction machine.
+
+Those limitations do not weaken the central accounting point. Any local model must still multiply surface, cue, window and survival. Setting any factor near zero collapses recruitment. Ignoring a factor does not remove it from the estuary. It only removes it from the spreadsheet. Explicit assumptions are safer than invisible ones.
+
+Future field tests could estimate each factor directly. Small shell panels could be immersed at staggered weekly dates. Panels would be photographed for barnacle and silt cover. Spat counts would be taken through the settlement season. Survival would be followed for at least one year. Such an experiment would convert this audit into local parameters.
+
+A worked comparison clarifies the depreciation idea. Shell planted eight weeks early keeps 52 percent free surface. Shell planted two weeks early keeps 88 percent. Both receive the full larval window and full cue factor. Survival differs only slightly, at 0.32 against 0.35. The recruitment gap is therefore mostly a surface-age gap. Waiting underwater is not neutral storage.
+
+The opposite comparison isolates the missed-window effect. Shell planted at the peak keeps all surface free. It loses fifteen percent of larvae and twenty percent cue value. Its outcome is 95.2 recruits per square metre. Shell planted four weeks late keeps the same clean surface. It loses far more larvae and falls to 54.7 recruits. Cleanliness cannot compensate for absence during settlement.
+
+These two comparisons suggest a diagnostic protocol after poor recruitment. First, compare immersion dates with collector peaks. Second, photograph barnacle and silt cover at the peak. Third, compare fresh and conditioned test panels. Fourth, count spat again after ninety days. Each step assigns failure to a different factor. Remedies then target the factor that actually failed.
+
+Climate change makes fixed calendars still less reliable. Warming can advance spawning in some estuaries. Altered rainfall can shift salinity and larval retention. Barnacle phenology may shift at a different rate from oyster phenology. Historical planting dates may drift out of alignment. Annual collector monitoring becomes adaptation infrastructure, not research luxury.
+
+Shell recycling programmes should plan around that reality. Restaurants supply shell through the year. Curing and storage on land keep shell clean and biosecure. The biological clock starts at immersion, not collection. Land storage is therefore an advantage when managed well. Programmes should stockpile shell and release it on a biological trigger.
+
+Insurance value deserves explicit discussion with funders. A split planting looks less decisive than a single operation. It may require two vessel mobilisations and higher logistics cost. Those costs were excluded from the composite operation price. Including them would narrow the split advantage. The decision therefore needs local vessel costs beside biological insurance.
+
+Monitoring cost should be compared with shell cost. Weekly collectors are cheap beside barges and shell transport. A technician visit and photographic record cost little. Yet those observations protect the entire planting investment. Skipping monitoring to save a small sum is false economy. Phenology data are part of construction quality control.
+
+\section{Conclusion}
+The objective was to audit planting date as a restoration variable. The method separated fouling, conditioning, larval-window capture and early survival. The results show a clear optimum shortly before the spat peak. Very early shell is occupied before oysters arrive. Very late shell misses the larvae it was meant to receive.
+
+In the declared composite, two weeks early yields 123.2 recruits per square metre. Twelve weeks early yields 33.6, and eight weeks late yields 21.9. Cost per thousand recruits rises from about 146 to 536 or 822. Those ratios are the article's main quantitative contribution. They show that timing can outweigh shell quantity.
+
+Forecast uncertainty favours monitoring and, when needed, split planting. Split planting sacrifices some average performance for a protected minimum. Weekly spat collectors turn a guessed calendar into an observed trigger. Barnacle cover on test shell estimates how fast clean surface disappears. Together, those measurements make the planting week manageable.
+
+The conclusion is practical rather than merely theoretical. Treat returned oyster shell as perishable settlement space. Plant it close enough to the peak to stay clean. Plant it early enough to gain conditioning and catch the first pulse. Record the immersion date beside every tonne delivered. A reef begins not when shell is bought, but when larvae meet it.
+
+Three decision rules summarise the audit for practitioners. First, never treat early immersion as safe storage. Second, aim to complete planting shortly before the observed settlement rise. Third, split planting when peak timing is genuinely uncertain. Each rule follows directly from the ledger arithmetic. Each rule can be adapted with local collector data.
+
+The framework also improves accountability after construction. Dated shell sections, collector peaks and barnacle cover explain outcomes. Funders can distinguish bad luck from bad timing. Contractors can defend weather-driven split planting with data. Scientists can compare sites without hiding phenology differences. Better records convert one season of failure into calibration.
+
+Returned shell carries calcium, structure and opportunity in one material. Its opportunity expires quickly once it enters the water. Respecting that expiry date is the difference between disposal and restoration. The best planting week is the week larvae can still use the shell. Timing is therefore part of the habitat itself.
+
+Local calibration remains essential before operational use. Fouling rates, cue strength and survival differ between estuaries. Collector data can replace every composite factor within one season. The equations stay useful while their inputs become local. That is the intended path from audit to practice.
+
+The contribution extends beyond oysters to other substrate restoration. Coral fragments, seagrass units and artificial reefs also age underwater. Competitors and silt rarely wait for target species. Any planted surface has a biological expiry curve. Restoration calendars should model that curve explicitly.
+
+For oyster shell, the message is concise. Store shell clean on land while waiting. Watch collectors for the settlement rise. Plant shortly before the peak, or split under uncertainty. Record dates and cover so the next season improves. The calendar is a restoration tool equal to the barge.
+
+That closing rule also protects public money and volunteer effort. Shell collected, cured, transported and planted represents real work. A mistimed week can waste much of that work silently. A monitored trigger respects both the biology and the budget. Restoration success should be counted in living recruits, not only in shell delivered.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite planting-date ledger for a 1,000 square metre oyster reef. Potential settlement is 400 settlers per square metre before four stated multipliers. Values are teaching calculations, not measurements of any real bay, reef or restoration project. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.084\hsize\raggedright\arraybackslash}X>{\hsize=0.966\hsize\raggedright\arraybackslash}X>{\hsize=0.966\hsize\raggedright\arraybackslash}X>{\hsize=0.966\hsize\raggedright\arraybackslash}X>{\hsize=0.966\hsize\raggedright\arraybackslash}X>{\hsize=0.966\hsize\raggedright\arraybackslash}X>{\hsize=1.084\hsize\raggedright\arraybackslash}X}\toprule Planting offset (weeks) & Free surface & Cue factor & Window capture & 90-day survival & Recruits per m2 & Cost per 1,000 recruits \\ -12 & 0.28 & 1.00 & 1.00 & 0.30 & 33.6 & 535.7 \\ -8 & 0.52 & 1.00 & 1.00 & 0.32 & 66.6 & 270.4 \\ -4 & 0.76 & 1.00 & 1.00 & 0.35 & 106.4 & 169.2 \\ -2 & 0.88 & 1.00 & 1.00 & 0.35 & 123.2 & 146.1 \\ 0 & 1.00 & 0.80 & 0.85 & 0.35 & 95.2 & 189.1 \\ +4 & 1.00 & 0.80 & 0.45 & 0.38 & 54.7 & 329.0 \\ +8 & 1.00 & 0.80 & 0.18 & 0.38 & 21.9 & 822.4 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented composite forecast-error ledger. The actual spat peak arrives four weeks early, on forecast, or four weeks late. Split planting places half the shell six weeks before and half two weeks after the forecast peak. Values are teaching calculations, not field observations. Source: Declared invented composite calculations stated in the Approach section}\begin{tabularx}{\linewidth}{>{\hsize=1.041\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=1.006\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X}\toprule Strategy & Peak 4 weeks early & Peak on forecast & Peak 4 weeks late & Mean recruits per m2 & Worst case \\ Plant 8 weeks early & 106.4 & 66.6 & 33.6 & 68.9 & 33.6 \\ Plant 2 weeks early & 79.0 & 123.2 & 84.5 & 95.6 & 79.0 \\ Plant 2 weeks late & 36.5 & 79.0 & 123.2 & 79.6 & 36.5 \\ Split -6 and +2 weeks & 79.8 & 81.8 & 86.4 & 82.7 & 79.8 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Recruits per m2 = 400 x free surface x cue factor x window capture x 90-day survival\end{equation}
+\begin{equation}Free surface = 1 - 0.06 x weeks planted before the peak\end{equation}
+\begin{equation}Two weeks early: 400 x 0.88 x 1.00 x 1.00 x 0.35 = 123.2 recruits per m2\end{equation}
+\begin{equation}Twelve weeks early: 400 x 0.28 x 1.00 x 1.00 x 0.30 = 33.6 recruits per m2\end{equation}
+\begin{equation}Eight weeks late: 400 x 1.00 x 0.80 x 0.18 x 0.38 = 21.9 recruits per m2\end{equation}
+\begin{equation}Cost per 1,000 recruits = 18000 / recruits per m2; optimum: 18000 / 123.2 = 146.1\end{equation}
+\begin{equation}Split outcome = 0.5 x outcome at first offset + 0.5 x outcome at second offset\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real bay, reef or restoration project.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Beck, Michael W.; Brumbaugh, Robert D.; Airoldi, Laura; Carranza, Alvar; Coen, Loren D.; Crawford, Christine; Defeo, Omar; Edgar, Graham J.; Hancock, Boze; Kay, Matthew C.; Lenihan, Hunter S.; Luckenbach, Mark W.; Toropova, Caitlyn L.; Zhang, Guofan; Guo, Ximing (2011). Oyster reefs at risk and recommendations for conservation, restoration, and management. \textit{BioScience}. \url{https://doi.org/10.1525/bio.2011.61.2.5}
+\bibitem{ref2} Fitzsimons, James A.; Branigan, Simon; Gillies, Chris L.; Brumbaugh, Robert D.; Cheng, Jun; DeAngelis, Bryan M.; Geselbracht, Laura; Hancock, Boze; Jeffs, Andrew; McDonald, Tein; McLeod, Ian M.; Pogoda, Bernadette; Theuerkauf, Seth J.; Thomas, Marine; Westby, Stephanie; zu Ermgassen, Philine S. E. (2020). Restoring shellfish reefs: global guidelines for practitioners and scientists. \textit{Conservation Science and Practice}. \url{https://doi.org/10.1111/csp2.198}
+\bibitem{ref3} Jiang, Wei; Shi, Wen-Jun; Li, Nan-Nan; Fan, Run-Lai; Zhang, Wen-Kai; Quan, Wei-Min (2022). Oyster and barnacle recruitment dynamics on and near a natural reef in China: implications for oyster reef restoration. \textit{Frontiers in Marine Science}. \url{https://doi.org/10.3389/fmars.2022.905373}
+\bibitem{ref4} Kimmel, Shannon D.; Prevost, Hans J.; Knoell, Alexandria; Marcum, Pamela; Dix, Nicole (2024). Spatial and temporal variability in oyster settlement on intertidal reefs support site-specific assessments for restoration practices. \textit{Journal of Marine Science and Engineering}. \url{https://doi.org/10.3390/jmse12050766}
+\bibitem{ref5} Diggles, Ben K. (2017). Annual pattern of settlement of Sydney rock oyster (Saccostrea glomerata) spat in Pumicestone Passage, Moreton Bay. \textit{Proceedings of the Royal Society of Queensland}. \url{https://doi.org/10.5962/p.357815}
+\bibitem{ref6} Theuerkauf, Seth J.; Burke, Russell P.; Lipcius, Romuald N. (2015). Settlement, growth and survival of eastern oysters on alternative reef substrates. \textit{Journal of Shellfish Research}. \url{https://doi.org/10.2983/035.034.0205}
+\bibitem{ref7} Hanke, Marc H.; Bobby, Neha; Sanchez, Rachel (2021). Can relic shells be an effective settlement substrate for oyster reef restoration?. \textit{Restoration Ecology}. \url{https://doi.org/10.1111/rec.13371}
+\bibitem{ref8} Whitman, Elizabeth R.; Reidenbach, Matthew A. (2012). Benthic flow environments affect recruitment of Crassostrea virginica larvae to an intertidal oyster reef. \textit{Marine Ecology Progress Series}. \url{https://doi.org/10.3354/meps09882}
+\bibitem{ref9} Fuchs, Heidi L.; Reidenbach, Matthew A. (2013). Biophysical constraints on optimal patch lengths for settlement of a reef-building bivalve. \textit{PLOS ONE}. \url{https://doi.org/10.1371/journal.pone.0071506}
+\bibitem{ref10} Powers, Sean P.; Peterson, Charles H.; Grabowski, Jonathan H.; Lenihan, Hunter S. (2009). Success of constructed oyster reefs in no-harvest sanctuaries: implications for restoration. \textit{Marine Ecology Progress Series}. \url{https://doi.org/10.3354/meps08164}
+\bibitem{ref11} Baggett, Lesley P.; Powers, Sean P.; Brumbaugh, Robert D.; Coen, Loren D.; DeAngelis, Bryan M.; Greene, Jennifer K.; Hancock, Boze T.; Morlock, Summer M.; Allen, Brian L.; Breitburg, Denise L.; Bushek, David; Grabowski, Jonathan H.; Grizzle, Raymond E.; Grosholz, Edwin D.; LaPeyre, Megan K.; Luckenbach, Mark W.; McGraw, Kay A.; Piehler, Michael F.; Westby, Stephanie R.; zu Ermgassen, Philine S. E. (2015). Guidelines for evaluating performance of oyster habitat restoration. \textit{Restoration Ecology}. \url{https://doi.org/10.1111/rec.12262}
+\bibitem{ref12} Smith, Rachel S.; Castorani, Max C. N. (2023). Meta-analysis reveals drivers of restoration success for oysters and reef community. \textit{Ecological Applications}. \url{https://doi.org/10.1002/eap.2865}
+\bibitem{ref13} Tedford-Callahan, Kinsey N.; Smith, Rachel S.; Lusk, Bowdoin W.; Castorani, Max C. N. (2025). Hydrodynamics, elevation, and restoration history structure intertidal oyster recruitment. \textit{Landscape Ecology}. \url{https://doi.org/10.1007/s10980-025-02126-9}
+\end{thebibliography}
+\end{document}
