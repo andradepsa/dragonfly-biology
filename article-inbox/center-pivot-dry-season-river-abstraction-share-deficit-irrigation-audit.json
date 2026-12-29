@@ -1,0 +1,263 @@
+{
+  "abstract": "The objective of this article is to audit how much of a dry-season river one center pivot actually takes, and what deficit irrigation and higher application efficiency can and cannot repay. The method is a theoretical ledger for a declared invented composite farm: a 400-metre pivot, peak crop evapotranspiration of 6 millimetres per day, application efficiency of 80 percent, and four river flows from 2.0 to 0.25 cubic metres per second. Every input is stated, so each result can be recalculated by hand. The results show that one pivot pumping 52.4 litres per second takes 2.6 percent of the largest flow but 20.9 percent of the smallest, while five identical pivots would exceed the smallest flow entirely. Cutting seasonal evapotranspiration to 85 and 70 percent saves 56,549 and 113,097 cubic metres, with modelled yield losses of 12.8 and 25.5 percent. Raising efficiency from 80 to 90 percent cuts gross pumping by 11.1 percent yet cuts net river depletion by only about 3 percent once return flows shrink. The conclusion is that abstraction must be judged as a share of the river on the driest day, not as a seasonal volume or an efficiency label.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Biology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence tools assisted with drafting, arithmetic checking and formatting under the author's direction; the author reviewed and takes responsibility for the final text.",
+    "author_contributions": "The author conceived the audit, reviewed the literature, built the declared invented composite calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the declared invented composite values are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals, field sites or personal data were involved in this article; it is a theoretical literature audit, and its numerical scenarios are declared invented composites for teaching, not measurements of any real farm, pivot or river.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Biology",
+  "equations": [
+    "Pivot area = pi x 400^2 = 502655 m2 = 50.27 ha",
+    "Gross peak depth = crop evapotranspiration / application efficiency = 6 / 0.80 = 7.5 mm/day",
+    "Peak pumping rate = 3769.9 m3/day / 72000 s = 52.4 L/s over 20 pumping hours",
+    "Abstraction share (%) = 100 x pumping rate / river flow; smallest flow: 100 x 52.4 / 250 = 20.9%",
+    "Relative yield loss = Ky x relative evapotranspiration deficit = 0.85 x 0.15 = 0.128 at 85% supply",
+    "Seasonal gross volume = 0.750 m x 502655 m2 = 376991 m3; saving at 85% supply = 56549 m3",
+    "Net depletion = gross pumping - return flow; base case 3770 - 452 = 3318 m3/day, upgraded case 3351 - 134 = 3217 m3/day"
+  ],
+  "journal": "Dragonfly Journal of Biology",
+  "keywords": [
+    "center pivot irrigation",
+    "dry-season river flow",
+    "abstraction share",
+    "deficit irrigation",
+    "environmental flow",
+    "water productivity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:09:13Z",
+  "references": [
+    {
+      "authors": "Poff, N. LeRoy; Allan, J. David; Bain, Mark B.; Karr, James R.; Prestegaard, Karen L.; Richter, Brian D.; Sparks, Richard E.; Stromberg, Julie C.",
+      "database": "oxford academic",
+      "source": "BioScience",
+      "source_site": "academic.oup.com",
+      "title": "The natural flow regime: a paradigm for river conservation and restoration",
+      "url": "https://doi.org/10.2307/1313099",
+      "year": 1997
+    },
+    {
+      "authors": "Bunn, Stuart E.; Arthington, Angela H.",
+      "database": "springer",
+      "source": "Environmental Management",
+      "source_site": "link.springer.com",
+      "title": "Basic principles and ecological consequences of altered flow regimes for aquatic biodiversity",
+      "url": "https://doi.org/10.1007/s00267-002-2737-0",
+      "year": 2002
+    },
+    {
+      "authors": "Allen, Richard G.; Pereira, Luis S.; Raes, Dirk; Smith, Martin",
+      "database": "fao",
+      "source": "FAO Irrigation and Drainage Paper 56",
+      "source_site": "fao.org",
+      "title": "Crop evapotranspiration: guidelines for computing crop water requirements",
+      "url": "https://www.fao.org/4/x0490e/x0490e00.htm",
+      "year": 1998
+    },
+    {
+      "authors": "Steduto, Pasquale; Hsiao, Theodore C.; Fereres, Elias; Raes, Dirk",
+      "database": "fao",
+      "source": "FAO Irrigation and Drainage Paper 66",
+      "source_site": "fao.org",
+      "title": "Crop yield response to water",
+      "url": "https://www.fao.org/4/i2800e/i2800e00.pdf",
+      "year": 2012
+    },
+    {
+      "authors": "Fereres, Elias; Soriano, Maria Auxiliadora",
+      "database": "pubmed",
+      "source": "Journal of Experimental Botany",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Deficit irrigation for reducing agricultural water use",
+      "url": "https://doi.org/10.1093/jxb/erl165",
+      "year": 2007
+    },
+    {
+      "authors": "Geerts, Sam; Raes, Dirk",
+      "database": "elsevier",
+      "source": "Agricultural Water Management",
+      "source_site": "sciencedirect.com",
+      "title": "Deficit irrigation as an on-farm strategy to maximize crop water productivity in dry areas",
+      "url": "https://doi.org/10.1016/j.agwat.2009.04.009",
+      "year": 2009
+    },
+    {
+      "authors": "Rajan, N.; Maas, S.; Kellison, R.; Dollar, M.; Cui, S.; Sharma, S.; Attia, A.",
+      "database": "wiley",
+      "source": "Irrigation and Drainage",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Emitter uniformity and application efficiency for centre-pivot irrigation systems",
+      "url": "https://doi.org/10.1002/ird.1878",
+      "year": 2015
+    },
+    {
+      "authors": "Handa, Divya; Masasi, Blessing; Frazier, Scott; Taghvaeian, Saleh; Warren, Jason; Moriasi, Daniel N.",
+      "database": "asabe",
+      "source": "Applied Engineering in Agriculture",
+      "source_site": "elibrary.asabe.org",
+      "title": "Evaluating uniformity of center pivot irrigation systems in western Oklahoma",
+      "url": "https://doi.org/10.13031/aea.14626",
+      "year": 2022
+    },
+    {
+      "authors": "Grafton, R. Q.; Williams, J.; Perry, C. J.; Molle, F.; Ringler, C.; Steduto, P.; Udall, B.; Wheeler, S. A.; Wang, Y.; Garrick, D.; Allen, R. G.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "science.org",
+      "title": "The paradox of irrigation efficiency",
+      "url": "https://doi.org/10.1126/science.aat9314",
+      "year": 2018
+    },
+    {
+      "authors": "Perry, C. J.",
+      "database": "wiley",
+      "source": "Irrigation and Drainage",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Efficient irrigation; inefficient communication; flawed recommendations",
+      "url": "https://doi.org/10.1002/ird.323",
+      "year": 2007
+    },
+    {
+      "authors": "Silva, Eduardo Paulino da; Minoti, Ricardo Tezini; Alves, Conceicao de Maria Albuquerque; Volken, Nicole John; Figueroa, Fernan Enrique Vergara",
+      "database": "scielo",
+      "source": "Revista Brasileira de Recursos Hidricos",
+      "source_site": "scielo.br",
+      "title": "Evaluation of collective water rights allocation scenarios using the WEAP simulation model in a region of water use conflicts: the case of Formoso River Basin - Tocantins state/Brazil",
+      "url": "https://doi.org/10.1590/2318-0331.292420230092",
+      "year": 2024
+    },
+    {
+      "authors": "Salinas-Rodriguez, Sergio A.; van de Giesen, Nick C.; McClain, Michael E.",
+      "database": "mdpi",
+      "source": "Water",
+      "source_site": "mdpi.com",
+      "title": "Inter-annual and seasonal variability of flows: delivering climate-smart environmental flow reference values",
+      "url": "https://doi.org/10.3390/w14091489",
+      "year": 2022
+    },
+    {
+      "authors": "Hadji, Mohammed Salah; Guerrah, Ayoub; Atia, Abdelmalek",
+      "database": "scielo",
+      "source": "Engenharia Agricola",
+      "source_site": "scielo.br",
+      "title": "Irrigation uniformity optimisation of a mini-centre pivot system",
+      "url": "https://doi.org/10.1590/1809-4430-Eng.Agric.v41n5p526-535/2021",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A center pivot is easy to admire from the road. A long steel arm turns slowly over a green circle. The crop looks uniform, the machine looks precise, and the water arrives as a fine, even rain. From that viewpoint, the pivot seems to answer its own question. It uses modern sprinklers, it covers the field evenly, and it wastes little. The neighbouring river tells a different story. In the dry season the river shrinks, its riffles shallow, and its pools separate. The same pump that looked modest in the wet season can then take a large share of everything flowing past. This article audits that share. It asks how much river one pivot takes, how the answer changes as flow falls, and which remedies truly reduce the taking.\n\nThe ecological stakes begin with timing. Poff and colleagues argued that river life is sustained by the whole natural flow regime, not by a single minimum number [1]. Magnitude, frequency, duration, timing and rate of change all shape habitat and life histories [1]. A dry-season abstraction strikes exactly when magnitude is already lowest. It also changes duration, because pumping can extend the number of days spent below a critical depth. Bunn and Arthington added four principles linking altered flows to aquatic biodiversity [2]. Flow determines physical habitat, species evolved with natural flow patterns, connectivity must be maintained, and altered regimes favour invaders [2]. A ledger that reports only seasonal volume hides all four mechanisms. The same volume taken in a wet month and in the driest week is not the same ecological act.\n\nThe farm side of the ledger is equally concrete. A crop transpires according to weather, canopy and growth stage. Allen and colleagues standardised how crop evapotranspiration is estimated from reference evapotranspiration and a crop coefficient [3]. That estimate converts a green circle into a daily depth of water. Depth multiplied by area becomes volume, and volume divided by pumping hours becomes a flow. Only then can the farm and the river be compared in the same units. Many public arguments never perform that conversion. One side speaks of millimetres per day and hectares. The other side speaks of cubic metres per second. Each side can sound reasonable while describing the same pump. The contribution of this article is to force both descriptions into one auditable account.\n\nA second confusion concerns deficit irrigation. Giving a crop less than full evapotranspiration does not reduce yield in simple proportion. Steduto and colleagues summarised the yield response factor that links relative yield loss to relative evapotranspiration deficit [4]. Fereres and Soriano reviewed deficit irrigation as a tool for reducing agricultural water use [5]. Geerts and Raes framed it as an on-farm strategy that stabilises yield while raising water productivity in dry areas [6]. These ideas matter for the river only if the saved water stays in the river. A farmer may instead irrigate more hectares with the same pump. The ledger therefore separates three quantities that are often merged: gross pumping, crop consumption, and net depletion after return flows.\n\nA third confusion concerns machine performance. Rajan and colleagues measured emitter uniformity and application efficiency across centre-pivot systems in the Texas High Plains [7]. Their ranges show that spray height and device choice change how much emitted water reaches and stays in the root zone [7]. Handa and colleagues audited center pivots in western Oklahoma and found wide variation in uniformity and conveyance efficiency [8]. About one third of tested systems performed below acceptable uniformity in that audit [8]. A catalogue efficiency is therefore not a field guarantee. Grafton and colleagues named the deeper problem the paradox of irrigation efficiency [9]. Higher field efficiency rarely reduces consumption at basin scale, because former losses often returned to rivers or aquifers [9]. Perry had earlier warned that loose efficiency language produces flawed recommendations [10]. This article applies that warning to one pivot and one river, with numbers small enough to check.\n\nBrazilian dry-season conflict gives the audit a realistic setting. Silva and colleagues modelled collective water rights in the Formoso River basin in Tocantins [11]. There, irrigation pumping during the dry period generated conflict severe enough for negotiated allocation rules and pump rotation [11]. Their scenarios preserved minimum environmental flows derived from seasonal and monthly flow statistics [11]. Salinas-Rodriguez and colleagues likewise stressed that environmental flow reference values must reflect inter-annual and seasonal variability [12]. A fixed annual permit volume cannot capture that variability. Hadji and colleagues, working on mini-centre pivots, showed that nozzle configuration can be optimised to raise uniformity substantially [13]. Better nozzles help the field, but they do not by themselves cap the river share.\n\nThe problem can now be stated precisely. A pivot licence, a pump rating and an efficiency percentage do not reveal the ecological pressure on the driest day. The missing quantity is abstraction share: pumping rate divided by river flow at the same moment. A second missing quantity is net depletion, after delayed return flows are credited honestly. A third is the yield price of leaving more water in the channel. The novel approach here is a small, declared invented composite ledger that computes all three together. It is a new approach only in the modest sense of an audit arrangement, not a claim of field discovery. Its value is that every assumption is visible and every division can be repeated. Readers can replace any input with local data and rerun the same steps.\n\nThree questions organise the analysis. First, at what river flow does one ordinary pivot stop being a minor user? Second, how much water do deficit strategies save, and what yield do they surrender under a stated response factor? Third, how much of an efficiency upgrade survives as reduced river depletion once return flows fall? The answers are unfashionable but useful. Timing beats totals, cumulative pumps beat single-pump innocence, and efficiency without a cap can disappoint the river. None of this condemns irrigation itself. Crops need water, and pivots can apply it well. The audit instead insists that a green circle be judged beside the shrinking channel that feeds it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "River ecology starts from pattern rather than from a single threshold. The natural flow regime paradigm treats high flows, low flows and the transitions between them as one connected signal [1]. Floods scour channels, move sediment and reconnect floodplains. Recessions expose banks and concentrate fish in pools. Low flows set the minimum habitat through which populations must persist until rain returns. Removing water during that bottleneck is therefore different from removing the same volume during a flood. The bottleneck is where depth, temperature, dissolved oxygen and connectivity are already closest to their limits. An abstraction share computed at mean annual flow averages away the bottleneck. An abstraction share computed at dry-season flow puts the bottleneck at the centre of the decision.\n\nBunn and Arthington translated that paradigm into mechanisms a manager can inspect [2]. Their first principle is that flow determines physical habitat, which in turn determines biotic composition [2]. A small depth reduction can disconnect a riffle, warm a pool or strand invertebrates on exposed gravel. Their second principle is that life histories evolved in response to natural flow timing [2]. Spawning, migration and emergence cues can fail when the seasonal pattern is flattened or shifted. Their third principle concerns longitudinal and lateral connectivity [2]. A river is a corridor, and a dewatered reach can block movement as surely as a fence. Their fourth principle warns that altered regimes facilitate exotic species [2]. Native specialists lose the conditions they evolved with, while tolerant invaders gain ground. Each mechanism is sensitive to when pumping occurs, not only to how much is pumped in a year.\n\nCrop water demand follows a different but equally disciplined logic. Reference evapotranspiration describes atmospheric demand over a standard grass surface [3]. A crop coefficient adjusts that demand for canopy, height and growth stage [3]. Their product estimates crop evapotranspiration under standard, well-watered conditions. Peak demand matters for pump sizing, while seasonal demand matters for volume accounting. Confusing those two demands produces bad permits. A pump must meet the peak day, so its instantaneous rate is set by the hottest, driest week. That week often coincides with the lowest river flow. The coincidence is not accidental; both are driven by the same dry weather. Any audit that compares seasonal volume with annual flow therefore misses the moment of maximum conflict.\n\nYield response adds a biological curve to the engineering ledger. The FAO yield response factor, Ky, relates relative yield reduction to relative evapotranspiration deficit [4]. A Ky below one means yield falls less than proportionally when evapotranspiration is reduced. A Ky above one means the crop is very sensitive and yield falls faster than water use. Soybean carries a seasonal Ky of about 0.85 in the FAO table summarised by Steduto and colleagues [4]. That single number lets the ledger price deficit irrigation in tonnes rather than in slogans. It is a simplification, because sensitivity varies by growth stage. Stress at flowering usually costs more than stress during late maturation. The simplification is declared here and used consistently, so its effect can be traced.\n\nDeficit irrigation research explains why a deliberate shortfall can be rational. Fereres and Soriano argued that scarce supplies shift the goal from production per unit area toward production per unit water consumed [5]. They concluded that supply under deficit irrigation should usually remain relatively high, permitting roughly 60 to 100 percent of full evapotranspiration [5]. Geerts and Raes added that limiting applications to drought-sensitive stages can maximise water productivity and stabilise rather than maximise yields [6]. The distinction between stabilising and maximising matters for river negotiations. A farmer asked to pump less during a critical fortnight is not being asked to abandon the crop. The question is which growth stage can bear the shortfall at the lowest yield price. Timing the deficit can be worth as much as sizing it.\n\nMachine performance determines how much extra water must be pumped to deliver the crop requirement. Application efficiency is the share of emitted water that reaches and remains in the root zone [7]. Rajan and colleagues found efficiencies around 60 to 70 percent for mid-elevation spray, 70 to 80 percent for low-elevation spray, and above 90 percent for low-energy precision application [7]. Wind drift, evaporation in the air and deep percolation explain much of the gap. Uniformity is a separate property: it describes how evenly depth is spread across the circle. Handa and colleagues reported average uniformity near the borderline of acceptability, with wide variation among systems [8]. Poor uniformity forces a cruel choice. Either the driest quarter is stressed, or the whole field is overwatered so the driest quarter receives enough. Both choices appear in the river ledger, one as yield loss and the other as extra pumping.\n\nThe efficiency paradox warns against reading field savings as river savings. Grafton and colleagues showed that increased irrigation efficiency rarely delivers the presumed public benefit of more water for other users [9]. The reason is accounting, not bad faith. Water called lost at field scale often returned to a drain, a river or an aquifer and was reused downstream. Capturing that loss on the farm can therefore reduce return flows by nearly as much as it reduces pumping. Consumption, mainly crop transpiration, is what truly leaves the basin. Perry made the complementary point about language: efficiency without a stated scale and denominator misleads policy [10]. A percentage must say efficient at what, where, and compared with which alternative. The ledger below therefore tracks gross pumping, consumptive use and net depletion as three separate lines.\n\nAllocation rules try to convert these principles into enforceable limits. In the Formoso basin, Silva and colleagues evaluated collective grants with pump rotation rules and minimum environmental flows [11]. Their flexible limit used seasonal Q90 statistics and their conservative limit used monthly Q95 statistics [11]. Rotation spreads scarcity across users and across days instead of letting the largest pump take first. Salinas-Rodriguez and colleagues argued that environmental flow values should be climate-smart, reflecting wet, average, dry and very dry conditions [12]. That argument supports a flow-dependent cap rather than a fixed pumping right. When the river falls, the allowable share or rate falls with it. Hadji and colleagues contribute the machine-level complement: nozzle selection along the lateral can be optimised to improve uniformity [13]. Better uniformity reduces the overwatering needed to protect the driest quarter. It does not, however, decide how many pivots a river can support.\n\nThese strands define the audit criteria used later. A defensible pivot account must state peak demand, gross pumping rate, river flow at the same time, and abstraction share. It must state how many similar pumps share the reach. It must separate consumption from return flow, with the return split declared. It must price deficit options with an explicit yield response factor. Finally, it must test efficiency upgrades at net depletion level, not only at the pump meter. A claim that fails any criterion is incomplete, however modern the machine looks."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical ledger, not a field study. No farm was visited, no river was gauged, and no crop was weighed. The composite farm and river are declared invented from the start. Their purpose is transparent arithmetic that readers can rerun with local data. The protocol has five steps, each with stated selection criteria. Step one selects the pivot geometry and computes its area. Step two converts peak crop demand into a pumping rate. Step three divides that rate by four dry-season river flows. Step four prices deficit irrigation over a full season. Step five tests an efficiency upgrade after return flows are credited. The analysis keeps gross pumping, consumption and net depletion separate throughout.\n\nThe sample is deliberately small: one pivot, one crop and one river reach. Smallness is a feature, because cumulative effects can then be added by simple multiplication. The pivot radius is 400 metres, a common large-machine scale chosen for round arithmetic. Its area is pi multiplied by 400 squared, which gives 502,655 square metres, or 50.27 hectares. The crop is soybean, selected because its seasonal yield response factor is published and below one [4]. Peak crop evapotranspiration is set at 6 millimetres per day. That value represents a hot dry-season day at full canopy, estimated in the spirit of the FAO procedure [3]. Seasonal maximum evapotranspiration is set at 600 millimetres. Rainfall during the irrigation season is set to zero, so irrigation alone meets demand. Soil water storage is assumed equal at the start and end of the season. Those criteria remove weather noise and expose the pump-river relationship directly.\n\nApplication efficiency in the base case is 80 percent. That sits at the top of the low-elevation spray range reported by Rajan and colleagues [7]. It is neither a broken machine nor a best-case precision system. Gross depth on the peak day is therefore 6 divided by 0.80, which equals 7.5 millimetres. Multiplied by the pivot area, gross volume is 3,770 cubic metres per day. Pumping is assumed to run 20 hours per day, leaving four hours for stops and maintenance. The pumping rate is 3,770 cubic metres divided by 72,000 seconds, or 52.4 litres per second. That single rate is the numerator in every abstraction-share calculation. Readers with a different pump can substitute their metered rate at this step.\n\nThe river sample contains four invented dry-season flows: 2.0, 1.0, 0.5 and 0.25 cubic metres per second. They span an eightfold range, from a modest river to a stressed stream. The selection criterion is contrast, not representativeness of any named basin. Abstraction share is pumping rate divided by river flow, expressed as a percentage. The same division is repeated for five identical pivots on one reach. Five is not a prediction; it is a cumulative stress test. A simple audit cap is also applied: total abstraction should not exceed 10 percent of instantaneous flow. That cap is an invented teaching criterion, not a legal standard. Its role is to show how a flow-dependent rule would bite as the river falls. Real environmental flow rules should follow the variability logic of Salinas-Rodriguez and colleagues [12] and local ecological study.\n\nDeficit strategies are defined by seasonal evapotranspiration ratios of 100, 85 and 70 percent. The 85 percent case sits inside the relatively high supply range recommended by Fereres and Soriano [5]. The 70 percent case tests a deeper cut that Geerts and Raes would reserve for tolerant stages [6]. Gross seasonal depth at full irrigation is 600 divided by 0.80, or 750 millimetres. Seasonal gross volume is therefore 376,991 cubic metres for the whole pivot. Deficit volumes scale in proportion, because efficiency is held constant in this step. Yield is modelled with Ky equal to 0.85 for soybean [4]. Relative yield loss equals Ky multiplied by the relative evapotranspiration deficit. Maximum yield is set at 3.6 tonnes per hectare, a declared invented composite value. Water productivity is total grain mass divided by gross pumped volume.\n\nThe efficiency test raises application efficiency from 80 to 90 percent. Ninety percent approaches the precision-application performance reported by Rajan and colleagues [7]. Crop consumption stays at 6 millimetres on the peak day, so gross depth falls to 6.67 millimetres. Gross volume falls to 3,351 cubic metres per day and pumping rate to 46.5 litres per second. The crucial data are the declared return-flow splits. In the base case, 12 percent of gross pumping returns to the river or aquifer, while 8 percent evaporates or drifts away. In the upgraded case, only 4 percent returns and 6 percent is lost to air. Those splits are invented, but they encode the mechanism described by Grafton and colleagues [9]. Net depletion equals gross pumping minus return flow. Comparing net depletion, rather than gross pumping, is the analysis criterion for river benefit.\n\nUniformity receives a short separate procedure. Handa and colleagues found low-quarter distribution uniformity averaging about 71 percent in one reported summary of Oklahoma audits [8]. The ledger uses that value illustratively, not as a universal constant. If the driest quarter receives 71 percent of the mean depth, then giving it 6 millimetres requires a mean of 8.45 millimetres. The extra depth is the hidden pumping cost of uneven application. Hadji and colleagues showed that nozzle optimisation can improve uniformity by more than 19 percent in their mini-pivot tests [13]. The ledger therefore treats uniformity repair as a rival to deficit irrigation. Both can save pumping, but they distribute the cost differently.\n\nSeveral exclusions bound the protocol. Energy use, labour, crop price and pump capital cost are not modelled. Groundwater interaction is represented only through the return-flow split. Water quality, sediment and temperature effects are discussed qualitatively, not computed. The yield model ignores growth-stage timing, pests and nutrient limits. Those exclusions are acceptable because the audit question is narrow: how large is the river share, and which lever reduces net depletion? Every number needed to answer that question is stated in this section. The tables repeat the results so the arithmetic can be checked without trusting the prose."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that one pivot is small only while the river is generous. At a flow of 2.0 cubic metres per second, pumping 52.4 litres per second takes 2.6 percent of the river. At 1.0 cubic metre per second, the share doubles to 5.2 percent. At 0.5, it reaches 10.5 percent, already above the illustrative 10 percent cap. At 0.25, one pivot takes 20.9 percent, more than one fifth of everything flowing past. Nothing about the machine changed across those four rows. The crop, the nozzles and the pump are identical. Only the river shrank. That is the central audit lesson: abstraction share is a relationship, not a property of the pump. A permit written against average flow certifies the first row and ignores the last.\n\nThe ecological meaning of the last row deserves emphasis. Removing one fifth of a low flow lowers depth across riffles and pool margins. Bunn and Arthington's habitat principle predicts that biotic composition will track that physical change [2]. Connectivity can fail at shallow crossings long before the channel looks dry. Fish concentrated in remaining pools face warmer water and closer contact with predators and competitors. The natural flow regime view adds that duration matters as much as the daily percentage [1]. Pumping through a three-week dry spell extends the bottleneck that populations must survive. A single day at 20.9 percent is a warning. Twenty consecutive days at that share is a selection event.\n\nCumulative pumping turns warning into impossibility. Five identical pivots pump 262 litres per second together. Against a flow of 2.0 cubic metres per second they take 13.1 percent. Against 1.0 they take 26.2 percent, and against 0.5 they take 52.4 percent. Against 0.25 they would require 104.7 percent of the river, which cannot be supplied. The arithmetic exposes a common licensing failure. Each application is judged alone, as if the applicant were the only user on the reach. Each verdict sounds reasonable, yet the sum of reasonable verdicts exceeds the river. Silva and colleagues faced exactly this collective structure in the Formoso basin, where negotiated allocation and pump rotation replaced individual first-come pumping [11]. Rotation does not create water, but it prevents simultaneity from taking the whole flow at once.\n\nThe illustrative 10 percent cap shows how a flow-dependent rule would operate. At 2.0 cubic metres per second, the cap allows 200 litres per second, nearly four pivots of this size. At 1.0, it allows 100 litres per second, not quite two pivots. At 0.5, it allows 50 litres per second, slightly less than one pivot at full peak demand. At 0.25, it allows 25 litres per second, about half of one pivot. The farmer in the last case must halve pumping hours, accept deficit, draw on storage filled earlier, or stop. Those are hard choices, but the cap makes them explicit before the river is empty. Salinas-Rodriguez and colleagues support such variability-aware reference values over fixed annual numbers [12]. The exact percentage must come from local ecology and law. The audit contribution is the form of the rule: allowable pumping scales with the river that actually exists today.\n\nDeficit irrigation offers the farmer a priced way to comply. Full irrigation pumps 376,991 cubic metres over the season and yields 181.0 tonnes in the composite. Supplying 85 percent of maximum evapotranspiration saves 56,549 cubic metres. With Ky at 0.85, relative yield loss is 0.85 multiplied by 0.15, or 12.8 percent [4]. Yield falls to 3.14 tonnes per hectare and total production to 157.9 tonnes. Supplying 70 percent saves 113,097 cubic metres. Yield loss becomes 0.85 multiplied by 0.30, or 25.5 percent. Production falls to 134.8 tonnes. The trade is real: roughly 4,400 cubic metres saved per tonne surrendered in the first step. Whether that trade is acceptable depends on grain price, water charges and the penalty for breaking a flow cap. The ledger cannot choose for the farmer, but it prevents the choice from being described as free.\n\nWater productivity tells the complementary story. At full irrigation, production per gross cubic metre is 0.480 kilograms. At 85 percent supply it rises to 0.493 kilograms, and at 70 percent to 0.511 kilograms. Because Ky is below one, yield falls slower than water use, so each remaining cubic metre works harder. Fereres and Soriano predicted exactly this shift in objective under scarcity [5]. Geerts and Raes added that protecting drought-sensitive stages improves the exchange further [6]. A stage-aware deficit could therefore beat the uniform deficit modelled here. Cutting water during late maturation may cost almost nothing. Cutting the same depth at flowering may cost far more than the seasonal Ky suggests. The composite uses one Ky for transparency, and readers should treat stage timing as the first refinement.\n\nThe efficiency upgrade delivers the most surprising result. Raising application efficiency from 80 to 90 percent cuts gross pumping from 3,770 to 3,351 cubic metres per day. That is a saving of 419 cubic metres, or 11.1 percent, at the pump meter. A brochure would stop there and claim an 11 percent river saving. The net depletion account disagrees. In the base case, return flow is 452 cubic metres per day, so net depletion is 3,318 cubic metres. In the upgraded case, return flow shrinks to 134 cubic metres, so net depletion is 3,217 cubic metres. The river gains only 101 cubic metres per day, about 3.0 percent. Three quarters of the apparent saving was water that used to come back. This is the paradox of irrigation efficiency in miniature [9]. Perry's warning about denominators is visible in the two percentages: 11.1 percent of gross pumping, but 3.0 percent of net depletion [10].\n\nThat result does not make efficiency upgrades useless. Lower gross pumping reduces energy bills, pump wear and instantaneous abstraction share. The upgraded pump rate of 46.5 litres per second takes 18.6 percent of the smallest river instead of 20.9 percent. During a critical day, that difference may keep a riffle connected. Efficiency also reduces deep percolation of fertiliser and the waterlogging of low spots. The error lies only in selling the upgrade as a substitute for a cap. Without a cap, saved pumping capacity invites more hectares or a thirstier crop. Grafton and colleagues documented that behavioural rebound across several basins [9]. A cap on net depletion, combined with efficiency support, captures both benefits. A subsidy for hardware alone may finance expansion.\n\nUniformity repair may be the cheapest lever of all. If low-quarter uniformity is 71 percent, delivering 6 millimetres to the driest quarter requires a mean depth of 8.45 millimetres [8]. That mean is 40.8 percent above the crop requirement. Much of the field then receives excess water that percolates below roots. Repairing nozzles, pressure regulators and worn sprinklers attacks that excess directly. Hadji and colleagues improved uniformity by more than 19 percent through nozzle configuration optimisation in mini-pivot systems [13]. Rajan and colleagues likewise showed that device choice shifts application efficiency by tens of percentage points [7]. An audit that measures catch-can uniformity before discussing new licences would find savings hidden inside existing machines. Those savings still need a cap to reach the river, for the reasons already given.\n\nStorage and timing offer another partial remedy. Pumping at night does not reduce volume, but it can reduce evaporative loss and peak-hour conflict with other users. A farm pond filled during higher flows can carry a pivot through the driest fortnight. The pond itself evaporates and occupies land, so its ledger must include those costs. Rotation among neighbours, as modelled for the Formoso basin, spreads the same total across days [11]. Each option changes when depletion occurs rather than how much water the crop consumes. Timing remedies protect the bottleneck; deficit and area limits reduce consumption itself. A serious dry-season plan usually needs both kinds. It should also state trigger flows in advance, so curtailment is a rule and not an argument beside a dry channel.\n\nSeveral limitations qualify these findings. The composite river has no tributaries, groundwater inflow or upstream releases. Real reaches gain and lose water along their length, so share varies by location. The return-flow splits are invented and could be larger on sandy soils or smaller where drainage flows to a saline sink. Yield response is compressed into one Ky value, ignoring stage sensitivity and price. The 10 percent cap is illustrative, not an ecological standard. Some rivers may tolerate more abstraction at some seasons; others may need far stricter protection. None of these limits overturns the method. Each one names a local measurement that would improve the ledger. That is the proper fate of a teaching composite: to be replaced, input by input, with gauged flow, metered pumping and measured uniformity.\n\nThe policy implication is compact. Licence the share, not just the machine. Meter the pump, gauge the river, and publish both numbers during the dry season. Judge efficiency claims at net depletion level. Price deficit options before the crisis, while stage-aware choices still exist. Count neighbouring pivots in every new application. A green circle is a legitimate achievement, but it is not self-justifying. Its legitimacy depends on the fraction of a shrinking river that remains for the life downstream.\n\nA worked negotiation shows how the pieces combine. Suppose the river falls to 0.5 cubic metres per second and the cap is 10 percent. Allowable abstraction is 50 litres per second, just below one pivot at full peak demand. The farmer can meet the cap by trimming pumping hours from twenty to about nineteen, a small deficit at a tolerant stage. Suppose instead that three neighbours pump the same reach. Their combined rate is 157 litres per second, or 31.4 percent of that flow. Rotation can ensure only one pumps at a time, bringing the instantaneous share back near 10.5 percent. Each farm then receives roughly one third of the hours, so deficit planning becomes unavoidable. Storage filled during a wetter month can cover part of the gap. The remaining gap must be met by lower consumption, not by clever scheduling. This sequence matters because it orders the remedies honestly. First measure the share, then rotate, then store, then deficit-irrigate, and only then discuss new area. Reversing that order, by expanding area before measuring share, manufactures the next conflict. The Formoso experience suggests that collective rules work best when agreed before the driest month arrives [11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "One center pivot pumping 52.4 litres per second takes 2.6 percent of a river flowing at 2.0 cubic metres per second. The same pivot takes 20.9 percent when flow falls to 0.25. Five such pivots would exceed that smallest flow entirely. Abstraction share, computed at dry-season flow, is therefore the honest headline number. Seasonal volume and machine efficiency, reported alone, conceal the bottleneck where river life is most exposed [1][2].\n\nDeficit irrigation gives a priced escape from that bottleneck. Supplying 85 percent of maximum evapotranspiration saves 56,549 cubic metres in the composite season. The modelled yield cost is 12.8 percent, using a soybean response factor of 0.85 [4]. Supplying 70 percent saves 113,097 cubic metres at a 25.5 percent yield cost. Water productivity rises in both cases, as deficit irrigation theory predicts [5][6]. Stage-aware timing should improve the exchange further.\n\nEfficiency upgrades help the farm more than the river. Raising application efficiency from 80 to 90 percent cuts gross pumping by 11.1 percent. Net depletion falls by only about 3.0 percent, because return flows shrink with the losses. That gap is the efficiency paradox expressed in one pivot [9][10]. Uniformity repair, rotation and storage can soften timing conflicts [8][11][13]. None replaces a flow-dependent cap on total abstraction.\n\nThe conclusion is a rule of accounting before it is a rule of law. State peak demand, pumping rate, river flow and share together. Separate gross pumping, consumption and net depletion. Count every pump on the reach. Then let farmers, downstream users and river life negotiate over numbers that all sides can check. A pivot judged that way can remain what it should be: a productive machine that knows how much river it borrows, and leaves enough flowing past.\n\nFor teaching, the composite also carries a simple classroom exercise. Students can measure a garden sprinkler rate with a bucket and a stopwatch. They can then divide that rate by a local stream flow estimated from width, depth and float speed. The resulting share makes the pivot arithmetic tangible at household scale. Replacing each invented input with a measured one turns the audit from a story into a method. That transferability is the final contribution claimed here. The numbers belong to an invented farm, but the divisions belong to any river where a pump and a dry season meet.\n\nA final check protects against misreading the composite as a verdict on any real basin. The invented river has four flows, one crop and identical machines. Real basins have tributaries, reservoirs, groundwater exchange, varied soils and unequal farms. Those features change every input, yet they do not change the questions. How large is the pumping rate beside today's flow? How many pumps share the reach? What part of the pumped water returns, and when? What yield price buys a smaller share during the bottleneck? Which efficiency claim survives net depletion accounting? A basin authority that publishes those five answers each dry season gives farmers predictability and gives downstream life a defended remainder. Predictability itself has value, because deficit timing, storage filling and rotation rosters must be planned before crops are stressed. Surprise curtailment after planting is the costliest outcome for everyone. Early, flow-dependent rules convert a conflict over a shrinking river into a schedule that can be priced, insured and obeyed. That conversion, more than any single percentage, is what the audit recommends."
+    }
+  ],
+  "slug": "center-pivot-dry-season-river-abstraction-share-deficit-irrigation-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite abstraction-share ledger for one 400-metre center pivot pumping 52.4 litres per second at peak demand, and for five identical pivots on one reach, against four dry-season river flows. The ten-percent cap is an illustrative teaching criterion, not a legal standard. Values are teaching calculations, not measurements of any real farm or river.",
+      "rows": [
+        [
+          "River flow (m3/s)",
+          "One pivot share (%)",
+          "Five pivots share (%)",
+          "Flow remaining after five (%)",
+          "Cap allowance (L/s)"
+        ],
+        [
+          "2.00",
+          "2.6",
+          "13.1",
+          "86.9",
+          "200"
+        ],
+        [
+          "1.00",
+          "5.2",
+          "26.2",
+          "73.8",
+          "100"
+        ],
+        [
+          "0.50",
+          "10.5",
+          "52.4",
+          "47.6",
+          "50"
+        ],
+        [
+          "0.25",
+          "20.9",
+          "over 100",
+          "not possible",
+          "25"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    },
+    {
+      "caption": "Declared invented composite deficit-irrigation ledger for a 50.27-hectare soybean pivot, seasonal maximum evapotranspiration 600 millimetres, application efficiency 80 percent, yield response factor 0.85 and maximum yield 3.6 tonnes per hectare. Values are teaching calculations, not field observations.",
+      "rows": [
+        [
+          "Evapotranspiration supplied (%)",
+          "Gross volume (m3)",
+          "Water saved (m3)",
+          "Yield (t/ha)",
+          "Total yield (t)",
+          "Water productivity (kg/m3)"
+        ],
+        [
+          "100",
+          "376991",
+          "0",
+          "3.60",
+          "181.0",
+          "0.480"
+        ],
+        [
+          "85",
+          "320442",
+          "56549",
+          "3.14",
+          "157.9",
+          "0.493"
+        ],
+        [
+          "70",
+          "263894",
+          "113097",
+          "2.68",
+          "134.8",
+          "0.511"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in the Approach section"
+    }
+  ],
+  "title": "One Pivot, How Much River? Dry-Season Abstraction Share, Deficit Irrigation and the Efficiency Ledger"
+}
