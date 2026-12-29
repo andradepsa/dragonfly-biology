@@ -1,136 +1,132 @@
 {
   "approved": [
     {
-      "slug": "cavefish-external-eye-diameter-lens-histology-staging-disagreement-audit",
-      "title": "When the Outside of the Eye Lies: External Diameter versus Lens Histology in Cavefish Eye Regression Staging",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T12:51:50Z",
-      "published_long": "29 December 2026, 12:51 UTC (GMT)",
-      "abstract": "The objective of this article is to audit whether external eye diameter can stage cavefish eye regression without lens histology. The method is a theoretical classification audit built on a declared invented composite of 240 specimens. Each specimen receives one histology stage, intact lens, apoptotic lens or absent lens remnant. An external diameter rule then assigns the same three stages from the surface of the head. Confusion counts, sensitivity, predictive value, Cohen kappa and threshold trade-offs are calculated openly from the stated counts. The results show 169 correct calls out of 240, an accuracy of 70.4 percent. The middle apoptotic stage is weakest, with 60.0 percent sensitivity and 58.5 percent predictive value. Kappa reaches only 0.56 despite balanced histology classes in the composite design. Moving the absent-eye threshold trades sensitivity against specificity without removing the middle-stage problem. The conclusion is that external diameter is a screening signal, not a staging verdict. Lens histology, retinal evidence or a validated molecular marker must confirm any claim about regression stage. This contribution is a new approach to cavefish phenotyping, separating visible size from internal developmental state.",
-      "keywords": [
-        "cavefish eye regression",
-        "Astyanax mexicanus",
-        "lens histology",
-        "external eye diameter",
-        "staging disagreement",
-        "classification audit"
-      ],
-      "code": "Pe2XYredlnSI"
-    },
-    {
-      "slug": "coastal-fish-stock-surplus-production-fixed-quota-replenishment-audit",
-      "title": "The Deceptive Decade: Fixed Catch Quotas, Surplus Production and Coastal Fish Stock Replenishment",
-      "discipline": "Biology",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T12:55:46Z",
-      "published_long": "29 December 2026, 12:55 UTC (GMT)",
-      "abstract": "The objective of this article is to audit why a coastal fish stock can look stable for years under a fixed catch quota and then decline quickly once removals exceed replenishment. The method is a theoretical surplus-production ledger for a declared invented composite stock, with carrying capacity of 10,000 tonnes, intrinsic growth of 0.40 per year, starting biomass of 8,000 tonnes, and fixed quotas compared with proportional harvest rules over ten, twenty and thirty years. The results show that maximum sustainable yield is 1,000 tonnes per year at 5,000 tonnes of biomass, that a 900-tonne quota settles near 6,581 tonnes, and that an 1,100-tonne quota still leaves 5,684 tonnes after ten years yet falls to about 3,243 tonnes by year thirty because no equilibrium exists above maximum sustainable yield. Unreported catch and a weaker growth year turn an apparently safe quota into an excessive one. The conclusion is that quota safety must be judged against surplus production at current biomass, not against last year's landings. This contribution offers a new approach for teaching and auditing replenishment, linking the arithmetic of growth, harvest rate and delay in one transparent ledger.",
-      "keywords": [
-        "fish stock",
-        "surplus production",
-        "catch quota",
-        "maximum sustainable yield",
-        "replenishment",
-        "fisheries management"
-      ],
-      "code": "A8qUEqtTTE3O"
-    },
-    {
-      "slug": "kudzu-invasion-nitrogen-fixation-southeastern-forest-ecology",
-      "title": "Kudzu invasion, nitrogen fixation and forest regeneration in the southeastern United States",
+      "slug": "lacandonia-schismatica-inside-out-flower-plant-developmental-reversal-of",
+      "title": "Lacandonia schismatica, the inside-out flower plant: developmental reversal of floral organ position",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:51:00Z",
-      "published_long": "23 December 2026, 13:51 UTC (GMT)",
-      "abstract": "The objective of this review is to explain kudzu smothering of southeastern forests in roadsides, forest edges and abandoned fields of the southeastern United States. It asks how soil nitrogen enrichment and vine growth rate shape outcomes under continued spread, altered soil nitrogen, ozone emissions and forest regeneration failure. The method combined structured literature selection, comparison across sites, and checks of mechanism against field evidence. Sources were screened for direct data on Pueraria montana, native trees, rhizobial bacteria and white-tailed deer. The main result is that kudzu was promoted for erosion control in the twentieth century, with outcomes governed by habitat quality and connectivity. Evidence on clonal spread and biological control links rapid vine growth shades trees while root nodules add nitrogen to soils to wider ecosystem change. Risks from continued spread, altered soil nitrogen, ozone emissions and forest regeneration failure qualify optimistic claims and define monitoring priorities. Management through repeated cutting, targeted herbicide, grazing, native revegetation and early detection offers the most defensible response where evidence is strong. Therefore, kudzu smothering of southeastern forests should be managed and taught as a conditional interaction, not as a guaranteed benefit. This novel framework contributes testable thresholds linking kudzu, Pueraria montana and invasive plant for researchers, managers and students.",
+      "published_at": "2026-12-23T14:13:27Z",
+      "published_long": "23 December 2026, 14:13 UTC (GMT)",
+      "abstract": "The objective of this review is to explain developmental reversal of floral organ position in Lacandonia schismatica, the inside-out flower plant of humid lowland rainforest floor. It asks how stamens positioned inside the carpels and a reversed floral arrangement unique among flowering plants set limits on performance across Chiapas in southern Mexico. The method combined structured literature selection, comparison across sites, and checks of mechanism against field evidence. Sources were screened for direct data on Lacandonia schismatica, soil fungi supplying carbon to roots, and outcomes under contrasting environmental conditions. The main result is that small pale flowers close to the ground jointly governs success, with plants stand only a few centimetres tall. Evidence on saprophytic-looking pale stems links physiology and ecology to testing theories of flower development. Risks from deforestation of its few known sites qualify optimistic claims and define monitoring priorities for managers and researchers. Therefore, the conclusion is that this plant should be understood through process, partner and place together. This synthesis contributes a novel framework connecting trait, mechanism and population outcome for students and specialists. Keywords such as Lacandonia schismatica, inside-out flower, mycoheterotrophy organise the synthesis for researchers, managers and students alike.",
       "keywords": [
-        "kudzu",
-        "Pueraria montana",
-        "invasive plant",
-        "nitrogen fixation",
-        "forest ecology"
+        "Lacandonia schismatica",
+        "inside-out flower",
+        "mycoheterotrophy",
+        "floral development"
       ],
-      "code": "VYoZuPU6Ehko"
+      "code": "etautsFgqwXx"
     },
     {
-      "slug": "lac-operon-allolactose-catabolite-repression",
-      "title": "The lac operon: allolactose induction, catabolite repression and the logic of bacterial gene regulation",
+      "slug": "lake-baikal-nerpa-amphipod-endemism-ancient-lake-ecology",
+      "title": "Lake Baikal endemism, nerpa seals and amphipod diversity in an ancient rift lake",
       "discipline": "Biology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:43:26Z",
-      "published_long": "23 December 2026, 13:43 UTC (GMT)",
-      "abstract": "The objective of this review is to explain the lac operon: allolactose induction, catabolite repression and the logic of bacterial gene regulation as an integrated biological system. It asks how beta-galactosidase and operator sites O1 O2 O3 jointly control inducer exclusion under changing conditions. The method combined structured literature selection, explicit inclusion criteria and comparison across single-cell expression studies and experimental preparations. Evidence was weighed by causal strength, quantitative consistency and replication across independent methods and laboratories. The main result is that permease positive feedback creates bistability at intermediate inducer levels, while lactose availability tunes the system conditionally rather than absolutely. Findings also show that lac regulation founded the operon concept in molecular genetics, a constraint that simple linear models frequently ignore. Quantitative anchors, including allolactose formed by basal beta-galactosidase, limit plausible mechanisms and expose where measurement remains weak. The conclusion is that progress requires causal, longitudinal and calibrated studies linking mechanism to physiological outcomes. Attention to DNA looping, diauxic growth shifts and catabolite repression by glucose keeps the account clinically and experimentally grounded. This synthesis therefore contributes a novel framework separating established evidence, contested claims and open questions for future research.",
+      "published_at": "2026-12-23T13:54:00Z",
+      "published_long": "23 December 2026, 13:54 UTC (GMT)",
+      "abstract": "The objective of this review is to explain endemic diversity in Lake Baikal in the Siberian rift valley holding the world's deepest lake. It asks how refugium and paper mill pollution shape outcomes under pollution, warming, invasive species and fluctuating water levels from dams. The method combined structured literature selection, comparison across sites, and checks of mechanism against field evidence. Sources were screened for direct data on Pusa sibirica, Epischura baikalensis, amphipods, omul fish and Baikal sponges. The main result is that Baikal holds roughly one fifth of Earth's unfrozen surface fresh water, with outcomes governed by habitat quality and connectivity. Evidence on rift basin and amphipod radiation links long isolation, great depth and oxygenated deep water allowed extensive speciation to wider ecosystem change. Risks from pollution, warming, invasive species and fluctuating water levels from dams qualify optimistic claims and define monitoring priorities. Management through watershed pollution control, protected areas, fisheries regulation and endemic monitoring offers the most defensible response where evidence is strong. Therefore, endemic diversity in Lake Baikal should be managed and taught as a conditional interaction, not as a guaranteed benefit. This novel framework contributes testable thresholds linking Lake Baikal, nerpa and amphipods for researchers, managers and students.",
       "keywords": [
-        "lac operon",
-        "allolactose",
-        "catabolite repression",
-        "gene regulation",
-        "Escherichia coli"
+        "Lake Baikal",
+        "nerpa",
+        "amphipods",
+        "ancient lake",
+        "endemism"
       ],
-      "code": "Cx83zj4ZhBmE"
+      "code": "rE3fwSGzUKMp"
+    },
+    {
+      "slug": "landlocked-alewife-evolution-lake-food-web-nutrient-transport",
+      "title": "Landlocked alewives, rapid evolution and food-web change in North American lakes",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:40:00Z",
+      "published_long": "23 December 2026, 13:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain alewife divergence between anadromous and landlocked populations in coastal lakes and the Great Lakes of North America. It asks how phenotypic divergence and die-off events shape outcomes under invasive spread, nutrient transport disruption and native fish competition. The method combined structured literature selection, comparison across sites, and checks of mechanism against field evidence. Sources were screened for direct data on Alosa pseudoharengus, zooplankton, lake trout, cormorants and native forage fish. The main result is that anadromous alewives migrate from sea to spawn in lakes, with outcomes governed by habitat quality and connectivity. Evidence on management trade-off and gill raker morphology links landlocked populations evolved smaller bodies and altered feeding, reshaping zooplankton communities to wider ecosystem change. Risks from invasive spread, nutrient transport disruption and native fish competition qualify optimistic claims and define monitoring priorities. Management through fish passage decisions, invasive control in the Great Lakes and forage fish monitoring offers the most defensible response where evidence is strong. Therefore, alewife divergence between anadromous and landlocked populations should be managed and taught as a conditional interaction, not as a guaranteed benefit. This novel framework contributes testable thresholds linking alewife, Alosa pseudoharengus and landlocked for researchers, managers and students.",
+      "keywords": [
+        "alewife",
+        "Alosa pseudoharengus",
+        "landlocked",
+        "lake food web",
+        "rapid evolution"
+      ],
+      "code": "4faKtnd9VXnD"
+    },
+    {
+      "slug": "xylem-conduit-taper-resistance-ledger-gravity-tip-bottleneck-audit",
+      "title": "Wider at the Base, Narrow at the Tip: A Xylem Conduit Taper Resistance Ledger Separating Gravity from the Tip Bottleneck",
+      "discipline": "Biology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T13:00:46Z",
+      "published_long": "29 December 2026, 13:00 UTC (GMT)",
+      "abstract": "The objective of this theoretical audit is to test what xylem conduit taper can and cannot compensate as a tree grows taller. The problem is that wider basal conduits are often read as a complete answer to height, although gravity and the narrow tip remain in the pathway. The method is a declared composite resistance ledger for invented trees of 10, 20 and 40 metres. Conduit diameter follows a power taper from a 20 micrometre reference one metre from the tip. Exponents from zero to 0.30 are compared through a checkable resistance integral. Gravity is entered separately at 0.0098 megapascals per metre. Results show that taper strongly reduces frictional resistance but never removes the gravitational term. At 40 metres, resistance falls from 40.00 units without taper to 6.46 units at exponent 0.20. The same tree still carries a 0.392 megapascal gravitational cost. A further finding is concentration risk, because a few wide conduits can carry most flow. The conclusion is that taper should be audited as partial compensation, not height cancellation. This contribution offers a new approach for teaching levels of organisation through one continuous root to leaf pathway. Therefore, basal widening, tip bottleneck, parallel conduit number and embolism exposure must be reported together.",
+      "keywords": [
+        "xylem conduit taper",
+        "hydraulic resistance ledger",
+        "tip bottleneck",
+        "gravitational cost",
+        "embolism concentration",
+        "levels of organisation"
+      ],
+      "code": "dIGervXZxyds"
     }
   ],
   "rejected": [
     {
-      "file": "exotic-pasture-grass-cerrado-seed-bank-emergence-ratio-persistence-audit.json",
+      "file": "cavefish-external-eye-diameter-lens-histology-staging-disagreement-audit.json",
       "reasons": [
-        "theme already published or too similar to published 'exotic-pasture-grass-invading-native-cerrado-review' title 'Exotic pasture grass invading and suffocating native Cerrado: fire, competition and restoration' (title word overlap 50%/29%, must be under 40%; shared words: ['cerrado', 'exotic', 'grass', 'native', 'pasture']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: exotic-pasture-grass-cerrado-seed-bank-emergence-ratio-persistence-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'exotic-pasture-grass-invading-native-cerrado-review' title 'Exotic pasture grass invading and suffocating native Cerrado: fire, competition and restoration' (title word overlap 50%/29%, must be under 40%; shared words: ['cerrado', 'exotic', 'grass', 'native', 'pasture']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "laboulbenia-formicarum-ant-ectoparasite-fungus-contact-transmission-within.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: laboulbenia-formicarum-ant-ectoparasite-fungus-contact-transmission-within | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "labroides-cleaner-wrasse-mutualism-cheating-reef-fish.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'cleaner-wrasse-cheating-clients-and-being-punished-for-bites' title 'Cleaner wrasse cheating clients and being punished for bites' (title word overlap 43%/25%, must be under 40%; shared words: ['cheating', 'cleaner', 'wrasse']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: labroides-cleaner-wrasse-mutualism-cheating-reef-fish | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'cleaner-wrasse-cheating-clients-and-being-punished-for-bites' title 'Cleaner wrasse cheating clients and being punished for bites' (title word overlap 43%/25%, must be under 40%; shared words: ['cheating', 'cleaner', 'wrasse']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "oyster-shell-return-reef-accretion-harvest-export-calcium-ledger-audit.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 134.\n\n[7]\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref11' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref12' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref13' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 140.\n\n[8]\n\nLaTeX Warning: C; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: oyster-shell-return-reef-accretion-harvest-export-calcium-ledger-audit | discipline: Biology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 134.\n\n[7]\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref11' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref12' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref13' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 140.\n\n[8]\n\nLaTeX Warning: C; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sewage-phosphorus-removal-percentage-lake-green-threshold-audit.json",
-      "reasons": [
-        "already published as Dragonfly-L1e1KTw74jyn; redundant inbox copy removed"
+        "already published as Dragonfly-Pe2XYredlnSI; redundant inbox copy removed"
       ]
+    },
+    {
+      "file": "coastal-fish-stock-surplus-production-fixed-quota-replenishment-audit.json",
+      "reasons": [
+        "already published as Dragonfly-A8qUEqtTTE3O; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "lamprospora-miniata-moss-parasite-cup-fungus-parasitic-extraction-from.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lamprospora-miniata-moss-parasite-cup-fungus-parasitic-extraction-from | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "nitrogen-fixation-strangler-fig-predator-exclusion.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nitrogen-fixation-strangler-fig-predator-exclusion | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "nutrient-acquisition-common-octopus-deforestation-edges.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nutrient-acquisition-common-octopus-deforestation-edges | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 446520,
+  "batch_inbox_bytes": 444385,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Pe2XYredlnSI",
-    "Dragonfly-A8qUEqtTTE3O",
-    "Dragonfly-VYoZuPU6Ehko",
-    "Dragonfly-Cx83zj4ZhBmE"
+    "Dragonfly-etautsFgqwXx",
+    "Dragonfly-rE3fwSGzUKMp",
+    "Dragonfly-4faKtnd9VXnD",
+    "Dragonfly-dIGervXZxyds"
   ]
 }
