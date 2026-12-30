@@ -1,133 +1,71 @@
 {
   "approved": [
     {
-      "slug": "sea-sparkle-bioluminescent-flashes-that-turn-breaking",
-      "title": "Sea sparkle (Noctiluca scintillans): bioluminescent flashes that turn breaking waves and persistence in surface coastal waters, bays and upwelling zones",
+      "slug": "species-area-relationships-reserve-design-extinction-estimates",
+      "title": "Species-area relationships in reserve design and extinction rate estimation",
       "discipline": "Biology",
-      "bncc": "EM13CNT202",
+      "bncc": "EM13CNT206",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:24:46Z",
-      "published_long": "22 December 2026, 20:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine sea sparkle (Noctiluca scintillans), bioluminescent flashes that turn breaking waves, and persistence in surface coastal waters, bays and upwelling zones. The method is a structured synthesis of peer-reviewed evidence on distribution, feeding, reproduction, threats and conservation status across coastal waters worldwide, in temperate and tropical seas. The results show that drifting in surface blooms, glowing when disturbed by waves or boats, while dividing asexually in blooms, and forming gametes sexually. Evidence also indicates that its light is thought to startle grazers or attract their predators, and that dense blooms can deplete oxygen and kill fish in bays. The main finding is that eutrophication, warming and expanding low-oxygen coastal zones interact, so single-factor explanations underestimate risk. Therefore, protecting connected habitat, reducing direct pressures and monitoring recruitment together offer the strongest route to persistence for this species and its ecosystem. A further result is that size, reaching single cell about 0.2 to 2 millimetres, visible to the naked eye, shapes both detection and vulnerability. Diet centred on other plankton, fish eggs and detritus engulfed by a tentacle links the species tightly to wider food webs. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "published_at": "2026-12-22T20:57:06Z",
+      "published_long": "22 December 2026, 20:57 UTC (GMT)",
+      "abstract": "The objective of this review is to examine species-area relationships in reserve design and extinction rate estimation through mechanism, evidence and management. The method combined structured source selection, inclusion criteria, comparison across tropical forest fragments and island archipelago reserves, and synthesis of reported outcomes. Attention centred on area-dependent extinction rates, colonisation limitation in small fragments and edge effects shrinking effective area as linked processes shaping habitat fragments and reserve networks. Evidence was weighed by design quality, replication, duration and whether species richness per unit area or extinction debt estimates was measured directly. Results show that outcomes depend strongly on context, especially where ongoing habitat conversion interacts with fragment isolation by hostile matrix. Findings indicate that effective interior habitat area often warns earlier than headline counts, while delayed action raises recovery costs. Studies found the strongest gains when expanding core protected areas began early and monitoring could revise decisions adaptively. Contrasting cases reveal thresholds, trade-offs and failures that single-factor explanations cannot capture adequately. This contribution offers a novel framework connecting species-area relationship, reserve design and measurable indicators for accountable practice. Therefore managers should prioritise connecting fragments with corridors, protect connected habitats, and judge success through colonisation and extinction turnover over generations. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "sea sparkle",
-        "Noctiluca scintillans",
-        "bioluminescent flashes that turn breaking waves",
-        "invertebrate ecology",
-        "conservation"
+        "species-area relationship",
+        "reserve design",
+        "extinction estimates",
+        "habitat loss",
+        "island biogeography"
       ],
-      "code": "i1QGngbum9JH",
+      "code": "bP6LyRqfXBxy",
       "republished": true
     },
     {
-      "slug": "senecio-cambrensis-allopolyploid-origin-and-railway-habitat-colonisation",
-      "title": "Senecio Cambrensis Allopolyploid Origin and Railway Habitat Colonisation",
+      "slug": "sphaeroma-terebrans-mangrove-wood-boring-marsh",
+      "title": "Sphaeroma terebrans bores into mangrove wood and accelerates the breakdown of fallen timber",
       "discipline": "Biology",
-      "bncc": "EM13CNT202",
+      "bncc": "EM13CNT206",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:48:17Z",
-      "published_long": "22 December 2026, 20:48 UTC (GMT)",
-      "abstract": "The objective of this review is to explain the Senecio cambrensis allopolyploid population through inbreeding depression exposing recessive load and measurable thresholds. The approach combines structured literature selection, comparison across sites in railway ballast and disturbed ground in Wales, and synthesis of tetraploid frequency and pollen receipt from parental species. Results show that newly formed hybrid groundsel plants persists where genetic rescue through immigrant alleles remains intact, while population fragmentation and isolation and harvest driven selection erode seed set per capitulum and recruitment. Evidence also indicates that local adaptation resisting gene swamping buffers selfing rate estimate during extremes, although legacies of loss of rare alleles through drift can mask recovery for years. This review contributes a novel framework linking tetraploid frequency thresholds, effective population size governing drift rate, and practical decisions for managers and field teams. Therefore conservation should prioritise translocate individuals for genetic rescue, monitor pollen receipt from parental species against explicit limits, and judge success by recruitment rather than area alone. Key terms from the title, senecio cambrensis allopolyploid origin railway habitat, frame a transferable test for similar systems facing accelerating environmental change worldwide careful monitoring across seasons reveals thresholds before collapse today. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice. The method combines close analysis of the evidence with comparison across relevant cases.",
+      "published_at": "2026-12-22T17:40:00Z",
+      "published_long": "22 December 2026, 17:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Sphaeroma terebrans persist in mangrove forests, salt marshes and intertidal timber in warm seas and why their life cycle matters for ecosystem function. The method synthesises functional morphology, feeding ecology, reproduction, distribution and threat evidence for these sphaeromatid isopods, comparing natural mangrove wood versus harbour timber. Results show that a robust oval body able to roll into a ball and rasp wood with mouthparts constrains excavating burrows in wood and feeding on wood particles and microbes, while females brooding juveniles that often settle near parental burrows links adult habitat to recruitment. Their ecological contribution, fragmenting dead mangrove wood and creating habitat for other invertebrates, depends on connected adult, juvenile and dispersal habitat rather than adult presence alone. The main risk is mangrove clearance and altered tidal flooding of marsh timber, which can break recruitment before abundance declines become obvious in routine surveys. Monitoring burrow density in standard wood blocks across tidal heights, measured with timber inspection and burrow counts at low tide across seasons, provides an early and practical warning signal. Therefore, retaining dead wood and natural tidal exchange in mangrove restoration should be treated as a priority, with adaptive triggers tied to measured change. This synthesis contributes a life-cycle framework built around Sphaeroma terebrans, mangrove wood boring and isopod burrows for research and management. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "Senecio cambrensis",
-        "allopolyploid",
-        "hybrid speciation",
-        "Wales"
+        "Sphaeroma terebrans",
+        "isopod",
+        "mangrove wood",
+        "boring",
+        "salt marsh"
       ],
-      "code": "P2IibjBBURyz",
+      "code": "PI5ZJgLB088J",
       "republished": true
     },
     {
-      "slug": "serpentine-soil-endemic-plant-metal-adaptation",
-      "title": "Serpentine soil endemism and plant adaptation to metal-rich substrates",
+      "slug": "spotted-eagle-ray-reef-cruising-shell-crushing-and-leaping-in-tropical-coastal-seas",
+      "title": "Spotted eagle ray reef cruising, shell crushing and leaping in tropical coastal seas",
       "discipline": "Biology",
-      "bncc": "EM13CNT208",
+      "bncc": "EM13CNT203",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:03:00Z",
-      "published_long": "22 December 2026, 20:03 UTC (GMT)",
-      "abstract": "The objective of this review is to examine serpentine soil endemism and plant adaptation to metal-rich substrates through mechanism, evidence and management. The method combined structured source selection, inclusion criteria, comparison across Californian serpentine barrens and Balkan ultramafic massifs, and synthesis of reported outcomes. Attention centred on calcium-magnesium imbalance filtering colonists, nickel accumulation in leaf tissues and drought stress on shallow rocky soils as linked processes shaping serpentine outcrops and barrens. Evidence was weighed by design quality, replication, duration and whether soil exchangeable calcium ratios or endemic species richness per outcrop was measured directly. Results show that outcomes depend strongly on context, especially where quarrying and mining of outcrops interacts with invasive grasses invading disturbed edges. Findings indicate that leaf nickel concentration in hyperaccumulators often warns earlier than headline counts, while delayed action raises recovery costs. Studies across New Caledonian maquis and Cuban serpentine savannas reveal physiological tolerance versus avoidance strategies as a recurring explanation for contrasting trajectories. This article contributes a novel framework linking process, indicator and intervention, extending earlier accounts of endemic wildflowers, metal-tolerant grasses and pollinators. Therefore, the conclusion is that legal protection of outcrop networks and invasive grass control at edges work best before thresholds are crossed, guided by continuous monitoring and adaptive stewardship.",
+      "published_at": "2026-12-22T22:03:02Z",
+      "published_long": "22 December 2026, 22:03 UTC (GMT)",
+      "abstract": "The objective of this review is to explain spotted eagle ray reef cruising, shell crushing and leaping in tropical coastal seas. The method is a structured review and comparative analysis of evidence on habitat, diet, reproduction, physiology, behaviour, threats and conservation actions for this fish. The result shows that clams, shelter quality and connectivity within coral reefs, bays, estuaries and sandy flats jointly govern survival, reproduction and movement. Evidence indicates that fishing and bycatch in nets and longlines and coastal development and reef loss are the pressures most likely to reverse recovery. Therefore, protecting reef and bay aggregation sites together with bycatch release guidelines should receive priority, supported by standardised monitoring of survival and recruitment. Adults measure wingspan of 1,5 to 3 metres and weigh about 100 to 230 kilograms in large adults, with longevity of about 20 years or more. Reproduction is characterised by the pattern that viviparous with litters of 1 to 4 pups, and pups are born in shallow coastal waters. Ecologically, the species is a shellfish predator linking reefs, seagrass and sandy flats, so its fate signals wider change in coral reefs, bays, estuaries and sandy flats. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "serpentine soil",
-        "endemism",
-        "metal tolerance",
-        "edaphic speciation",
-        "conservation"
+        "spotted eagle ray",
+        "coral reefs",
+        "shellfish predation",
+        "coastal seas",
+        "rays"
       ],
-      "code": "Bc1Zjz6Y1o5N",
+      "code": "1A73jCBVtGbV",
       "republished": true
     },
     {
-      "slug": "sexual-selection-and-speciation-in-hawaiian-picture-winged-drosophila",
-      "title": "Sexual selection and speciation in Hawaiian picture winged Drosophila",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:25:00Z",
-      "published_long": "22 December 2026, 20:25 UTC (GMT)",
-      "abstract": "The objective of this review is to explain sexual selection and speciation in Hawaiian picture winged Drosophila as a coupled ecological and evolutionary problem. The method compares evidence on female choice for wing pattern displays, founder events during island colonisation and sexual selection accelerating divergence across Hawaiian rain forests across island age gradients. Studies were selected for measured outcomes, replication and relevance to sexual selection, speciation, Drosophila. The result shows that invasive ants and wasps strengthens host plant shifts and oviposition choice, while connectivity, diversity and refuges can buffer losses. Evidence also indicates that mate choice trials between populations and wing pattern divergence indices warn of change before populations collapse. Interventions centred on protect native host plant stands work best when underlying drivers are reduced simultaneously. Therefore, conservation should combine early action, trigger based monitoring and protection of ecological processes. The contribution is a novel framework linking mechanism, measurement and management for sexual selection. This framework extends single species protection toward networks, traits and landscape context. Adaptive implementation, honest reporting of failures and long term monitoring are essential next steps. Such integration matters because drivers interact, lags hide damage, and thresholds can convert gradual change into abrupt loss. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
-      "keywords": [
-        "sexual selection",
-        "speciation",
-        "Drosophila",
-        "Hawaii",
-        "mate choice"
-      ],
-      "code": "gwbTrdbnjZrr",
-      "republished": true
-    },
-    {
-      "slug": "shark-apex-predator-mesopredator-release-effects",
-      "title": "Shark Removal Releases Mesopredators Reshaping Coastal Food Webs",
-      "discipline": "Biology",
-      "bncc": "EM13CNT108",
-      "article_type": "science-communication",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:01:46Z",
-      "published_long": "23 December 2026, 12:01 UTC (GMT)",
-      "abstract": "Objective: The objective is to examine shark removal releases mesopredators reshaping coastal as a problem linking shark apex, predator mesopredator and season in Atlantic coastal ecosystems after shark depletion. Method: The method is a structured review and analysis comparing mechanism, catch per unit effort and outcomes across recent systems. Evidence shows that declining apex predators allow rays and small sharks to proliferate altering prey communities. Results indicate that some shark populations fallen over 90 percent, a pattern that varies with overfishing and similarity. Findings demonstrate stronger effects where arid conditions align, and weaker or absent effects where coordination constrains shark apex. The analysis therefore contributes a novel framework connecting shark apex with predator mesopredator, apoptosis and practical decisions about membrane. Conclusion: shark removal releases mesopredators reshaping coastal should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about shark apex in Atlantic coastal ecosystems after shark depletion and comparable settings. Future studies measuring dissolved oxygen directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
-      "keywords": [
-        "shark apex",
-        "predator mesopredator",
-        "seabird",
-        "dolphin",
-        "bycatch"
-      ],
-      "code": "Vh2FZfHJE5KV",
-      "republished": true
-    },
-    {
-      "slug": "siphonophore-a-colonial-chain-of-zooids-longer-than-a-blue",
-      "title": "Siphonophore (Praya dubia): a colonial chain of zooids longer than a blue whale and persistence in midwater darkness hundreds of metres below the surface",
-      "discipline": "Biology",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:20:46Z",
-      "published_long": "22 December 2026, 20:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine siphonophore (Praya dubia), a colonial chain of zooids longer than a blue whale, and persistence in midwater darkness hundreds of metres below the surface. The method is a structured synthesis of peer-reviewed evidence on distribution, feeding, reproduction, threats and conservation status across deep midwater of the Indian and Pacific Oceans. The results show that drifting in midwater, contracting its chain when disturbed, while colonial polyps release gametes into deep water. Evidence also indicates that each zooid specialises in feeding, defence or reproduction, and that a colony found off Australia may exceed 45 metres in length. The main finding is that deep-sea mining, warming and midwater disturbance interact, so single-factor explanations underestimate risk. Therefore, protecting connected habitat, reducing direct pressures and monitoring recruitment together offer the strongest route to persistence for this species and its ecosystem. A further result is that size, reaching colonies reported up to 40 metres long, among the longest animals, shapes both detection and vulnerability. Diet centred on small fish and crustaceans stung by trailing tentacles links the species tightly to wider food webs. Its status, rarely seen and not formally assessed, should be read alongside local trends rather than alone. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
-      "keywords": [
-        "siphonophore",
-        "Praya dubia",
-        "a colonial chain of zooids longer than a blue whale",
-        "invertebrate ecology",
-        "conservation"
-      ],
-      "code": "nSCiUYQoqmK9",
-      "republished": true
-    },
-    {
-      "slug": "sloth-bear-termite-digging-and-human-encounters",
-      "title": "Sloth bear termite digging, nocturnal foraging and human encounters in dry forests",
+      "slug": "springbok-pronking-arid-grasslands-and-mobility",
+      "title": "Springbok pronking, arid grassland mobility and drought tracking in the Karoo",
       "discipline": "Biology",
       "bncc": "EM13CNT203",
       "article_type": "review",
@@ -135,186 +73,255 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-22T15:30:59Z",
       "published_long": "22 December 2026, 15:30 UTC (GMT)",
-      "abstract": "This review has the objective of examining Sloth bear termite digging, nocturnal foraging and human encounters in dry forests. Across India, Nepal and Sri Lanka, the sloth bear (Melursus ursinus) occupies dry deciduous forest, grassland and rocky hills. Feeding focuses on termites and ants sucked through a mobile snout, notably termites plus mahua flowers. The approach combines published field research, status assessments and monitoring guidance. Findings link persistence to long digging claws, cub carrying on back and connected shelter. Decline is associated mainly with human encounters, poaching and shrinking refuges. Contrasts between Bandhavgarh and Yala show how management changes outcomes. Early warning indicators prove more useful than infrequent total counts alone. Therefore, priorities are safeguarding rocky outcrops, restoring links and preventing avoidable mortality. Reproduction of one to two cubs after about six to seven months limits rapid numerical rebound. Status is described as Vulnerable, fragmented across South Asia, yet local trends differ sharply. Monitoring survival, recruitment and connectivity gives managers earlier warning signals. As a insect predator and seed disperser in dry forest, the species affects wider ecological processes. Shelter in grassland edges buffers heat, disturbance and seasonal scarcity. In conclusion, the review contributes testable triggers for adaptive management.",
+      "abstract": "This review has the objective of examining Springbok pronking, arid grassland mobility and drought tracking in the Karoo. Across southwestern Africa, the springbok (Antidorcas marsupialis) occupies arid grassland, shrubland and dry savanna. Feeding focuses on grasses and shrubs selected after rain, notably short grasses plus karoo shrubs. The approach combines published field research, status assessments and monitoring guidance. Findings link persistence to white face markings, nomadic movements and connected shelter. Decline is associated mainly with drought, overgrazing and shrinking refuges. Contrasts between Karoo and Etosha show how management changes outcomes. Early warning indicators prove more useful than infrequent total counts alone. Therefore, priorities are safeguarding dry pans, restoring links and preventing avoidable mortality. Reproduction of one lamb after about six months limits rapid numerical rebound. Status is described as Least Concern, formerly migratory in huge numbers, yet local trends differ sharply. Monitoring survival, recruitment and connectivity gives managers earlier warning signals. As a arid land grazer and important prey species, the species affects wider ecological processes. Shelter in riverbeds buffers heat, disturbance and seasonal scarcity. Adult mass of 27 to 48 kilograms and longevity of 7 to 12 years shape recovery speed. In conclusion, the review contributes testable triggers for adaptive management.",
       "keywords": [
-        "sloth bear",
-        "omnivore conservation",
-        "India, Nepal and Sri Lanka",
+        "springbok",
+        "herbivore conservation",
+        "southwestern Africa",
         "habitat monitoring",
         "population viability"
       ],
-      "code": "zXQTLRKUDfoh",
+      "code": "TqOBQGoteiae",
       "republished": true
     },
     {
-      "slug": "snakefly-raphidioptera-bark-predators",
-      "title": "Snakeflies: elongated prothoraxes and bark-hunting larvae",
+      "slug": "sry-sox9-cascade-testis-determination-sex-development",
+      "title": "SRY and SOX9 cascade in testis determination and sex development",
       "discipline": "Biology",
       "bncc": "EM13CNT301",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T18:39:05Z",
-      "published_long": "22 December 2026, 18:39 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how snakeflies live, feed and reproduce in trees and shrubs of northern temperate forests. These members of order Raphidioptera measure 6 to 15 millimetres and remain among the least sampled animals. The method synthesises taxonomy, anatomy, physiology, ecology and phylogenetics, with explicit selection criteria and attention to evidence strength. Results show that an elongated prothorax raising the head like a snake neck and females bearing a long ovipositor for bark crevices form an integrated functional system. Feeding on aphids, mites and insect eggs hunted on bark and foliage, reproduction through eggs inserted in bark crevices, larvae developing slowly, and defence by camouflage and rapid darting along branches jointly govern population dynamics. Evidence further indicates an ecosystem contribution through biological control of bark and orchard pests, alongside sensitivity to pesticides and loss of old trees. Cryptic diversity and geographic sampling bias remain the deepest uncertainties for snakeflies. Therefore protecting habitat processes, improving taxonomy and monitoring recruitment are priorities, and this synthesis contributes a testable framework for future work on snakeflies. The focus on snakeflies links form, function and habitat throughout.",
+      "published_at": "2026-12-22T21:30:07Z",
+      "published_long": "22 December 2026, 21:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain SRY and SOX9 cascade in testis determination and sex development as an integrated molecular and physiological system. The method is a structured analysis of primary experiments, recognised textbooks and recent syntheses, comparing perturbation, measurement and rescue evidence across model systems. Central roles are assigned to SRY protein, SOX9 and SF1 transcription factor, whose ordered activities convert incoming signals into Sertoli cell differentiation and downstream male pathway development. The results show that thresholds, localisation and feedback timing determine output more strongly than component abundance alone, especially in newborn assessment and differences of sex development clinics. Evidence from SRY mutations or translocation causing differences of sex development demonstrates that partial disruption reveals compensatory pathways before overt system failure develops. Quantitative interpretation therefore requires genetic testing of SRY and SOX9 regulatory regions in atypical development alongside assessment of SRY and SOX9 status. This article contributes a novel framework that links molecular kinetics, cellular organisation and whole-organism control within one testable account. Therefore, future experiments should manipulate individual components independently while recording system output continuously over time. Attention is given to testis determination, sex development and transcription factor as connected features of the same regulatory architecture. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "Raphidioptera",
-        "snakeflies",
-        "bark",
-        "predators",
-        "Hexapoda"
+        "SRY",
+        "SOX9",
+        "testis determination",
+        "sex development",
+        "transcription factor"
       ],
-      "code": "KX7qrQiEGb0R",
+      "code": "rGZnxqSVgLps",
       "republished": true
     },
     {
-      "slug": "solenogaster-aplacophorans-cnidarian-prey-spicules",
-      "title": "Solenogaster aplacophorans graze cnidarian prey beneath a mantle of calcareous spicules",
+      "slug": "steinernema-carpocapsae-entomopathogenic-nematode-biocontrol",
+      "title": "Steinernema carpocapsae nematodes and bacterial partnerships for biocontrol",
+      "discipline": "Biology",
+      "bncc": "EM13CNT207",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T21:17:00Z",
+      "published_long": "22 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this review is to examine steinernema carpocapsae nematodes and bacterial partnerships for biocontrol as an integrated biological system. The method combines structured review, comparative analysis and evidence from soil baiting with wax moth larvae across soils on several continents and in commercial biocontrol products. Results show that a non-feeding infective juvenile stage and symbiotic bacteria carried in the gut support the ability to hunt insects in soil pores in soil and leaf litter where insect hosts occur. Evidence also indicates that dry soil reducing juvenile survival and substrate type constrain survival, reproduction and recruitment. The life cycle links ambush posture on soil particles with feeding, movement, defence and reproduction under changing conditions. Populations persist where habitat structure, food supply and connectivity remain intact together. Where those conditions fail, decline can proceed before adults disappear from surveys. Therefore, conservation should protect soil and leaf litter where insect hosts occur while monitoring genetic diversity across seasons. This novel contribution provides a new framework connecting mechanism, ecology and management for this entomopathogenic nematode. Predictably, energy allocation explains why development slows before breeding stops entirely under intense grazing pressure. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "entomopathogenic nematode",
+        "biocontrol",
+        "Xenorhabdus",
+        "insect host",
+        "soil"
+      ],
+      "code": "nLZQWw2ReKBl",
+      "republished": true
+    },
+    {
+      "slug": "stoplight-parrotfish-reef-grazing-sand-production-and-sex-change-in-caribbean-coral-reefs",
+      "title": "Stoplight parrotfish reef grazing, sand production and sex change in Caribbean coral reefs",
+      "discipline": "Biology",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T22:03:02Z",
+      "published_long": "22 December 2026, 22:03 UTC (GMT)",
+      "abstract": "The objective of this review is to explain stoplight parrotfish reef grazing, sand production and sex change in Caribbean coral reefs. The method is a structured review and comparative analysis of evidence on habitat, diet, reproduction, physiology, behaviour, threats and conservation actions for this fish. The result shows that turf algae, shelter quality and connectivity within Caribbean coral reefs, seagrass beds and rocky shores jointly govern survival, reproduction and movement. Evidence indicates that overfishing of large parrotfish and coral reef loss and algae overgrowth are the pressures most likely to reverse recovery. Therefore, parrotfish fishing bans in Caribbean reserves together with protecting reef herbivores for coral recovery should receive priority, supported by standardised monitoring of survival and recruitment. Adults measure 30 to 50 centimetres long and weigh about 0,5 to 1,5 kilograms, with longevity of about 5 to 10 years. Reproduction is characterised by the pattern that protogynous sex change from female to terminal male, with group spawning, and eggs drift in plankton before juveniles settle on reefs. Ecologically, the species is a key reef herbivore and sand producer supporting coral resilience, so its fate signals wider change in Caribbean coral reefs, seagrass beds and rocky shores. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "keywords": [
+        "stoplight parrotfish",
+        "coral reefs",
+        "herbivory",
+        "sand production",
+        "sex change"
+      ],
+      "code": "hjfo9lvVyxPI",
+      "republished": true
+    },
+    {
+      "slug": "streblospio-benedicti-poecilogony-larval-development",
+      "title": "Streblospio benedicti spionid worms and poecilogony in estuaries",
       "discipline": "Biology",
       "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T17:40:00Z",
-      "published_long": "22 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how solenogasters persist in deep and shallow seabeds where cnidarian colonies carpet rock and sediment and why their life cycle matters for ecosystem function. The method synthesises functional morphology, feeding ecology, reproduction, distribution and threat evidence for these shell-less aplacophoran molluscs, comparing hydroid-feeding versus coral-feeding species. Results show that a worm-like footless body covered by a spicule-bearing mantle and no shell constrains grazing hydroids, corals and other cnidarians with a radula and foregut glands, while mostly separate sexes with external fertilisation and a trochophore-like larval stage links adult habitat to recruitment. Their ecological contribution, linking cnidarian production to benthic predators in poorly sampled habitats, depends on connected adult, juvenile and dispersal habitat rather than adult presence alone. The main risk is bottom trawling and sediment disturbance that erase fragile cnidarian gardens, which can break recruitment before abundance declines become obvious in routine surveys. Monitoring density of cnidarian prey patches and spicule types in sediment samples, measured with coral rubble washing and fine sorting across seasons, provides an early and practical warning signal. Therefore, mapping cnidarian gardens before licensing seabed disturbance should be treated as a priority, with adaptive triggers tied to measured change. This synthesis contributes a life-cycle framework built around solenogaster, aplacophoran and mantle spicules for research and management. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "published_at": "2026-12-22T21:46:00Z",
+      "published_long": "22 December 2026, 21:46 UTC (GMT)",
+      "abstract": "The objective of this review is to examine streblospio benedicti spionid worms and poecilogony in estuaries as an integrated biological system. The method combines structured review, comparative analysis and evidence from larval type counts from egg capsules across the Atlantic and Gulf coasts of North America. Results show that two larval developmental modes and yolky lecithotrophic eggs support the ability to produce dispersive or local larvae in muddy estuaries and sheltered coastal sediment. Evidence also indicates that estuarine habitat loss and nutrient loading constrain survival, reproduction and recruitment. The life cycle links feeding planktotrophic larvae with feeding, movement, defence and reproduction under changing conditions. Populations persist where habitat structure, food supply and connectivity remain intact together. Where those conditions fail, decline can proceed before adults disappear from surveys. Therefore, conservation should protect muddy estuaries and sheltered coastal sediment while monitoring diet breadth across seasons. This novel contribution provides a new framework connecting mechanism, ecology and management for this spionid worm. The presence of the modes assists this animal to adjust reproduction to settings particularly where havens are scarce. Typically, in muddy freshwater estuaries and sheltered coastal substrate, Streblospio benedicti can adjust breeding to settings and also disperse danger across generations along salinity fronts. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
       "keywords": [
-        "solenogaster",
-        "aplacophoran",
-        "cnidarian prey",
-        "spicules",
-        "benthos"
+        "spionid",
+        "poecilogony",
+        "larval development",
+        "estuary",
+        "maternal investment"
       ],
-      "code": "4OlfXNISijIm",
+      "code": "5jh9opLmg33E",
       "republished": true
     },
     {
-      "slug": "somitogenesis-clock-wavefront-segmentation-rhythm",
-      "title": "Segmentation Clock Oscillations Pace Somite Formation Along the Body Axis",
-      "discipline": "Biology",
-      "bncc": "EM13CNT104",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:05:06Z",
-      "published_long": "23 December 2026, 12:05 UTC (GMT)",
-      "abstract": "Objective: The objective is to examine segmentation clock oscillations pace somite formation as a problem linking somitogenesis clock, wavefront segmentation and assessment in chick embryos forming somites every 90 minutes. Method: The method is a structured review and analysis comparing mechanism, division rate and outcomes across flexible systems. Evidence shows that Notch pathway oscillations interact with FGF wavefronts to cut periodic segments. Results indicate that human somites forming roughly every five hours, a pattern that varies with endoderm and control. Findings demonstrate stronger effects where central conditions align, and weaker or absent effects where community constrains somitogenesis clock. The analysis therefore contributes a novel framework connecting somitogenesis clock with wavefront segmentation, metabolism and practical decisions about circulation. Conclusion: segmentation clock oscillations pace somite formation should be understood as conditional, measurable and consequential rather than fixed or universal. Teachers, researchers and managers gain criteria for testing claims about somitogenesis clock in chick embryos forming somites every 90 minutes and comparable settings. Future studies measuring gene expression domain directly will refine thresholds, resolve remaining uncertainty and extend this contribution.",
-      "keywords": [
-        "somitogenesis clock",
-        "wavefront segmentation",
-        "regeneration",
-        "convergent extension",
-        "induction"
-      ],
-      "code": "ibqYIVbPDwug",
-      "republished": true
-    },
-    {
-      "slug": "south-american-bushmaster-large-viper-ambush-rainforest-floor",
-      "title": "South American bushmaster ambush hunting, large vipers and rainforest floors",
+      "slug": "suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils",
+      "title": "Suillus luteus slippery jack partners pines on poor sandy soils",
       "discipline": "Biology",
       "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T18:09:10Z",
-      "published_long": "22 December 2026, 18:09 UTC (GMT)",
-      "abstract": "The objective of this review is to examine south American bushmaster ambush hunting, large vipers and rainforest floors. The method is a structured synthesis of taxonomic, assessment and ecological evidence scored across six domains. Habitat, diet, behaviour and reproduction are examined together rather than as isolated natural history facts. The species is defined by the longest viper in the Americas, laying eggs unlike most pit vipers, and its diet centres on rodents, marsupials and other small mammals. Results show that food pulses, refuges and movement routes jointly determine local persistence. Evidence also identifies deforestation, road deaths and persecution as the pressures most likely to break that system. Social life follows a solitary, sedentary ambush life with long waits, while reproduction involves eggs laid in burrows or hollow logs and guarded by the female. The finding that management evidence is weakest points to a practical research priority. Therefore, conservation should protect core habitat, seasonal foods and breeding sites as one connected network. This contribution offers an original framework for monitoring, management and education about terrestrial vertebrates. Its ecological role as an apex forest-floor predator of medium-sized rodents gives the argument wider significance for northern South America.",
+      "published_at": "2026-12-22T18:38:00Z",
+      "published_long": "22 December 2026, 18:38 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Suillus luteus, the slippery jack, persists in pine plantations and sandy heath edges of Europe and introduced pine regions worldwide. The method compares morphology, physiology, reproduction, interactions and conservation evidence across published studies. It weighs slimy brown caps with yellow pore surfaces and ectomycorrhizal scavenging of nitrogen and phosphorus against habitat limits, partner dependence and measurable thresholds. The main result is that persistence depends on linked processes rather than one celebrated trait. Evidence on caps about 10 centimetres across and root tips colonised near pines anchors the comparison in observable quantities. Threats from host removal and soil eutrophication act by breaking those links at different life stages. Therefore protection should secure habitat processes, partners and recruitment together, not isolated specimens. The contribution is a testable framework using fruiting flushes after autumn rain as a practical indicator. This matters for tree nutrition on nutrient poor soils and for wider fungus conservation under rapid environmental change. Recruitment through spores dispersed by mammals and wind receives particular attention because adult survival can mask failing renewal. Interactions involving two needle pines as obligate hosts show why single species management often misses the mechanism that matters.",
       "keywords": [
-        "South American bushmaster",
-        "Lachesis muta",
-        "reptile zoology",
-        "habitat and diet",
-        "conservation evidence"
+        "suillus luteus",
+        "slippery jack",
+        "ectomycorrhiza",
+        "pine",
+        "sandy soil"
       ],
-      "code": "ZM0a5aNPovfm",
+      "code": "mkwuZ7BOa4bU",
       "republished": true
     },
     {
-      "slug": "southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies",
-      "title": "Southern rockhopper penguin red eyes, rock climbing and island colonies",
+      "slug": "swim-bladder-gas-gland-acidifies-blood-to-release-oxygen-into-the-sac",
+      "title": "Swim bladder gas gland acidifies blood to release oxygen into the sac",
       "discipline": "Biology",
-      "bncc": "EM13CNT105",
+      "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T23:18:00Z",
-      "published_long": "22 December 2026, 23:18 UTC (GMT)",
-      "abstract": "The objective of this review is to explain southern rockhopper penguin red eyes, rock climbing and island colonies as an integrated zoological system. The southern rockhopper penguin (Eudyptes chrysocome) lives in rocky shores, tussock and cold productive seas across subantarctic islands of the Atlantic and Indian oceans, where steep colonies above surf-beaten landing rocks shapes feeding, shelter and reproduction. The method is a structured analysis of vertebrate textbooks, recognised journals and recent syntheses, comparing anatomy, physiology, behaviour, ecology and conservation evidence with explicit inclusion criteria. Results show that spiky yellow crest and red eyes and hopping locomotion over boulders and ledges jointly influence energy balance, movement, mating and survival. Feeding on krill, small fish and squid, avoiding leopard seals, skuas and fur seals, and timing reproduction through spring breeding and summer fledging connect individual performance to population change. Evidence also indicates that oil, fisheries, warming and introduced predators interacts with ocean temperature and prey near islands, so single-factor management is unlikely to succeed. Therefore, conservation should protect connected habitat, monitor adult survival and recruitment, and test interventions against measurable thresholds. This contribution extends species accounts into a replicable framework for comparing vertebrate life histories under environmental change. In conclusion, the evidence supports the central claim and points to clear next steps for research and practice.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review has the objective of explaining how swim bladder gas gland acidifies blood to release oxygen into the sac. Methodologically, the published review peripherally weighs investigations of the gas gland epithelium against work on the rete mirabile capillary bundle and the lactate acid secretion step from several designs. Particular weight is initially given to the Root effect haemoglobin and the swim bladder lumen gas, whose microbial interaction with the oval resorption window environments readings of the countercurrent multiplier loop. The central finding is occasionally that the gas gland epithelium sets both pace and scale for processes running through the blood oxygen partial pressure and the buoyancy adjustment rate. The literature further wastefully shows compensation by the depth pressure change succeeding only inside a bounded range of environments. Taken together, the results subsequently argue against universal claims about swim bladder and for bounded, testable ones. The conclusion drawn is deliberately practical: treat swim bladder, gas gland and oxygen secretion as one coupled internal problem. By linking mechanism, measurement and outcome, the review sharply contributes a testable scheme for fish buoyancy.",
       "keywords": [
-        "rockhopper penguin",
-        "crest",
-        "colony",
-        "krill",
-        "islands"
+        "swim bladder",
+        "gas gland",
+        "oxygen secretion",
+        "fish buoyancy"
       ],
-      "code": "ZRzYy1gUYPnR",
+      "code": "X8Nybm38fdVF",
+      "republished": true
+    },
+    {
+      "slug": "tandem-running-ants-teach-routes-to-nestmates",
+      "title": "Tandem running ants teach routes to nestmates",
+      "discipline": "Biology",
+      "bncc": "EM13CNT201",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T16:49:00Z",
+      "published_long": "22 December 2026, 16:49 UTC (GMT)",
+      "abstract": "The objective of this review is to elucidate, overall, how tandem running ants teach routes to, afterwards, nestmates, with emphasis on the tandem leader, the follower ant and the pheromone trail. The approach compares evidence on tandem, partially, running, ant communication and teaching across experimental, comparative and observational reports. Scrutiny falls on mechanism, timing, context and estimation, because each can change the reading of the tactile antennal contact. The findings show that the nest, precisely, relocation route and the novel cavity site interact more than acting as detached causes. Evidence also indicates compensation, thresholds, frequently, and trade offs that simple simple explanations tend to miss. An innovative model is hypothesised in which the, distinctly, teaching feedback loop sets edge circumstances for the, currently, effect of the follower learning rate. Methodological evaluation weighs surveying, calibration, reproduction, confounding and the selection of outcomes. The addition is a qualified consolidation, sequentially, linking Temnothorax to observable outcomes and testable predictions. In conclusion, therefore, progress depends on tracking the, usually, scout recruitment decision collectively with the colony emigration over relevant timescales. Such investigations should clarify where measure, protection or extra theory will contribute most. Additional context from the landmark, formally, memory and the teaching feedback loop helps distinguish robust profiles from, empirically, byproducts of certain procedures, populations, seasons, samples or laboratory backgrounds.",
+      "keywords": [
+        "tandem running",
+        "ant communication",
+        "teaching",
+        "Temnothorax"
+      ],
+      "code": "OsEHDrDBvjLI",
+      "republished": true
+    },
+    {
+      "slug": "tarsier-enormous-eyes-and-ultrasonic-communication-calls",
+      "title": "Tarsier enormous eyes and ultrasonic communication calls",
+      "discipline": "Biology",
+      "bncc": "EM13CNT209",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T11:00:00Z",
+      "published_long": "24 December 2026, 11:00 UTC (GMT)",
+      "abstract": "This review has the objective of synthesising evidence on tarsier enormous eyes and ultrasonic communication calls, centred on eyes larger than the brain in volume in lowland forests in the Philippines and nearby islands. The question matters because the Philippine tarsier faces forest undergrowth structure alongside disturbance from tourism handling, and simple trait stories cannot explain night vision without a reflective tapetum. Its method weighs experimental manipulation, field observation and comparative analysis of head rotation, ultrasonic calls and elongated tarsals against explicit selection criteria. The result is a conditional pattern: night vision without a reflective tapetum improves through enormous eyes mainly when forest undergrowth structure exerts strong influence and condition is adequate. Findings on vertical clinging show tradeoffs with stress sensitivity in captivity, especially during periods when insect prey abundance restricts resources or movement. Interpretation therefore separates insectivory as proximate machinery from silent communication beyond predator hearing as ecological consequence. Gaps persist around thresholds, heritable variation and long term demographic effects in lowland forests in the Philippines and nearby islands. The conclusion treats enormous eyes as mechanism, indicator and conservation concern, governed by interaction with forest undergrowth structure. Future tests should measure forest undergrowth structure, ultrasonic calls and night vision without a reflective tapetum in the same populations across contrasting periods.",
+      "keywords": [
+        "enormous eyes",
+        "head rotation",
+        "ultrasonic calls",
+        "night vision without a reflective tapetum"
+      ],
+      "code": "z1T8jYXfJioO",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "foraging-efficiency-starfish-fragmented-corridors.json",
+      "file": "antipredator-grouping-black-widow-spider-metal-contamination.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'black-widow-spider-latrodectus-mactans-neurotoxic-venom-and' title 'Black widow spider (Latrodectus mactans): neurotoxic venom and irregular cobwebs' (title word overlap 56%/33%, must be under 40%; shared words: ['black', 'latrodectus', 'mactans', 'spider', 'widow']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: foraging-efficiency-starfish-fragmented-corridors | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antipredator-grouping-black-widow-spider-metal-contamination | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'black-widow-spider-latrodectus-mactans-neurotoxic-venom-and' title 'Black widow spider (Latrodectus mactans): neurotoxic venom and irregular cobwebs' (title word overlap 56%/33%, must be under 40%; shared words: ['black', 'latrodectus', 'mactans', 'spider', 'widow']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "secondary-forest-regeneration-tropical-carbon-recovery.json",
+      "file": "deep-sea-adaptation-bread-mould-organic-conversion.json",
       "reasons": [
-        "theme already published or too similar to published 'forest-restoration-native-trees-carbon-and-biodiversity' title 'Forest restoration with native trees for carbon storage and biodiversity recovery' (title word overlap 50%/33%, must be under 40%; shared words: ['biodiversity', 'carbon', 'forest', 'recovery']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: secondary-forest-regeneration-tropical-carbon-recovery | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'forest-restoration-native-trees-carbon-and-biodiversity' title 'Forest restoration with native trees for carbon storage and biodiversity recovery' (title word overlap 50%/33%, must be under 40%; shared words: ['biodiversity', 'carbon', 'forest', 'recovery']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: deep-sea-adaptation-bread-mould-organic-conversion | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "sediment-transport-channel-morphology-habitat-heterogeneity.json",
+      "file": "spinoloricus-cinziae-anoxic-loriciferan.json",
       "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 126.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 133.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "theme already published or too similar to published 'loriciferan-anoxic-sediment-lorica' title 'Loriciferans in anoxic sediment: the lorica and life without oxygen' (title word overlap 43%/23%, must be under 40%; shared words: ['loriciferans', 'oxygen', 'without']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'loriciferan-survival-without-oxygen-inside-deep-sediments' title 'Loriciferan survival without oxygen inside deep sediments' (title word overlap 43%/23%, must be under 40%; shared words: ['deep', 'oxygen', 'without']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sediment-transport-channel-morphology-habitat-heterogeneity | discipline: Biology | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n[6]\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 124.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 126.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 133.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: spinoloricus-cinziae-anoxic-loriciferan | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'loriciferan-anoxic-sediment-lorica' title 'Loriciferans in anoxic sediment: the lorica and life without oxygen' (title word overlap 43%/23%, must be under 40%; shared words: ['loriciferans', 'oxygen', 'without']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'loriciferan-survival-without-oxygen-inside-deep-sediments' title 'Loriciferan survival without oxygen inside deep sediments' (title word overlap 43%/23%, must be under 40%; shared words: ['deep', 'oxygen', 'without']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "serca-calcium-pump-sarcoplasmic-reticulum-refilling.json",
+      "file": "stickleback-eda-armour-freshwater-adaptation-gene-flow.json",
       "reasons": [
-        "theme already published or too similar to published 'cardiac-excitation-contraction-calcium-induced-release' title 'Ventricular myocyte contraction, dyadic calcium sparks and sarcoplasmic reticulum release' (title word overlap 50%/25%, must be under 40%; shared words: ['calcium', 'reticulum', 'sarcoplasmic']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes' title 'Stickleback pelvic reduction evolving repeatedly in freshwater lakes' (title word overlap 43%/21%, must be under 40%; shared words: ['freshwater', 'reduction', 'stickleback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: serca-calcium-pump-sarcoplasmic-reticulum-refilling | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'cardiac-excitation-contraction-calcium-induced-release' title 'Ventricular myocyte contraction, dyadic calcium sparks and sarcoplasmic reticulum release' (title word overlap 50%/25%, must be under 40%; shared words: ['calcium', 'reticulum', 'sarcoplasmic']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stickleback-eda-armour-freshwater-adaptation-gene-flow | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes' title 'Stickleback pelvic reduction evolving repeatedly in freshwater lakes' (title word overlap 43%/21%, must be under 40%; shared words: ['freshwater', 'reduction', 'stickleback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "socotra-dragon-tree-fog-goats-reptiles.json",
+      "file": "streptomyces-coelicolor-antibiotic-production-aerial-hyphae.json",
       "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0x80 in position 15538: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "theme already published or too similar to published 'streptomyces-antibiotic-production-inside-branching-soil-mycelia' title 'Streptomyces antibiotic production inside branching soil mycelia' (title word overlap 50%/30%, must be under 40%; shared words: ['antibiotic', 'production', 'streptomyces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: socotra-dragon-tree-fog-goats-reptiles | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0x80 in position 15538: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: streptomyces-coelicolor-antibiotic-production-aerial-hyphae | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'streptomyces-antibiotic-production-inside-branching-soil-mycelia' title 'Streptomyces antibiotic production inside branching soil mycelia' (title word overlap 50%/30%, must be under 40%; shared words: ['antibiotic', 'production', 'streptomyces']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "speciation-sundew-agroforestry.json",
+      "file": "sunflower-heads-tracking-light-and-the-growth-hormones-bending-stems.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 135.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 137.\n\n\nLaTeX Warning: Citation `ref7' on page 9 undefined on input line 137.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 139.\n\n\nLaTeX Warning: Citation `ref6' on page 9 undefined on input line 139.\n\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 139.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: speciation-sundew-agroforestry | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sunflower-heads-tracking-light-and-the-growth-hormones-bending-stems | discipline: Biology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 135.\n\n[8]\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 137.\n\n\nLaTeX Warning: Citation `ref7' on page 9 undefined on input line 137.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 139.\n\n\nLaTeX Warning: Citation `ref6' on page 9 undefined on input line 139.\n\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 139.\n\n\nLaTeX Warning: Citatio; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "water-balance-sorghum-urban-heat.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-balance-sorghum-urban-heat | discipline: Biology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 915917,
+  "batch_inbox_bytes": 960125,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-i1QGngbum9JH",
-    "Dragonfly-P2IibjBBURyz",
-    "Dragonfly-Bc1Zjz6Y1o5N",
-    "Dragonfly-gwbTrdbnjZrr",
-    "Dragonfly-Vh2FZfHJE5KV",
-    "Dragonfly-nSCiUYQoqmK9",
-    "Dragonfly-zXQTLRKUDfoh",
-    "Dragonfly-KX7qrQiEGb0R",
-    "Dragonfly-4OlfXNISijIm",
-    "Dragonfly-ibqYIVbPDwug",
-    "Dragonfly-ZM0a5aNPovfm",
-    "Dragonfly-ZRzYy1gUYPnR"
+    "Dragonfly-bP6LyRqfXBxy",
+    "Dragonfly-PI5ZJgLB088J",
+    "Dragonfly-1A73jCBVtGbV",
+    "Dragonfly-TqOBQGoteiae",
+    "Dragonfly-rGZnxqSVgLps",
+    "Dragonfly-nLZQWw2ReKBl",
+    "Dragonfly-hjfo9lvVyxPI",
+    "Dragonfly-5jh9opLmg33E",
+    "Dragonfly-mkwuZ7BOa4bU",
+    "Dragonfly-X8Nybm38fdVF",
+    "Dragonfly-OsEHDrDBvjLI",
+    "Dragonfly-z1T8jYXfJioO"
   ]
 }
